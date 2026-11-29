@@ -1,19 +1,357 @@
 {
- "generated_at": "2026-11-28T09:01:08+00:00",
+ "generated_at": "2026-11-29T08:54:27+00:00",
  "stats": {
   "raw_per_source": {
    "arbeitsagentur": 209,
    "google_jobs": "deaktiviert",
    "linkedin": 250,
-   "jobroom": 35
+   "jobroom": 27
   },
-  "excluded": 377,
-  "unique": 100,
-  "new": 27,
-  "carried_over": 0
+  "excluded": 378,
+  "unique": 91,
+  "new": 14,
+  "carried_over": 27
  },
  "errors": {},
  "jobs": [
+  {
+   "title": "Fachspezialist:in Stadtbäume 80-100%",
+   "company": "Equal.Jobs",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/fachspezialist-in-stadtb%C3%A4ume-80-100%25-at-equal-jobs-4496052268",
+   "posted": "2026-11-28",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "dcae01925ed7daf4",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/fachspezialist-in-stadtb%C3%A4ume-80-100%25-at-equal-jobs-4496052268"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "title": "Projektleiter/in Wärmenetz (80 - 100%)",
+   "company": "Equal.Jobs",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-in-w%C3%A4rmenetz-80-100%25-at-equal-jobs-4496035939",
+   "posted": "2026-11-28",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "12ab3cd143d965d6",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-in-w%C3%A4rmenetz-80-100%25-at-equal-jobs-4496035939"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "title": "Leiter:in Stadtrichteramt (80 - 100 %)",
+   "company": "Equal.Jobs",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/leiter-in-stadtrichteramt-80-100-%25-at-equal-jobs-4496039749",
+   "posted": "2026-11-28",
+   "salary": null,
+   "via": null,
+   "description": "Das Departement Sicherheit und Umwelt mit seinen 440 Mitarbeitenden umfasst die Bereiche Stadtpolizei, Schutz & Intervention, Melde- und Zivilstandswesen, Umwelt- und Gesundheitsschutz sowie das Stadtrichteramt. Das Stadtrichteramt Winterthur ist Verfügungs- und Untersuchungsinstanz im Übertretungsstrafrecht auf dem Stadtgebiet und bearbeitet jährlich rund 14 000 Geschäfte im ordentlichen Verfahren. Per 1. Februar 2027 oder nach Vereinbarung suchen wir eine engagierte Führungsperson für die Leitung des Stadtrichteramts. Ihre Aufgaben Organisatorische, fachliche und administrative Führung des Stadtrichteramts Personelle Führung von 10 Mitarbeitenden Bearbeitung und Erlass von Straf-, Einstellungs- sowie prozessleitenden Verfügungen im Übertretungsstrafverfahren Führung von Untersuchungs- und Einspracheverfahren Ihr Profil Eidgenössisch anerkannter Hochschulabschluss in Rechtswissenschaften (Stufe Lizentiat/Master) Mehrjährige Erfahrung bei einer Strafbehörde oder einem Gericht in einer ähnlichen Funktion Fundierte Führungs-, Planungs- und Organisationserfahrung Kommunikative, analytische, und konzeptionelle Fähigkeiten sowie hohe Eigeninitiative Fundierte Führungserfahrung Was bieten wir Mindestens 5 Wochen Ferien Jahresarbeitszeit Vielseitiges internes Kursangebot Gleichstellung, Diversität und Inklusion Weitere Vorteile finden Sie auf unserer Webseite. Kontakt Ihre Fragen zur Stelle beantwortet Ihnen gerne Andreas Geering, Departementensvorsteher, +41 52 267 85 11. Mehr erfahren? https://stadt.winterthur.ch/ Wir freuen uns auf Ihre Online-Bewerbung. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Technology, Information and Internet Referrals increase your chances of interviewing at Equal.Jobs by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "fdef79184afabeb5",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/leiter-in-stadtrichteramt-80-100-%25-at-equal-jobs-4496039749"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "title": "Director Defense Germany (m/f/d)",
+   "company": "Etteplan",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/director-defense-germany-m-f-d-at-etteplan-4488409355",
+   "posted": "2026-11-28",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "40f44c283cdc278b",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/director-defense-germany-m-f-d-at-etteplan-4488409355"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "title": "Apprenticeship Retail Management Assistant (m/f/d)",
+   "company": "Deutsche Telekom",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/apprenticeship-retail-management-assistant-m-f-d-at-deutsche-telekom-4495274926",
+   "posted": "2026-11-28",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "bc422987fa347424",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/apprenticeship-retail-management-assistant-m-f-d-at-deutsche-telekom-4495274926"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "title": "Interviewer (m/w/d) in Konstanz gesucht (flex. Nebenjob) 4274",
+   "company": "Econex Verkehrsconsult GmbH",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/interviewer-m-w-d-in-konstanz-gesucht-flex-nebenjob-4274-at-econex-verkehrsconsult-gmbh-4494275576",
+   "posted": "2026-11-29",
+   "salary": null,
+   "via": null,
+   "description": "Sie sind gerne unterwegs und mögen es, offen auf Menschen zuzugehen? Sie möchten flexible Arbeitszeiten haben und eigenverantwortlich arbeiten? Dann ist die econex verkehrsconsult gmbh - ein in Wuppertal ansässiges Unternehmen, das deutschlandweit Fahrgastdatenerhebungen durchführt und auswertet - genau das Richtige für Sie. Aktuell sind wir auf der Suche nach Honorarkräften, die Interesse an der Erhebung von Fahrgastdaten haben. Aufgaben Sie erfassen die objektiven Qualitätskriterien im fahrenden Zug (Qualitätserfassung anhand von Leitlinien) Sie erfassen die subjektiven Qualitätskriterien im fahrenden Zug (Befragung der Reisenden) Sie erfassen die Präsenz und Tätigkeit des Zugbegleitpersonals (verdeckte Qualitätserfassung) Sie erfassen die Sauberkeit und Funktion von SPNV-Stationen (Qualitätserfassung anhand von Leitlinien) Sie prüfen die Fahrausweisautomaten und Fahrausweisentwerter an den Stationen auf Sauberkeit und Funktion Sie prüfen die Beratungsqualität im personenbedienten Vertrieb (z.B. in Reisezentren als verdeckte Qualitätserfassung) Sie prüfen bei Bedarf spezielle Sachverhalte auf besondere Anforderung (z.B. Wegeleitung im SEV-Verkehr oder Punkte mit erhöhtem Beschwerdeaufkommen der Reisenden) Qualifikation Sie sind mindestens 18 Jahre alt. Sie sind zeitlich flexibel und suchen eine berufliche Beschäftigung. Ein freundliches und gepflegtes Auftreten sowie gute Deutschkenntnisse. Teilnahme an einem kostenlosen Webinar (ca. 120-150 Min.) mit Pauschalvergütung oder Teilnahme an einer Informationsveranstaltung vor Ort. Benefits Erhebungszeitraum: In den Jahren 2027-2030 ganzjährig und mehreren Zeiträumen mit einem deutlich erhöhten Erhebungsaufkommen Flexible Arbeitszeiten (Meldung der Verfügbarkeiten, auch kurzfristig). Auswahl der Dienste in Online-Plattform, hierbei freie Linienauswahl und Tourgestaltung im Rahmen der zur Verfügung stehenden Dienste möglich. Freifahrtberechtigungen zu und von Ihren Aufträgen. Bezahlung pro durchgeführtem Erhebungsauftrag (entspricht ca. 16 - 20 Euro je Einsatzsunde) Es handelt sich um eine freiberufliche, selbstständige Tätigkeit auf Honorarbasis. Haben wir Ihr Interesse geweckt? Oder haben Sie noch Fragen? Dann besuchen Sie bitte unsere Webseite (www econex de) und tragen sich im Projekt 4274 in unser Bewerbungsformular ein. Für Rückfragen stehen wir Ihnen auch gerne per E-Mail sowie telefonisch (0202-28358-72) zur Verfügung. Wir freuen uns auf Ihre Bewerbung! Show more Show less Seniority level Not Applicable Employment type Contract Industries Market Research Referrals increase your chances of interviewing at Econex Verkehrsconsult GmbH by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Contract",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "1a3307a52f512a95",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/interviewer-m-w-d-in-konstanz-gesucht-flex-nebenjob-4274-at-econex-verkehrsconsult-gmbh-4494275576"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "title": "Getriebeprüfer:in Adhäsionsbahnen – Bussnang",
+   "company": "Stadler",
+   "location": "Bussnang, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/getriebepr%C3%BCfer-in-adh%C3%A4sionsbahnen-%E2%80%93-bussnang-at-stadler-4491862447",
+   "posted": "2026-11-28",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "f081aca54e683e65",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/getriebepr%C3%BCfer-in-adh%C3%A4sionsbahnen-%E2%80%93-bussnang-at-stadler-4491862447"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "title": "Berufsbildner:in Automation für Salt Lake City (USA) – Salt Lake City",
+   "company": "Stadler",
+   "location": "Bussnang, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/berufsbildner-in-automation-f%C3%BCr-salt-lake-city-usa-%E2%80%93-salt-lake-city-at-stadler-4495398025",
+   "posted": "2026-11-28",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "b38f48e59e1f2c7c",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/berufsbildner-in-automation-f%C3%BCr-salt-lake-city-usa-%E2%80%93-salt-lake-city-at-stadler-4495398025"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "title": "Test Architect",
+   "company": "Leica Geosystems",
+   "location": "St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/test-architect-at-leica-geosystems-4494249442",
+   "posted": "2026-11-28",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "dc23c756d9bddef6",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/test-architect-at-leica-geosystems-4494249442"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "title": "Fachgeschäftsleitung (m/w/d) - Neueröffnung 2027 -",
+   "company": "BACKHAUS MAHL GmbH & Co. KG.",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/fachgesch%C3%A4ftsleitung-m-w-d-neuer%C3%B6ffnung-2027-at-backhaus-mahl-gmbh-co-kg-4496040465",
+   "posted": "2026-11-28",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "10b65b7e0bfac7ca",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/fachgesch%C3%A4ftsleitung-m-w-d-neuer%C3%B6ffnung-2027-at-backhaus-mahl-gmbh-co-kg-4496040465"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "title": "Abiturientenprogramm zum Geprüften Handelsfachwirt (m/w/d)",
+   "company": "NKD Group",
+   "location": "Trossingen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/abiturientenprogramm-zum-gepr%C3%BCften-handelsfachwirt-m-w-d-at-nkd-group-4462824284",
+   "posted": "2026-11-28",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "1688e7a58f79df83",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/abiturientenprogramm-zum-gepr%C3%BCften-handelsfachwirt-m-w-d-at-nkd-group-4462824284"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "title": "Health & Safety Manager (m/w/d)",
+   "company": "SiGeHo GmbH",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/health-safety-manager-m-w-d-at-sigeho-gmbh-4496046866",
+   "posted": "2026-11-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "6966bd403cf71e12",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/health-safety-manager-m-w-d-at-sigeho-gmbh-4496046866"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "title": "Brand Strategy Manager, OpenBlue Solutions and Services",
+   "company": "Johnson Controls",
+   "location": "Neuhausen, Schaffhausen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/brand-strategy-manager-openblue-solutions-and-services-at-johnson-controls-4486624148",
+   "posted": "2026-11-28",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "4b721adf6344743e",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/brand-strategy-manager-openblue-solutions-and-services-at-johnson-controls-4486624148"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "title": "Calculateur/trice en génie civil / construction de voies ferrées (h/f/d)",
+   "company": "Jobup",
+   "location": "8500 Frauenfeld",
+   "country": "CH",
+   "url": "https://www.jobup.ch/en/jobs/detail/9908ebc6-9589-41a5-b0c6-08755dc715c1/",
+   "posted": "2026-11-27",
+   "salary": null,
+   "via": null,
+   "description": "**Vos tâches**\n *\n *  Calcul autonome de projets en génie civil et construction de voies ferrées\n *\n *  Examen et <em>évaluation</em> des documents d'appel d'offres\n *\n *  Détermination des quantités, prestations, coûts de personnel, matériel et équipements\n *\n *  Demande, vérification et comparaison",
+   "extra": {
+    "canton": "TG",
+    "query": "Evaluation",
+    "workload": "100-100 %",
+    "permanent": true,
+    "jobroom_id": "63de0177-5956-4090-93f4-b2329a3427d3"
+   },
+   "id": "4d3a7b06a79bf8b4",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://www.jobup.ch/en/jobs/detail/9908ebc6-9589-41a5-b0c6-08755dc715c1/"
+   },
+   "first_seen": "2026-11-29"
+  },
   {
    "title": "Kaufmännische:r Sachbearbeiter:in Finanzbuchhaltung (w/m/d) R1...",
    "company": "Zentrum für Psychiatrie Reichenau",
@@ -37,7 +375,8 @@
    "links": {
     "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19200-nnujt2ztmh-S"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Qualifizierung als Reiseberater:in im DB Reisezentrum",
@@ -62,7 +401,8 @@
    "links": {
     "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12456-1658826-1-S"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Mitarbeiter:in(w/m/d) Gruppe für junge Geflüchtete in Konstanz,unbefristet,100%",
@@ -86,7 +426,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/mitarbeiter-in-w-m-d-gruppe-f%C3%BCr-junge-gefl%C3%BCchtete-in-konstanz-unbefristet-100%25-at-der-parit%C3%A4tische-baden-w%C3%BCrttemberg-4495358288"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Wohngruppenassistenz (w/m/d) für Betreuung und Eingliederung R125/26",
@@ -110,7 +451,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/wohngruppenassistenz-w-m-d-f%C3%BCr-betreuung-und-eingliederung-r125-26-at-zentrum-f%C3%BCr-psychiatrie-reichenau-4493892374"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Alltagsbegleiter / Betreuungskraft (m/w/d)",
@@ -134,7 +476,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/alltagsbegleiter-betreuungskraft-m-w-d-at-evangelische-heimstiftung-gmbh-4495898751"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Sozialpädagoge im Jugendbereich (m/w/d)",
@@ -158,7 +501,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/sozialp%C3%A4dagoge-im-jugendbereich-m-w-d-at-bildungswerk-der-bayerischen-wirtschaft-bbw-gruppe-4495590847"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Fachexperte/Fachexpertin Störfallvorsorge, Industrie und Gewerbe (Anlagensicherheit)",
@@ -182,7 +526,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/fachexperte-fachexpertin-st%C3%B6rfallvorsorge-industrie-und-gewerbe-anlagensicherheit-at-kanton-thurgau-4495086714"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Dozent:in Immobilienökonomie 60–100 %",
@@ -206,7 +551,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/dozent-in-immobilien%C3%B6konomie-60%E2%80%93100-%25-at-zhaw-zurich-university-of-applied-sciences-4495300778"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Leiterin / Leiter Pflege und Betreuung 100%",
@@ -230,7 +576,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/leiterin-leiter-pflege-und-betreuung-100%25-at-tertianum-4495815403"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Produktionsplaner 80-100% (m/w/d)",
@@ -254,7 +601,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/produktionsplaner-80-100%25-m-w-d-at-rocken%C2%AE-4495328611"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Dienstzweigchefin/Dienstzweigchef Fachstelle Ausländer- und Integrationsgesetz",
@@ -278,7 +626,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/dienstzweigchefin-dienstzweigchef-fachstelle-ausl%C3%A4nder-und-integrationsgesetz-at-kanton-thurgau-4489752069"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Bauführer",
@@ -302,7 +651,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/bauf%C3%BChrer-at-alpha-tief-und-betonbau-ag-4495590715"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Certification Manager – Bussnang",
@@ -326,7 +676,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/certification-manager-%E2%80%93-bussnang-at-stadler-4495310793"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Projektmanager:in Bauherrenvertretung, 60-100%",
@@ -350,7 +701,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/projektmanager-in-bauherrenvertretung-60-100%25-at-auwiesen-immobilien-ag-4495879748"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Kalkulator Rückbau und Erdbau, 100%",
@@ -374,7 +726,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/kalkulator-r%C3%BCckbau-und-erdbau-100%25-at-equal-jobs-4495868957"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Financial Accountant (m/w/d)",
@@ -398,7 +751,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/financial-accountant-m-w-d-at-kumavision-ag-4495088533"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "HR Specialist Development (m/w/d)",
@@ -422,7 +776,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/hr-specialist-development-m-w-d-at-kumavision-dms-gmbh-4494227218"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Unit Manager Qualitätsmanagement (m/w/d) 80-100%",
@@ -446,7 +801,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/unit-manager-qualit%C3%A4tsmanagement-m-w-d-80-100%25-at-de-martin-group-4495336747"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Drug Substance Scientist / Manager (CMC – API)",
@@ -470,7 +826,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/drug-substance-scientist-manager-cmc-%E2%80%93-api-at-eurofins-4495812366"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Product Manager Plumbing Systems (m/f/d)",
@@ -494,7 +851,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/product-manager-plumbing-systems-m-f-d-at-georg-fischer-4495316104"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Sachbearbeiter Leistungen Ambulant (w/m/d), 80-100%, Winterthur / hybrid",
@@ -518,7 +876,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-leistungen-ambulant-w-m-d-80-100%25-winterthur-hybrid-at-sanitas-krankenversicherung-4494217902"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Product Manager Tooling Portfolio (m/f/d)",
@@ -542,7 +901,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/product-manager-tooling-portfolio-m-f-d-at-georg-fischer-4495307585"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Supply Chain Analyst (m/w/d)",
@@ -566,7 +926,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/supply-chain-analyst-m-w-d-at-diehl-defence-4495099152"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Leiter (m/w/d) Center of Competence test systeme maintenance, repair & operation",
@@ -590,7 +951,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/leiter-m-w-d-center-of-competence-test-systeme-maintenance-repair-operation-at-diehl-defence-4494793816"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Konfigurationsmanager (m/w/x) Verteidigungsindustrie",
@@ -614,7 +976,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/konfigurationsmanager-m-w-x-verteidigungsindustrie-at-sii-germany-4488005777"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Qualitätsprüfer ZfP (m/w/d)",
@@ -638,7 +1001,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/qualit%C3%A4tspr%C3%BCfer-zfp-m-w-d-at-expertum-gruppe-4495306176"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   },
   {
    "title": "Wohnberater:in",
@@ -662,7 +1026,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/wohnberater-in-at-livique-4495301897"
    },
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "carried_over": true
   }
  ]
 }
