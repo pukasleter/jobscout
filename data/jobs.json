@@ -1,19 +1,549 @@
 {
- "generated_at": "2026-11-29T08:54:27+00:00",
+ "generated_at": "2026-11-30T10:00:31+00:00",
  "stats": {
   "raw_per_source": {
-   "arbeitsagentur": 209,
+   "arbeitsagentur": 208,
    "google_jobs": "deaktiviert",
-   "linkedin": 250,
-   "jobroom": 27
+   "linkedin": 233,
+   "jobroom": 25
   },
-  "excluded": 378,
-  "unique": 91,
-  "new": 14,
-  "carried_over": 27
+  "excluded": 352,
+  "unique": 96,
+  "new": 22,
+  "carried_over": 41
  },
  "errors": {},
  "jobs": [
+  {
+   "title": "Immobilienverwalter",
+   "company": "Immobetriebe Bodensee",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/immobilienverwalter-at-immobetriebe-bodensee-4496067640",
+   "posted": "2026-11-29",
+   "salary": null,
+   "via": null,
+   "description": "Rollenbeschreibung Als Immobilienverwalter:in bei Immobetriebe Bodensee übernehmen Sie die eigenständige Betreuung und Verwaltung von Wohn- und Gewerbeimmobilien in Konstanz. Zu Ihren täglichen Aufgaben gehören die Organisation von Wartungs- und Instandhaltungsmaßnahmen, die Koordination externer Dienstleister sowie die Kontrolle von Miet- und Nebenkostenabrechnungen. Sie sind Ansprechperson für Eigentümer:innen und Mieter:innen, führen Besichtigungen durch, bearbeiten Anfragen und kümmern sich um Vertragsangelegenheiten. Zudem überwachen Sie Budgets, unterstützen bei der Optimierung der Wirtschaftlichkeit der Objekte und dokumentieren alle relevanten Vorgänge. Die Position ist in Vollzeit und wird ausschließlich vor Ort in Konstanz ausgeübt. Qualifikationen Immobilienverwaltung und Immobilienwirtschaft: Sie sollten über fundierte Kenntnisse in Property Management und Real Estate verfügen, idealerweise mit Erfahrung in der Verwaltung von Wohn- und Gewerbeobjekten. Kommunikation und Kundenservice: Ausgeprägte Kommunikationsfähigkeiten und ein professioneller Umgang mit Kund:innen sind wichtig, um Mieter:innen und Eigentümer:innen serviceorientiert zu betreuen. Budgetierung und kaufmännisches Verständnis: Sicherheit in Budgeting, Zahlenaffinität und ein gutes Verständnis für wirtschaftliche Zusammenhänge werden erwartet. Fachliche Qualifikation: Abgeschlossene kaufmännische oder immobilienwirtschaftliche Ausbildung (z. B. Immobilienkaufleute) oder eine vergleichbare Qualifikation ist von Vorteil. Weitere Kompetenzen: Strukturierte Arbeitsweise, Organisationsfähigkeit, Verhandlungsgeschick sowie sicherer Umgang mit gängiger Bürosoftware und Verwaltungsprogrammen sind wünschenswert. Show more Show less Seniority level Entry level Employment type Full-time Industries Real Estate Referrals increase your chances of interviewing at Immobetriebe Bodensee by 2x See who you know",
+   "extra": {
+    "seniority": "Entry level",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "913dce0e84a15abd",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/immobilienverwalter-at-immobetriebe-bodensee-4496067640"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Hilfskraft in der Pflege (w/m/d)",
+   "company": "Kloster Hegne",
+   "location": "Allensbach, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/hilfskraft-in-der-pflege-w-m-d-at-kloster-hegne-4495693930",
+   "posted": "2026-11-30",
+   "salary": null,
+   "via": null,
+   "description": "Das können SIe bei uns bewegen Professionelle Pflege und Betreuung unserer Bewohner*innen nach Expertenstandards Papierlose Pflegedokumentation Ansprechpartner*in für Bewohner*innen, Angehörige und Ärzt*innen Wir bieten Ihnen einen sicheren Arbeitsplatz im Kloster Hegne, einem besonders geprägten Ort direkt am schönen Bodensee eine entsprechende gute Vergütung (AVR) mit zusätzlicher Altersversorgung (KZVK) einen eigenverantwortlichen und entwicklungsfähigen Tätigkeitsbereich in einem motivierten Team Fort- und Weiterbildungsmöglichkeiten attraktive zusätzliche Arbeitgeberleistungen (z.B. Hansefit, Job Rad, kostenloses Obst, Kaffee und Pausengetränke) Ihre Zukunft ist uns wichtig! Gerne unterstützen wir die Entwicklung Ihrer beruflichen Perspektiven in der Pflege, beispielsweise durch Weiterqualifizierungen oder einer Ausbildung zum/zur examinierten Pflegefachkraft. Sprechen Sie uns an! Lust auf eine Veränderung? Dann Freuen Wir Uns Auf Ihre Bewerbung Kloster Hegne Zentraler Personalbereich Konradistraße 4a 78476 Allensbach-Hegne bewerbung@kloster-hegne.de Für einen ersten Kontakt steht Ihnen unsere Pflegedienstleiterin Frau Anna Lauro oder unser Heimleiter Herr Florian Loewenberg Tel. 07533/807-424 oder -461 gerne zur Verfügung. Show more Show less Seniority level Not Applicable Employment type Other Industries Community Services Referrals increase your chances of interviewing at Kloster Hegne by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Other",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "af7a9096937e2878",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/hilfskraft-in-der-pflege-w-m-d-at-kloster-hegne-4495693930"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Vice President Consulting Planung & AI (100%) (w/m/d), DE, hybrid",
+   "company": "HICO Group AG",
+   "location": "Singen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/vice-president-consulting-planung-ai-100%25-w-m-d-de-hybrid-at-hico-group-ag-4494290207",
+   "posted": "2026-11-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "65607fdcc3e240a6",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/vice-president-consulting-planung-ai-100%25-w-m-d-de-hybrid-at-hico-group-ag-4494290207"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Finance Business Partner (w/m/d)",
+   "company": "HENSOLDT",
+   "location": "Immenstaad, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/finance-business-partner-w-m-d-at-hensoldt-4496088853",
+   "posted": "2026-11-30",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "1b1f161e9e820558",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/finance-business-partner-w-m-d-at-hensoldt-4496088853"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Verwaltungssekretär/in (Allrounder/in)",
+   "company": "Kanton Zürich",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/verwaltungssekret%C3%A4r-in-allrounder-in-at-kanton-z%C3%BCrich-4495615210",
+   "posted": "2026-11-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "cea2ef0c0b54006b",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/verwaltungssekret%C3%A4r-in-allrounder-in-at-kanton-z%C3%BCrich-4495615210"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Zusteller (m/w/d) für Prospekte in Konstanz, Allensbach & auf der Reichenau",
+   "company": "SÜDKURIER GmbH Medienhaus",
+   "location": "Allensbach, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/zusteller-m-w-d-f%C3%BCr-prospekte-in-konstanz-allensbach-auf-der-reichenau-at-s%C3%BCdkurier-gmbh-medienhaus-4496313309",
+   "posted": "2026-11-30",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "2aeaf7525d9d5c42",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/zusteller-m-w-d-f%C3%BCr-prospekte-in-konstanz-allensbach-auf-der-reichenau-at-s%C3%BCdkurier-gmbh-medienhaus-4496313309"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Zusteller (m/w/d) für Prospekte rund um Stockach, Radolfzell & auf der Höri",
+   "company": "SÜDKURIER GmbH Medienhaus",
+   "location": "Orsingen-Nenzingen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/zusteller-m-w-d-f%C3%BCr-prospekte-rund-um-stockach-radolfzell-auf-der-h%C3%B6ri-at-s%C3%BCdkurier-gmbh-medienhaus-4496316209",
+   "posted": "2026-11-30",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "9d99a25c3ce6064e",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/zusteller-m-w-d-f%C3%BCr-prospekte-rund-um-stockach-radolfzell-auf-der-h%C3%B6ri-at-s%C3%BCdkurier-gmbh-medienhaus-4496316209"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Visual Merchandiser (m/w/d) in Teilzeit (15 - 20 Stunden)",
+   "company": "Levi Strauss & Co.",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/visual-merchandiser-m-w-d-in-teilzeit-15-20-stunden-at-levi-strauss-co-4470094943",
+   "posted": "2026-11-30",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "57029fa1d7baa3e3",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/visual-merchandiser-m-w-d-in-teilzeit-15-20-stunden-at-levi-strauss-co-4470094943"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "RETAIL ASSISTANT (M/F/D) BEFRISTET / 28 - 35H/WOCHE - FO Radolfzell",
+   "company": "adidas",
+   "location": "Radolfzell, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/retail-assistant-m-f-d-befristet-28-35h-woche-fo-radolfzell-at-adidas-4217836801",
+   "posted": "2026-11-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "d9b84a7e647d2dc8",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/retail-assistant-m-f-d-befristet-28-35h-woche-fo-radolfzell-at-adidas-4217836801"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Brand Manager Shoes 100%",
+   "company": "CHRIS sports AG",
+   "location": "Eschlikon, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/brand-manager-shoes-100%25-at-chris-sports-ag-4495931051",
+   "posted": "2026-11-30",
+   "salary": null,
+   "via": null,
+   "description": "CHRIS sports gehört zu den führenden Unternehmen im Schweizer Bike- und Sportartikelhandel. Mit rund 180 Mitarbeitenden und internationalen Brands wie OOFOS, KEEN, NEW BALANCE und CLARKS verbinden wir Sport, Lifestyle und Leidenschaft. Brand Manager Shoes 100% Starke Marken, spannende Produkte und ein Gespür für den Markt – das ist deine Welt? Als Brand Manager Shoes bei CHRIS sports betreust du internationale Schuhmarken wie CLARKS. Mit deinem Markenverständnis, deinem analytischen Denken und deinem Gespür für Kundenbedürfnisse gestaltest du attraktive Sortimente und trägst massgeblich zum Erfolg deiner Marken bei. Dein zukünftiger Alltag bei uns Enge Zusammenarbeit mit Lieferanten, Einkauf, Verkauf und Marketing als zentrale Schnittstelle Verantwortung für die Sortimentsdefinition und strategische Weiterentwicklung deiner Brands Sicherstellung der Produktdatenpflege und Datenqualität in unseren ERP- und PIM-Systemen Kanalübergreifende Verkaufsunterstützung im B2B- und D2C-Bereich, sowohl stationär als auch online Analyse von Verkaufszahlen, Sortimentsperformance und Marktpotenzialen sowie Ableitung entsprechender Massnahmen Teilnahme an Salesmeetings und Mitgestaltung von Go-to-Market-Strategien Kontinuierliche Optimierung von Prozessen, Tools und Schnittstellen im Brandmanagement Das bringst du mit Kaufmännische oder betriebswirtschaftliche Aus- oder Weiterbildung Mehrjährige Berufserfahrung im Brand Management, Produktmanagement oder in einer vergleichbaren Position, idealerweise in der Schuh-, Fashion- oder Textilbranche Betriebswirtschaftliches Verständnis insbesondere in den Bereichen Kalkulation, Margen und Forecasting Hohe Affinität zu Daten, Analysen und Systemen (ERP, PIM, BI, Excel) Verständnis für Omnichannel-Vertrieb und das Zusammenspiel der verschiedenen Verkaufskanäle Selbstständige, kommunikationsstarke, strukturierte und proaktive Arbeitsweise Sehr gute Deutsch- und Englischkenntnisse, Französisch von Vorteil Leidenschaft für Schuhe, Sport, Marken und Produkte Das bieten wir dir Eine vielseitige und verantwortungsvolle Tätigkeit mit Entwicklungsmöglichkeiten im Brandmanagement Raum für eigene Ideen, unternehmerisches Denken und aktive Mitgestaltung Ein modernes Arbeitsumfeld mit neuer Infrastruktur in Eschlikon TG Zugang zu tausenden von Sportartikeln – lebe deine Leidenschaft im Arbeitsalltag Attraktive Mitarbeiterkonditionen, Sozialleistungen und Weiterbildungsmöglichkeiten Ein motiviertes Team, das mit Engagement, Teamgeist und Begeisterung gemeinsam Erfolge feiert Offene, ehrliche Kommunikation und eine aktive Feedbackkultur Du möchtest deine Leidenschaft für Marken und Produkte einbringen und gemeinsam mit uns etwas bewegen? Dann freuen wir uns darauf, dich kennenzulernen! Show more Show less Seniority level Associate Employment type Full-time Industries Sporting Goods Manufacturing Referrals increase your chances of interviewing at CHRIS sports AG by 2x See who you know",
+   "extra": {
+    "seniority": "Associate",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "5602dc6cba570637",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/brand-manager-shoes-100%25-at-chris-sports-ag-4495931051"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Mitarbeiter Innenausbau (m/w/d)",
+   "company": "jobcourier.ch",
+   "location": "Wängi, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/mitarbeiter-innenausbau-m-w-d-at-jobcourier-ch-4496308623",
+   "posted": "2026-11-30",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "41b53804d1a552fc",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/mitarbeiter-innenausbau-m-w-d-at-jobcourier-ch-4496308623"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "HR Businesspartner (a)",
+   "company": "Baumer Group",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/hr-businesspartner-a-at-baumer-group-4494509019",
+   "posted": "2026-11-29",
+   "salary": null,
+   "via": null,
+   "description": "Die Baumer Group ist ein international führender Hersteller von Sensoren und Messinstrumenten für die Fabrik- und Prozessautomation. Diesen Erfolg verdanken wir unseren rund 2'800 Mitarbeitenden weltweit, die mit Leidenschaft, Expertise und Engagement immer auf der Suche nach den besten Lösungen für unsere Kunden sind. Der Hauptsitz in Frauenfeld (Thurgau) gibt den Takt vor für die weltweit gefragten Baumer Sensorlösungen. Rund 700 Mitarbeitende aus Engineering, Produktmanagement, Fertigung, Logistik, Sales und Services arbeiten hier eng zusammen: Ingenieurinnen und Ingenieure entwickeln laufend neue Lösungen, während die Produktions- und Logistikteams dafür sorgen, dass die Sensoren in Baumer Qualität und pünktlich bei den Kunden ankommen. In unserem eingespielten HR-Team begleiten wir nicht nur Personalprozesse, sondern leisten einen wichtigen Beitrag zur Weiterentwicklung unseres Unternehmens. Gemeinsam betreuen wir schweizweit rund 800 Mitarbeitende und unterstützen unsere Führungskräfte dabei, erfolgreiche Teams aufzubauen und weiterzuentwickeln. Für einen Betreuungsbereich mit rund 200 Mitarbeitenden suche ich eine erfahrene Persönlichkeit, die HR als partnerschaftliche Beratungsfunktion versteht und gleichzeitig Dinge vorantreibt. Als HR Businesspartner arbeitest du eng mit Führungskräften zusammen, unterstützt sie in allen personellen Fragestellungen und begleitest Veränderungen aktiv mit. Du erkennst Potenziale, verstehst die Bedürfnisse des Business und entwickelst pragmatische sowie nachhaltige Lösungen. Dabei bewegst du dich sicher zwischen operativer Umsetzung und konzeptioneller Weiterentwicklung. Mir ist wichtig, dass du Verantwortung übernimmst, Herausforderungen aktiv angehst und mit deiner Dienstleistungsorientierung Vertrauen schaffst. Wenn du HR nicht nur verwalten, sondern gestalten möchtest und Freude daran hast, Menschen, Führungskräfte und Organisationen erfolgreich weiterzuentwickeln, freue ich mich darauf, dich kennenzulernen. Christoph Suter, HR-Leiter Schweiz Das bewege ich Als vertrauensvoller Sparring Partner berätst und begleitest du Führungskräfte sowie Mitarbeitende über den gesamten Employee Lifecycle. Die Rekrutierung neuer Mitarbeitender von der Stellenausschreibung bis zur erfolgreichen Besetzung liegt in deiner Verantwortung und trägt wesentlich zur nachhaltigen Personalgewinnung bei. Aktiv wirkst du bei der Weiterentwicklung von HR-Prozessen und Veränderungsvorhaben mit, bringst dich in bereichsübergreifende Projekte ein und treibst Optimierungen an relevanten Schnittstellen voran. Mit hoher Serviceorientierung stellst du eine professionelle HR-Dienstleistung sicher und verantwortest die operative Umsetzung personalrelevanter Themen inklusive administrativer Prozesse in deinem Betreuungsbereich. Was es dazu braucht Eine Weiterbildung im Human Resources oder eine höhere Ausbildung auf Stufe HF/FH/Uni mit betriebswirtschaftlichem Hintergrund bildet deine fachliche Grundlage. Seit mindestens drei Jahren bist du als HR Businesspartner in der Schweiz tätig und berätst Führungskräfte souverän in komplexen personellen und organisatorischen Fragestellungen. Erfahrung im industriellen Umfeld ist von Vorteil. Du denkst unternehmerisch, übernimmst Verantwortung und überzeugst durch deine ausgeprägte Dienstleistungsorientierung, Kommunikationsstärke sowie dein Verhandlungsgeschick. Sicher bewegst du dich zwischen operativem und konzeptionellem HR-Management, bringst Erfahrung in Change-Themen mit und nutzt digitale Tools souverän. Kenntnisse in Abacus sowie gute Englischkenntnisse wünschen wir uns. Bei uns findet Zusammenarbeit dort statt, wo Ideen entstehen: gemeinsam vor Ort. Wir sind überzeugt, dass gute Führung, Teamgeist und schnelle Entscheidungen am besten funktionieren, wenn man sich persönlich austauschen kann. Darum setzen wir bewusst auf 100% Arbeit im Betrieb - für eine enge Zusammenarbeit, kurze Wege und eine lebendige Unternehmenskultur. In Ausnahmefällen (z.B. Besuch eines …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "b14aa75b3d65fd60",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/hr-businesspartner-a-at-baumer-group-4494509019"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Berater(in) Privatkunden, 60 - 80 %",
+   "company": "Equal.Jobs",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/berater-in-privatkunden-60-80-%25-at-equal-jobs-4496091379",
+   "posted": "2026-11-29",
+   "salary": null,
+   "via": null,
+   "description": "Miteinander mehr bewirken Wir sind voller Engagement und Empathie - und geben täglich unser Bestes. Gemeinsam setzen wir uns dafür ein, dass die Menschen und Unternehmen unserer Region in der TKB mehr als eine Bank sehen. Wir wollen miteinander mehr bewirken. Das gelingt uns, indem wir auf individuelle Stärken, empathische Führungskräfte und Mitarbeitende sowie eine unkomplizierte Zusammenarbeit auf Augenhöhe setzen. Dein Wirkungskreis Du widmest dich der Beratung von Privatkunden für Basis- und Anlagethemen Du übernimmst Einsätze am Infoschalter und an der Kasse und begegnest unseren Kundinnen und Kunden mit einer hohen Serviceorientierung Dein Beziehungsnetz nutzt du für die Gewinnung von Neukundinnen und -kunden Du erkennst Cross-Selling-Potenziale und bringst deine Erfahrung im Team ein Mit Begeisterung und Überzeugung repräsentierst du unsere Bank an Veranstaltungen und im Marktgebiet Dein Potenzial Abgeschlossene bankfachliche Aus- oder Weiterbildung Erfahrung in der teambetreuten Beratung von Privatkundinnen und -kunden Deine gewinnende, verkaufsorientierte und vertrauensvolle Art hilft dir beim Ausbau deines Netzwerks Freude und Interesse an Finanzthemen und ganzheitlicher Basisberatung Dein nächster Schritt Wir freuen uns auf deine Online-Bewerbung und melden uns so schnell wie möglich wieder bei dir! Show more Show less Seniority level Not Applicable Employment type Part-time Industries Technology, Information and Internet Referrals increase your chances of interviewing at Equal.Jobs by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "d137e3ac771d2bd8",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/berater-in-privatkunden-60-80-%25-at-equal-jobs-4496091379"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Senior Consultant Risk Management für Raiffeisenbanken (w/m/d)",
+   "company": "Raiffeisen Group",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/senior-consultant-risk-management-f%C3%BCr-raiffeisenbanken-w-m-d-at-raiffeisen-group-4496308278",
+   "posted": "2026-11-30",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "1680b3dcdea8cb89",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/senior-consultant-risk-management-f%C3%BCr-raiffeisenbanken-w-m-d-at-raiffeisen-group-4496308278"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Floor Manager (m/w/d)",
+   "company": "Blue Tomato GmbH",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/floor-manager-m-w-d-at-blue-tomato-gmbh-4495330014",
+   "posted": "2026-11-30",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "7dabf67f0fb62e05",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/floor-manager-m-w-d-at-blue-tomato-gmbh-4495330014"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Metallbauer/in für Werkstatt (m/w/d) 100%",
+   "company": "jobcourier.ch",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/metallbauer-in-f%C3%BCr-werkstatt-m-w-d-100%25-at-jobcourier-ch-4496306707",
+   "posted": "2026-11-30",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "8c853ae3b97c505d",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/metallbauer-in-f%C3%BCr-werkstatt-m-w-d-100%25-at-jobcourier-ch-4496306707"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Zusteller (m/w/d) für Prospekte im Hegau",
+   "company": "SÜDKURIER GmbH Medienhaus",
+   "location": "Rielasingen-Worblingen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/zusteller-m-w-d-f%C3%BCr-prospekte-im-hegau-at-s%C3%BCdkurier-gmbh-medienhaus-4496306802",
+   "posted": "2026-11-30",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "af284201e9dbf26f",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/zusteller-m-w-d-f%C3%BCr-prospekte-im-hegau-at-s%C3%BCdkurier-gmbh-medienhaus-4496306802"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Zusteller (m/w/d) für Zeitungen & Briefe im Landkreis Konstanz",
+   "company": "SÜDKURIER GmbH Medienhaus",
+   "location": "Bodman-Ludwigshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/zusteller-m-w-d-f%C3%BCr-zeitungen-briefe-im-landkreis-konstanz-at-s%C3%BCdkurier-gmbh-medienhaus-4496315255",
+   "posted": "2026-11-30",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "c7239ed9608848b9",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/zusteller-m-w-d-f%C3%BCr-zeitungen-briefe-im-landkreis-konstanz-at-s%C3%BCdkurier-gmbh-medienhaus-4496315255"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Berater/in Unternehmenskunden 80-100%",
+   "company": "Valiant Bank AG",
+   "location": "St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/berater-in-unternehmenskunden-80-100%25-at-valiant-bank-ag-4474049955",
+   "posted": "2026-11-30",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "ce4cbe80e5713281",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/berater-in-unternehmenskunden-80-100%25-at-valiant-bank-ag-4474049955"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Schadenspezialist (w/m/d) Generalagentur Wil",
+   "company": "die Mobiliar",
+   "location": "Wil, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/schadenspezialist-w-m-d-generalagentur-wil-at-die-mobiliar-4450835805",
+   "posted": "2026-11-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "f67b2b458a1a8af2",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/schadenspezialist-w-m-d-generalagentur-wil-at-die-mobiliar-4450835805"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Greffier/-ère Cour IV de langue principale allemande",
+   "company": "Bundesverwaltungsgericht – Federal Administrative Court",
+   "location": "St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/greffier-%C3%A8re-cour-iv-de-langue-principale-allemande-at-bundesverwaltungsgericht-%E2%80%93-federal-administrative-court-4494914220",
+   "posted": "2026-11-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "96690bc29ac8d5da",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/greffier-%C3%A8re-cour-iv-de-langue-principale-allemande-at-bundesverwaltungsgericht-%E2%80%93-federal-administrative-court-4494914220"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "title": "Spécialiste en intégration professionnelle (80-100%)",
+   "company": "Jobup",
+   "location": "9014 St. Gallen",
+   "country": "CH",
+   "url": "https://www.jobup.ch/en/jobs/detail/52b9c9c2-9db2-4281-917f-693d3dce1a62/",
+   "posted": "2026-11-28",
+   "salary": null,
+   "via": null,
+   "description": "engagée, orientée service et fiable en tant que\nSpécialiste en intégration professionnelle (80-100%)\nVos futures tâches :\n *  Coaching professionnel et accompagnement individuel des adolescents et jeunes adultes en formation et mesures d-intégration\n *  Acquisition, planification, coordination et <em>évaluation</em>",
+   "extra": {
+    "canton": "SG",
+    "query": "Evaluation",
+    "workload": "80-100 %",
+    "permanent": true,
+    "jobroom_id": "27425540-a454-49b8-89b3-b6d275189174"
+   },
+   "id": "0be49b35c8a6d21f",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://www.jobup.ch/en/jobs/detail/52b9c9c2-9db2-4281-917f-693d3dce1a62/"
+   },
+   "first_seen": "2026-11-30"
+  },
   {
    "title": "Fachspezialist:in Stadtbäume 80-100%",
    "company": "Equal.Jobs",
@@ -36,7 +566,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/fachspezialist-in-stadtb%C3%A4ume-80-100%25-at-equal-jobs-4496052268"
    },
-   "first_seen": "2026-11-29"
+   "first_seen": "2026-11-29",
+   "carried_over": true
   },
   {
    "title": "Projektleiter/in Wärmenetz (80 - 100%)",
@@ -60,7 +591,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-in-w%C3%A4rmenetz-80-100%25-at-equal-jobs-4496035939"
    },
-   "first_seen": "2026-11-29"
+   "first_seen": "2026-11-29",
+   "carried_over": true
   },
   {
    "title": "Leiter:in Stadtrichteramt (80 - 100 %)",
@@ -84,7 +616,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/leiter-in-stadtrichteramt-80-100-%25-at-equal-jobs-4496039749"
    },
-   "first_seen": "2026-11-29"
+   "first_seen": "2026-11-29",
+   "carried_over": true
   },
   {
    "title": "Director Defense Germany (m/f/d)",
@@ -108,7 +641,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/director-defense-germany-m-f-d-at-etteplan-4488409355"
    },
-   "first_seen": "2026-11-29"
+   "first_seen": "2026-11-29",
+   "carried_over": true
   },
   {
    "title": "Apprenticeship Retail Management Assistant (m/f/d)",
@@ -132,7 +666,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/apprenticeship-retail-management-assistant-m-f-d-at-deutsche-telekom-4495274926"
    },
-   "first_seen": "2026-11-29"
+   "first_seen": "2026-11-29",
+   "carried_over": true
   },
   {
    "title": "Interviewer (m/w/d) in Konstanz gesucht (flex. Nebenjob) 4274",
@@ -156,7 +691,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/interviewer-m-w-d-in-konstanz-gesucht-flex-nebenjob-4274-at-econex-verkehrsconsult-gmbh-4494275576"
    },
-   "first_seen": "2026-11-29"
+   "first_seen": "2026-11-29",
+   "carried_over": true
   },
   {
    "title": "Getriebeprüfer:in Adhäsionsbahnen – Bussnang",
@@ -180,7 +716,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/getriebepr%C3%BCfer-in-adh%C3%A4sionsbahnen-%E2%80%93-bussnang-at-stadler-4491862447"
    },
-   "first_seen": "2026-11-29"
+   "first_seen": "2026-11-29",
+   "carried_over": true
   },
   {
    "title": "Berufsbildner:in Automation für Salt Lake City (USA) – Salt Lake City",
@@ -204,7 +741,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/berufsbildner-in-automation-f%C3%BCr-salt-lake-city-usa-%E2%80%93-salt-lake-city-at-stadler-4495398025"
    },
-   "first_seen": "2026-11-29"
+   "first_seen": "2026-11-29",
+   "carried_over": true
   },
   {
    "title": "Test Architect",
@@ -228,7 +766,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/test-architect-at-leica-geosystems-4494249442"
    },
-   "first_seen": "2026-11-29"
+   "first_seen": "2026-11-29",
+   "carried_over": true
   },
   {
    "title": "Fachgeschäftsleitung (m/w/d) - Neueröffnung 2027 -",
@@ -252,7 +791,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/fachgesch%C3%A4ftsleitung-m-w-d-neuer%C3%B6ffnung-2027-at-backhaus-mahl-gmbh-co-kg-4496040465"
    },
-   "first_seen": "2026-11-29"
+   "first_seen": "2026-11-29",
+   "carried_over": true
   },
   {
    "title": "Abiturientenprogramm zum Geprüften Handelsfachwirt (m/w/d)",
@@ -276,7 +816,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/abiturientenprogramm-zum-gepr%C3%BCften-handelsfachwirt-m-w-d-at-nkd-group-4462824284"
    },
-   "first_seen": "2026-11-29"
+   "first_seen": "2026-11-29",
+   "carried_over": true
   },
   {
    "title": "Health & Safety Manager (m/w/d)",
@@ -300,7 +841,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/health-safety-manager-m-w-d-at-sigeho-gmbh-4496046866"
    },
-   "first_seen": "2026-11-29"
+   "first_seen": "2026-11-29",
+   "carried_over": true
   },
   {
    "title": "Brand Strategy Manager, OpenBlue Solutions and Services",
@@ -324,7 +866,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/brand-strategy-manager-openblue-solutions-and-services-at-johnson-controls-4486624148"
    },
-   "first_seen": "2026-11-29"
+   "first_seen": "2026-11-29",
+   "carried_over": true
   },
   {
    "title": "Calculateur/trice en génie civil / construction de voies ferrées (h/f/d)",
@@ -350,7 +893,8 @@
    "links": {
     "jobroom": "https://www.jobup.ch/en/jobs/detail/9908ebc6-9589-41a5-b0c6-08755dc715c1/"
    },
-   "first_seen": "2026-11-29"
+   "first_seen": "2026-11-29",
+   "carried_over": true
   },
   {
    "title": "Kaufmännische:r Sachbearbeiter:in Finanzbuchhaltung (w/m/d) R1...",
