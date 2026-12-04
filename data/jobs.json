@@ -1,739 +1,95 @@
 {
- "generated_at": "2026-12-02T22:50:08+00:00",
+ "generated_at": "2026-12-04T02:07:25+00:00",
  "stats": {
   "raw_per_source": {
-   "arbeitsagentur": 217,
+   "arbeitsagentur": 218,
    "google_jobs": "deaktiviert",
-   "linkedin": 250,
-   "jobroom": 25
+   "jobroom": 27
   },
-  "excluded": 364,
-  "unique": 113,
-  "new": 30,
+  "excluded": 150,
+  "unique": 79,
+  "new": 3,
   "carried_over": 0
  },
- "errors": {},
+ "errors": {
+  "linkedin": "Apify HTTP 400: {\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: DMwLcsT0stf2WFje6, status: TIMED-OUT).\"\n  }\n}"
+ },
  "jobs": [
   {
-   "title": "Akad. Mitarbeiter/in für Projektkoordination und Entwicklung von Fortbildungsmodulen (w/m/d)",
-   "company": "Pädagogische Hochschule",
-   "location": "88250 Weingarten, Württemberg",
+   "title": "Technische*r Assistent*in (w/m/d)",
+   "company": "Universität Konstanz",
+   "location": "78464 Konstanz",
    "country": "DE",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004094905-S",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19772-gp2pjz50xd-S",
    "posted": null,
    "salary": null,
    "via": null,
-   "description": "Die Pädagogische Hochschule Weingarten ist eine bildungswissenschaftliche Hochschule mit universitärem Profil und mit ca. 3000 Studierenden eine der größten staatlichen Hochschulen in Oberschwaben. International ausgerichtet und regional verankert, ermöglicht die Pädagogische Hochschule ein breites Spektrum in Lehre, Forschung und Weiterbildung.\nIm Rahmen des Projekts **Stärkung fachdidaktischer Lehrkräftekompetenzen zur repräsentations- und fachsprachsensiblen Förderung der Science Media Literacy im Biologie- und Physikunterricht bei Lernenden mit geringem Vorwissen und geringer Literalität – digital und durch generative KI gestützt (SML-K)** haben wir vorbehaltlich der Förderzusage zum 01.03.2027 folgende Stelle zu besetzen:\n# Akad. Mitarbeiter/in für Projektkoordination und Entwicklung von Fortbildungsmodulen (w/m/d)\nEingruppierung: E13 TV-L\nArbeitszeit: 75 Prozent\nArbeitsverhältnis: befristet bis 28.02.2030\nDas Projekt ist in der Bund-Länder-Initiative „Digitales Lehren und Lernen“ (BMBFSFJ) Förderaufruf Modul A – Kompetenzcluster lernen:digital angesiedelt. Es handelt sich um ein Verbundprojekt mit der Bergischen Universität Wuppertal und der Rheinland-Pfälzischen Technischen Universität Landau.\nSchwerpunkt der ausgeschriebenen Qualifikationsstelle ist die Mitarbeit bei der Projektkoordination, der Entwicklung sowie Implementation von Fortbildungsmodulen mit Praxispartnern sowie die Durchführung einer Implementationsanalyse. Eine wissenschaftliche Weiterqualifizierung (Promotion) ist erwünscht.\n**Ihre Aufgaben sind:**\n- Studienorganisation\n- Mitwirkung an der Instrumentenentwicklung zur Diagnose von pädagogisch-psychologischen Bedingungen von Lernenden und Lehrkräften und der Implementationsanalyse\n- Konzeption, Koordination und wissenschaftliche Begleitung der Implementation von Lernumgebungen\n- Wissenschaftliche Vorbereitung von DBR-Zyklen und Koordination der Verbundpartner\n- Koordination der Zusammenarbeit mit den Praxispartner\n- Mitwirkung an der Erarbeitung von Fortbildungsmodulen mit Selbstlernanteilen\n- Datenanalyse und Publikation\n- Federführung in der Ausarbeitung von OER-Materialien und Publikationen\n**Sie erfüllen das folgende Anforderungsprofil:**\n- wissenschaftlicher Hochschulabschluss (M.A. oder M.Sc.) in Bildungswissenschaften, Erziehungswissenschaften, Psychologie, Empirische Bildungsforschung oder Lehramt\n- Interesse an einer Promotion im thematischen Spektrum des Projektes\n- Vorkenntnisse bzw. Bereitschaft zur Einarbeitung in methodische und statistische Herangehensweisen mit quantitativen und qualitativen Daten\n- Vorerfahrungen im Bereich Lehrkräftebildung sind erwünscht\n**Unser Angebot an Sie:**\nAls Hochschule verbinden wir die Entwicklungsmöglichkeiten einer Lehr- und Forschungseinrichtung mit den attraktiven Arbeitsbedingungen des öffentlichen Dienstes.\n- Wir bieten Ihnen eine interessante und herausfordernde Tätigkeit im vielseitigen Arbeitsspektrum der PH Weingarten\n- Unterstützung bei Ihrer wissenschaftlichen Weiterqualifikation (Promotion) durch eine gute Betreuung und Angebote der Weingarten Graduate School\n- Work-Life-Balance durch flexible Arbeitszeitmodelle und gleitende Arbeitszeit\n- Zahlreiche Angebote zum Betrieblichen Gesundheitsmanagement und die Möglichkeit einer Mitgliedschaft beim Firmenfitnessprogramm „Hansefit“\n- Einen Arbeitsplatz in einer Region mit hohem Freizeitwert, nahe dem Bodensee und den Alpen\n- Wir fördern Ihre Mobilität mit dem Jobticket BW und dem Jobbike\nNähere Auskünfte zum Stellenprofil erhalten Sie bei Prof. Dr. Stefanie Schnebel ([schnebel@ph-weingarten.de](https://mailto:schnebel@ph-weingarten.de)) oder Prof. Dr. Robert Grassinger (grassinger@ph-weingarten.de).\nWir weisen auf das Landeshochschulgesetz des Landes Baden-Württemberg (insb. § 52 LHG) hin. Bei der Einstellung werden die Grundsätze des Allgemeinen Gleichbehandlungsgesetzes (AGG) berücksichtigt. Die Pädagogische Hochschulen Weingarten strebt eine Erhöhung des Frauenanteils in den Bereichen an, in denen …",
+   "description": "# Technische*r Assistent*in (w/m/d)\n### ### (**Vollzeit, bis E 9a TV-L**)\n**Kennziffer 2026/241. Die Stelle ist zum 01.04.27 unbefristet zu besetzen. Die Stelle ist grundsätzlich teilbar.**\nDie Universität Konstanz ist eine dynamische und international erfolgreiche Forschungsuniversität mit etwa 10.000 Studierenden. Die Architektur der Campusuniversität fördert die interdisziplinäre Kooperation sowie die Gemeinschaft der Forschenden, Lehrenden und Studierenden. Die Universität Konstanz wird seit 2006 im Rahmen der Exzellenzstrategie gefördert.\nMit rund 3.500 Mitarbeitenden gehört die Universität Konstanz zu den größten Arbeitgebern der Region. In einer der schönsten Gegenden Deutschlands bieten wir flexible Arbeitszeitmodelle, vielfältige Weiterbildungs- und Gesundheitsangebote sowie attraktive Möglichkeiten zur Familienförderung.\nDie Position ist im **Fachbereich Biologie** am Lehrstuhl “Immunologie“ von Prof. Dr. Kathrin Schumann zu besetzen.[](%20https:/www.biologie.uni-konstanz.de/mayans/)\nUnser Labor beschäftigt sich mit der Frage, wie die Stabilität und Funktionsweise von Immunzellen durch genregulatorische Mechanismen kontrolliert werden. Um diese Mechanismen zu verstehen, verwenden wir CRISPR-Techniken, verschiedene Zellkultur- und Mausmodelle sowie molekularbiologische Methoden. Das Team bietet eine freundliche, angenehme und stets hilfsbereite Arbeitsumgebung.\n## Ihre Aufgaben\n- Labor Organisation, Wartung und Bestellungen/Bevorratung\n- Verwaltung von Verbrauchsmaterial, Gerätenutzung, Raumnutzung, inkl. Einweisung der Nutzer*innen\n- Selbstständige Erstellung und Dokumentation der Versuchsprotokolle\n- Wartung von Laborgeräten, die üblicherweise in biologischen/immunologischen Laboren eingesetzt werden\n- Praktische Erfahrung in der Durchflusszytometrie, Zellkultur und Durchführung von Mausmodellen ist essenziell\n- Anwendung von allgemeinen molekularbiologischen Methoden, Klonierungen, PCR, Erstellung von NGS libraries\n- Ausbildung junger Forschenden und Teilnahme an Forschung und Lehre\n## Ihr Profil\n- Ausbildung zum/zur Technischen Assistent*in oder eine geeignete, mind. gleichwertige Qualifikation\n- Erfahrung mit Flow Cytometry, Zellkulturen, Mausexperimenten, Molekularbiologie\n- Vertrautheit mit den spezifischen Anforderungen eines immunologischen Labors\n- Organisationsgeschick und Teamfähigkeit\n- Bereitschaft zur selbstständigen Planung und Durchführung von Experimenten\n- Motivation\n- Gute Englischkenntnisse in Schrift und Wort\n- Kenntnis laborüblicher Computerprogramme und der Labordatenverarbeitung und deren Dokumentation\n## Wir bieten Ihnen\n- Eine interessante und herausfordernde Tätigkeit mit einem vielfältigen Aufgabenportfolio\n- Hohe Flexibilität und Unabhängigkeit in der Organisation eigener Aufgaben\n- Ein familienfreundliches Universitäts- und Arbeitsumfeld, das Vielfalt und Chancengleichheit schätzt und fördert\n- Möglichkeiten der individuellen Weiterbildung und Weiterentwicklung\n- Großes und attraktives Angebot des Hochschulsports\n- Zuschuss zum JobTicket BW, Deutschlandticket\n- Betriebliche Altersvorsorge (VBL)\n- Eingruppierung nach den tariﬂichen Bestimmungen des TV-L (je nach persönlichen Voraussetzungen bis Entgeltgruppe 9a TV-L)\n[](https://www.uni-konstanz.de/personalabteilung/stellenangebote-1/die-universitaet-konstanz-als-arbeitgeberin/)\nBei Fragen wenden Sie sich gerne per E-Mail an Frau Prof. Dr. Kathrin Schumann, [kathrin.schumann@uni-konstanz.de].\nFühlen Sie sich angesprochen? Dann freuen wir uns auf Ihre Bewerbung mit den üblichen Unterlagen bis zum **17.01.2027** über unser[Online-Bewerbungsportal](https://stellen.uni-konstanz.de/de/jobposting/48f4434fad64e5aa4edde7d69193c5a7542c3c5d0/apply).\nDie Universität Konstanz engagiert sich für Gleichstellung, Diversity sowie die Vereinbarkeit von Beruf und Familie. Menschen mit einer Schwerbehinderung werden bei entsprechender Eignung vorrangig eingestellt ([sbv@uni-konstanz.de], +49 7531 88-4016).",
    "extra": {
-    "refnr": "10001-1004094905-S",
-    "query": "Projektkoordination",
+    "refnr": "19772-gp2pjz50xd-S",
+    "query": "Gleichstellung",
     "befristung": null,
     "arbeitszeit": null
    },
-   "id": "7e9524058a326730",
+   "id": "ce3adb3058a4a208",
    "sources": [
     "arbeitsagentur"
    ],
    "links": {
-    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004094905-S"
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19772-gp2pjz50xd-S"
    },
-   "first_seen": "2026-12-02"
+   "first_seen": "2026-12-04"
   },
   {
-   "title": "AI Governance & Literacy Manager (m/w/d)",
-   "company": "PEC Group",
-   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "title": "Mitarbeiter für Jahresabschluss (w/m/d)",
+   "company": "reichert & reichert steuer- u. rechtsberatungsgesellschaft mbH",
+   "location": "78224 Singen (Hohentwiel)",
    "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/ai-governance-literacy-manager-m-w-d-at-pec-group-4470499182",
-   "posted": "2026-12-02",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004109726-S",
+   "posted": null,
    "salary": null,
    "via": null,
-   "description": "",
+   "description": "## **Hier machst du langfristig Karriere. Mit Steuern - Recht - Consulting.**\nDer Bodensee. Eine der beliebtesten deutschen Ferienziele – und Heimat von reichert & reichert: Willkommen in einer der führenden Wirtschaftskanzleien der Region. Ob Steuererklärung, Buchhaltung, Rechtsberatung, Arbeitsverträge oder Finanzierungen in IT, erneuerbare Energien, Handwerk und Gesundheitswesen: Wir begeistern Mandant:innen als One-Stop-Shop.\n1971 gegründet, beschäftigen wir heute ein ebenso sympathisches wie tatkräftiges Team aus rund 50 Steuerfachleuten, Unternehmensberater:innen, Rechtsanwältinnen und Rechtsanwälten, von denen viele schon seit Jahren bei uns sind. Und wir wachsen. Gerne mit dir! Unsere modernen, ökologisch-energetisch konzipierten Büros in Singen und Konstanz bieten das ideale Beratungs- und Arbeitsumfeld für Mitdenker, Macherinnen – für Menschen wie dich. Werde\n# **Mitarbeiter Jahresabschluss (w/m/d)**\nin Voll- oder Teilzeit (50% bis 100%)\n**Deine Aufgaben**\n- Du betreust nach deiner Einarbeitung einen eigenen, auf dich übertragenen Mandantenkreis in der steuerlichen Beratung und Jahresabschlusserstellung sowie bei den dazu gehörenden Steuererklärungen.\n- Selbstverständlich unterstützen wir dich dabei, dich im Beruf weiter fortzubilden und freuen uns, wenn du die Steuerberaterprüfung anstrebst.\n### **Damit kommst du gut bei uns an**\n- Bachelor-Studienabschluss im Bereich Steuern oder abgeschlossene Qualifikation zur/zum Steuerfachangestellten, Steuerfachwirt/in oder eine ähnlich qualifizierte Fachausbildung.\n- Ob erste oder langjährige Berufserfahrung: Hauptsache, du passt zu uns.\n- Gute MS-Office-Kenntnisse und gerne Erfahrung in ADDISON oder DATEV.\n- Spaß an der Beratung sowie an der Abwechslung durch spannende Mandate und dem Kontakt mit unterschiedlichsten Menschen.\n- Positives, verbindliches Auftreten, schnelle Auffassungsgabe und Freude an der Arbeit im Team.\n**Freu dich auf**\n- Ein unbefristetes Arbeitsverhältnis\n- Flexible Arbeitszeiten mit Gleitzeit und Kernarbeitszeit von 9:00–16:00 Uhr, freitags 9:00–14:00 Uhr\n- Weihnachtsgeld\n- Umfangreiche Unterstützung bei der persönlichen Karriereplanung und Weiterbildung\n- Zuschuss zum ÖPNV-/Job-Ticket\n- Sport- und Fitnessstudiovergünstigungen dank Hansefit-Mitgliedschaft\n- Betriebliche Zusatzkrankenversicherung\n- Firmenlaptop und ergonomische, höhenverstellbare Schreibtische in modernen, freundlichen und klimatisierten Büroräumen. Schon mal den neuen Arbeitsplatz anschauen? Dann bitte [**hier**](https://www.google.com/maps/place/reichert+%26+reichert+-+steuer-+und+rechtsberatungsgesellschaft+mbH/@47.7754555,8.8393247,3a,75y,110t/data=!3m7!1e1!3m5!1sAF1QipMK_Gf2cU6sDLQhpznICzXQonhEuHGZRKMdwqrI!2e10!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipMK_Gf2cU6sDLQhpznICzXQonhEuHGZRKMdwqrI%3Dw900-h600-k-no-pi-20-ya9.936859130859375-ro0-fo100!7i12000!8i6000!4m9!3m8!1s0x479a7d3bedc7addd:0x555a0871dcff2b8!8m2!3d47.77539!4d8.8393608!10e5!14m1!1BCgIgARICCAI!16s%2Fg%2F1th5hd_7?entry=ttu&g_ep=EgoyMDI0MTExMy4xIKXMDSoASAFQAw%3D%3D) entlang.\n- Gute Verkehrsanbindung und ausreichende Parkmöglichkeiten vor unseren Büros\n- Frisches Obst, kostenlose Getränke und warmes Mittagessen in unserer Cafeteria\n- Tolle Firmenevents\n- Erfahre was uns noch besonders macht und welche weiteren Vorteile dich bei uns erwarten - Neugierig? Dann schnell mach nachschauen. [**Hier**](https://www.reichert-reichert.de/karriere/womitwirpunkten \"Womit wir punkten\") findest du alle Details!\n### **So kommen wir an einen Tisch**\nWir freuen uns sehr, wenn wir dein Interesse geweckt haben. Bewirb dich doch am besten gleich, statt abzuwarten. Denn Tee trinken können wir dann in unserem persönlichen Gespräch.\nDu hast Fragen zu dieser Stelle oder zum Bewerbungsprozess? Isabell Sauter hilft dir gerne weiter: [karriere@reichert-reichert.de](https://mailto:karriere@reichert-reichert.de).\n**reichert & reichert steuer- und rechtsberatungsgesellschaft mbH**\n**Max-Porzig-Straße 1**\n**78224 Singen**",
    "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
+    "refnr": "10001-1004109726-S",
+    "query": "Buchhaltung Teilzeit",
+    "befristung": null,
+    "arbeitszeit": null
    },
-   "id": "75d0f732896dc1a3",
+   "id": "e853bc9f75838eca",
    "sources": [
-    "linkedin"
+    "arbeitsagentur"
    ],
    "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/ai-governance-literacy-manager-m-w-d-at-pec-group-4470499182"
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004109726-S"
    },
-   "first_seen": "2026-12-02"
+   "first_seen": "2026-12-04"
   },
   {
-   "title": "Serviceleiter (m/w/d) / Gastgeber (m/w/d) für sehr gehobenen Privathaushalt, gratis Wohnung, ab €3.500 brutto pM",
-   "company": "OPMG - BUILDING CONNECTIONS",
-   "location": "Überlingen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/serviceleiter-m-w-d-gastgeber-m-w-d-f%C3%BCr-sehr-gehobenen-privathaushalt-gratis-wohnung-ab-%E2%82%AC3-500-brutto-pm-at-opmg-building-connections-4495116168",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "60180fdc1da21c1c",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/serviceleiter-m-w-d-gastgeber-m-w-d-f%C3%BCr-sehr-gehobenen-privathaushalt-gratis-wohnung-ab-%E2%82%AC3-500-brutto-pm-at-opmg-building-connections-4495116168"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Pharmaberater m/w/d (OTC/CHC)",
-   "company": "IQVIA",
-   "location": "Constance, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/pharmaberater-m-w-d-otc-chc-at-iqvia-4496919051",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "4ed8332f76bb79a5",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/pharmaberater-m-w-d-otc-chc-at-iqvia-4496919051"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Senior Unternehmerkundenbetreuer*in",
-   "company": "Commerzbank AG",
-   "location": "Friedrichshafen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/senior-unternehmerkundenbetreuer-in-at-commerzbank-ag-4494545493",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "1f99cd267886fd8e",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/senior-unternehmerkundenbetreuer-in-at-commerzbank-ag-4494545493"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Private Banking Seniorberater (m/w/d)",
-   "company": "Sparkasse Bodensee",
-   "location": "Friedrichshafen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/private-banking-seniorberater-m-w-d-at-sparkasse-bodensee-4497643441",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "b0c95b71a1ed0647",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/private-banking-seniorberater-m-w-d-at-sparkasse-bodensee-4497643441"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Operator Formulation & Filling - Lyophilisation (w/m/d)",
-   "company": "Takeda",
-   "location": "Singen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/operator-formulation-filling-lyophilisation-w-m-d-at-takeda-4497286953",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "9b686a0dca8a1b0e",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/operator-formulation-filling-lyophilisation-w-m-d-at-takeda-4497286953"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Mitarbeiter (m/w/d) im Bereich Facility Management Services - Immenstaad",
-   "company": "HENSOLDT",
-   "location": "Immenstaad, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/mitarbeiter-m-w-d-im-bereich-facility-management-services-immenstaad-at-hensoldt-4497809779",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "7cb851c572301c09",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/mitarbeiter-m-w-d-im-bereich-facility-management-services-immenstaad-at-hensoldt-4497809779"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Servicekraft (m/w/d)",
-   "company": "Tertianum Premium Group",
-   "location": "Constance, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/servicekraft-m-w-d-at-tertianum-premium-group-4495189800",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "9cefe2e77a0f71aa",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/servicekraft-m-w-d-at-tertianum-premium-group-4495189800"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Experte Frequenzkoordinierung / SW-Spezifikation (m/w/d)",
-   "company": "engineering people GmbH Friedrichshafen",
-   "location": "Immenstaad am Bodensee, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/experte-frequenzkoordinierung-sw-spezifikation-m-w-d-4496940033",
-   "posted": "2026-12-01",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "f8dd7cb5e7aa0d1f",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/experte-frequenzkoordinierung-sw-spezifikation-m-w-d-4496940033"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Kaufmännische:r Sachbearbeiter:in Finanzbuchhaltung (m/w/d) R127/26",
-   "company": "Zentrum für Psychiatrie Reichenau",
-   "location": "Reichenau, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/kaufm%C3%A4nnische-r-sachbearbeiter-in-finanzbuchhaltung-m-w-d-r127-26-at-zentrum-f%C3%BCr-psychiatrie-reichenau-4495107501",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "dd5b3dd0e3aece10",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/kaufm%C3%A4nnische-r-sachbearbeiter-in-finanzbuchhaltung-m-w-d-r127-26-at-zentrum-f%C3%BCr-psychiatrie-reichenau-4495107501"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Chef de Partie (m/w/d) für unser Gourmetrestaurant Ophelia",
-   "company": "Hotel RIVA",
-   "location": "Constance, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/chef-de-partie-m-w-d-f%C3%BCr-unser-gourmetrestaurant-ophelia-at-hotel-riva-4495174116",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "0c19904e4789dee6",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/chef-de-partie-m-w-d-f%C3%BCr-unser-gourmetrestaurant-ophelia-at-hotel-riva-4495174116"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Experte Frequenzkoordinierung / SW-Spezifikation (m/w/d)",
-   "company": "ep group",
-   "location": "Immenstaad am Bodensee, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/experte-frequenzkoordinierung-sw-spezifikation-m-w-d-at-ep-group-4497254615",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "4da766b4ae4400ef",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/experte-frequenzkoordinierung-sw-spezifikation-m-w-d-at-ep-group-4497254615"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Commis de Cuisine im Gourmetrestaurant Ophelia (m/w/d)",
-   "company": "Hotel RIVA",
-   "location": "Constance, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/commis-de-cuisine-im-gourmetrestaurant-ophelia-m-w-d-at-hotel-riva-4495163495",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "18c327337b9887b1",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/commis-de-cuisine-im-gourmetrestaurant-ophelia-m-w-d-at-hotel-riva-4495163495"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Junior-Projektleiter:in Netzbau",
-   "company": "Baumann Koelliker Gruppe",
-   "location": "Weinfelden, Thurgau, Switzerland",
+   "title": "Logopädin / Logopäde für Rehabilitation (m/w/d) 60–100%",
+   "company": "ASSO PERSONAL AG",
+   "location": "8374 Dussnang",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/junior-projektleiter-in-netzbau-at-baumann-koelliker-gruppe-4497650798",
-   "posted": "2026-12-02",
+   "url": "https://www.job-room.ch/job-search/b7b2069c-237b-462c-a798-28bcd774b115",
+   "posted": "2026-12-03",
    "salary": null,
    "via": null,
-   "description": "Drucken Weiterleiten Junior-Projektleiter:in Netzbau 8570 Weinfelden Per sofort oder nach Vereinbarung 80% - 100% Wir zählen zu den führenden Elektrounternehmen im Kanton Thurgau und überzeugen durch erstklassige Leistungen. Begeistere die Ellenbroek Hugentobler AG mit deinem Können und du wirst bei uns garantiert Anerkennung bekommen. Du kennst die Praxis im Netzbau oder in der Elektrobranche und möchtest den nächsten Schritt machen? Bei uns erhältst du die Möglichkeit, dein technisches Wissen mit kaufmännischen und organisatorischen Aufgaben zu verbinden und dich Schritt für Schritt zum Projektleiter Netzbau weiterzuentwickeln. Dabei arbeitest du eng mit unseren Projektleitern zusammen, übernimmst zunehmend Verantwortung und begleitest unsere Projekte sowohl im Büro als auch vor Ort. Was du bei uns machst Unterstützung des Projektleiters bei der technischen und administrativen Projektabwicklung Mitarbeit bei der Planung, Koordination und Begleitung von Netzbauprojekten Durchführung von AVOR und technischen Abklärungen Erstellung und Bearbeitung von Offerten, Ausmassen und Abrechnungen Einholen und Vergleichen von Angeboten bei Lieferanten Überwachung von Terminen, Kosten und Qualität Begleitung von Projekten und Arbeiten vor Ort auf den Baustellen Koordination und Austausch mit Kunden, Lieferanten, Fachplanern und weiteren Projektbeteiligten Schrittweise Übernahme eigener Aufgabenbereiche und Projekte mit dem Ziel, dich zum Projektleiter Netzbau weiterzuentwickeln Was du mitbringst Abgeschlossene Ausbildung als Netzelektriker:in EFZ oder Elektroinstallateur:in EFZ Weiterbildung im technischen oder kaufmännischen Bereich von Vorteil, z. B. Netzfachmann/-frau BP, Elektro-Projektleiter mit eidg. FA, Technische Kaufmann/-frau mit eidg. FA oder Techniker HF Berufserfahrung im Netzbau oder in einem verwandten technischen Umfeld, ergänzt durch Erfahrung im kaufmännischen Bereich Interesse an Projektleitung, Organisation und kaufmännischen Aufgaben Bereitschaft, dich fachlich und persönlich weiterzuentwickeln und schrittweise mehr Verantwortung zu übernehmen Selbständige, strukturierte und lösungsorientierte Arbeitsweise Kommunikationsstärke und Freude an der Zusammenarbeit mit unterschiedlichen Ansprechpartnern Gute MS-Office-Kenntnisse; SAP-Kenntnisse von Vorteil Sehr gute Deutschkenntnisse in Wort und Schrift Was wir dir bieten Geburtstag Du hast allen Grund zu feiern! Unser Geschenk: Nimm dir an diesem Tag frei - bezahlt natürlich! Herzliche Gratulation und einen tollen Tag! Freizeit PLUS Falls du spezielle Pläne hast oder einfach mehr Zeit für die Erholung brauchst, kannst du bei uns bis zu 10 zusätzliche Ferientage einkaufen. Aus berufsbildenden Gründen gilt dieses Angebot leider nicht für Lernende. Jubiläum Loyale, langjährige Mitarbeitende belohnen wir mit einer Jubiläumsprämie. Je nach Dienstalter hast du die Wahl zwischen einer Geldprämie oder zusätzlichen Ferientagen. Bei runden Jubiläen gehts zudem auf einen gemeinsamen Tagesausflug. MOVIS Steckst du gerade in einer schwierigen Situation und weisst nicht mehr weiter? Dann melde dich bei der MOVIS. Die Beratung ist absolut vertraulich, unterstützend und für alle Mitarbeitenden kostenlos. Mobile Wir verbinden dich mit deiner Familie! Wenn du bei einem der bekannten Telekommunikationsunternehmen ein Mobile-Abo hast, können auch deine Familienangehörigen von den attraktiven Konditionen unserer Firmengruppe profitieren. Vermittlungsprämie Es gibt keine bessere Werbung für eine Firma als die Weiterempfehlung. Vermittelst du uns jemanden aus deinem Umfeld und es kommt zur Anstellung, erhältst du eine grosszügige Prämie von uns. Den ersten Anteil gibt es bei Vertragsabschluss. Mach mit uns den nächsten Schritt in die Zukunft! Wenn du voller Energie steckst und deinen Beruf mit Wissensdurst, Tatkraft, Weitsicht und Talent ausübst, dann begeisterst du uns total. Bewirb dich ganz einfach über unser Online-Tool. Wir sind hochgespannt auf dich. Deine Ansprechperson: Rafaela Andrade, …",
+   "description": "Durchführung und <em>Evaluation</em> logopädischer Behandlungen.\nZusammenarbeit mit Ärzteschaft, Pflegepersonal und weiteren Therapiefachpersonen.\nÜbernahme patientenbezogener administrativer und organisatorischer Tätigkeiten.\nMitarbeit im stationären und ambulanten Therapiebereich.",
    "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
+    "canton": "TG",
+    "query": "Evaluation",
+    "workload": "60-100 %",
+    "permanent": true,
+    "jobroom_id": "b7b2069c-237b-462c-a798-28bcd774b115"
    },
-   "id": "9c1a66234df93b69",
+   "id": "e20f8c07a936232e",
    "sources": [
-    "linkedin"
+    "jobroom"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/junior-projektleiter-in-netzbau-at-baumann-koelliker-gruppe-4497650798"
+    "jobroom": "https://www.job-room.ch/job-search/b7b2069c-237b-462c-a798-28bcd774b115"
    },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Gruppenleiter:in Netzbau",
-   "company": "Baumann Koelliker Gruppe",
-   "location": "Weinfelden, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/gruppenleiter-in-netzbau-at-baumann-koelliker-gruppe-4497648827",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "Drucken Weiterleiten Gruppenleiter:in Netzbau 8570 Weinfelden Per sofort oder nach Vereinbarung 80% - 100% Wir zählen zu den führenden Elektrounternehmen im Kanton Thurgau und überzeugen durch erstklassige Leistungen. Begeistere die Ellenbroek Hugentobler AG mit deinem Können und du wirst bei uns garantiert Anerkennung bekommen. Wir suchen eine engagierte Führungspersönlichkeit, die Verantwortung übernimmt, den Überblick behält und gemeinsam mit dem Team unsere Netzbauprojekte erfolgreich umsetzt. Was du bei uns machst Fachliche und personelle Führung des Netzbau-Teams Planung, Koordination und Organisation der täglichen Einsätze Bau, Unterhalt und Erneuerung von Netzanlagen Verantwortung für die fachgerechte Ausführung der Netzbauprojekte Sicherstellung der Sicherheits- und Qualitätsstandards Koordination mit internen und externen Ansprechpersonen Rapportierung und Dokumentation der ausgeführten Arbeiten Förderung und Weiterentwicklung der Mitarbeitenden Was du mitbringst Ausbildung als Netzelektriker EFZ oder vergleichbare Ausbildung in der Elektrobranche Mehrjährige Berufserfahrung im Netzbau Erste Führungserfahrung oder Motivation zur Übernahme einer Führungsfunktion Organisationstalent und selbständige Arbeitsweise Verantwortungsbewusstsein und Entscheidungsfreude Teamfähigkeit und ausgeprägte Kommunikationsstärke Führerausweis Kategorie B, Anhängerprüfung von Vorteil Freude an der Arbeit im Freien und Flexibilität bezüglich wechselnder Einsatzorte Gute Deutschkenntnisse Was wir dir bieten Geburtstag Du hast allen Grund zu feiern! Unser Geschenk: Nimm dir an diesem Tag frei - bezahlt natürlich! Herzliche Gratulation und einen tollen Tag! Freizeit PLUS Falls du spezielle Pläne hast oder einfach mehr Zeit für die Erholung brauchst, kannst du bei uns bis zu 10 zusätzliche Ferientage einkaufen. Aus berufsbildenden Gründen gilt dieses Angebot leider nicht für Lernende. Jubiläum Loyale, langjährige Mitarbeitende belohnen wir mit einer Jubiläumsprämie. Je nach Dienstalter hast du die Wahl zwischen einer Geldprämie oder zusätzlichen Ferientagen. Bei runden Jubiläen gehts zudem auf einen gemeinsamen Tagesausflug. MOVIS Steckst du gerade in einer schwierigen Situation und weisst nicht mehr weiter? Dann melde dich bei der MOVIS. Die Beratung ist absolut vertraulich, unterstützend und für alle Mitarbeitenden kostenlos. Mobile Wir verbinden dich mit deiner Familie! Wenn du bei einem der bekannten Telekommunikationsunternehmen ein Mobile-Abo hast, können auch deine Familienangehörigen von den attraktiven Konditionen unserer Firmengruppe profitieren. Vermittlungsprämie Es gibt keine bessere Werbung für eine Firma als die Weiterempfehlung. Vermittelst du uns jemanden aus deinem Umfeld und es kommt zur Anstellung, erhältst du eine grosszügige Prämie von uns. Den ersten Anteil gibt es bei Vertragsabschluss. Mach mit uns den nächsten Schritt in die Zukunft! Wenn du voller Energie steckst und deinen Beruf mit Wissensdurst, Tatkraft, Weitsicht und Talent ausübst, dann begeisterst du uns total. Bewirb dich ganz einfach über unser Online-Tool. Wir sind hochgespannt auf dich. Bewerbungen von Personalvermittlungen werden nicht berücksichtigt. Deine Ansprechperson: Michel Oechslin, Abteilungsleiter, +41 71 626 56 60. Jetzt bewerben Fachliche und personelle Führung des Netzbau-Teams Planung, Koordination und Organisation der täglichen Einsätze Bau, Unterhalt und Erneuerung von Netzanlagen Verantwortung für die fachgerechte Ausführung der Netzbauprojekte Sicherstellung der Sicherheits- und Qualitätsstandards Koordination mit internen und externen Ansprechpersonen Rapportierung und Dokumentation der ausgeführten Arbeiten Förderung und Weiterentwicklung der Mitarbeitenden Mach mit uns den nächsten Schritt in die Zukunft!Wenn du voller Energie steckst und deinen Beruf mit Wissensdurst, Tatkraft, Weitsicht und Talent ausübst, dann begeisterst du uns total. Bewirb dich ganz einfach über unser Online-Tool. Wir sind hochgespannt auf dich. Bewerbungen von …",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "d07a6fa94bedaee1",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/gruppenleiter-in-netzbau-at-baumann-koelliker-gruppe-4497648827"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Technischer Sachbearbeiter Netze",
-   "company": "Technische Gemeindebetriebe Bischofszell",
-   "location": "Bischofszell District, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/technischer-sachbearbeiter-netze-at-technische-gemeindebetriebe-bischofszell-4497644225",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "fba330e3fdcb93da",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/technischer-sachbearbeiter-netze-at-technische-gemeindebetriebe-bischofszell-4497644225"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Selbständiger Immobilienmakler – Region Frauenfeld – Frauenfeld",
-   "company": "properti",
-   "location": "Frauenfeld, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/selbst%C3%A4ndiger-immobilienmakler-%E2%80%93-region-frauenfeld-%E2%80%93-frauenfeld-at-properti-4491704541",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "e05cf098b81ff03f",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/selbst%C3%A4ndiger-immobilienmakler-%E2%80%93-region-frauenfeld-%E2%80%93-frauenfeld-at-properti-4491704541"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Sachbearbeiterin / Sachbearbeiter",
-   "company": "Kanton Thurgau",
-   "location": "Frauenfeld, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiterin-sachbearbeiter-at-kanton-thurgau-4496939369",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "c4c7aa8b2a7bf021",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiterin-sachbearbeiter-at-kanton-thurgau-4496939369"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Bauberater/in praktische Denkmal- und Ortsbildpflege, befristete Anstellung",
-   "company": "Kanton Thurgau",
-   "location": "Frauenfeld, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/bauberater-in-praktische-denkmal-und-ortsbildpflege-befristete-anstellung-at-kanton-thurgau-4496945158",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "a2f582b1f0b1acc6",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/bauberater-in-praktische-denkmal-und-ortsbildpflege-befristete-anstellung-at-kanton-thurgau-4496945158"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Corporate Banker:in (w/m/d)",
-   "company": "Oberbank",
-   "location": "Braunau, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/corporate-banker-in-w-m-d-at-oberbank-4497809181",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "adae594ad7517bb4",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/corporate-banker-in-w-m-d-at-oberbank-4497809181"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Operational Purchaser (befristet)",
-   "company": "V-ZUG",
-   "location": "Sulgen, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/operational-purchaser-befristet-at-v-zug-4496925793",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "5c8b8f17cef7f69f",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/operational-purchaser-befristet-at-v-zug-4496925793"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Sachbearbeiter:in Administration",
-   "company": "Baumann Koelliker Gruppe",
-   "location": "Kreuzlingen, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-administration-at-baumann-koelliker-gruppe-4497644943",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "a655bdbbd5283d7e",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-administration-at-baumann-koelliker-gruppe-4497644943"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Kuratorin/ Kurator",
-   "company": "Kanton Thurgau",
-   "location": "Frauenfeld, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/kuratorin-kurator-at-kanton-thurgau-4496935590",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "cb60d38844e3d621",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/kuratorin-kurator-at-kanton-thurgau-4496935590"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Leiter:in Facilitymanagement",
-   "company": "glaus personal gmbh",
-   "location": "Schmerikon, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/leiter-in-facilitymanagement-at-glaus-personal-gmbh-4495197533",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "7094b6e3d0d8b442",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/leiter-in-facilitymanagement-at-glaus-personal-gmbh-4495197533"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "General Manager Europe & RoW",
-   "company": "VAT GROUP",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/general-manager-europe-row-at-vat-group-4482162146",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "e39f787dd2cd172d",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/general-manager-europe-row-at-vat-group-4482162146"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Gruppenleiter:in Instandhaltung",
-   "company": "SAK (St.Gallisch-Appenzellische Kraftwerke AG)",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/gruppenleiter-in-instandhaltung-at-sak-st-gallisch-appenzellische-kraftwerke-ag-4497636224",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "9c428bf396baf313",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/gruppenleiter-in-instandhaltung-at-sak-st-gallisch-appenzellische-kraftwerke-ag-4497636224"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Gruppenleiter:in Netzdienstleistungen an Energieschaltanlagen",
-   "company": "SAK (St.Gallisch-Appenzellische Kraftwerke AG)",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/gruppenleiter-in-netzdienstleistungen-an-energieschaltanlagen-at-sak-st-gallisch-appenzellische-kraftwerke-ag-4422956687",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "06b191d09e3620a7",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/gruppenleiter-in-netzdienstleistungen-an-energieschaltanlagen-at-sak-st-gallisch-appenzellische-kraftwerke-ag-4422956687"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Polizeiaspirant/-in bei der Kantonspolizei St.Gallen ab 1. Oktober 2027",
-   "company": "Kanton St.Gallen",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/polizeiaspirant-in-bei-der-kantonspolizei-st-gallen-ab-1-oktober-2027-at-kanton-st-gallen-4496903601",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "f9d7354529a38de8",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/polizeiaspirant-in-bei-der-kantonspolizei-st-gallen-ab-1-oktober-2027-at-kanton-st-gallen-4496903601"
-   },
-   "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Stationsleitung (m/w/d)",
-   "company": "Caritasverband Hochrhein",
-   "location": "Constance, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/stationsleitung-m-w-d-at-caritasverband-hochrhein-4495121156",
-   "posted": "2026-12-02",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "4c90d4b9260a9fc6",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/stationsleitung-m-w-d-at-caritasverband-hochrhein-4495121156"
-   },
-   "first_seen": "2026-12-02"
+   "first_seen": "2026-12-04"
   }
  ]
 }

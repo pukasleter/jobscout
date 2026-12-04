@@ -1,0 +1,95 @@
+{
+ "generated_at": "2026-12-04T02:07:25+00:00",
+ "stats": {
+  "raw_per_source": {
+   "arbeitsagentur": 218,
+   "google_jobs": "deaktiviert",
+   "jobroom": 27
+  },
+  "excluded": 150,
+  "unique": 79,
+  "new": 3,
+  "carried_over": 0
+ },
+ "errors": {
+  "linkedin": "Apify HTTP 400: {\n  \"error\": {\n    \"type\": \"run-failed\",\n    \"message\": \"Actor run did not succeed (run ID: DMwLcsT0stf2WFje6, status: TIMED-OUT).\"\n  }\n}"
+ },
+ "jobs": [
+  {
+   "title": "Technische*r Assistent*in (w/m/d)",
+   "company": "Universität Konstanz",
+   "location": "78464 Konstanz",
+   "country": "DE",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19772-gp2pjz50xd-S",
+   "posted": null,
+   "salary": null,
+   "via": null,
+   "description": "# Technische*r Assistent*in (w/m/d)\n### ### (**Vollzeit, bis E 9a TV-L**)\n**Kennziffer 2026/241. Die Stelle ist zum 01.04.27 unbefristet zu besetzen. Die Stelle ist grundsätzlich teilbar.**\nDie Universität Konstanz ist eine dynamische und international erfolgreiche Forschungsuniversität mit etwa 10.000 Studierenden. Die Architektur der Campusuniversität fördert die interdisziplinäre Kooperation sowie die Gemeinschaft der Forschenden, Lehrenden und Studierenden. Die Universität Konstanz wird seit 2006 im Rahmen der Exzellenzstrategie gefördert.\nMit rund 3.500 Mitarbeitenden gehört die Universität Konstanz zu den größten Arbeitgebern der Region. In einer der schönsten Gegenden Deutschlands bieten wir flexible Arbeitszeitmodelle, vielfältige Weiterbildungs- und Gesundheitsangebote sowie attraktive Möglichkeiten zur Familienförderung.\nDie Position ist im **Fachbereich Biologie** am Lehrstuhl “Immunologie“ von Prof. Dr. Kathrin Schumann zu besetzen.[](%20https:/www.biologie.uni-konstanz.de/mayans/)\nUnser Labor beschäftigt sich mit der Frage, wie die Stabilität und Funktionsweise von Immunzellen durch genregulatorische Mechanismen kontrolliert werden. Um diese Mechanismen zu verstehen, verwenden wir CRISPR-Techniken, verschiedene Zellkultur- und Mausmodelle sowie molekularbiologische Methoden. Das Team bietet eine freundliche, angenehme und stets hilfsbereite Arbeitsumgebung.\n## Ihre Aufgaben\n- Labor Organisation, Wartung und Bestellungen/Bevorratung\n- Verwaltung von Verbrauchsmaterial, Gerätenutzung, Raumnutzung, inkl. Einweisung der Nutzer*innen\n- Selbstständige Erstellung und Dokumentation der Versuchsprotokolle\n- Wartung von Laborgeräten, die üblicherweise in biologischen/immunologischen Laboren eingesetzt werden\n- Praktische Erfahrung in der Durchflusszytometrie, Zellkultur und Durchführung von Mausmodellen ist essenziell\n- Anwendung von allgemeinen molekularbiologischen Methoden, Klonierungen, PCR, Erstellung von NGS libraries\n- Ausbildung junger Forschenden und Teilnahme an Forschung und Lehre\n## Ihr Profil\n- Ausbildung zum/zur Technischen Assistent*in oder eine geeignete, mind. gleichwertige Qualifikation\n- Erfahrung mit Flow Cytometry, Zellkulturen, Mausexperimenten, Molekularbiologie\n- Vertrautheit mit den spezifischen Anforderungen eines immunologischen Labors\n- Organisationsgeschick und Teamfähigkeit\n- Bereitschaft zur selbstständigen Planung und Durchführung von Experimenten\n- Motivation\n- Gute Englischkenntnisse in Schrift und Wort\n- Kenntnis laborüblicher Computerprogramme und der Labordatenverarbeitung und deren Dokumentation\n## Wir bieten Ihnen\n- Eine interessante und herausfordernde Tätigkeit mit einem vielfältigen Aufgabenportfolio\n- Hohe Flexibilität und Unabhängigkeit in der Organisation eigener Aufgaben\n- Ein familienfreundliches Universitäts- und Arbeitsumfeld, das Vielfalt und Chancengleichheit schätzt und fördert\n- Möglichkeiten der individuellen Weiterbildung und Weiterentwicklung\n- Großes und attraktives Angebot des Hochschulsports\n- Zuschuss zum JobTicket BW, Deutschlandticket\n- Betriebliche Altersvorsorge (VBL)\n- Eingruppierung nach den tariﬂichen Bestimmungen des TV-L (je nach persönlichen Voraussetzungen bis Entgeltgruppe 9a TV-L)\n[](https://www.uni-konstanz.de/personalabteilung/stellenangebote-1/die-universitaet-konstanz-als-arbeitgeberin/)\nBei Fragen wenden Sie sich gerne per E-Mail an Frau Prof. Dr. Kathrin Schumann, [kathrin.schumann@uni-konstanz.de].\nFühlen Sie sich angesprochen? Dann freuen wir uns auf Ihre Bewerbung mit den üblichen Unterlagen bis zum **17.01.2027** über unser[Online-Bewerbungsportal](https://stellen.uni-konstanz.de/de/jobposting/48f4434fad64e5aa4edde7d69193c5a7542c3c5d0/apply).\nDie Universität Konstanz engagiert sich für Gleichstellung, Diversity sowie die Vereinbarkeit von Beruf und Familie. Menschen mit einer Schwerbehinderung werden bei entsprechender Eignung vorrangig eingestellt ([sbv@uni-konstanz.de], +49 7531 88-4016).",
+   "extra": {
+    "refnr": "19772-gp2pjz50xd-S",
+    "query": "Gleichstellung",
+    "befristung": null,
+    "arbeitszeit": null
+   },
+   "id": "ce3adb3058a4a208",
+   "sources": [
+    "arbeitsagentur"
+   ],
+   "links": {
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19772-gp2pjz50xd-S"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Mitarbeiter für Jahresabschluss (w/m/d)",
+   "company": "reichert & reichert steuer- u. rechtsberatungsgesellschaft mbH",
+   "location": "78224 Singen (Hohentwiel)",
+   "country": "DE",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004109726-S",
+   "posted": null,
+   "salary": null,
+   "via": null,
+   "description": "## **Hier machst du langfristig Karriere. Mit Steuern - Recht - Consulting.**\nDer Bodensee. Eine der beliebtesten deutschen Ferienziele – und Heimat von reichert & reichert: Willkommen in einer der führenden Wirtschaftskanzleien der Region. Ob Steuererklärung, Buchhaltung, Rechtsberatung, Arbeitsverträge oder Finanzierungen in IT, erneuerbare Energien, Handwerk und Gesundheitswesen: Wir begeistern Mandant:innen als One-Stop-Shop.\n1971 gegründet, beschäftigen wir heute ein ebenso sympathisches wie tatkräftiges Team aus rund 50 Steuerfachleuten, Unternehmensberater:innen, Rechtsanwältinnen und Rechtsanwälten, von denen viele schon seit Jahren bei uns sind. Und wir wachsen. Gerne mit dir! Unsere modernen, ökologisch-energetisch konzipierten Büros in Singen und Konstanz bieten das ideale Beratungs- und Arbeitsumfeld für Mitdenker, Macherinnen – für Menschen wie dich. Werde\n# **Mitarbeiter Jahresabschluss (w/m/d)**\nin Voll- oder Teilzeit (50% bis 100%)\n**Deine Aufgaben**\n- Du betreust nach deiner Einarbeitung einen eigenen, auf dich übertragenen Mandantenkreis in der steuerlichen Beratung und Jahresabschlusserstellung sowie bei den dazu gehörenden Steuererklärungen.\n- Selbstverständlich unterstützen wir dich dabei, dich im Beruf weiter fortzubilden und freuen uns, wenn du die Steuerberaterprüfung anstrebst.\n### **Damit kommst du gut bei uns an**\n- Bachelor-Studienabschluss im Bereich Steuern oder abgeschlossene Qualifikation zur/zum Steuerfachangestellten, Steuerfachwirt/in oder eine ähnlich qualifizierte Fachausbildung.\n- Ob erste oder langjährige Berufserfahrung: Hauptsache, du passt zu uns.\n- Gute MS-Office-Kenntnisse und gerne Erfahrung in ADDISON oder DATEV.\n- Spaß an der Beratung sowie an der Abwechslung durch spannende Mandate und dem Kontakt mit unterschiedlichsten Menschen.\n- Positives, verbindliches Auftreten, schnelle Auffassungsgabe und Freude an der Arbeit im Team.\n**Freu dich auf**\n- Ein unbefristetes Arbeitsverhältnis\n- Flexible Arbeitszeiten mit Gleitzeit und Kernarbeitszeit von 9:00–16:00 Uhr, freitags 9:00–14:00 Uhr\n- Weihnachtsgeld\n- Umfangreiche Unterstützung bei der persönlichen Karriereplanung und Weiterbildung\n- Zuschuss zum ÖPNV-/Job-Ticket\n- Sport- und Fitnessstudiovergünstigungen dank Hansefit-Mitgliedschaft\n- Betriebliche Zusatzkrankenversicherung\n- Firmenlaptop und ergonomische, höhenverstellbare Schreibtische in modernen, freundlichen und klimatisierten Büroräumen. Schon mal den neuen Arbeitsplatz anschauen? Dann bitte [**hier**](https://www.google.com/maps/place/reichert+%26+reichert+-+steuer-+und+rechtsberatungsgesellschaft+mbH/@47.7754555,8.8393247,3a,75y,110t/data=!3m7!1e1!3m5!1sAF1QipMK_Gf2cU6sDLQhpznICzXQonhEuHGZRKMdwqrI!2e10!6shttps:%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipMK_Gf2cU6sDLQhpznICzXQonhEuHGZRKMdwqrI%3Dw900-h600-k-no-pi-20-ya9.936859130859375-ro0-fo100!7i12000!8i6000!4m9!3m8!1s0x479a7d3bedc7addd:0x555a0871dcff2b8!8m2!3d47.77539!4d8.8393608!10e5!14m1!1BCgIgARICCAI!16s%2Fg%2F1th5hd_7?entry=ttu&g_ep=EgoyMDI0MTExMy4xIKXMDSoASAFQAw%3D%3D) entlang.\n- Gute Verkehrsanbindung und ausreichende Parkmöglichkeiten vor unseren Büros\n- Frisches Obst, kostenlose Getränke und warmes Mittagessen in unserer Cafeteria\n- Tolle Firmenevents\n- Erfahre was uns noch besonders macht und welche weiteren Vorteile dich bei uns erwarten - Neugierig? Dann schnell mach nachschauen. [**Hier**](https://www.reichert-reichert.de/karriere/womitwirpunkten \"Womit wir punkten\") findest du alle Details!\n### **So kommen wir an einen Tisch**\nWir freuen uns sehr, wenn wir dein Interesse geweckt haben. Bewirb dich doch am besten gleich, statt abzuwarten. Denn Tee trinken können wir dann in unserem persönlichen Gespräch.\nDu hast Fragen zu dieser Stelle oder zum Bewerbungsprozess? Isabell Sauter hilft dir gerne weiter: [karriere@reichert-reichert.de](https://mailto:karriere@reichert-reichert.de).\n**reichert & reichert steuer- und rechtsberatungsgesellschaft mbH**\n**Max-Porzig-Straße 1**\n**78224 Singen**",
+   "extra": {
+    "refnr": "10001-1004109726-S",
+    "query": "Buchhaltung Teilzeit",
+    "befristung": null,
+    "arbeitszeit": null
+   },
+   "id": "e853bc9f75838eca",
+   "sources": [
+    "arbeitsagentur"
+   ],
+   "links": {
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004109726-S"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Logopädin / Logopäde für Rehabilitation (m/w/d) 60–100%",
+   "company": "ASSO PERSONAL AG",
+   "location": "8374 Dussnang",
+   "country": "CH",
+   "url": "https://www.job-room.ch/job-search/b7b2069c-237b-462c-a798-28bcd774b115",
+   "posted": "2026-12-03",
+   "salary": null,
+   "via": null,
+   "description": "Durchführung und <em>Evaluation</em> logopädischer Behandlungen.\nZusammenarbeit mit Ärzteschaft, Pflegepersonal und weiteren Therapiefachpersonen.\nÜbernahme patientenbezogener administrativer und organisatorischer Tätigkeiten.\nMitarbeit im stationären und ambulanten Therapiebereich.",
+   "extra": {
+    "canton": "TG",
+    "query": "Evaluation",
+    "workload": "60-100 %",
+    "permanent": true,
+    "jobroom_id": "b7b2069c-237b-462c-a798-28bcd774b115"
+   },
+   "id": "e20f8c07a936232e",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://www.job-room.ch/job-search/b7b2069c-237b-462c-a798-28bcd774b115"
+   },
+   "first_seen": "2026-12-04"
+  }
+ ]
+}
