@@ -1,19 +1,290 @@
 {
- "generated_at": "2026-12-06T09:00:23+00:00",
+ "generated_at": "2026-12-07T09:58:57+00:00",
  "stats": {
   "raw_per_source": {
-   "arbeitsagentur": 224,
+   "arbeitsagentur": 223,
    "google_jobs": "deaktiviert",
-   "linkedin": 250,
-   "jobroom": 28
+   "linkedin": 202,
+   "jobroom": 27
   },
-  "excluded": 389,
-  "unique": 96,
+  "excluded": 330,
+  "unique": 103,
   "new": 11,
-  "carried_over": 46
+  "carried_over": 57
  },
  "errors": {},
  "jobs": [
+  {
+   "title": "Referent*in (m/w/d) Controlling und Prozessautomatisierung",
+   "company": "Camphill Bodensee e.V.",
+   "location": "88633 Heiligenberg, Baden",
+   "country": "DE",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/17925-k59855.1451-S",
+   "posted": null,
+   "salary": null,
+   "via": null,
+   "description": "# Referent\\*in (m/w/d) Controlling und Prozessautomatisierung in Föhrenbühl\nVom Prozess zum Fortschritt: Gestalte mit uns.\nCamphill Bodensee e. V. steht für ganzheitliche Bildung und Begleitung von Kindern und Jugendlichen mit Förderbedarf.\nDer Verein blickt dabei auf eine lange Tradition, die auf die Gründung der Camphill-Bewegung durch den Wiener Arzt Dr. Karl König im schottischen Anwesen Camphill-House im Jahre 1939 zurückgeht. Der damalige Impuls – die Suche nach neuen Lebensformen und einem gemeinsamen heilpädagogischen und sozialtherapeutischen Handeln – zeigt sich heute an den drei Standorten in der Bodenseeregion (Brachenreuthe, Bruckfelden und Föhrenbühl).\nAls Träger des staatlich anerkannten Privaten Sonderpädagogischen Bildungs- und Beratungszentrums (SBBZ) mit Internat auf Grundlage der Waldorfpädagogik fördert der Verein die geistige, körperliche und motorische Entwicklung von über 200 Kindern, Jugendlichen und jungen Erwachsenen, die an den drei Standorten leben und lernen oder diese als Tagesschüler\\*innen besuchen. Ergänzend hierzu umfasst das Angebot vielfältige Lebens- und Arbeitsbereiche: Von der Frühförderung &amp; Frühberatung und der Waldorf-Kindertagesstätte über die Jugendhilfe (unbegleitete minderjährige Geflüchtete) bis hin zu sinnstiftenden Arbeitsplätzen in Erziehung, Handwerk, Gastronomie (Mensa und Kultur-Restaurant Lagerhäusle) und Landwirtschaft (Demeter-Hofgut Brachenreuthe).\n# Deine Aufgaben in unserem Team\nAls Referent\\*in (m/w/d) Controlling und Prozessautomatisierung verantwortest Du ab 01. Februar oder nach Vereinbarung ggf. früher in Teilzeit mit ca. 23,4 bis 31,2 Stunden/Woche die regelmäßigen Reportings und erstellst aussagekräftige Berichte und Kennzahlen, die wirtschaftliche Zusammenhänge und Steuerungsoptionen verständlich aufzeigen. Dabei übernimmst Du insbesondere folgende Aufgaben:\n- Du begleitest die Unternehmensplanung und steuerst die Umsetzung gemeinsam mit den verantwortlichen Leitungskräfte\n- Du analysierst die Wirtschaftlichkeit einzelner Bereiche, Angebote und Projekte und zeigst Handlungsspielräume auf\n- Du unterstützt bei Engelt- und Leistungsverhandlungen mit Leistungsträgern, indem du Kalkulationen vorbereitest und Argumente fundierst\n- Du begleitest den Jahresabschluss und die Abstimmung mit Wirtschaftsprüfung und Steuerberatung\n- Du berätst Kolleg\\*innen auf Augenhöhe, verständlich und praxisnah sowie wirkungs- und werteorientiert\n- Du entwickelst den Controlling-Bereich und die eingesetzten Instrumente stets weiter, verfolgst Trends und Entwicklungen und bildest Dich laufend fort\n- Du identifizierst repetitive, manuelle Abläufe in der Verwaltung und im Berichtswesen und unterstützt die Kolleg\\*innen dabei, diese zu automatisieren\n- Du treibst den sinnvollen, datenschutzkonformen Einsatz von KI-Tools zur Entlastung der Verwaltung voran\n# Was wir uns wünschen\n- Du hast ein abgeschlossenes Studium im Bereich Sozialwirtschaft/Sozialmanagement, der Betriebswirtschaftslehre, Controlling, Wirtschaftsinformatik/Data-Science oder eine vergleichbare Qualifikation\n- Du bringst fundierte Kenntnisse in der Kosten- und Leistungsrechnung, Budgetierung und Kennzahlenanlyse mit - idealerweise mit Bezug zum Sozialwesen\n- Excel beherrschst du auf Expertenniveau - Idealerweise bringst du Erfahrung in den Bereichen VBA, Power-Query, Power-BI, Power Automate, ERP-Systemen und KI-Anwendungen mit\n- Du bist ein\\*e \"Macher\\*in\" mit Begeisterung für digitale Effizienz und kannst gleichzeitig empathisch und verständlich mit Fachkräften aus der pädagogischen Arbeit kommunizieren\n- Du besitzt die Fähigkeit, komplexe Zusammenhänge verständlich zu erklären\n- Du hast eine offene, wertschätzende Haltung und Freude an interdisziplinärer Zusammenarbeit\n- Du bringst Offenheit und Verständnis für die Werte und Arbeitsweise eines anthroposophisch geprägten Vereins mit\n# Das ist uns sehr wichtig\nOffenheit, Freundlichkeit und Geduld sollten zu Deinen Grundeigenschaften gehören. Der Umgang mit den …",
+   "extra": {
+    "refnr": "17925-k59855.1451-S",
+    "query": "Personalreferentin Teilzeit",
+    "befristung": null,
+    "arbeitszeit": null
+   },
+   "id": "cf85709ee34f75df",
+   "sources": [
+    "arbeitsagentur"
+   ],
+   "links": {
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/17925-k59855.1451-S"
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "title": "Change Communications Consultant (Onsite – German Speaking)",
+   "company": "NXG Recruitment",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/change-communications-consultant-onsite-%E2%80%93-german-speaking-4496438598",
+   "posted": "2026-12-07",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "35fc00b5f2e897ef",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/change-communications-consultant-onsite-%E2%80%93-german-speaking-4496438598"
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "title": "Hörakustikermeister (m/w/d) Friedrichshafen",
+   "company": "GEERS",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/h%C3%B6rakustikermeister-m-w-d-friedrichshafen-at-geers-4496337450",
+   "posted": "2026-12-07",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "06b8e2020a5ecf5c",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/h%C3%B6rakustikermeister-m-w-d-friedrichshafen-at-geers-4496337450"
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "title": "Fachfrau/-mann Gesundheit",
+   "company": "Faire une carrière empreinte d'humanité",
+   "location": "Egnach, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/fachfrau-mann-gesundheit-at-faire-une-carri%C3%A8re-empreinte-d-humanit%C3%A9-4499200851",
+   "posted": "2026-12-07",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "123f478d751fc383",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/fachfrau-mann-gesundheit-at-faire-une-carri%C3%A8re-empreinte-d-humanit%C3%A9-4499200851"
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "title": "Strategic Sourcing Manager - Elastomers",
+   "company": "VAT GROUP",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/strategic-sourcing-manager-elastomers-at-vat-group-4444458188",
+   "posted": "2026-12-06",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "afdbfc1be775d40a",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/strategic-sourcing-manager-elastomers-at-vat-group-4444458188"
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "title": "Instruktor / Ausbilder für PSAgA (Festanstellung 20–80%, auf Tagesbasis oder Freelance)",
+   "company": "Altix Academy AG",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/instruktor-ausbilder-f%C3%BCr-psaga-festanstellung-20%E2%80%9380%25-auf-tagesbasis-oder-freelance-at-altix-academy-ag-4499241151",
+   "posted": "2026-12-07",
+   "salary": null,
+   "via": null,
+   "description": "Die Altix Academy AG schult Fachleute aus Bau, Industrie und Werkunterhalt im sicheren Arbeiten in der Höhe. In unserem Schulungszentrum in Winterthur steht eine hervorragend ausgestattete Höhenanlage – hier finden die meisten unserer Kurse statt. Zur Verstärkung unseres Instruktoren-Teams suchen wir Praktiker, die ihr Wissen weitergeben wollen: tageweise als Freelancer, angestellt im Stundenlohn oder in Festanstellung. Deine Aufgaben: Du führst PSAgA-Kurse durch (Persönliche Schutzausrüstung gegen Absturz) – Theorie und Praxis im Wechsel, nach unserem bestehenden Kurskonzept. Du arbeitest mit kleinen Gruppen und begleitest die Teilnehmenden bis zum Kompetenznachweis. Deine Praxiserfahrung und deine Ideen fliessen in die Weiterentwicklung unserer Kurse ein. Kursort ist vornehmlich unser Standort in Winterthur, gelegentlich schulst du beim Kunden vor Ort. Wenn du willst, übernimmst du weitere Kursthemen – etwa Anschlagen von Lasten, Hebebühnen oder Arbeiten in engen Räumen. Dein Profil: Das bringst du mit: Seilzugangstechniker:in SZP Level 2 oder höher und aktive Seilarbeit. Aktueller BLS-AED-Ausweis, nicht älter als 24 Monate – kannst du auch vor dem ersten Einsatz nachholen. Sehr gute Deutschkenntnisse – du stehst vor Gruppen und erklärst sicherheitsrelevante Inhalte. Körperlich fit und höhentauglich. Führerausweis Kategorie B – für Kurseinsätze bei Kunden vor Ort. Sicheres, wertschätzendes Auftreten; Freude daran, Theorie und Praxis zu verbinden. Von Vorteil: Erfahrung als Instruktor:in oder Ausbilder:in. Auch ohne: Du steigst über Co-Teaching ein – ein Kurs als Assistenz, einer als Lead unter Aufsicht erfahrener Instruktoren. Weitere Fremdsprachen – und ein paar Worte Englisch schaden im Kursalltag auch nicht. Das bieten wir: Einsätze nach deiner Verfügbarkeit, gemeinsam im Voraus geplant. Ein wachsendes Unternehmen – und damit steigender Bedarf an Einsätzen für dich. Fertige Kurskonzepte und Unterlagen; Anmeldung und Administration übernehmen wir – du konzentrierst dich aufs Ausbilden. Eine hervorragend ausgestattete Höhenanlage im eigenen Schulungszentrum. Verpflegung an Kurstagen inklusive – für dich wie für die Teilnehmenden. Gute Verkehrsanbindung direkt an der Autobahnabfahrt, ausreichend Parkmöglichkeiten am Standort. Auf Wunsch und bei Interesse: zusammen mit der Altix AG die Möglichkeit, regelmässig Seilarbeiten auszuführen. Und natürlich ein motiviertes Team, das mit dir gemeinsam neue Höhenrekorde aufstellen will. Drei Modelle sind möglich: Freelance auf Tagesbasis: Du bist selbständig und übernimmst einzelne Kurstage im Mandat – so viele, wie es für dich passt. Anstellung im Stundenlohn: Du bist bei uns angestellt und gibst Kurse im Stundenlohn – der Umfang bleibt flexibel. Festanstellung 20 – 80 %: Du bist fest bei uns angestellt – im Pensum, das zu dir passt. Interessiert? Ein kurzes Mail genügt. Gerne ergänzt du es mit: deinem Lebenslauf, deiner Lohn- bzw. Honorarvorstellung, deinem gewünschten Pensum und deiner Startmöglichkeit, der Angabe, welches Modell zu dir passt – Freelance, Stundenlohn oder Festanstellung. Wir laden dich gerne zu einem Augenschein in unsere Höhenanlage ein. Dein Kontakt: Niclas Popp Altix Academy AG niclas.popp@altix.ch Show more Show less Seniority level Mid-Senior level Employment type Other Industries Construction Referrals increase your chances of interviewing at Altix Academy AG by 2x See who you know",
+   "extra": {
+    "seniority": "Mid-Senior level",
+    "employment_type": "Other",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "407da1ea3b094c57",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/instruktor-ausbilder-f%C3%BCr-psaga-festanstellung-20%E2%80%9380%25-auf-tagesbasis-oder-freelance-at-altix-academy-ag-4499241151"
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "title": "Sachbearbeiter/in HR & Lohnbuchhaltung 60 – 70 % (m/w/d)",
+   "company": "L+S AG, Design + Technics",
+   "location": "Amriswil, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-hr-lohnbuchhaltung-60-%E2%80%93-70-%25-m-w-d-at-l%2Bs-ag-design-%2B-technics-4496443397",
+   "posted": "2026-12-07",
+   "salary": null,
+   "via": null,
+   "description": "Willkommen bei der L + S AG, Design + Technics in Sommeri – einem dynamischen Produktionsunternehmen, das sich leidenschaftlich der Herstellung von Schul- und Büromöbeln sowie Komponenten für die Maschinenindustrie widmet. Als fest in Familienhand geführtes Unternehmen haben wir uns seit über 80 Jahren erfolgreich im Markt etabliert. Unser Stolz liegt nicht nur in unserer Geschichte, sondern auch in der fortwährenden Investition in qualifizierte Mitarbeiter und einen hochmodernen Maschinenpark auf dem neuesten Stand der Technik. Stärken Sie mit uns unsere Marktposition! Wir suchen engagierte Teammitglieder für die Lohnbuchhaltung und das Finanz- und Rechnungswesen. Wenn Sie gemeinsam mit uns die Zukunft gestalten möchten, bewerben Sie sich jetzt und werden Sie Teil unseres dynamischen Teams! Sachbearbeiter/in HR & Lohnbuchhaltung 60 – 70 % (m/w/d) Sind Sie interessiert einen spannenden und fordernden Job in der Lohnbuchhaltung und im Finanz- und Rechnungswesen auszuüben? WERDEN SIE NEUES TEAMMITGLIED MIT FOLGENDEN ABWECHSLUNGSREICHEN AUFGABEN: Selbstständige Lohnverarbeitung mit Abacus, inklusive Sozialversicherungen, Zeiterfassung und Absenzen Personaladministration vom Eintritt bis zum Austritt, Verträge, Zeugnisse und Stammdaten Koordination des Rekrutierungsprozesses inklusive Bewerbervorauswahl, Erstkontakten, Vorstellungsgesprächen und Probetagen Administrative Begleitung von Mitarbeitergesprächen sowie Pflege von HR-Vorlagen und Abläufen Administrative QM-Unterstützung bei Dokumentation, Auswertungen, Audits und Managementbewertung Allgemeine Sekretariatsarbeiten, Unterstützung der GL und Organisation interner Anlässe Stellvertretung in definierten Bereichen der Buchhaltung nach Absprache und entsprechender Einarbeitung SEHEN SIE SICH IN DIESEN AUFGABEN UND BESITZEN FOLGENDE ANFORDERUNGEN: Abgeschlossene kaufmännische Ausbildung und mehrjährige Berufserfahrung Gute Abacus-Kenntnisse in der Lohnbuchhaltung Fundierte Kenntnisse der Lohnverarbeitung und der Schweizer Sozialversicherungen Sicherer Umgang mit MS Office, insbesondere Excel Selbstständige, exakte und strukturierte Arbeitsweise Sehr vertrauenswürdig, diskret und zuverlässig Kenntnisse in Arbeitsrecht, Rekrutierung oder QM von Vorteil WIR BIETEN IHNEN: Gleitende Arbeitszeiten für mehr Flexibilität 25 Tage Urlaub, ab 50 Jahre 30 Tage Urlaub Sorgfältige und professionelle Einführung Spannende und vielseitige Tätigkeiten Mitarbeiterevents zur Förderung des Teamgeistes Familiäres Arbeitsklima Gratis Parkplatz direkt beim Gebäude Gratis Znüni jeden Tag ANSTELLUNG: per sofort oder nach Vereinbarung Dann sind Sie bei uns richtig und es erwartet Sie ein engagiertes, innovatives und mitarbeiterorientiertes Unternehmen, welches Sie stetig fördern möchte. Möchten Sie unser zukünftiger Sachbearbeiter Lohnbuchhaltung (m/w/d) werden, so schicken Sie uns bitte umgehend Ihre Bewerbungsunterlagen per Mail oder Post. (Motivationsschreiben, Lebenslauf, Bewerbungsfoto, Zeugnisse, Zertifikate und Diplome) Bewerbungen von Personalagenturen werden nicht berücksichtigt. KONTAKTPERSON: L+S AG, DESIGN + TECHNICS Frau Leticia Iglesias Hauptstrasse 34 CH - 8580 Sommeri (TG) T +41 71 414 01 10 bewerbung@ls-technics.com www.ls-technics.com Show more Show less Seniority level Entry level Employment type Part-time Industries Retail Office Equipment Referrals increase your chances of interviewing at L+S AG, Design + Technics by 2x See who you know",
+   "extra": {
+    "seniority": "Entry level",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "b8c9b4f67a13ae38",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-hr-lohnbuchhaltung-60-%E2%80%93-70-%25-m-w-d-at-l%2Bs-ag-design-%2B-technics-4496443397"
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "title": "Produktionsleiter/in 60 - 100%",
+   "company": "Portec AG",
+   "location": "Aadorf, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/produktionsleiter-in-60-100%25-at-portec-ag-4496457105",
+   "posted": "2026-12-07",
+   "salary": null,
+   "via": null,
+   "description": "Arbeiten Sie dort, wo Innovation auf Handwerk trifft. Die Portec AG ist ein international tätiges Schweizer Kleinunternehmen mit Spezialisierung auf die Herstellung von mikroporösen, luftdurchlässigen Verbundwerkstoffen. Unsere Produkte werden primär als Tiefziehwerkzeuge und in Vakuumspannsystemen eingesetzt. Zur Verstärkung unseres Teams suchen wir nach Vereinbarung eine engagierte Persönlichkeit als Produktionsleiter/in 60 - 100% Sie führen selbständig unsere Produktion und produzieren gemeinsam mit Ihrem Team poröse Werkstoffe. In Zusammenarbeit mit dem Geschäftsführer planen und entwickeln Sie neue Produkte und Anwendungen . Als Produktionsleiter/in sind Sie verantwortlich für die Steuerung der gesamten Produktion. Sie berichten direkt an den Geschäftsführer der Portec AG. Unterstützt werden Sie von einem kleinen Team langjähriger Mitarbeiter. Aufgaben Ihre Aufgaben In unserem kleinen Team packen Sie aktiv mit an und übernehmen Verantwortung für Ihren Arbeitsbereich. Sie sind offen im Umgang mit Kunden, Lieferanten und Arbeitskollegen und überzeugen durch gute Leistungen. Ihr großes Interesse Neues zu erlernen und Ihre schnelle Auffassungsgabe helfen Ihnen dabei, das Unternehmen und die Prozesse weiter zu entwickeln. Herstellung von porösen Verbundwerkstoffen gemeinsam mit Ihrem Team Sicherstellung einer einwandfreien Produktqualität mit entsprechender Qualitätssicherung und Dokumentation Bedienung, Wartung und Pflege des Maschinenparks Qualitätsverantwortung der hergestellten Produkte Unterstützung in der Lieferantenbetreuung und im Einkauf Planung der Produktion und Organisation der Abteilung Weiterentwicklung von Prozessen und ProduktenLagerbewirtschaftung, Inventar und Logistikarbeiten Qualifikation Ihr Profil Sie verfügen über einen technisch ausgerichteten Lehrabschluss und über praktische Erfahrungen in der Industrie. Praktische Erfahrung im Modellbau, Werkstofftechnik, Maschinenbau oder in der Kunststofftechnologie von Vorteil Staplerprüfung von Vorteil Selbstständige, strukturierte, zielstrebige und zuverlässige Arbeitsweise Gute Deutschkenntnisse in Wort und Schrift Eine berufliche Weiterbildung und ergänzende Sprachkenntnisse sind von Vorteil aber nicht Bedingung. Körperliche Belastbarkeit und handwerkliches Geschick Teamfähigkeit sowie Freude an präzisem und konzentriertem Arbeiten Erfahrungen als Teamleiter / Abteilungsleiter von Vorteil Benefits Das erwartet Sie Umfassende Einarbeitung und sorgfältige Schulung Spannendes Arbeitsumfeld in einem innovativen Nischenmarkt Abwechslungsreiche Tätigkeiten im Produktionsumfeld verbunden mit administrativen Aufgaben Kurze Entscheidungswege und direkte Kommunikation Attraktive Anstellungsbedingungen mit überdurchschnittlichen Sozialleistungen Entwicklungsmöglichkeiten mit Perspektive auf zusätzliche Verantwortung Viel Freiraum bei der fachlichen und persönlichen Ausgestaltung Ihrer Arbeit und Ihrer Abteilung Sind Sie interessiert an einer abwechslungsreichen Aufgabe im Produktionsumfeld? Bewerben Sie sich einfach über den Button auf dieser Seite. Roman Gubler, Geschäftsführer, Portec AG Tel. 052 366 81 73 Weiernstrasse 3 CH-8355 Aadorf / Thurgau PORTEC AG Show more Show less Seniority level Director Employment type Full-time Industries Machinery Manufacturing Referrals increase your chances of interviewing at Portec AG by 2x See who you know",
+   "extra": {
+    "seniority": "Director",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "818f18561c6b1beb",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/produktionsleiter-in-60-100%25-at-portec-ag-4496457105"
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "title": "Fachperson Gesundheit",
+   "company": "Collina Alter & Pflege im Sarganserland1",
+   "location": "8887 Mels",
+   "country": "CH",
+   "url": "https://www.job-room.ch/job-search/f54c9aff-ef91-11f0-a711-1ec655a53b24",
+   "posted": "2026-12-07",
+   "salary": null,
+   "via": null,
+   "description": "Betreuung unserer Bewohnenden\n- Übernahme der Tagesverantwortung\n- Unterstützung und Aktivierung der Bewohnenden bei der Ausübung ihrer Lebensaktivitäten\n- Verantwortung für die ständige und korrekte Aktualisierung der Pflegedokumentation und Pflegeplanung\n- Mitarbeit an der Weiterentwicklung der Pflege, <em>Evaluation</em>",
+   "extra": {
+    "canton": "SG",
+    "query": "Evaluation",
+    "workload": "50-100 %",
+    "permanent": true,
+    "jobroom_id": "f54c9aff-ef91-11f0-a711-1ec655a53b24"
+   },
+   "id": "184084a9362dd7ac",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://www.job-room.ch/job-search/f54c9aff-ef91-11f0-a711-1ec655a53b24"
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "title": "Servicehilfskraft m/w 100%",
+   "company": "Institut auf dem Rosenberg AG",
+   "location": "9000 St. Gallen",
+   "country": "CH",
+   "url": "https://www.job-room.ch/job-search/6b12ec6f-8948-44df-b4f9-62d1b2864cf8",
+   "posted": "2026-12-07",
+   "salary": null,
+   "via": null,
+   "description": "independently within clear structures\n-Maintain a high level of attention to detail and personal professionalism\n-Perform effectively during busy service periods while remaining calm and courteous\n-Possess strong interpersonal skills and a clear commitment to teamwork\n-Show genuine interest in cultural <em>diversity</em>",
+   "extra": {
+    "canton": "SG",
+    "query": "Diversity",
+    "workload": "100-100 %",
+    "permanent": false,
+    "jobroom_id": "6b12ec6f-8948-44df-b4f9-62d1b2864cf8"
+   },
+   "id": "a6612c4720bf93ed",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://www.job-room.ch/job-search/6b12ec6f-8948-44df-b4f9-62d1b2864cf8"
+   },
+   "first_seen": "2026-12-07"
+  },
+  {
+   "title": "Sozialpädagogische Familienbegleiterin: er SPF 40 - 60%",
+   "company": "Migrantenfachstelle MIFA GmbH",
+   "location": "9500 Wil",
+   "country": "CH",
+   "url": "https://www.sozialinfo.ch/arbeitsmarkt/stellenportal/sozialpadagogische-familienbegleiterin-er-spf-40-60-VStWMdnC/",
+   "posted": "2026-12-05",
+   "salary": null,
+   "via": null,
+   "description": "Gallen und Umgebung\n--------------------\n### Wer wir sind ###\nDie MIFA - Migrantenfachstelle GmbH  ist eine interkulturelle <em>Fachstelle</em> für sozialpädagogische Familienbegleitung und kultursensible Beratung.",
+   "extra": {
+    "canton": "SG",
+    "query": "Fachstelle Integration",
+    "workload": "40-60 %",
+    "permanent": true,
+    "jobroom_id": "0c283aaf-cbf4-4b60-bcdc-48ebbea83c28"
+   },
+   "id": "efa7442af96ca147",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://www.sozialinfo.ch/arbeitsmarkt/stellenportal/sozialpadagogische-familienbegleiterin-er-spf-40-60-VStWMdnC/"
+   },
+   "first_seen": "2026-12-07"
+  },
   {
    "title": "Technischer Innendienst 80-100% (m/w)",
    "company": "yellowshark® AG",
@@ -36,7 +307,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/technischer-innendienst-80-100%25-m-w-at-yellowshark%C2%AE-ag-4489322823"
    },
-   "first_seen": "2026-12-06"
+   "first_seen": "2026-12-06",
+   "carried_over": true
   },
   {
    "title": "Marketing Coordinator, Sophi",
@@ -60,7 +332,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/marketing-coordinator-sophi-at-rayner-4490759690"
    },
-   "first_seen": "2026-12-06"
+   "first_seen": "2026-12-06",
+   "carried_over": true
   },
   {
    "title": "Electrical Package Manager",
@@ -84,7 +357,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/electrical-package-manager-at-john-sisk-son-ltd-4472955360"
    },
-   "first_seen": "2026-12-06"
+   "first_seen": "2026-12-06",
+   "carried_over": true
   },
   {
    "title": "Channel Partner Manager (w/m/d) 80-100%",
@@ -108,7 +382,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/channel-partner-manager-w-m-d-80-100%25-at-bexio-ag-4496401060"
    },
-   "first_seen": "2026-12-06"
+   "first_seen": "2026-12-06",
+   "carried_over": true
   },
   {
    "title": "Sachbearbeitung Finanzkontrolle Schwarzarbeit (Prüfungen und Ermittlungen)",
@@ -132,7 +407,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/sachbearbeitung-finanzkontrolle-schwarzarbeit-pr%C3%BCfungen-und-ermittlungen-at-zoll-4497766336"
    },
-   "first_seen": "2026-12-06"
+   "first_seen": "2026-12-06",
+   "carried_over": true
   },
   {
    "title": "Supplier Quality Spezialist 100% (m/w/d)",
@@ -156,7 +432,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/supplier-quality-spezialist-100%25-m-w-d-at-rocken%C2%AE-4498895774"
    },
-   "first_seen": "2026-12-06"
+   "first_seen": "2026-12-06",
+   "carried_over": true
   },
   {
    "title": "Fortbildung zum Geprüften Handelsfachwirt (m/w/d) – 18 Monate berufsbegleitend",
@@ -180,7 +457,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/fortbildung-zum-gepr%C3%BCften-handelsfachwirt-m-w-d-%E2%80%93-18-monate-berufsbegleitend-at-nkd-group-4466006334"
    },
-   "first_seen": "2026-12-06"
+   "first_seen": "2026-12-06",
+   "carried_over": true
   },
   {
    "title": "Junior HR Business Partner/in (m/w/d)",
@@ -204,7 +482,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/junior-hr-business-partner-in-m-w-d-at-kanton-st-gallen-4489583830"
    },
-   "first_seen": "2026-12-06"
+   "first_seen": "2026-12-06",
+   "carried_over": true
   },
   {
    "title": "Sachbearbeiter:in Fallführung Ergänzungsleistungen (80–100 %)",
@@ -228,7 +507,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-fallf%C3%BChrung-erg%C3%A4nzungsleistungen-80%E2%80%93100-%25-at-equal-jobs-4498926347"
    },
-   "first_seen": "2026-12-06"
+   "first_seen": "2026-12-06",
+   "carried_over": true
   },
   {
    "title": "Polizist:in Sachbearbeiter:in Fahndung mit Option Dienstchef Stellvertreter:in (80 - 100 %)",
@@ -252,7 +532,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/polizist-in-sachbearbeiter-in-fahndung-mit-option-dienstchef-stellvertreter-in-80-100-%25-at-equal-jobs-4498930306"
    },
-   "first_seen": "2026-12-06"
+   "first_seen": "2026-12-06",
+   "carried_over": true
   },
   {
    "title": "Director QA Operations",
@@ -276,7 +557,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/director-qa-operations-at-johnson-johnson-innovative-medicine-4490745830"
    },
-   "first_seen": "2026-12-06"
+   "first_seen": "2026-12-06",
+   "carried_over": true
   },
   {
    "title": "Kanalwärterin (m/w/d) mit LKW-Führerschein Klasse C",
