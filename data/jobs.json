@@ -1,322 +1,148 @@
 {
- "generated_at": "2026-12-07T09:58:57+00:00",
+ "generated_at": "2026-12-08T11:59:38+00:00",
  "stats": {
   "raw_per_source": {
    "arbeitsagentur": 223,
    "google_jobs": "deaktiviert",
-   "linkedin": 202,
-   "jobroom": 27
+   "linkedin": 123,
+   "jobroom": 23
   },
-  "excluded": 330,
-  "unique": 103,
-  "new": 11,
-  "carried_over": 57
+  "excluded": 238,
+  "unique": 113,
+  "new": 27,
+  "carried_over": 0
  },
  "errors": {},
  "jobs": [
   {
-   "title": "Referent*in (m/w/d) Controlling und Prozessautomatisierung",
-   "company": "Camphill Bodensee e.V.",
-   "location": "88633 Heiligenberg, Baden",
+   "title": "Studiengangskoordination Physician Assistance (w/m/d)",
+   "company": "Hochschule Ravensb.-Weingarten Land BW",
+   "location": "88250 Weingarten, Württemberg",
    "country": "DE",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/17925-k59855.1451-S",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004126004-S",
    "posted": null,
    "salary": null,
    "via": null,
-   "description": "# Referent\\*in (m/w/d) Controlling und Prozessautomatisierung in Föhrenbühl\nVom Prozess zum Fortschritt: Gestalte mit uns.\nCamphill Bodensee e. V. steht für ganzheitliche Bildung und Begleitung von Kindern und Jugendlichen mit Förderbedarf.\nDer Verein blickt dabei auf eine lange Tradition, die auf die Gründung der Camphill-Bewegung durch den Wiener Arzt Dr. Karl König im schottischen Anwesen Camphill-House im Jahre 1939 zurückgeht. Der damalige Impuls – die Suche nach neuen Lebensformen und einem gemeinsamen heilpädagogischen und sozialtherapeutischen Handeln – zeigt sich heute an den drei Standorten in der Bodenseeregion (Brachenreuthe, Bruckfelden und Föhrenbühl).\nAls Träger des staatlich anerkannten Privaten Sonderpädagogischen Bildungs- und Beratungszentrums (SBBZ) mit Internat auf Grundlage der Waldorfpädagogik fördert der Verein die geistige, körperliche und motorische Entwicklung von über 200 Kindern, Jugendlichen und jungen Erwachsenen, die an den drei Standorten leben und lernen oder diese als Tagesschüler\\*innen besuchen. Ergänzend hierzu umfasst das Angebot vielfältige Lebens- und Arbeitsbereiche: Von der Frühförderung &amp; Frühberatung und der Waldorf-Kindertagesstätte über die Jugendhilfe (unbegleitete minderjährige Geflüchtete) bis hin zu sinnstiftenden Arbeitsplätzen in Erziehung, Handwerk, Gastronomie (Mensa und Kultur-Restaurant Lagerhäusle) und Landwirtschaft (Demeter-Hofgut Brachenreuthe).\n# Deine Aufgaben in unserem Team\nAls Referent\\*in (m/w/d) Controlling und Prozessautomatisierung verantwortest Du ab 01. Februar oder nach Vereinbarung ggf. früher in Teilzeit mit ca. 23,4 bis 31,2 Stunden/Woche die regelmäßigen Reportings und erstellst aussagekräftige Berichte und Kennzahlen, die wirtschaftliche Zusammenhänge und Steuerungsoptionen verständlich aufzeigen. Dabei übernimmst Du insbesondere folgende Aufgaben:\n- Du begleitest die Unternehmensplanung und steuerst die Umsetzung gemeinsam mit den verantwortlichen Leitungskräfte\n- Du analysierst die Wirtschaftlichkeit einzelner Bereiche, Angebote und Projekte und zeigst Handlungsspielräume auf\n- Du unterstützt bei Engelt- und Leistungsverhandlungen mit Leistungsträgern, indem du Kalkulationen vorbereitest und Argumente fundierst\n- Du begleitest den Jahresabschluss und die Abstimmung mit Wirtschaftsprüfung und Steuerberatung\n- Du berätst Kolleg\\*innen auf Augenhöhe, verständlich und praxisnah sowie wirkungs- und werteorientiert\n- Du entwickelst den Controlling-Bereich und die eingesetzten Instrumente stets weiter, verfolgst Trends und Entwicklungen und bildest Dich laufend fort\n- Du identifizierst repetitive, manuelle Abläufe in der Verwaltung und im Berichtswesen und unterstützt die Kolleg\\*innen dabei, diese zu automatisieren\n- Du treibst den sinnvollen, datenschutzkonformen Einsatz von KI-Tools zur Entlastung der Verwaltung voran\n# Was wir uns wünschen\n- Du hast ein abgeschlossenes Studium im Bereich Sozialwirtschaft/Sozialmanagement, der Betriebswirtschaftslehre, Controlling, Wirtschaftsinformatik/Data-Science oder eine vergleichbare Qualifikation\n- Du bringst fundierte Kenntnisse in der Kosten- und Leistungsrechnung, Budgetierung und Kennzahlenanlyse mit - idealerweise mit Bezug zum Sozialwesen\n- Excel beherrschst du auf Expertenniveau - Idealerweise bringst du Erfahrung in den Bereichen VBA, Power-Query, Power-BI, Power Automate, ERP-Systemen und KI-Anwendungen mit\n- Du bist ein\\*e \"Macher\\*in\" mit Begeisterung für digitale Effizienz und kannst gleichzeitig empathisch und verständlich mit Fachkräften aus der pädagogischen Arbeit kommunizieren\n- Du besitzt die Fähigkeit, komplexe Zusammenhänge verständlich zu erklären\n- Du hast eine offene, wertschätzende Haltung und Freude an interdisziplinärer Zusammenarbeit\n- Du bringst Offenheit und Verständnis für die Werte und Arbeitsweise eines anthroposophisch geprägten Vereins mit\n# Das ist uns sehr wichtig\nOffenheit, Freundlichkeit und Geduld sollten zu Deinen Grundeigenschaften gehören. Der Umgang mit den …",
+   "description": "Die RWU ist eine Hochschule für Angewandte Wissenschaften in einer der schönsten und wirtschaftsstärksten Regionen Europas. Im Zentrum unserer Arbeit stehen die Studierenden. Praxisnah und partnerschaftlich geben wir ihnen das Handwerkszeug, ihren beruflichen Weg selbständig zu gehen. Dabei verbinden wir Lehre mit angewandter Forschung und arbeiten an den gesellschaftlichen Herausforderungen unserer Zeit, regional verankert und weltweit vernetzt!\nZum 01.02.2027 oder 01.03.2027 ist an der\n**Fakultät Soziale Arbeit, Gesundheit und Pflege folgende Stelle zu besetzen:**\n# Studiengangskoordination Physician Assistance (w/m/d)\n**Bewerbungsfrist: 20.12.2026**\nStellen-Nr: 35/2026\nEingruppierung: E 13 TV-L (Tarifvertrag der Länder)\nDie Einstellung erfolgt unbefristet, vorbehaltlich der Einrichtung des Studiengangs bzw. der erfolgreichen Konzeptakkreditierung. Die Entgeltzahlung erfolgt nach dem Tarifvertrag der Länder (TV-L) bei Vorliegen der persönlichen Voraussetzungen bis Entgeltgruppe 13. Die Stelle ist grundsätzlich teilbar.\n## Ihr Aufgabenbereich umfasst insbesondere folgende Tätigkeiten:\n- Fachliche Weiterentwicklung des Studiengangs einschließlich Curriculum, Praxisinstrumenten (z. B. Logbüchern, Beurteilungsbögen) und Qualitätssicherung sowie Überführung der Ergebnisse in Modulhandbuch, Studien- und Prüfungsordnung und Akkreditierungsunterlagen\n- Konzeption und Durchführung (v.a.) praxisbezogener Lehre, insbesondere Skills-Trainings und OSCE-ähnlicher Prüfungsformate, sowie fachliche Begleitung der praktischen Studienphasen (Praxisbesuche, Reflexionsgespräche, Austausch mit anleitenden Ärztinnen und Ärzten)\n- Aufbau und Pflege der Praxispartnerschaften und eines entsprechenden Netzwerks, sowie fachbezogene Außenkommunikation für den Studiengang\n- Koordination zentraler Studiengangsabläufe (Praxisphasen, Lehrpersoneneinsätze, Skills-Trainings, Prüfungen) zwischen Hochschule, Lehre und Praxispartnern\n- Beratung der Studierenden zu Studienverlauf und Praxisorganisation sowie fachliche Vorprüfung von Anerkennungsanträgen\n## Ihr Profil:\n- Abgeschlossenes Bachelorstudium in einem gesundheits- bzw. gesundheitsnahen Studiengang (z. B. Physician Assistance, Pflege) und Masterabschluss in einem gesundheits- bzw. gesundheitsnahen Studiengang (z. B. Gesundheitswissenschaft)\n- Sehr gute Kenntnisse in den wissenschaftlichen Grundlagen der Gesundheitswissenschaften sowie der Strukturen des deutschen Gesundheitswesens, idealerweise ergänzt durch fundierte Kenntnisse der regionalen Versorgungsstrukturen\n- Praktische Erfahrung in der Patientenversorgung (ambulant oder stationär) und sichere Beherrschung klinischer Basisfertigkeiten (z. B. Wundmanagement, Blutentnahme, Injektionen, Legen peripherer Venenzugänge), idealerweise ergänzt durch Erfahrung in deren Anleitung (z. B. im Skills Lab)\n- Fähigkeit zum selbstständigen wissenschaftlichen Arbeiten, Teamfähigkeit und interdisziplinäre Zusammenarbeit sowie ein hohes Maß an Selbstorganisation und Eigenverantwortlichkeit\n- Wünschenswert: Kenntnisse der Strukturen, Entscheidungsprozesse und Verwaltungsabläufe im Hochschulsektor, insbesondere auf Studiengangsebene\nDie RWU ist als familiengerechte Hochschule zertifiziert und fördert die Gleichstellung aller Geschlechter, bietet Ihnen flexible und familiengerechte Arbeitsbedingungen, zahlreiche Angebote zum Betrieblichen Gesundheitsmanagement, ein vergünstigtes Job Ticket, die Sozialleistungen des öffentlichen Dienstes wie z. B. betriebliche Altersvorsorge, und vieles mehr. Bei entsprechender Eignung werden schwerbehinderte Menschen bevorzugt berücksichtigt (bitte Nachweis beifügen).\n**Inhaltliche Fragen beantwortet Ihnen gerne:**\nProf. Dr. Anja Klimsa, E-Mail: [anja.klimsa@rwu.de](https://mailto:anja.klimsa@rwu.de)\nWir freuen uns auf Ihre Bewerbung mit aussagekräftigen Unterlagen über unser Online-Bewerbungsportal bis spätestens **20.12.2026**.",
    "extra": {
-    "refnr": "17925-k59855.1451-S",
-    "query": "Personalreferentin Teilzeit",
+    "refnr": "10001-1004126004-S",
+    "query": "Gleichstellung",
     "befristung": null,
     "arbeitszeit": null
    },
-   "id": "cf85709ee34f75df",
+   "id": "404ee276fdf95ae5",
    "sources": [
     "arbeitsagentur"
    ],
    "links": {
-    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/17925-k59855.1451-S"
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004126004-S"
    },
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-08"
   },
   {
-   "title": "Change Communications Consultant (Onsite – German Speaking)",
-   "company": "NXG Recruitment",
+   "title": "ZFA / ZMV (m/w/d) für Abrechnung & Karteieintrag-Kontrolle (100 % Remote / Homeoffice)",
+   "company": "Zahnarztpraxis Dr. Evangelia Karnesi",
+   "location": "78315 Radolfzell am Bodensee",
+   "country": "DE",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208951708-S",
+   "posted": null,
+   "salary": null,
+   "via": null,
+   "description": "Für unsere Zahnarztpraxis in Radolfzell suchen wir eine/n\n**ZFA / ZMV (m/w/d) für Abrechnung & Karteieintrag-Kontrolle (100 % Remote / Homeoffice)**\n- **Arbeitszeit:** Vollzeit oder Teilzeit, flexibel von zu Hause aus (ab sofort / nach Vereinbarung)\n- **Aufgaben:** Prüfung und Kontrolle der Behandlungsdokumentation und Karteieinträge, selbstständige Erstellung der Abrechnung (BEMA, GOZ, HKPs, ZE, PAR, KCH sowie chirurgische Leistungen), Bearbeitung von Kostenerstattungen.\n- **Profil:** Abgeschlossene Ausbildung als ZFA (m/w/d) mit fundierter Abrechnungserfahrung oder Weiterbildung zur ZMV (m/w/d), strukturierte und selbstständige Arbeitsweise. (Kenntnisse in DATEV oder vorbereitender Buchhaltung sind ein Plus, aber kein Muss.)\nBei Interesse senden Sie uns Ihren Lebenslauf ganz unkompliziert per E-Mail an [**Karnesi@zahnarzt-in-radolfzell.de**](mailto:Karnesi@zahnarzt-in-radolfzell.de) oder rufen Sie uns direkt unter **07732 61 80** an.\nWir freuen uns auf Ihre Bewerbung!",
+   "extra": {
+    "refnr": "10000-1208951708-S",
+    "query": "Buchhaltung Teilzeit",
+    "befristung": null,
+    "arbeitszeit": null
+   },
+   "id": "4b4e632020b47350",
+   "sources": [
+    "arbeitsagentur"
+   ],
+   "links": {
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208951708-S"
+   },
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Spezialist Team Geldleistungen (m/w/d)",
+   "company": "ZF BKK",
    "location": "Friedrichshafen, Baden-Württemberg, Germany",
    "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/change-communications-consultant-onsite-%E2%80%93-german-speaking-4496438598",
-   "posted": "2026-12-07",
+   "url": "https://de.linkedin.com/jobs/view/spezialist-team-geldleistungen-m-w-d-at-zf-bkk-4496838125",
+   "posted": "2026-12-08",
    "salary": null,
    "via": null,
-   "description": "",
+   "description": "für unsere Standorte Friedrichshafen, Schwäbisch Gmünd, Saarbrücken und Passau in Vollzeit (37,5 h) Gerade wenn es gesundheitlich nicht rundläuft, ist eine verlässliche Unterstützung besonders wichtig. Sie beraten gerne, finden auch für komplexe Fälle gute Lösungen und möchten für unsere Versicherten da sein? Dann verstärken Sie unser Team Geldleistungen. Was Sie bei uns machen Prüfung und Bearbeitung von Anträgen auf Leistungen nach dem SGB V, insbesondere Krankengeld, Verletztengeld, Mutterschaftsgeld sowie Kinderkrankengeld und Kinderverletztengeld. Kompetente Beratung von Versicherten und Leistungserbringern – telefonisch und schriftlich. Durchführung von Fallbesprechungen und Fallsteuerungen im Bereich Krankengeld. Zusammenarbeit mit internen Schnittstellen, insbesondere Reha-Management und Wiedereingliederung. Lösungsorientierte Bearbeitung auch komplexer Sachverhalte. Was wir uns von Ihnen wünschen Eine abgeschlossene Ausbildung als Sozialversicherungsfachangestellter (m/w/d) oder einer vergleichbaren Qualifikation. Gute Kenntnisse im Leistungsrecht, insbesondere im Bereich der Geldleistungen, oder die Bereitschaft, sich diese fundiert anzueignen. Sicherer Umgang mit BITMARCK_21c|ng und MS Office; weitere Fachanwendungen von Vorteil. Freude an der Beratung und am direkten Kontakt mit unseren Versicherten. Sie arbeiten gern im Team und verstehen sich als verlässliche Ansprechperson für Ihre Kolleginnen und Kollegen. Was Sie bei uns erwartet Tarifliche Benefits wie z. B. Sonderzahlungen und vermögenswirksame Leistungen Flexible Arbeitszeiten für Ihre Work-Life-Balance 30 Tage Urlaub pro Jahr + bezahlte Freistellung an Weihnachten und Silvester Betriebliche Altersvorsorge EGYM Wellpass & JobRad FullService Betriebliches Gesundheitsbudget bis 300 € jährlich Und vieles mehr … Ihr Ansprechpartner Michael Sonndorfer Bereichsleitung Personal Telefon: 07541 3908-1014 E-Mail: michael.sonndorfer@zfbkk.de Interesse geweckt? Bitte bewerben Sie sich bis zum 03.01.2027 über unsere Webseite karriere.zfbkk.de Schwerbehinderte Personen werden bei gleicher Eignung besonders berücksichtigt. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Insurance Referrals increase your chances of interviewing at ZF BKK by 2x See who you know",
    "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "35fc00b5f2e897ef",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/change-communications-consultant-onsite-%E2%80%93-german-speaking-4496438598"
-   },
-   "first_seen": "2026-12-07"
-  },
-  {
-   "title": "Hörakustikermeister (m/w/d) Friedrichshafen",
-   "company": "GEERS",
-   "location": "Friedrichshafen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/h%C3%B6rakustikermeister-m-w-d-friedrichshafen-at-geers-4496337450",
-   "posted": "2026-12-07",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "06b8e2020a5ecf5c",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/h%C3%B6rakustikermeister-m-w-d-friedrichshafen-at-geers-4496337450"
-   },
-   "first_seen": "2026-12-07"
-  },
-  {
-   "title": "Fachfrau/-mann Gesundheit",
-   "company": "Faire une carrière empreinte d'humanité",
-   "location": "Egnach, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/fachfrau-mann-gesundheit-at-faire-une-carri%C3%A8re-empreinte-d-humanit%C3%A9-4499200851",
-   "posted": "2026-12-07",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "123f478d751fc383",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/fachfrau-mann-gesundheit-at-faire-une-carri%C3%A8re-empreinte-d-humanit%C3%A9-4499200851"
-   },
-   "first_seen": "2026-12-07"
-  },
-  {
-   "title": "Strategic Sourcing Manager - Elastomers",
-   "company": "VAT GROUP",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/strategic-sourcing-manager-elastomers-at-vat-group-4444458188",
-   "posted": "2026-12-06",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "afdbfc1be775d40a",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/strategic-sourcing-manager-elastomers-at-vat-group-4444458188"
-   },
-   "first_seen": "2026-12-07"
-  },
-  {
-   "title": "Instruktor / Ausbilder für PSAgA (Festanstellung 20–80%, auf Tagesbasis oder Freelance)",
-   "company": "Altix Academy AG",
-   "location": "Winterthur, Zurich, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/instruktor-ausbilder-f%C3%BCr-psaga-festanstellung-20%E2%80%9380%25-auf-tagesbasis-oder-freelance-at-altix-academy-ag-4499241151",
-   "posted": "2026-12-07",
-   "salary": null,
-   "via": null,
-   "description": "Die Altix Academy AG schult Fachleute aus Bau, Industrie und Werkunterhalt im sicheren Arbeiten in der Höhe. In unserem Schulungszentrum in Winterthur steht eine hervorragend ausgestattete Höhenanlage – hier finden die meisten unserer Kurse statt. Zur Verstärkung unseres Instruktoren-Teams suchen wir Praktiker, die ihr Wissen weitergeben wollen: tageweise als Freelancer, angestellt im Stundenlohn oder in Festanstellung. Deine Aufgaben: Du führst PSAgA-Kurse durch (Persönliche Schutzausrüstung gegen Absturz) – Theorie und Praxis im Wechsel, nach unserem bestehenden Kurskonzept. Du arbeitest mit kleinen Gruppen und begleitest die Teilnehmenden bis zum Kompetenznachweis. Deine Praxiserfahrung und deine Ideen fliessen in die Weiterentwicklung unserer Kurse ein. Kursort ist vornehmlich unser Standort in Winterthur, gelegentlich schulst du beim Kunden vor Ort. Wenn du willst, übernimmst du weitere Kursthemen – etwa Anschlagen von Lasten, Hebebühnen oder Arbeiten in engen Räumen. Dein Profil: Das bringst du mit: Seilzugangstechniker:in SZP Level 2 oder höher und aktive Seilarbeit. Aktueller BLS-AED-Ausweis, nicht älter als 24 Monate – kannst du auch vor dem ersten Einsatz nachholen. Sehr gute Deutschkenntnisse – du stehst vor Gruppen und erklärst sicherheitsrelevante Inhalte. Körperlich fit und höhentauglich. Führerausweis Kategorie B – für Kurseinsätze bei Kunden vor Ort. Sicheres, wertschätzendes Auftreten; Freude daran, Theorie und Praxis zu verbinden. Von Vorteil: Erfahrung als Instruktor:in oder Ausbilder:in. Auch ohne: Du steigst über Co-Teaching ein – ein Kurs als Assistenz, einer als Lead unter Aufsicht erfahrener Instruktoren. Weitere Fremdsprachen – und ein paar Worte Englisch schaden im Kursalltag auch nicht. Das bieten wir: Einsätze nach deiner Verfügbarkeit, gemeinsam im Voraus geplant. Ein wachsendes Unternehmen – und damit steigender Bedarf an Einsätzen für dich. Fertige Kurskonzepte und Unterlagen; Anmeldung und Administration übernehmen wir – du konzentrierst dich aufs Ausbilden. Eine hervorragend ausgestattete Höhenanlage im eigenen Schulungszentrum. Verpflegung an Kurstagen inklusive – für dich wie für die Teilnehmenden. Gute Verkehrsanbindung direkt an der Autobahnabfahrt, ausreichend Parkmöglichkeiten am Standort. Auf Wunsch und bei Interesse: zusammen mit der Altix AG die Möglichkeit, regelmässig Seilarbeiten auszuführen. Und natürlich ein motiviertes Team, das mit dir gemeinsam neue Höhenrekorde aufstellen will. Drei Modelle sind möglich: Freelance auf Tagesbasis: Du bist selbständig und übernimmst einzelne Kurstage im Mandat – so viele, wie es für dich passt. Anstellung im Stundenlohn: Du bist bei uns angestellt und gibst Kurse im Stundenlohn – der Umfang bleibt flexibel. Festanstellung 20 – 80 %: Du bist fest bei uns angestellt – im Pensum, das zu dir passt. Interessiert? Ein kurzes Mail genügt. Gerne ergänzt du es mit: deinem Lebenslauf, deiner Lohn- bzw. Honorarvorstellung, deinem gewünschten Pensum und deiner Startmöglichkeit, der Angabe, welches Modell zu dir passt – Freelance, Stundenlohn oder Festanstellung. Wir laden dich gerne zu einem Augenschein in unsere Höhenanlage ein. Dein Kontakt: Niclas Popp Altix Academy AG niclas.popp@altix.ch Show more Show less Seniority level Mid-Senior level Employment type Other Industries Construction Referrals increase your chances of interviewing at Altix Academy AG by 2x See who you know",
-   "extra": {
-    "seniority": "Mid-Senior level",
-    "employment_type": "Other",
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
     "applicants": "Be among the first 25 applicants"
    },
-   "id": "407da1ea3b094c57",
+   "id": "7f842243f125ef22",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/instruktor-ausbilder-f%C3%BCr-psaga-festanstellung-20%E2%80%9380%25-auf-tagesbasis-oder-freelance-at-altix-academy-ag-4499241151"
+    "linkedin": "https://de.linkedin.com/jobs/view/spezialist-team-geldleistungen-m-w-d-at-zf-bkk-4496838125"
    },
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-08"
   },
   {
-   "title": "Sachbearbeiter/in HR & Lohnbuchhaltung 60 – 70 % (m/w/d)",
-   "company": "L+S AG, Design + Technics",
-   "location": "Amriswil, Thurgau, Switzerland",
+   "title": "Višji svetovalec v Oddelku za upravne notranje zadeve",
+   "company": "Vlada Republike Slovenije",
+   "location": "Münsterlingen, Thurgau, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-hr-lohnbuchhaltung-60-%E2%80%93-70-%25-m-w-d-at-l%2Bs-ag-design-%2B-technics-4496443397",
+   "url": "https://ch.linkedin.com/jobs/view/vi%C5%A1ji-svetovalec-v-oddelku-za-upravne-notranje-zadeve-at-vlada-republike-slovenije-4498654922",
+   "posted": "2026-12-08",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "744a9fe32df71427",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/vi%C5%A1ji-svetovalec-v-oddelku-za-upravne-notranje-zadeve-at-vlada-republike-slovenije-4498654922"
+   },
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Fachexperte/in Altlasten",
+   "company": "Kanton Thurgau",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/fachexperte-in-altlasten-at-kanton-thurgau-4497312591",
    "posted": "2026-12-07",
    "salary": null,
    "via": null,
-   "description": "Willkommen bei der L + S AG, Design + Technics in Sommeri – einem dynamischen Produktionsunternehmen, das sich leidenschaftlich der Herstellung von Schul- und Büromöbeln sowie Komponenten für die Maschinenindustrie widmet. Als fest in Familienhand geführtes Unternehmen haben wir uns seit über 80 Jahren erfolgreich im Markt etabliert. Unser Stolz liegt nicht nur in unserer Geschichte, sondern auch in der fortwährenden Investition in qualifizierte Mitarbeiter und einen hochmodernen Maschinenpark auf dem neuesten Stand der Technik. Stärken Sie mit uns unsere Marktposition! Wir suchen engagierte Teammitglieder für die Lohnbuchhaltung und das Finanz- und Rechnungswesen. Wenn Sie gemeinsam mit uns die Zukunft gestalten möchten, bewerben Sie sich jetzt und werden Sie Teil unseres dynamischen Teams! Sachbearbeiter/in HR & Lohnbuchhaltung 60 – 70 % (m/w/d) Sind Sie interessiert einen spannenden und fordernden Job in der Lohnbuchhaltung und im Finanz- und Rechnungswesen auszuüben? WERDEN SIE NEUES TEAMMITGLIED MIT FOLGENDEN ABWECHSLUNGSREICHEN AUFGABEN: Selbstständige Lohnverarbeitung mit Abacus, inklusive Sozialversicherungen, Zeiterfassung und Absenzen Personaladministration vom Eintritt bis zum Austritt, Verträge, Zeugnisse und Stammdaten Koordination des Rekrutierungsprozesses inklusive Bewerbervorauswahl, Erstkontakten, Vorstellungsgesprächen und Probetagen Administrative Begleitung von Mitarbeitergesprächen sowie Pflege von HR-Vorlagen und Abläufen Administrative QM-Unterstützung bei Dokumentation, Auswertungen, Audits und Managementbewertung Allgemeine Sekretariatsarbeiten, Unterstützung der GL und Organisation interner Anlässe Stellvertretung in definierten Bereichen der Buchhaltung nach Absprache und entsprechender Einarbeitung SEHEN SIE SICH IN DIESEN AUFGABEN UND BESITZEN FOLGENDE ANFORDERUNGEN: Abgeschlossene kaufmännische Ausbildung und mehrjährige Berufserfahrung Gute Abacus-Kenntnisse in der Lohnbuchhaltung Fundierte Kenntnisse der Lohnverarbeitung und der Schweizer Sozialversicherungen Sicherer Umgang mit MS Office, insbesondere Excel Selbstständige, exakte und strukturierte Arbeitsweise Sehr vertrauenswürdig, diskret und zuverlässig Kenntnisse in Arbeitsrecht, Rekrutierung oder QM von Vorteil WIR BIETEN IHNEN: Gleitende Arbeitszeiten für mehr Flexibilität 25 Tage Urlaub, ab 50 Jahre 30 Tage Urlaub Sorgfältige und professionelle Einführung Spannende und vielseitige Tätigkeiten Mitarbeiterevents zur Förderung des Teamgeistes Familiäres Arbeitsklima Gratis Parkplatz direkt beim Gebäude Gratis Znüni jeden Tag ANSTELLUNG: per sofort oder nach Vereinbarung Dann sind Sie bei uns richtig und es erwartet Sie ein engagiertes, innovatives und mitarbeiterorientiertes Unternehmen, welches Sie stetig fördern möchte. Möchten Sie unser zukünftiger Sachbearbeiter Lohnbuchhaltung (m/w/d) werden, so schicken Sie uns bitte umgehend Ihre Bewerbungsunterlagen per Mail oder Post. (Motivationsschreiben, Lebenslauf, Bewerbungsfoto, Zeugnisse, Zertifikate und Diplome) Bewerbungen von Personalagenturen werden nicht berücksichtigt. KONTAKTPERSON: L+S AG, DESIGN + TECHNICS Frau Leticia Iglesias Hauptstrasse 34 CH - 8580 Sommeri (TG) T +41 71 414 01 10 bewerbung@ls-technics.com www.ls-technics.com Show more Show less Seniority level Entry level Employment type Part-time Industries Retail Office Equipment Referrals increase your chances of interviewing at L+S AG, Design + Technics by 2x See who you know",
+   "description": "Das Amt für Umwelt sucht per 1. Februar 2027 oder nach Vereinbarung eine/ einen Fachexperte/in Altlasten 80–100% Das Amt für Umwelt setzt sich mit seinen Mitarbeitenden für eine gesunde Lebensgrundlage und eine nachhaltige Entwicklung im Kanton Thurgau ein. Unsere Organisation lebt von einer ausgeprägten Du-Kultur in der wir uns auf Augenhöhe begegnen. Deine Aufgaben Fortschreiben Kataster der belasteten Standorte Anordnen altlastenrechtlicher Massnahmen Beurteilen und Begleiten von Untersuchungs-, Überwachungs- und Sanierungsberichten bzw. -massnahmen Beurteilen von Baugesuchen Mitwirken bei der Erarbeitung von Kostenteilern Beratung und Information Dein Profil Technisch-naturwissenschaftlicher Hochschulabschluss Berufserfahrung im Bereich Altlasten, idealerweise auch im Bodenschutz Analytische und vernetzte Herangehensweise mit vorausschauen dem Handeln bei komplexen Sachverhalten Selbständige Arbeitsweise sowie Freude am Austausch mit verschiedenen Anspruchsgruppen Überzeugende mündliche und schriftliche Ausdrucksfähigkeit Fundierte Anwenderkenntnisse im Bereich IT und GIS Unser Angebot Wir bieten Dir eine vielseitige und sinnvolle Tätigkeit im Bereich Altlasten. Dein Team wartet auf Dich! Haben wir Ihr Interesse geweckt? Dann freuen wir uns auf Ihre vollständige Online-Bewerbung. Dein Kontakt Thomas Back, Sektionsleiter Altlasten, thomas.back@tg.ch, 058 345 51 91 Show more Show less Seniority level Not Applicable Employment type Part-time Industries Government Administration Referrals increase your chances of interviewing at Kanton Thurgau by 2x See who you know",
    "extra": {
-    "seniority": "Entry level",
+    "seniority": "Not Applicable",
     "employment_type": "Part-time",
     "applicants": "Be among the first 25 applicants"
    },
-   "id": "b8c9b4f67a13ae38",
+   "id": "ddc6fe5c6b81f309",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-hr-lohnbuchhaltung-60-%E2%80%93-70-%25-m-w-d-at-l%2Bs-ag-design-%2B-technics-4496443397"
+    "linkedin": "https://ch.linkedin.com/jobs/view/fachexperte-in-altlasten-at-kanton-thurgau-4497312591"
    },
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-08"
   },
   {
-   "title": "Produktionsleiter/in 60 - 100%",
-   "company": "Portec AG",
-   "location": "Aadorf, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/produktionsleiter-in-60-100%25-at-portec-ag-4496457105",
-   "posted": "2026-12-07",
-   "salary": null,
-   "via": null,
-   "description": "Arbeiten Sie dort, wo Innovation auf Handwerk trifft. Die Portec AG ist ein international tätiges Schweizer Kleinunternehmen mit Spezialisierung auf die Herstellung von mikroporösen, luftdurchlässigen Verbundwerkstoffen. Unsere Produkte werden primär als Tiefziehwerkzeuge und in Vakuumspannsystemen eingesetzt. Zur Verstärkung unseres Teams suchen wir nach Vereinbarung eine engagierte Persönlichkeit als Produktionsleiter/in 60 - 100% Sie führen selbständig unsere Produktion und produzieren gemeinsam mit Ihrem Team poröse Werkstoffe. In Zusammenarbeit mit dem Geschäftsführer planen und entwickeln Sie neue Produkte und Anwendungen . Als Produktionsleiter/in sind Sie verantwortlich für die Steuerung der gesamten Produktion. Sie berichten direkt an den Geschäftsführer der Portec AG. Unterstützt werden Sie von einem kleinen Team langjähriger Mitarbeiter. Aufgaben Ihre Aufgaben In unserem kleinen Team packen Sie aktiv mit an und übernehmen Verantwortung für Ihren Arbeitsbereich. Sie sind offen im Umgang mit Kunden, Lieferanten und Arbeitskollegen und überzeugen durch gute Leistungen. Ihr großes Interesse Neues zu erlernen und Ihre schnelle Auffassungsgabe helfen Ihnen dabei, das Unternehmen und die Prozesse weiter zu entwickeln. Herstellung von porösen Verbundwerkstoffen gemeinsam mit Ihrem Team Sicherstellung einer einwandfreien Produktqualität mit entsprechender Qualitätssicherung und Dokumentation Bedienung, Wartung und Pflege des Maschinenparks Qualitätsverantwortung der hergestellten Produkte Unterstützung in der Lieferantenbetreuung und im Einkauf Planung der Produktion und Organisation der Abteilung Weiterentwicklung von Prozessen und ProduktenLagerbewirtschaftung, Inventar und Logistikarbeiten Qualifikation Ihr Profil Sie verfügen über einen technisch ausgerichteten Lehrabschluss und über praktische Erfahrungen in der Industrie. Praktische Erfahrung im Modellbau, Werkstofftechnik, Maschinenbau oder in der Kunststofftechnologie von Vorteil Staplerprüfung von Vorteil Selbstständige, strukturierte, zielstrebige und zuverlässige Arbeitsweise Gute Deutschkenntnisse in Wort und Schrift Eine berufliche Weiterbildung und ergänzende Sprachkenntnisse sind von Vorteil aber nicht Bedingung. Körperliche Belastbarkeit und handwerkliches Geschick Teamfähigkeit sowie Freude an präzisem und konzentriertem Arbeiten Erfahrungen als Teamleiter / Abteilungsleiter von Vorteil Benefits Das erwartet Sie Umfassende Einarbeitung und sorgfältige Schulung Spannendes Arbeitsumfeld in einem innovativen Nischenmarkt Abwechslungsreiche Tätigkeiten im Produktionsumfeld verbunden mit administrativen Aufgaben Kurze Entscheidungswege und direkte Kommunikation Attraktive Anstellungsbedingungen mit überdurchschnittlichen Sozialleistungen Entwicklungsmöglichkeiten mit Perspektive auf zusätzliche Verantwortung Viel Freiraum bei der fachlichen und persönlichen Ausgestaltung Ihrer Arbeit und Ihrer Abteilung Sind Sie interessiert an einer abwechslungsreichen Aufgabe im Produktionsumfeld? Bewerben Sie sich einfach über den Button auf dieser Seite. Roman Gubler, Geschäftsführer, Portec AG Tel. 052 366 81 73 Weiernstrasse 3 CH-8355 Aadorf / Thurgau PORTEC AG Show more Show less Seniority level Director Employment type Full-time Industries Machinery Manufacturing Referrals increase your chances of interviewing at Portec AG by 2x See who you know",
-   "extra": {
-    "seniority": "Director",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "818f18561c6b1beb",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/produktionsleiter-in-60-100%25-at-portec-ag-4496457105"
-   },
-   "first_seen": "2026-12-07"
-  },
-  {
-   "title": "Fachperson Gesundheit",
-   "company": "Collina Alter & Pflege im Sarganserland1",
-   "location": "8887 Mels",
-   "country": "CH",
-   "url": "https://www.job-room.ch/job-search/f54c9aff-ef91-11f0-a711-1ec655a53b24",
-   "posted": "2026-12-07",
-   "salary": null,
-   "via": null,
-   "description": "Betreuung unserer Bewohnenden\n- Übernahme der Tagesverantwortung\n- Unterstützung und Aktivierung der Bewohnenden bei der Ausübung ihrer Lebensaktivitäten\n- Verantwortung für die ständige und korrekte Aktualisierung der Pflegedokumentation und Pflegeplanung\n- Mitarbeit an der Weiterentwicklung der Pflege, <em>Evaluation</em>",
-   "extra": {
-    "canton": "SG",
-    "query": "Evaluation",
-    "workload": "50-100 %",
-    "permanent": true,
-    "jobroom_id": "f54c9aff-ef91-11f0-a711-1ec655a53b24"
-   },
-   "id": "184084a9362dd7ac",
-   "sources": [
-    "jobroom"
-   ],
-   "links": {
-    "jobroom": "https://www.job-room.ch/job-search/f54c9aff-ef91-11f0-a711-1ec655a53b24"
-   },
-   "first_seen": "2026-12-07"
-  },
-  {
-   "title": "Servicehilfskraft m/w 100%",
-   "company": "Institut auf dem Rosenberg AG",
-   "location": "9000 St. Gallen",
-   "country": "CH",
-   "url": "https://www.job-room.ch/job-search/6b12ec6f-8948-44df-b4f9-62d1b2864cf8",
-   "posted": "2026-12-07",
-   "salary": null,
-   "via": null,
-   "description": "independently within clear structures\n-Maintain a high level of attention to detail and personal professionalism\n-Perform effectively during busy service periods while remaining calm and courteous\n-Possess strong interpersonal skills and a clear commitment to teamwork\n-Show genuine interest in cultural <em>diversity</em>",
-   "extra": {
-    "canton": "SG",
-    "query": "Diversity",
-    "workload": "100-100 %",
-    "permanent": false,
-    "jobroom_id": "6b12ec6f-8948-44df-b4f9-62d1b2864cf8"
-   },
-   "id": "a6612c4720bf93ed",
-   "sources": [
-    "jobroom"
-   ],
-   "links": {
-    "jobroom": "https://www.job-room.ch/job-search/6b12ec6f-8948-44df-b4f9-62d1b2864cf8"
-   },
-   "first_seen": "2026-12-07"
-  },
-  {
-   "title": "Sozialpädagogische Familienbegleiterin: er SPF 40 - 60%",
-   "company": "Migrantenfachstelle MIFA GmbH",
-   "location": "9500 Wil",
-   "country": "CH",
-   "url": "https://www.sozialinfo.ch/arbeitsmarkt/stellenportal/sozialpadagogische-familienbegleiterin-er-spf-40-60-VStWMdnC/",
-   "posted": "2026-12-05",
-   "salary": null,
-   "via": null,
-   "description": "Gallen und Umgebung\n--------------------\n### Wer wir sind ###\nDie MIFA - Migrantenfachstelle GmbH  ist eine interkulturelle <em>Fachstelle</em> für sozialpädagogische Familienbegleitung und kultursensible Beratung.",
-   "extra": {
-    "canton": "SG",
-    "query": "Fachstelle Integration",
-    "workload": "40-60 %",
-    "permanent": true,
-    "jobroom_id": "0c283aaf-cbf4-4b60-bcdc-48ebbea83c28"
-   },
-   "id": "efa7442af96ca147",
-   "sources": [
-    "jobroom"
-   ],
-   "links": {
-    "jobroom": "https://www.sozialinfo.ch/arbeitsmarkt/stellenportal/sozialpadagogische-familienbegleiterin-er-spf-40-60-VStWMdnC/"
-   },
-   "first_seen": "2026-12-07"
-  },
-  {
-   "title": "Technischer Innendienst 80-100% (m/w)",
-   "company": "yellowshark® AG",
-   "location": "Münchwilen, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/technischer-innendienst-80-100%25-m-w-at-yellowshark%C2%AE-ag-4489322823",
-   "posted": "2026-12-05",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "d8329932aad25d05",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/technischer-innendienst-80-100%25-m-w-at-yellowshark%C2%AE-ag-4489322823"
-   },
-   "first_seen": "2026-12-06",
-   "carried_over": true
-  },
-  {
-   "title": "Marketing Coordinator, Sophi",
-   "company": "Rayner",
+   "title": "Doktorand/in PhD im Departement Gesundheit",
+   "company": "OST – Eastern Switzerland University of Applied Sciences",
    "location": "St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/marketing-coordinator-sophi-at-rayner-4490759690",
-   "posted": "2026-12-05",
+   "url": "https://ch.linkedin.com/jobs/view/doktorand-in-phd-im-departement-gesundheit-at-ost-%E2%80%93-eastern-switzerland-university-of-applied-sciences-4497432303",
+   "posted": "2026-12-08",
    "salary": null,
    "via": null,
    "description": "",
@@ -325,148 +151,46 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "d163b2011634f5f5",
+   "id": "d1c86eaafee37b10",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/marketing-coordinator-sophi-at-rayner-4490759690"
+    "linkedin": "https://ch.linkedin.com/jobs/view/doktorand-in-phd-im-departement-gesundheit-at-ost-%E2%80%93-eastern-switzerland-university-of-applied-sciences-4497432303"
    },
-   "first_seen": "2026-12-06",
-   "carried_over": true
+   "first_seen": "2026-12-08"
   },
   {
-   "title": "Electrical Package Manager",
-   "company": "John Sisk & Son Ltd",
-   "location": "Schaffhausen, Schaffhausen, Switzerland",
+   "title": "Fachspezialisti*n BGM 60 - 70%",
+   "company": "Group Micarna",
+   "location": "Bazenheid, St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/electrical-package-manager-at-john-sisk-son-ltd-4472955360",
-   "posted": "2026-12-05",
+   "url": "https://ch.linkedin.com/jobs/view/fachspezialisti-n-bgm-60-70%25-at-group-micarna-4498631198",
+   "posted": "2026-12-07",
    "salary": null,
    "via": null,
-   "description": "",
+   "description": "Gesunde Mitarbeitende machen den Unterschied. In dieser vielseitigen Funktion setzt du Präventions- und Gesundheitsförderungsmassnahmen um, berätst Führungskräfte und HR und entwickelst wirkungsvolle Angebote für unsere Mitarbeitenden. Gemeinsam mit verschiedenen Fachbereichen gestaltest du aktiv eine gesunde und nachhaltige Arbeitswelt. Was du bewegst Du setzt unsere BGM-Schwerpunkte in den Bereichen Prävention und Gesundheitsförderung in konkrete Massnahmen um Du analysierst Gesundheits- und Absenzkennzahlen sowie Befragungsergebnisse und leitest daraus relevante Handlungsfelder ab Du berätst Führungskräfte und HR Business Partner zu gesunder Führung, Früherkennung und gesundheitsförderlicher Arbeitsgestaltung Du entwickelst und koordinierst zielgruppengerechte Präventionsangebote, insbesondere für Mitarbeitende in Produktion und Schichtbetrieb Du planst und moderierst Workshops, Schulungen, Gesundheitsaktionen und Sensibilisierungsmassnahmen Du arbeitest interdisziplinär mit Case Management, HR Business Partnern, Arbeitssicherheit, Gesundheitsschutz sowie weiteren internen und externen Fachstellen zusammen Stellvertretung Case Management bei Abwesenheiten Was du mitbringst Bildung: Abgeschlossenes Studium (Uni/ETH, FH, HF) Fachrichtung: Gesundheitsförderung und Prävention, Gesundheitswissenschaften, Arbeits- und Organisationspsychologie, Human Resources oder einem vergleichbaren Bereich Berufserfahrung: Mehrjährige Berufserfahrung im BGM, in der Gesundheitsförderung oder in einer vergleichbaren Beratungsfunktion Idealerweise eine Weiterbildung im Betrieblichen Gesundheitsmanagement Freude an der Zusammenarbeit mit Führungskräften sowie an der Moderation von Gruppen und Workshops Analytisches Denkvermögen sowie die Fähigkeit, praxisnahe und wirksame Massnahmen aus Daten und Beobachtungen abzuleiten Selbstständige, strukturierte und lösungsorientierte Arbeitsweise mit hoher Beratungskompetenz Digitale Affinität und Interesse an KI-gestützten Anwendungen im Gesundheitsmanagement Erfahrung in einem Produktions- oder Schichtbetrieb ist von Vorteil Deutsch (C1) Französisch (A2) Was wir dir bieten Mutterschaftsurlaub / Vaterschaftsurlaub: 18 Wochen bezahlter Mutterschaftsurlaub / 8 Wochen Vaterschaftsurlaub (4 Wochen bezahlt und 4 Wochen unbezahlt) Handy-Abo: Spitzenpreise auf Handy-, TV- und Internet-Abos bei Galaxus, Sunrise oder Wingo Berufliche Vorsorge: Umfassend abgesichert in der Migros-Pensionskasse – mit erstklassigen und attraktiven Leistungen Sozialleistungen: 730 Tage Krankentaggeld bei vollem Nettolohn Verpflegung: Ausgewogenes Mittagsmenü/-buffet im Personalrestaurant für max. CHF 7.- Cumulus-Punkte: 2-fach Cumulus-Punkte auf Food und 5-fach auf Non Food-Artikel Migros Bank: Die Migros gewährt höhere Zinssätze auf dem Privat- sowie Anlagenkonto für ihre Mitarbeitenden Ferien: 5 bis 7 Wochen Ferien pro Jahr abhängig von Alter und Dienstzugehörigkeit Klubschule Migros: Rückerstattung von 70% der Kurskosten, bis maximal CHF 1'000.- pro Kalenderjahr Du-Kultur: Bei Migros duzt man sich – weil’s einfach entspannter ist Es werden nur Online-Bewerbungen über das Bewerbungsportal berücksichtigt. Kontakt Herr Fabio Wehrli HR Recruiting und Sourcing Spezialist Keine passenden Stellen? Gib ein Suchabo auf, um passende Stellenangebote bequem per E-Mail zu erhalten. Job-Abo erstellen Show more Show less Seniority level Not Applicable Employment type Part-time Industries Retail Referrals increase your chances of interviewing at Group Micarna by 2x See who you know",
    "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "698167caebab5a77",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/electrical-package-manager-at-john-sisk-son-ltd-4472955360"
-   },
-   "first_seen": "2026-12-06",
-   "carried_over": true
-  },
-  {
-   "title": "Channel Partner Manager (w/m/d) 80-100%",
-   "company": "bexio AG",
-   "location": "Rapperswil-Jona, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/channel-partner-manager-w-m-d-80-100%25-at-bexio-ag-4496401060",
-   "posted": "2026-12-06",
-   "salary": null,
-   "via": null,
-   "description": "Jobbeschreibung Mach mit uns Schweizer Kleinunternehmen noch erfolgreicher! Klingt nach einer grossen Vision? Genau das treibt uns jeden Tag an. Wir bei bexio leben die Philosophie, dass erstklassige, effiziente und smarte Softwarelösungen für jedes KMU zugänglich und erschwinglich sein müssen. Mit dieser Mission sind wir heute die führende Anbieterin für webbasierte Business-Software in der Schweiz. Unser Expansionskurs geht steil nach oben: Über 100'000 zufriedene Kunden, mehr als 7'000 Treuhand-Partner und ein starkes Team von über 150 motivierten Mitarbeitenden sprechen für sich. Um diese Erfolgsgeschichte weiterzuschreiben, suchen wir tatkräftige Unterstützung. Genau hier kommst du ins Spiel! Stellenanforderungen Was du bei uns bewegst Du gewinnst neue Vertriebspartner für bexio und begleitest sie entlang des gesamten Lifecycles, von der ersten Kontaktaufnahme über das Onboarding bis zur Weiterentwicklung der Zusammenarbeit. Du betreust potenzielle und bestehende Partner telefonisch, online und vor Ort. Dabei verbringst du ca. 50% deiner Arbeitszeit im Aussendienst, mit klarem Fokus auf die Akquise neuer Partner. Bei deinen Partnerschaften übernimmst du die Koordination gemeinsamer Aktivitäten und stellst sicher, dass die Zusammenarbeit reibungslos verläuft und Mehrwert für beide Seiten schafft und die Ziele erreicht werden. Mit gezielten Massnahmen wie Partner-Onboardings, Webinaren, Newslettern oder Marketingaktivitäten sorgst du dafür, dass unsere Partner aktiv und erfolgreich mit bexio zusammenarbeiten. Du vertrittst bexio auf Messen, Partner-Events und Branchentreffen, inklusive Präsentationen vor Publikum. Dabei begeisterst du potenzielle Partner für unser Angebot. Du kümmerst dich um administrative Aufgaben wie Reportings, die Dokumentation deiner Kontakte und Verkaufschancen im CRM sowie die Erstellung individueller Angebote und Präsentationen. Dein Rucksack für diese Stelle Du hast eine abgeschlossene Grundbildung sowie idealerweise eine Weiterbildung im Bereich Verkauf, Marketing und/oder Betriebswirtschaft. Du bringst 2–4 Jahre Erfahrung im Sales- oder Partner-Management, Business Development oder indirekten Vertrieb mit. In der Akquise neuer Kunden oder Partner konntest du bereits Erfolge erzielen. Erfahrung im SaaS- oder Fintech-Umfeld ist ein Plus. Du bist ein Verkaufstalent, verfügst über Verhandlungsgeschick und überzeugst durch ein professionelles, gewinnendes Auftreten. Du kommunizierst sicher auf unterschiedlichen Stufen und präsentierst gerne vor Publikum. Du arbeitest strukturiert und organisiert, bist einsatzfreudig und zielorientiert. Du planst deinen Vertriebsalltag eigenverantwortlich und bleibst vom Erstkontakt bis zum Abschluss konsequent dran. Du verfügst über sehr gute Deutschkenntnisse und die Kommunikation in Englisch bereitet dir keine Mühe. Gute Französischkenntnisse sind ein Plus. Darauf kannst du dich freuen Hybrid Modell mit bis zu 2 Tagen Homeoffice für deine Work-Life-Balance. 5 Wochen Ferien plus Option auf unbezahlten Urlaub. Yoga, Bootcamps, Massagen und legendäre Grill-Sessions. 16 Wochen Mutterschafts- und 3 Wochen Vaterschaftsurlaub. bexio übernimmt 63 % deiner Pensionskassenbeiträge – für mehr Netto vom Lohn. Show more Show less Seniority level Entry level Employment type Full-time Industries Accounting Referrals increase your chances of interviewing at bexio AG by 2x See who you know",
-   "extra": {
-    "seniority": "Entry level",
-    "employment_type": "Full-time",
+    "seniority": "Not Applicable",
+    "employment_type": "Part-time",
     "applicants": "Be among the first 25 applicants"
    },
-   "id": "cb981d40d8559ba4",
+   "id": "059a328b2629a04e",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/channel-partner-manager-w-m-d-80-100%25-at-bexio-ag-4496401060"
+    "linkedin": "https://ch.linkedin.com/jobs/view/fachspezialisti-n-bgm-60-70%25-at-group-micarna-4498631198"
    },
-   "first_seen": "2026-12-06",
-   "carried_over": true
+   "first_seen": "2026-12-08"
   },
   {
-   "title": "Sachbearbeitung Finanzkontrolle Schwarzarbeit (Prüfungen und Ermittlungen)",
-   "company": "Zoll",
-   "location": "Singen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/sachbearbeitung-finanzkontrolle-schwarzarbeit-pr%C3%BCfungen-und-ermittlungen-at-zoll-4497766336",
-   "posted": "2026-12-05",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "4fc128c616e4b137",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/sachbearbeitung-finanzkontrolle-schwarzarbeit-pr%C3%BCfungen-und-ermittlungen-at-zoll-4497766336"
-   },
-   "first_seen": "2026-12-06",
-   "carried_over": true
-  },
-  {
-   "title": "Supplier Quality Spezialist 100% (m/w/d)",
-   "company": "Rocken®",
-   "location": "Rorschach, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/supplier-quality-spezialist-100%25-m-w-d-at-rocken%C2%AE-4498895774",
-   "posted": "2026-12-05",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "786ff98bc6bc5561",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/supplier-quality-spezialist-100%25-m-w-d-at-rocken%C2%AE-4498895774"
-   },
-   "first_seen": "2026-12-06",
-   "carried_over": true
-  },
-  {
-   "title": "Fortbildung zum Geprüften Handelsfachwirt (m/w/d) – 18 Monate berufsbegleitend",
-   "company": "NKD Group",
-   "location": "Trossingen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/fortbildung-zum-gepr%C3%BCften-handelsfachwirt-m-w-d-%E2%80%93-18-monate-berufsbegleitend-at-nkd-group-4466006334",
-   "posted": "2026-12-05",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "df5c55e7d0ede9ba",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/fortbildung-zum-gepr%C3%BCften-handelsfachwirt-m-w-d-%E2%80%93-18-monate-berufsbegleitend-at-nkd-group-4466006334"
-   },
-   "first_seen": "2026-12-06",
-   "carried_over": true
-  },
-  {
-   "title": "Junior HR Business Partner/in (m/w/d)",
+   "title": "Sachbearbeiter/in Team Wegweisung (w/m/d)",
    "company": "Kanton St.Gallen",
    "location": "St Gallen, St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/junior-hr-business-partner-in-m-w-d-at-kanton-st-gallen-4489583830",
-   "posted": "2026-12-05",
+   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-team-wegweisung-w-m-d-at-kanton-st-gallen-4498611228",
+   "posted": "2026-12-07",
    "salary": null,
    "via": null,
    "description": "",
@@ -475,279 +199,22 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "17733d871657351b",
+   "id": "8f03e30302fc4555",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/junior-hr-business-partner-in-m-w-d-at-kanton-st-gallen-4489583830"
+    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-team-wegweisung-w-m-d-at-kanton-st-gallen-4498611228"
    },
-   "first_seen": "2026-12-06",
-   "carried_over": true
+   "first_seen": "2026-12-08"
   },
   {
-   "title": "Sachbearbeiter:in Fallführung Ergänzungsleistungen (80–100 %)",
-   "company": "Equal.Jobs",
-   "location": "Winterthur, Zurich, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-fallf%C3%BChrung-erg%C3%A4nzungsleistungen-80%E2%80%93100-%25-at-equal-jobs-4498926347",
-   "posted": "2026-12-05",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "574a341964de8a0f",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-fallf%C3%BChrung-erg%C3%A4nzungsleistungen-80%E2%80%93100-%25-at-equal-jobs-4498926347"
-   },
-   "first_seen": "2026-12-06",
-   "carried_over": true
-  },
-  {
-   "title": "Polizist:in Sachbearbeiter:in Fahndung mit Option Dienstchef Stellvertreter:in (80 - 100 %)",
-   "company": "Equal.Jobs",
-   "location": "Winterthur, Zurich, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/polizist-in-sachbearbeiter-in-fahndung-mit-option-dienstchef-stellvertreter-in-80-100-%25-at-equal-jobs-4498930306",
-   "posted": "2026-12-05",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "c6cde1472f520164",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/polizist-in-sachbearbeiter-in-fahndung-mit-option-dienstchef-stellvertreter-in-80-100-%25-at-equal-jobs-4498930306"
-   },
-   "first_seen": "2026-12-06",
-   "carried_over": true
-  },
-  {
-   "title": "Director QA Operations",
-   "company": "Johnson & Johnson Innovative Medicine",
-   "location": "Schaffhausen, Schaffhausen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/director-qa-operations-at-johnson-johnson-innovative-medicine-4490745830",
-   "posted": "2026-12-05",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "21caf5951d0854b3",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/director-qa-operations-at-johnson-johnson-innovative-medicine-4490745830"
-   },
-   "first_seen": "2026-12-06",
-   "carried_over": true
-  },
-  {
-   "title": "Kanalwärterin (m/w/d) mit LKW-Führerschein Klasse C",
-   "company": "Stadtverwaltung Konstanz",
-   "location": "Konstanz",
-   "country": "DE",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004111257-S",
-   "posted": null,
-   "salary": null,
-   "via": null,
-   "description": "Die Entsorgungsbetriebe sind ein Eigenbetrieb der Stadt Konstanz.\nWir betreiben die größte Kläranlage am Bodensee und sind verantwortlich für das 293 km lange Kanalnetz mit Regenwasserbehandlungsanlagen, Pumpwerken und weiteren Bauwerken.\nFür unser Team Kanalbetrieb suchen wir Verstärkung: Um dieses Kanalnetz zu kontrollieren, zu reinigen und kleinere Reparaturen durchzuführen, sind täglich mit modernsten Fahrzeugen im Stadtgebiet Konstanz und den Ortsteilen unterwegs.\nSie erwartet eine verantwortungsvolle und abwechslungsreiche Tätigkeit mit sehr netten Kollegen.\n**DIE STADT KONSTANZ SUCHT ZUM NÄCHSTMÖGLICHEN ZEITPUNKT:**\n**Kanalwärterin (m/w/d) mit LKW-Führerschein Klasse C**\n### Das bieten wir:\n- Eine unbefristete Vollzeitstelle (39 Std./Woche)\n- Eine Vergütung abhängig von der Qualifikation bis Entgeltgruppe 5 TVÖD (3.124,08 € bis 3.716,70 €)\n- Die Mitarbeit in einem kleinen, sehr engagierten Team\n- Möglichkeiten der fachlichen Unterstützung, Qualifizierung und Fortbildung\n- Jahressonderzahlung und Leistungsentgelt\n- Betriebliche Altersvorsorge über die Zusatzversorgungskasse\n- **Betriebliche Gesundheitsförderung:**\nIhre Gesundheit liegt uns am Herzen. Daher bieten wir verschiedene Gesundheitsförderungsprogramme an – inklusive Firmenfitness mit Epassi (ehemals Hansefit)\n- **Mobilitätszuschuss:**\nJobticket-Zuschuss zum ÖPNV\n### Mit den Aufgabenschwerpunkten:\n- Bauliche Unterhaltung und Reinigung des Kanalnetzes und der abwassertechnischen Anlagen der Stadt Konstanz\n- Schädlingsbekämpfung\n- Ersatzfahrer Spülfahrzeug (LKW Klasse C)\n### Das bringen Sie mit:\n- Abgeschlossene Berufsausbildung zur Fachkraft für Rohr-, Kanal- und Industrieservice, Straßenbauer/in oder Maurer/in ist von Vorteil oder entsprechende Berufserfahrung in der Kanalunterhaltung\n- Besitz der Fahrerlaubnisklasse C\n- Gesundheitliche Eignung zum Tragen von Atemschutzgeräten (G 26 III) muss gegeben sein\n- Körperliche Belastbarkeit bei Tätigkeiten wie Heben und Tragen, Arbeiten im Freien,\n- Höhentauglichkeit und Schwindelfreiheit (bspw. Besteigen von Leitern) sowie Bereitschaft zur Arbeit in feuchten, engen und umschlossenen Räumen abwassertechnischer Anlagen\n- Bereitschaft zur Teamarbeit\n- Kenntnisse der deutschen Sprache\n**KONTAKT:**\nTimo Schiess\nPlanung und Bau\n07531/996 130\n**BEWERBUNG & WEITERE INFOS:**\nDie Vorstellungsgespräche sind für den 10.01.2027 vorgesehen.\nBewerben Sie sich bis zum 10.01.2027 unter Angabe der **Kennzahl 201-2027**.\nDie Stadtverwaltung Konstanz als Unterzeichnerin der Charta der Vielfalt fördert Gleichstellung und Diversität. Daher laden wir alle qualifizierten Personen ein, sich um die ausgeschriebene Position zu bewerben, unabhängig von Geschlecht, ethnischer und sozialer Herkunft, Religion / Weltanschauung, Behinderung, Alter sowie sexueller Identität.\nWeitere Infos zum Arbeitgeber Stadt Konstanz finden Sie unter [konstanz.de/karriere](https://www.konstanz.de/karriere/).\nDas Stellenangebot mit der Möglichkeit zur direkten Online-Bewerbung finden Sie unter [Kanalwärterin (m/w/d) mit LKW-Führerschein Klasse C | Bewerbungsportal](https://konstanz.bewerbung.dvvbw.de/2763-kanalwaerterin-m-w-d-mit-lkw-fuehrerschein-klasse-c/de/job.html)",
-   "extra": {
-    "refnr": "10001-1004111257-S",
-    "query": "Gleichstellung",
-    "befristung": null,
-    "arbeitszeit": null
-   },
-   "id": "47360d3064c25909",
-   "sources": [
-    "arbeitsagentur"
-   ],
-   "links": {
-    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004111257-S"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Koordinator*in für den Erasmus+- und Überseeaustausch (w/m/d)",
-   "company": "Universität Konstanz",
-   "location": "78464 Konstanz",
-   "country": "DE",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19772-ncovv4bany-S",
-   "posted": null,
-   "salary": null,
-   "via": null,
-   "description": "# Koordinator*in für den Erasmus+- und Überseeaustausch (w/m/d)\n### ### (Teilzeit 75 %, bis E 13 TV-L)\n## ## Kennziffer 2026/240. **Die Stelle ist zum 1. März 2027 zu besetzen und im Rahmen einer Mutterschutzvertretung zunächst bis zum 25. Juni 2027 befristet. Es besteht die Option der Verlängerung während einer sich anschließenden Elternzeit.**\nDie Universität Konstanz ist eine dynamische und international erfolgreiche Forschungsuniversität mit etwa 10.000 Studierenden. Die Architektur der Campusuniversität fördert die interdisziplinäre Kooperation sowie die Gemeinschaft der Forschenden, Lehrenden und Studierenden. Die Universität Konstanz wird seit 2006 im Rahmen der Exzellenzstrategie gefördert.\nMit rund 3.500 Mitarbeitenden gehört die Universität Konstanz zu den größten Arbeitgebern der Region. In einer der schönsten Gegenden Deutschlands bieten wir flexible Arbeitszeitmodelle, vielfältige Weiterbildungs- und Gesundheitsangebote sowie attraktive Möglichkeiten zur Familienförderung.\nDer **Fachbereich Politik- und Verwaltungswissenschaft** ist international ausgerichtet und pflegt ein breites Netzwerk an Partnerhochschulen in Europa und Übersee, darunter mehrere Double-Degree-Programme.\nDie Stelle ist direkt am Fachbereich angesiedelt. Ein wichtiger Bestandteil der Tätigkeit ist die enge Zusammenarbeit mit dem International Office sowie mit dem für Internationalisierung zuständigen Fachbereichsreferenten.\n## Ihre Aufgaben\n- Beratung und Betreuung der Outgoing-Studierenden der Bachelor-, Master- und Lehramtsstudiengänge zum Erasmus+-Studienaustausch\n- Organisation des Auswahl- und Nominierungsprozesses für die am Erasmus+-Austauschprogramm teilnehmenden Studierenden\n- Anerkennung der im Ausland erbrachten Prüfungsleistungen (Erasmus+- und Überseeprogramme)\n- Betreuung der Incoming-Studierenden des Fachbereichs (Erasmus+- und Überseeprogramme) vor und während ihres Aufenthalts in Konstanz\n- Betreuung der Double-Degree-Studierenden des Fachbereichs (Incomings und Outgoings)\n- Organisatorische Unterstützung der ausländischen Gastdozierenden (Erasmus+- und Überseeprogramme) vor und während ihres Aufenthalts in Konstanz\n## Ihr Profil\n- Abgeschlossenes einschlägiges Hochschulstudium (Master oder vergleichbarer Abschluss)\n- Verhandlungssichere Deutsch- und Englischkenntnisse; Kenntnisse weiterer Sprachen sind von Vorteil\n- Interkulturelle Kompetenz\n- Sehr gute organisatorische und kommunikative Fähigkeiten\n- Hohe Belastbarkeit und großes Engagement\n- Selbständige und zuverlässige Arbeitsweise\n- Starke Serviceorientierung sowie Teamfähigkeit\n- Auslandserfahrung ist von Vorteil\n- Berufserfahrung im Bereich Internationalisierung sowie im Hochschul- bzw. Wissenschaftsmanagement ist wünschenswert\n## Wir bieten Ihnen\n- Ein lebendiges und vielseitiges Aufgabenfeld\n- Möglichkeiten, eigene Ideen einzubringen\n- Ein angenehmes und anregendes Umfeld an einer innovativen und dynamischen Universität\n- Vielfältige Angebote zu Fort- und Weiterbildung, Personalentwicklung sowie zur Gesundheits- und Familienförderung\n- Zuschuss zum JobTicket oder Deutschlandticket, JobRad\n- Betriebliche Altersvorsorge (VBL)\n- Eingruppierung nach den tariflichen Bestimmungen des TV-L (je nach den persönlichen Voraussetzungen bis Entgeltgruppe 13 TV-L)\n[](https://www.uni-konstanz.de/personalabteilung/stellenangebote-1/die-universitaet-konstanz-als-arbeitgeberin/)\nFür weitere Informationen stehen Ihnen Herr Michael Schuhmacher, [referent.polver@uni-konstanz.de], sowie Frau Piret Sharinghousen, [erasmus.polver@uni-konstanz.de], gerne zur Verfügung.\nWir freuen uns auf Ihre Bewerbung mit den üblichen Unterlagen bis zum **17. Dezember 2026** über unser [Online-Bewerbungsportal](https://stellen.uni-konstanz.de/de/jobposting/686d650e20da3751b71561f44d8454e9f3bcf8200/apply).\nDie Universität Konstanz engagiert sich für Gleichstellung, Diversity sowie die Vereinbarkeit von Beruf und Familie. Sie strebt eine Erhöhung des Anteils von Frauen im ausgeschriebenen Bereich an …",
-   "extra": {
-    "refnr": "19772-ncovv4bany-S",
-    "query": "Gleichstellung",
-    "befristung": null,
-    "arbeitszeit": null
-   },
-   "id": "41611ff0546cefb9",
-   "sources": [
-    "arbeitsagentur"
-   ],
-   "links": {
-    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19772-ncovv4bany-S"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Assistenz Direktion / Geschäftsbereich MRV (w/m/d) R130/26",
-   "company": "Zentrum für Psychiatrie Reichenau",
-   "location": "78479 Reichenau, Baden",
-   "country": "DE",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19200-s7tnp9hhf3-S",
-   "posted": null,
-   "salary": null,
-   "via": null,
-   "description": "## Verantwortung im ZfP Reichenau.\nWir sind ein akademisches Lehrkrankenhaus der Universität Konstanz und unterstützen Menschen mit psychischen Erkrankungen mit professionellen Angeboten in unseren Stationen, Tageskliniken, Ambulanzen, Werkstätten, Heimen und Wohngruppen.\n# Assistenz Direktion / Geschäftsbereich MRV (w/m/d) R130/26\n# Standort:\nReichenau\n# Kennziffer: R130/26\n### Ihre Aufgaben:\n- Unterstützung der dualen Geschäftsbereichsleitung MRV\n- Projekt- und Qualitätsmanagement\n- Konzeptionelle Weiterentwicklung\n- Bei Bedarf Unterstützung im Sekretariat\n### Ihr Profil:\n- Fachwirt:in im Gesundheitswesen\n- Interesse an Qualitätsmanagement und selbständiger projektorientierter Tätigkeit\n- Hohe kommunikative Kompetenz\n- Aufgeschlossenheit für vernetztes und systemorientiertes Handeln\n- Gute Kenntnisse in Office-Software (Excel, Powerpoint)\n### Wir bieten Ihnen:\n- Unbefristeter Arbeitsvertrag\n- Teilzeit oder Vollzeit (70-100%)\n- Wochenarbeitszeit: 38,5h/Woche\n- Flexible, gleitende Arbeitszeit (keine Kernarbeitszeit)\n- Urlaub: 30 Tage\n- Einen krisensicheren Arbeitsplatz mit familienfreundlichen Arbeitsbedingungen\n- Großzügige betriebliche Altersvorsorge\n- Freiraum, Ihr Arbeitsgebiet zu gestalten und sich beruflich zu verwirklichen\n- Betriebliches Gesundheitsmanagement (z.B. Sport- und Fitnesskurse, Segeln)\n- Eintrittstermin: ab 01.03.2027\n- Bewerbungsfrist: 15.01.2027\n- Referenznummer R130/26\n- voraussichtliche Eingruppierung unter Berücksichtigung der individuellen Erfahrungen und Qualifikationen in E **9a** **TV-L**\n### Fragen zur Stellenanzeige?\n**Sonja Dietrich, Pflegedirektorin, Forensische Psychiatrie &amp; Psychotherapie, Tel.: 07531-977-97-382 Mail: sonja.dietrich@zfp-reichenau.de**\nChancengleichheit ist fester Bestandteil unserer Personalpolitik. Schwerbehinderte Menschen werden bei entsprechender Eignung bevorzugt berücksichtigt.\nWir freuen uns auf Ihre Online Bewerbung über unser Bewerbungsportal bis spätestens **15.01.2027**.\n[Online bewerben](https://jobs.zfp-reichenau.de/de/jobposting/54a8411f671821e0f929048f0d877649a465ff290/apply?stripLinks=false)\n## Stelle teilen:\n[](https://www.linkedin.com/shareArticle?url=https://jobs.zfp-reichenau.de/jobposting/54a8411f671821e0f929048f0d877649a465ff29) [](https://www.xing-share.com/app/user?op=share;sc_p=xing-share;url=https://jobs.zfp-reichenau.de/jobposting/54a8411f671821e0f929048f0d877649a465ff29) [](https://www.facebook.com/sharer/sharer.php?u=https://jobs.zfp-reichenau.de/jobposting/54a8411f671821e0f929048f0d877649a465ff29) [](mailto:?subject=Assistenz%20Direktion%20/%20Geschäftsbereich%20MRV%20(w/m/d)%20R130/26&body=https://jobs.zfp-reichenau.de/jobposting/54a8411f671821e0f929048f0d877649a465ff29) [](whatsapp://send?text=https://jobs.zfp-reichenau.de/jobposting/54a8411f671821e0f929048f0d877649a465ff29)\nWeitere Informationen unter [www.zfp-reichenau.de/karriere](https://www.zfp-reichenau.de/karriere)\nZfP Reichenau, Personalmanagement\nFeursteinstraße 55\n 78479 Reichenau\nEin Unternehmen der  -Gruppe Baden-Württemberg",
-   "extra": {
-    "refnr": "19200-s7tnp9hhf3-S",
-    "query": "Chancengleichheit",
-    "befristung": null,
-    "arbeitszeit": null
-   },
-   "id": "928efda477830cff",
-   "sources": [
-    "arbeitsagentur"
-   ],
-   "links": {
-    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19200-s7tnp9hhf3-S"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "WIR SUCHEN BUCHHALTER/IN (TEILZEIT)",
-   "company": "Electrify Oberschwaben GmbH",
-   "location": "88271 Wilhelmsdorf, Württemberg",
-   "country": "DE",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004110264-S",
-   "posted": null,
-   "salary": null,
-   "via": null,
-   "description": "## MEHR ALS NUR ZAHLEN.\nBei Electrify Oberschwaben arbeiten wir gemeinsam an modernen Energie- und Elektrolösungen. Damit unsere Projekte erfolgreich laufen, braucht es nicht nur Menschen auf der Baustelle, sondern auch Menschen, die im Hintergrund den Überblick behalten. Genau da kommst du ins Spiel. Werde Teil eines jungen Teams, in dem deine Arbeit einen Unterschied macht.\n## HIER IST DEIN ZAHLENTALENT GEFRAGT.\nDu arbeitest gerne strukturiert, hast ein Auge fürs Detail und behältst auch bei vielen Zahlen den Überblick? Dann bist du bei uns genau richtig.\n# PASST DU ZU UNS?\nDas könnte ziemlich gut passen, wenn …\n- ... du Erfahrung oder Kenntnisse in der Buchhaltung hast\n- … du gerne mit Zahlen arbeitest.\n- … du strukturiert und sorgfältig arbeitest.\n- … du zuverlässig und selbstständig bist.\n- … du Lust auf ein tolles Team hast.\nDu erfüllst nicht jeden Punkt zu 100 %? Melde dich trotzdem. Wir freuen uns darauf, dich persönlich kennenzulernen.",
-   "extra": {
-    "refnr": "10001-1004110264-S",
-    "query": "Buchhaltung Teilzeit",
-    "befristung": null,
-    "arbeitszeit": null
-   },
-   "id": "efec58117bd8362c",
-   "sources": [
-    "arbeitsagentur"
-   ],
-   "links": {
-    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004110264-S"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Finanzbuchhalter (m/w/d)",
-   "company": "Schmieder GmbH Unternehmensberatung",
-   "location": "88045 Friedrichshafen",
-   "country": "DE",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14418-49051-1806369-0-S",
-   "posted": null,
-   "salary": null,
-   "via": null,
-   "description": "Schmieder bringt seit über 40 Jahren die richtigen Menschen in die richtigen Firmen. Nur eine Bewerbung reicht, um von unserem großen Netzwerk zu profitieren.\nIm Rahmen der Direktvermittlung suchen wir für unseren Kunden, ein stetig wachsendes Unternehmen in einer zukunftssicheren Branche, im Raum Friedrichshafen einen Finanzbuchhalter (m/w/d) in Teilzeit mit 20-25 Stunden pro Woche. Das Gehalt bezieht sich auf 20 Stunden pro Woche. Ref. 49051\nAufgaben\n- Sicherstellung eines strukturierten Tagesablaufs in der Finanzbuchhaltung mit fristgerechter Verbuchung aller Geschäftsvorfälle\n- Verwaltung der Debitorenseite mit Überwachung offener Forderungen und korrekter Zuordnung eingehender Zahlungen\n- Organisation der Kreditorenvorgänge von der Erfassung eingehender Rechnungen bis zur buchhalterischen Verbuchung\n- Kontierung und Erfassung von Sachkonten sowie von Konten verbundener Gesellschaften inklusive laufender Pflege\n- Durchführung laufender Kontenabstimmungen mit eigenständiger Klärung ungeklärter oder strittiger Posten\n- Erstellung von Übersichten und Auswertungen zur Finanzlage mit Ableitung und Anstoß erforderlicher Korrekturen\n- Umsetzung von Lastschrifteinzügen inklusive Vorbereitung, Kontrolle und Übergabe an das Bankensystem\n- Unterstützung im Mahnwesen durch Erstellung von Mahnläufen und Nachverfolgung ausstehender Zahlungen\n- Übernahme zusätzlicher organisatorischer und administrativer Aufgaben im Umfeld der Buchhaltung\nAnforderungen\n- Erfolgreich abgeschlossene kaufmännische Berufsausbildung, z. B. als Bürokaufmann (m/w/d), Steuerfachangestellter (m/w/d), Kaufmann (m/w/d) für Büromanagement oder eine vergleichbare Qualifikation\n- Berufserfahrung als Kreditorenbuchhalter (m/w/d), Debitorenbuchhalter (m/w/d) oder Finanzbuchhalter (m/w/d)\n- Sicherer Umgang mit den MS-Office-Programmen, insbesondere Excel\n- Erste Berufserfahrung im Einsatz eines ERP Systems in der Finanzbuchhaltung\n- Teamfähigkeit, sowie selbstständige, prozessorientierte und strukturierte Arbeitsweise\n- Ausgeprägtes Zahlenverständnis, Genauigkeit sowie analytisches Denken bei Verbuchung, Prüfung und Abstimmung\nBenefits\n- Flexible, familiengerechte Arbeitszeiten die Sie an Ihre individuellen Bedürfnissen anpassen können\n- Attraktives JobRad-Leasing Angebot\n- Angebot umfassender Gesundheitsleistungen mit Zugriff auf ein Präventionsprogramm sowie betrieblicher Altersvorsorge und Firmenunfallversicherung\n- Arbeit in einem kollegialen Team mit flachen Hierarchien und kurzen Entscheidungswegen\n- Nutzung individueller Weiterbildungsangebote in den Bereichen Fachkompetenz, Sozialkompetenz, Methodenkompetenz und Führungskompetenz\n- Bereitstellung moderner IT Ausstattung mit Laptop und mobilen Endgeräten, ergänzt um flexible Lösungen für das Arbeiten im Homeoffice bei passenden Funktionen\n- Strukturierter Onboarding Prozess mit individuell abgestimmter Einarbeitung und gezielter Förderung der persönlichen Stärken\n- Durchführung regelmäßiger Team Events wie gemeinsame Feiern, Bereichsausflüge oder Workshops zur Stärkung des Miteinanders\n- Versorgung mit kostenfreien Getränken wie Wasser und Kaffee sowie frischem Obst und Nutzung von Aufenthaltsbereichen wie Küche, Lounge, Außenflächen oder Freizeitangeboten im Pausenbereich\nHaben wir Ihr Interesse geweckt? Bewerben Sie sich bitte ausschließlich, schnell und diskret über unser Bewerbungsportal:\nwww.jobs.schmieder-personal.de/49051\nBei weiteren Fragen freut sich Frau Dilger auf ein persönliches Gespräch\nunter 07502 9449-242.",
-   "extra": {
-    "refnr": "14418-49051-1806369-0-S",
-    "query": "Buchhaltung Teilzeit",
-    "befristung": null,
-    "arbeitszeit": null
-   },
-   "id": "4d162f5c2fee5ec3",
-   "sources": [
-    "arbeitsagentur"
-   ],
-   "links": {
-    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14418-49051-1806369-0-S"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Lohn- und Gehaltsbuchhalter (m/w/d) in Teilzeit",
-   "company": "Bey Narr & Partner GmbH & Co. KG",
-   "location": "78224 Singen (Hohentwiel)",
-   "country": "DE",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004111130-S",
-   "posted": null,
-   "salary": null,
-   "via": null,
-   "description": "**Gestalten Sie – als Lohnbuchhalter (w/m/d) – Ihre Zukunft gemeinsam mit uns**\nMitten im Team und mit vollem Elan bei uns durchstarten! Wir suchen motivierte und engagierte Bilanzbuchhalter/Steuerfachangestellte (w/m/d), die eigenverantwortlich arbeiten möchten und uns bei der Beratung unserer Mandanten unterstützen.\nDie Bey Narr & Partner GmbH & Co. KG Steuerberatungsgesellschaft versteht sich als kompetenter und erfahrener Berater von Unternehmen, mit dem Ziel, engagiert und tatkräftig effiziente und nachhaltige Lösungen zu entwickeln. Qualität ist uns besonders wichtig.\nAn unseren Standorten in Singen und Stuttgart bieten wir umfassende und maßgeschneiderte Unterstützung für Unternehmer, Freiberufler und Privatpersonen. Zum Leistungsumfang zählen Finanz und Lohnbuchhaltung, Jahres und Steuerabschlüsse, Steuererklärungen sowie die umfassende steuerliche Beratung für nahezu alle Branchen. Spezialisiert sind wir auf Gründungs- und Nachfolgeberatung.\nFür unseren Kanzlei-Standort **Singen** suchen wir in **Teilzeit** einen **Lohn- und Gehaltsbuchhalter (m/w/d)**\n**Ihr breitgefächertes Aufgabengebiet umfasst:**\n- Eigenständige Erstellung von Lohn- und Gehaltsabrechnungen inkl. aller Meldungen für einen definierten Mandantenkreis\n- Pflege und Aktualisierung von mitarbeiterbezogenen, entgeltrelevanten Stammdaten im Abrechnungssystem\n- Korrespondenz mit unseren Mandanten, Ämtern und Behörden\n- Begleitung von Lohnsteuer- oder Sozialversicherungsprüfungen\n- Beratung der Mandanten in lohnsteuerlichen Fragestellungen\n**Ihr Profil:**\n- Der Umgang mit Zahlen, Steuern und Sozialabgaben ist für Sie nicht nur ein lästiges Übel, vielmehr reizt Sie der stetige Wandel und die Zusammenarbeit mit Menschen.\n- Sie haben eine erfolgreich abgeschlossene kaufmännischen Ausbildung, idealerweise zur/zum Steuerfachangestellten (m/w/d) bzw. einer vergleichbaren Qualifikation oder sind ein Quereinsteiger (m/w/d) mit entsprechender Fortbildung.\n- Im beratenden Bereich, gerne aber auch in der Industrie, haben Sie eine mehrjährige, mindestens zweijährige Berufserfahrung erworben.\n- Im Umgang mit DATEV sind Sie erfahren, dem digitalen Wandel stehen Sie offen gegenüber und wollen bei dessen Umsetzung in die Praxis aktiv mitwirken.\n- Sie verfügen über eine gute mündliche und schriftliche Ausdrucksfähigkeit.\n- Gute Kenntnisse der MS-Office Programme runden Ihr Profil ab.\n- Ihre Arbeitsweise ist geprägt durch Selbstständigkeit, Sorgfalt und Zuverlässigkeit, verbunden mit einer hohen Eigenmotivation.\nBei der Bey Narr & Partner GmbH & Co. KG erwartet Sie neben einer attraktiven und leistungsgerechten Vergütung ein abwechslungsreiches, anspruchsvolles und teamorientiertes Aufgabenfeld in einem ansprechenden, modernen und zentral gelegenen Arbeitsumfeld mit freiem Parken in der Innenstadt. Flache Hierarchien, ein vertrauensvolles Miteinander und eine offene Unternehmenskultur prägen unsere Gesellschaft.\nHaben wir Ihr Interesse geweckt? Dann bewerben Sie sich gerne mit Ihren vollständigen und aussagekräftigen Bewerbungsunterlagen per E-Mail. Wir freuen uns!\nIhr Ansprechpartner ist Herr Fridtjof Bey: [f.bey@bey-partner.de](https://mailto:f.bey@bey-partner.de)",
-   "extra": {
-    "refnr": "10001-1004111130-S",
-    "query": "Lohnbuchhaltung Teilzeit",
-    "befristung": null,
-    "arbeitszeit": null
-   },
-   "id": "76b033cb0213e365",
-   "sources": [
-    "arbeitsagentur"
-   ],
-   "links": {
-    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004111130-S"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Assistenzprofessur Tenure Track in Visueller Kommunikation 80–100 %",
-   "company": "ZHAW Zurich University of Applied Sciences",
-   "location": "Winterthur, Zurich, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/assistenzprofessur-tenure-track-in-visueller-kommunikation-80%E2%80%93100-%25-at-zhaw-zurich-university-of-applied-sciences-4497526548",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "cebc1a99bf1d2fa6",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/assistenzprofessur-tenure-track-in-visueller-kommunikation-80%E2%80%93100-%25-at-zhaw-zurich-university-of-applied-sciences-4497526548"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Senior RA Specialist (Sophi)",
-   "company": "Rayner",
+   "title": "Sachbearbeiter/In Pensionskasse / HR-Generalist 40-50% (m/w/d)",
+   "company": "Leica Geosystems",
    "location": "St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/senior-ra-specialist-sophi-at-rayner-4482486733",
-   "posted": "2026-12-04",
+   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-pensionskasse-hr-generalist-40-50%25-m-w-d-at-leica-geosystems-4496461586",
+   "posted": "2026-12-07",
    "salary": null,
    "via": null,
    "description": "",
@@ -756,48 +223,22 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "9dfcd68e637a0b0a",
+   "id": "790c8a248c5b7646",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/senior-ra-specialist-sophi-at-rayner-4482486733"
+    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-pensionskasse-hr-generalist-40-50%25-m-w-d-at-leica-geosystems-4496461586"
    },
-   "first_seen": "2026-12-05",
-   "carried_over": true
+   "first_seen": "2026-12-08"
   },
   {
-   "title": "Višji svetovalec (4560), Sektor za preprečevanje bolezni in poškodb",
-   "company": "Vlada Republike Slovenije",
-   "location": "Münsterlingen, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/vi%C5%A1ji-svetovalec-4560-sektor-za-prepre%C4%8Devanje-bolezni-in-po%C5%A1kodb-at-vlada-republike-slovenije-4497530190",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "33062d103cd1b1fd",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/vi%C5%A1ji-svetovalec-4560-sektor-za-prepre%C4%8Devanje-bolezni-in-po%C5%A1kodb-at-vlada-republike-slovenije-4497530190"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Assistenzstelle am Lehrstuhl Bertschinger (m/w/d)",
+   "title": "Fachperson Stiftungsfundraising / Major Donor Fundraising (m/w/d)",
    "company": "Universität St.Gallen (HSG)",
    "location": "St Gallen, St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/assistenzstelle-am-lehrstuhl-bertschinger-m-w-d-at-universit%C3%A4t-st-gallen-hsg-4489997406",
-   "posted": "2026-12-04",
+   "url": "https://ch.linkedin.com/jobs/view/fachperson-stiftungsfundraising-major-donor-fundraising-m-w-d-at-universit%C3%A4t-st-gallen-hsg-4499402399",
+   "posted": "2026-12-07",
    "salary": null,
    "via": null,
    "description": "",
@@ -806,98 +247,166 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "22bad59e8e935b0e",
+   "id": "bed81cef8f773c7f",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/assistenzstelle-am-lehrstuhl-bertschinger-m-w-d-at-universit%C3%A4t-st-gallen-hsg-4489997406"
+    "linkedin": "https://ch.linkedin.com/jobs/view/fachperson-stiftungsfundraising-major-donor-fundraising-m-w-d-at-universit%C3%A4t-st-gallen-hsg-4499402399"
    },
-   "first_seen": "2026-12-05",
-   "carried_over": true
+   "first_seen": "2026-12-08"
   },
   {
-   "title": "Test Lab Coordinator (m/f/d)",
-   "company": "Swissbit AG",
-   "location": "Constance, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/test-lab-coordinator-m-f-d-at-swissbit-ag-4498587467",
-   "posted": "2026-12-04",
+   "title": "Greffier/ère Cour VI de langue allemande",
+   "company": "Bundesverwaltungsgericht – Federal Administrative Court",
+   "location": "St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/greffier-%C3%A8re-cour-vi-de-langue-allemande-at-bundesverwaltungsgericht-%E2%80%93-federal-administrative-court-4498686320",
+   "posted": "2026-12-08",
    "salary": null,
    "via": null,
-   "description": "A Swissbit more you. Bei uns gestaltest Du die Zukunft! Swissbit ist der führende europäische Hersteller von Speicher- und Security-Lösungen für Industrie- und IoT-Anwendungen. Wir stärken die digitale und vernetzte Welt, indem wir Daten zuverlässig speichern und schützen. Dafür und für viele weitere spannende Projekte suchen wir Kolleg:innen, die gemeinsam mit uns etwas bewegen wollen. Deine Mission Als Test Lab Coordinator (m/w/d) übernimmst Du die Verantwortung für unser Testlabor in Konstanz und sorgst dafür, dass unsere Entwicklungs- und Testumgebung optimal aufgestellt ist. Du bist ein Organisationstalent, arbeitest gerne strukturiert und hast Freude daran, technische Systeme zu betreuen und weiterzuentwickeln? Dann freuen wir uns darauf, Dich kennenzulernen. Spannende Aufgaben warten auf Dich Organisation und Weiterentwicklung unseres Testlabors Pflege, Erweiterung und Verwaltung der Testhardware Durchführung von Tests an unseren Controllern und Speichersystemen Überwachung von Regression- und Release-Tests auf Systemebene Analyse und Dokumentation von Testergebnissen Unterstützung des Entwicklungs- und Testteams im Tagesgeschäft Dein Profil Abgeschlossene Ausbildung als Elektroniker (m/w/d), staatlich geprüfter Techniker (m/w/d) oder vergleichbare Qualifikation Auch motivierte Quereinsteiger:innen sind willkommen Ausgeprägtes Organisationstalent und strukturierte Arbeitsweise Technisches Interesse und Freude an neuen Themen Idealerweise Erfahrung mit Testsystemen Selbstständige, sorgfältige und zuverlässige Arbeitsweise Englischkenntnisse setzen wir voraus Was wir Dir bieten Ein Team, das zusammenhält, statt nur zusammenzuarbeiten. Raum für Deine Ideen und die Möglichkeit, Prozesse aktiv mitzugestalten. Flexibilität, die in Deinen Alltag passt. Eine intensive Einarbeitung und abwechslungsreiche Aufgaben in einem technologisch anspruchsvollen Umfeld. Moderne Arbeitsmittel und eine gut ausgestattete Laborumgebung. Individuelle Entwicklungs- und Weiterbildungsmöglichkeiten. Corporate Benefits (wie epassi, JobRad oder Pluxee). Über uns Swissbit ist Europas führender Anbieter von Speicher- und Security-Lösungen für Industrie und IoT. Wir entwickeln und produzieren in Deutschland – für höchste Zuverlässigkeit, Langzeitverfügbarkeit und sichere Daten in kritischen Anwendungen. Mit Standorten in der Schweiz, Deutschland, den USA, Japan und Taiwan sind wir international vernetzt. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Semiconductor Manufacturing Referrals increase your chances of interviewing at Swissbit AG by 2x See who you know",
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "e002a6c6351b855d",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/greffier-%C3%A8re-cour-vi-de-langue-allemande-at-bundesverwaltungsgericht-%E2%80%93-federal-administrative-court-4498686320"
+   },
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Stagiaire universitaire en communication",
+   "company": "Bundesverwaltungsgericht – Federal Administrative Court",
+   "location": "St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/stagiaire-universitaire-en-communication-at-bundesverwaltungsgericht-%E2%80%93-federal-administrative-court-4498658575",
+   "posted": "2026-12-07",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "ef3ebffa26a62bd0",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/stagiaire-universitaire-en-communication-at-bundesverwaltungsgericht-%E2%80%93-federal-administrative-court-4498658575"
+   },
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Sozialpädagog:in im Kinder- und Jugendheim Oberi",
+   "company": "Equal.Jobs",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/sozialp%C3%A4dagog-in-im-kinder-und-jugendheim-oberi-at-equal-jobs-4499431199",
+   "posted": "2026-12-07",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "589d45c29e0aeba3",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/sozialp%C3%A4dagog-in-im-kinder-und-jugendheim-oberi-at-equal-jobs-4499431199"
+   },
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Projekt- und Seminarleitung (a) 60-80%",
+   "company": "Medbase Gruppe",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projekt-und-seminarleitung-a-60-80%25-at-medbase-gruppe-4496737407",
+   "posted": "2026-12-08",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "df342625f6089f9e",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projekt-und-seminarleitung-a-60-80%25-at-medbase-gruppe-4496737407"
+   },
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Technische Leiterin/Technischer Leiter Einsatztraining",
+   "company": "Kanton Thurgau",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/technische-leiterin-technischer-leiter-einsatztraining-at-kanton-thurgau-4497310717",
+   "posted": "2026-12-07",
+   "salary": null,
+   "via": null,
+   "description": "Im Kanton Thurgau sollen sich alle Einwohnerinnen und Einwohner sicher fühlen. Dafür sorgen über 600 Mitarbeitende der Kantonspolizei Thurgau rund um die Uhr mit einer modernen Organisation und in engem Kontakt mit der Bevölkerung. Eine wichtige Dienstleistung der Einsatzabteilung ist die Aus- und Weiterbildung der Korpsangehörigen. Dank der regelmässigen Trainings ist sichergestellt, dass die Polizistinnen und Polizisten im Einsatz angemessen und sicher vorgehen. Unser Team sucht nach Vereinbarung eine engagierte Persönlichkeit als Technische Leiterin/Technischer Leiter Einsatztraining 80–100% Ihre Aufgaben Gesamtverantwortung für die Organisation, Durchführung und das Controlling der sicherheitspolizeilichen Trainings auf Korpsstufe Fachliche und personelle Führung der Einsatztrainerinnen und Einsatztrainer Planung, Koordination und Sicherstellung der Aus-, Fort- und Weiterbildung der Einsatztrainerinnen und Einsatztrainer (Zusatzfunktion) Mitwirkung bei der Beratung, Planung, Führung und Koordination der sicherheitspolizeilichen Trainings auf Korpsstufe Erarbeitung und Weiterentwicklung konzeptioneller Grundlagen nach Bedarf des Dienstes und des Korps Durchführung von Fach- und Führungsausbildungen innerhalb vom Fachbereich in der Funktion als Ausbilderin/Ausbilder Ihr Profil Fundierte Fach-, Führungs- und Methodenkompetenz im Bereich der Erwachsenenbildung Ausgewiesene Erfahrung in der Führung, Ausbildung und Weiterentwicklung sicherheitspolizeilicher Themen Polizeiliche oder gleichwertige Führungserfahrung Gute Anwenderkenntnisse in den gängigen EDV-Systemen und digitalen Arbeitsmitteln Strukturierte, selbstständige und verantwortungsbewusste Arbeitsweise Unser Angebot Verantwortungsvolle, vielseitige und sinnstiftende Tätigkeit mit viel Gestaltungsspielraum Ein modernes und unterstützendes Arbeitsumfeld im Polizeikommando Frauenfeld Anstellungsbedingungen nach kantonalen Richtlinien Haben wir Ihr Interesse geweckt? Dann freuen wir uns auf Ihre vollständige Online-Bewerbung. Ihr Kontakt Für weitere Auskünfte steht Ihnen gerne Ch. Brühwiler, Dienstchef Ausbildung, Training und Entwicklung, T 058 345 28 28 zur Verfügung. Show more Show less Seniority level Not Applicable Employment type Part-time Industries Government Administration Referrals increase your chances of interviewing at Kanton Thurgau by 2x See who you know",
    "extra": {
     "seniority": "Not Applicable",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "d71e7348057cb9ea",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/technische-leiterin-technischer-leiter-einsatztraining-at-kanton-thurgau-4497310717"
+   },
+   "first_seen": "2026-12-08"
+  },
+  {
+   "title": "Leiter Tierproduktion",
+   "company": "PETRAG HR AG",
+   "location": "Affeltrangen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/leiter-tierproduktion-at-petrag-hr-ag-4499821892",
+   "posted": "2026-12-08",
+   "salary": null,
+   "via": null,
+   "description": "Leiter Tierproduktion (m/w/d) 100% Region: Märwil Unsere Mandantin, die frifag märwil ag, ist ein führender Schweizer Geflügelintegrator mit rund 350 Mitarbeitenden. Gemeinsam mit über 130 landwirtschaftlichen Familienbetrieben produziert das Unternehmen Poulet- und Trutenfleisch für den Schweizer Markt. Im Zuge einer Nachfolgeregelung suchen wir für den Standort Märwil (TG) eine unternehmerisch denkende Persönlichkeit als Leiter/in Tierproduktion. Ihre Mission In dieser Schlüsselposition verantworten Sie die Tierproduktion sowohl operativ als auch strategisch und gestalten die Zukunft der regionalen Geflügelwirtschaft aktiv mit. Eine zentrale Aufgabe ist die präzise Produktionsplanung: Sie koordinieren und terminieren die Ein- und Ausstallungsprozesse von Poulet- und Trutenbeständen bei den Partnerbetrieben umsichtig und vorausschauend. Den bestehenden Landwirtschaftsbetrieben begegnen Sie auf Augenhöhe, beraten sie kompetent bei betrieblichen Herausforderungen sowie bei Bau-, Modernisierungs- und Bewilligungsverfahren für neue Stallungen. Sie gewährleisten den uneingeschränkten Tierschutz entlang der gesamten Produktions- und Transportkette und setzen die hohen Schweizer Tierwohl- und Qualitätsstandards konsequent um. Mit Engagement und Offenheit pflegen Sie bestehende Kontakte und gewinnen aktiv neue Partnerbetriebe für die frifag. Sie führen ein eingespieltes Fachteam bestehend aus einer Tierärztin sowie zwei Geflügelfachpersonen. Zudem vertreten Sie als geschätzte Ansprechperson die Interessen des Unternehmens gegenüber Behörden, Verbänden und Branchenorganisationen souverän und verbindlich. Ihr Profil Grundlage Ihres Profils ist eine höhere landwirtschaftliche Ausbildung oder die Qualifikation als Betriebsleiter/in Geflügelwirtschaft (z. B. Agronom/in, Agro-Kaufmann/frau). Ergänzt wird dies durch fundiertes Praxiswissen in der Mastgeflügelhaltung und ein tiefes Verständnis für die betrieblichen Abläufe in der Landwirtschaft. Mit Ihrer aufgeschlossenen und bodenständigen Art bauen Sie schnell Vertrauen zu den Partnerbetrieben auf. Nach innen und gegenüber Behörden agieren Sie führungsstark, entscheidungssicher und verbindlich. Sie kommunizieren wertschätzend, treffen Entscheidungen rasch sowie eigenständig und verstehen es, die unterschiedlichen Anliegen der verschiedenen Stakeholder geschickt zu balancieren. Führungserfahrung sowie gute Kenntnisse in Französisch sind von Vorteil. Ihr zukünftiger Arbeitgeber Die frifag märwil ag bietet Ihnen eine vielseitige und verantwortungsvolle Führungsaufgabe mit grossem Gestaltungsspielraum in einem dynamischen, zukunftsorientierten Umfeld. Sie können Ihre eigenen Ideen unmittelbar einbringen und einen spürbaren Beitrag zur nachhaltigen Schweizer Lebensmittelproduktion leisten. Freuen Sie sich auf ein angenehmes, familiäres Arbeitsklima mit flachen Hierarchien, kurzen Entscheidungswegen und einem starken kollegialen Zusammenhalt. Zum Salärpaket gehört ein Geschäftswagen, auch zur privaten Nutzung. Sind Sie bereit, Zukunft zu gestalten? Fühlen Sie sich von dieser vielseitigen und verantwortungsvollen Aufgabe angesprochen? Dann freuen wir uns auf Ihre vollständigen Bewerbungsunterlagen und ein persönliches Kennenlernen. Für Fragen steht Ihnen Peter Schkoda, PETRAG HR AG, unter 052 728 00 04 oder p.schkoda@petrag.ch gerne zur Verfügung. Diskretion und Vertraulichkeit sind selbstverständlich. Show more Show less Seniority level Associate Employment type Full-time Industries Farming Referrals increase your chances of interviewing at PETRAG HR AG by 2x See who you know",
+   "extra": {
+    "seniority": "Associate",
     "employment_type": "Full-time",
     "applicants": "Be among the first 25 applicants"
    },
-   "id": "7e2ecbe0ef68a94f",
+   "id": "e9724d949691fa36",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/test-lab-coordinator-m-f-d-at-swissbit-ag-4498587467"
+    "linkedin": "https://ch.linkedin.com/jobs/view/leiter-tierproduktion-at-petrag-hr-ag-4499821892"
    },
-   "first_seen": "2026-12-05",
-   "carried_over": true
+   "first_seen": "2026-12-08"
   },
   {
-   "title": "Innovation Manager - Friedrichshafen Area, Germany - Up to €90,000 (d / m / w)",
-   "company": "Optimus Search",
-   "location": "Friedrichshafen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/innovation-manager-friedrichshafen-area-germany-up-to-%E2%82%AC90-000-d-m-w-at-optimus-search-4494515694",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "b7c4211fbb469338",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/innovation-manager-friedrichshafen-area-germany-up-to-%E2%82%AC90-000-d-m-w-at-optimus-search-4494515694"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Product Coordinator (m/w/d)",
-   "company": "ifm",
-   "location": "Tettnang, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/product-coordinator-m-w-d-at-ifm-4497556791",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "f86a20a80ad26284",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/product-coordinator-m-w-d-at-ifm-4497556791"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Fachspezialistin/Fachspezialist Netzwerkanalyse",
+   "title": "Administrative Assistenz",
    "company": "Kanton Thurgau",
    "location": "Frauenfeld, Thurgau, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/fachspezialistin-fachspezialist-netzwerkanalyse-at-kanton-thurgau-4497509671",
-   "posted": "2026-12-04",
+   "url": "https://ch.linkedin.com/jobs/view/administrative-assistenz-at-kanton-thurgau-4498600322",
+   "posted": "2026-12-07",
    "salary": null,
    "via": null,
    "description": "",
@@ -906,423 +415,46 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "bfd81b9b212dd8e5",
+   "id": "fe1ba8d9f28eee8f",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/fachspezialistin-fachspezialist-netzwerkanalyse-at-kanton-thurgau-4497509671"
+    "linkedin": "https://ch.linkedin.com/jobs/view/administrative-assistenz-at-kanton-thurgau-4498600322"
    },
-   "first_seen": "2026-12-05",
-   "carried_over": true
+   "first_seen": "2026-12-08"
   },
   {
-   "title": "Automationsspezialist:in",
-   "company": "Coop",
-   "location": "Gossau, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/automationsspezialist-in-at-coop-4489559235",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "8d0bd9c06fce7a7a",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/automationsspezialist-in-at-coop-4489559235"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Facility Manager:in",
-   "company": "SBB CFF FFS",
-   "location": "Marbach, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/facility-manager-in-at-sbb-cff-ffs-4498576293",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "41c9f015c412a988",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/facility-manager-in-at-sbb-cff-ffs-4498576293"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Projektleiter/-in Holzbau 80 - 100%",
-   "company": "Gi Group",
-   "location": "Weinfelden, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/projektleiter-in-holzbau-80-100%25-at-gi-group-4485832615",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "0dc1dbe96e5f0b6f",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-in-holzbau-80-100%25-at-gi-group-4485832615"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Technischer Sachbearbeiter Innendienst 80-100%",
-   "company": "Gi Group",
-   "location": "Eschlikon, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/technischer-sachbearbeiter-innendienst-80-100%25-at-gi-group-4489276015",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "e789124a95febae3",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/technischer-sachbearbeiter-innendienst-80-100%25-at-gi-group-4489276015"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Applikationsbetreuer/-in Diagnostik- & Fachapplikationen",
-   "company": "Spital Thurgau AG",
-   "location": "Münsterlingen, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/applikationsbetreuer-in-diagnostik-fachapplikationen-at-spital-thurgau-ag-4498585449",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "6c58d42f4c271f73",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/applikationsbetreuer-in-diagnostik-fachapplikationen-at-spital-thurgau-ag-4498585449"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Višji svetovalec (294), Oddelek za okolje in prostor",
-   "company": "Vlada Republike Slovenije",
-   "location": "Münsterlingen, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/vi%C5%A1ji-svetovalec-294-oddelek-za-okolje-in-prostor-at-vlada-republike-slovenije-4497533070",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "a6bd0b7a71987922",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/vi%C5%A1ji-svetovalec-294-oddelek-za-okolje-in-prostor-at-vlada-republike-slovenije-4497533070"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Assistant to the R&D Management Team",
-   "company": "Bühler Group",
-   "location": "Uzwil, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/assistant-to-the-r-d-management-team-at-b%C3%BChler-group-4497529343",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "21f17603b370bed1",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/assistant-to-the-r-d-management-team-at-b%C3%BChler-group-4497529343"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Global Customs & Logistics Manager (d/f/m)",
-   "company": "HOLY FASHION GROUP",
-   "location": "Kreuzlingen, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/global-customs-logistics-manager-d-f-m-at-holy-fashion-group-4446062095",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "6f30e64b79539bf0",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/global-customs-logistics-manager-d-f-m-at-holy-fashion-group-4446062095"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Leiter Technik & Operations (a) | 100 %",
-   "company": "LHH",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/leiter-technik-operations-a-100-%25-at-lhh-4497539504",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "307191c6823c84f2",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/leiter-technik-operations-a-100-%25-at-lhh-4497539504"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Applikationsbetreuer/-in ECM",
-   "company": "Spital Thurgau AG",
-   "location": "Münsterlingen, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/applikationsbetreuer-in-ecm-at-spital-thurgau-ag-4498588344",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "45766c29f97a9bc5",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/applikationsbetreuer-in-ecm-at-spital-thurgau-ag-4498588344"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "ICT System Administrator",
-   "company": "Pascal Dietrich Consulting AG",
-   "location": "Frauenfeld, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/ict-system-administrator-at-pascal-dietrich-consulting-ag-4496120922",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "9d2a5f1cf537f655",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/ict-system-administrator-at-pascal-dietrich-consulting-ag-4496120922"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Fachspezialist:in Mittelspannungsanlagen (m/w/d)",
-   "company": "Rocken®",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/fachspezialist-in-mittelspannungsanlagen-m-w-d-at-rocken%C2%AE-4497518658",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "9b6ae2a93eca188c",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/fachspezialist-in-mittelspannungsanlagen-m-w-d-at-rocken%C2%AE-4497518658"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Einsatzleiterin oder Einsatzleiter Sanitätsnotruf 144",
-   "company": "Kanton Thurgau",
-   "location": "Frauenfeld, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/einsatzleiterin-oder-einsatzleiter-sanit%C3%A4tsnotruf-144-at-kanton-thurgau-4494320958",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "a45c476ad50ae2cd",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/einsatzleiterin-oder-einsatzleiter-sanit%C3%A4tsnotruf-144-at-kanton-thurgau-4494320958"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Višji svetovalec (218), Sektor za okolje, prostor in kmetijstvo",
-   "company": "Vlada Republike Slovenije",
-   "location": "Münsterlingen, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/vi%C5%A1ji-svetovalec-218-sektor-za-okolje-prostor-in-kmetijstvo-at-vlada-republike-slovenije-4497523450",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "c27a5ee15fe71d03",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/vi%C5%A1ji-svetovalec-218-sektor-za-okolje-prostor-in-kmetijstvo-at-vlada-republike-slovenije-4497523450"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Šef (106), Protokol Vlade Republike Slovenije",
-   "company": "Vlada Republike Slovenije",
-   "location": "Münsterlingen, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/%C5%A1ef-106-protokol-vlade-republike-slovenije-at-vlada-republike-slovenije-4497518682",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "c9d75645623e6917",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/%C5%A1ef-106-protokol-vlade-republike-slovenije-at-vlada-republike-slovenije-4497518682"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Projektleitung Infrastrukturbauten Siedlungsentwässerung",
-   "company": "Entsorgung St.Gallen",
+   "title": "Section Product Manager 100% ZARA St. Gallen",
+   "company": "Inditex",
    "location": "St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/projektleitung-infrastrukturbauten-siedlungsentw%C3%A4sserung-at-entsorgung-st-gallen-4498502766",
-   "posted": "2026-12-04",
+   "url": "https://ch.linkedin.com/jobs/view/section-product-manager-100%25-zara-st-gallen-at-inditex-4498466474",
+   "posted": "2026-12-07",
    "salary": null,
    "via": null,
-   "description": "",
+   "description": "This role begins with a deep understanding of who the customer is and what they value. By analysing product-related data, you identify needs and transform them into actions that create stronger connections in-store. You’ll inspire the team with energy, ensuring that every interaction feels personal, dynamic and aligned with our Mix&Match culture. On the product side, you lead the commercial vision of your department. From forecasting sales and designing the annual calendar, to translating strategy into day-to-day actions, you keep the floor sharp, updated and relevant. Your knowledge of applications, layout, and visual standards makes you the reference point for the team – the voice that communicates change and drives execution with purpose. This role is also about people. You’ll detect new potentials, guide their growth, and ensure that every member of your team lives the company’s culture and values. Together with the visual team, you’ll build smart schedules and create opportunities for development that strengthen both the team and the customer experience. And finally, process is where vision becomes reality. From planning weekly deliveries with visuals, to coordinating with operations on stock movements, you make sure that the department runs efficiently and sustainably. You’ll join trainings and updates to stay ahead, bringing fresh knowledge back to your team and ensuring continuous improvement. Here, every decision you take shapes the store. It’s an opportunity to lead, to connect strategy with execution, and to create an experience that resonates with customers and inspires your team. Where you take it – depends on you. Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Retail Referrals increase your chances of interviewing at Inditex by 2x See who you know",
    "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
+    "seniority": "Mid-Senior level",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
    },
-   "id": "e7cf1d8fc022fdfa",
+   "id": "9954ea3f553fabed",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/projektleitung-infrastrukturbauten-siedlungsentw%C3%A4sserung-at-entsorgung-st-gallen-4498502766"
+    "linkedin": "https://ch.linkedin.com/jobs/view/section-product-manager-100%25-zara-st-gallen-at-inditex-4498466474"
    },
-   "first_seen": "2026-12-05",
-   "carried_over": true
+   "first_seen": "2026-12-08"
   },
   {
-   "title": "Electrical Package Manager",
-   "company": "SISK Group",
-   "location": "Schaffhausen, Schaffhausen, Switzerland",
+   "title": "MANAGER 100% ZARA ST. GALLEN",
+   "company": "Inditex",
+   "location": "St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/electrical-package-manager-at-sisk-group-4498878620",
-   "posted": "2026-12-05",
+   "url": "https://ch.linkedin.com/jobs/view/manager-100%25-zara-st-gallen-at-inditex-4498459792",
+   "posted": "2026-12-07",
    "salary": null,
    "via": null,
    "description": "",
@@ -1331,23 +463,22 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "4659aac1d6102db7",
+   "id": "855c7183c998192a",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/electrical-package-manager-at-sisk-group-4498878620"
+    "linkedin": "https://ch.linkedin.com/jobs/view/manager-100%25-zara-st-gallen-at-inditex-4498459792"
    },
-   "first_seen": "2026-12-05",
-   "carried_over": true
+   "first_seen": "2026-12-08"
   },
   {
-   "title": "Supervisor",
-   "company": "SISK Group",
-   "location": "Schaffhausen, Schaffhausen, Switzerland",
+   "title": "ERP Application Manager (m/w/d)",
+   "company": "Rocken®",
+   "location": "Winterthur, Zurich, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/supervisor-at-sisk-group-4498892380",
-   "posted": "2026-12-05",
+   "url": "https://ch.linkedin.com/jobs/view/erp-application-manager-m-w-d-at-rocken%C2%AE-4498455956",
+   "posted": "2026-12-07",
    "salary": null,
    "via": null,
    "description": "",
@@ -1356,23 +487,22 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "67434d8c70d9cbe9",
+   "id": "4d36d02b88341e78",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/supervisor-at-sisk-group-4498892380"
+    "linkedin": "https://ch.linkedin.com/jobs/view/erp-application-manager-m-w-d-at-rocken%C2%AE-4498455956"
    },
-   "first_seen": "2026-12-05",
-   "carried_over": true
+   "first_seen": "2026-12-08"
   },
   {
-   "title": "Wareneingangsprüfer im Bereich verlängerte Werkbank (m/w/d)",
-   "company": "Liebherr Aerospace and Transportation",
-   "location": "Friedrichshafen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/wareneingangspr%C3%BCfer-im-bereich-verl%C3%A4ngerte-werkbank-m-w-d-at-liebherr-aerospace-and-transportation-4472315849",
-   "posted": "2026-12-04",
+   "title": "Plattform Manager/in Datenplattform",
+   "company": "Kanton Thurgau",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/plattform-manager-in-datenplattform-at-kanton-thurgau-4498484994",
+   "posted": "2026-12-07",
    "salary": null,
    "via": null,
    "description": "",
@@ -1381,23 +511,22 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "2e643a4b6736c4b5",
+   "id": "3bfb54b14fe2b7e0",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/wareneingangspr%C3%BCfer-im-bereich-verl%C3%A4ngerte-werkbank-m-w-d-at-liebherr-aerospace-and-transportation-4472315849"
+    "linkedin": "https://ch.linkedin.com/jobs/view/plattform-manager-in-datenplattform-at-kanton-thurgau-4498484994"
    },
-   "first_seen": "2026-12-05",
-   "carried_over": true
+   "first_seen": "2026-12-08"
   },
   {
-   "title": "Finanzreferent (m/w/d)",
-   "company": "Landratsamt Bodenseekreis",
-   "location": "Friedrichshafen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/finanzreferent-m-w-d-at-landratsamt-bodenseekreis-4496164280",
-   "posted": "2026-12-05",
+   "title": "Application Manager (m/w/d)",
+   "company": "Rocken®",
+   "location": "Wil, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/application-manager-m-w-d-at-rocken%C2%AE-4498463658",
+   "posted": "2026-12-07",
    "salary": null,
    "via": null,
    "description": "",
@@ -1406,23 +535,22 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "9ea3a670cf09db9b",
+   "id": "0b4decd7b932537e",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/finanzreferent-m-w-d-at-landratsamt-bodenseekreis-4496164280"
+    "linkedin": "https://ch.linkedin.com/jobs/view/application-manager-m-w-d-at-rocken%C2%AE-4498463658"
    },
-   "first_seen": "2026-12-05",
-   "carried_over": true
+   "first_seen": "2026-12-08"
   },
   {
-   "title": "Leiter Privatkunden (m/w/d) – Menschen begeistern, Zukunft gestalten",
-   "company": "Volksbank eG Überlingen",
+   "title": "Projektleiter (m/w/d) Sensorik und Zielortungssysteme - Robuste Navigation",
+   "company": "Diehl Defence",
    "location": "Überlingen, Baden-Württemberg, Germany",
    "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/leiter-privatkunden-m-w-d-%E2%80%93-menschen-begeistern-zukunft-gestalten-at-volksbank-eg-%C3%BCberlingen-4497521387",
-   "posted": "2026-12-04",
+   "url": "https://de.linkedin.com/jobs/view/projektleiter-m-w-d-sensorik-und-zielortungssysteme-robuste-navigation-at-diehl-defence-4497197995",
+   "posted": "2026-12-08",
    "salary": null,
    "via": null,
    "description": "",
@@ -1431,23 +559,22 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "5a6eb11f004164a2",
+   "id": "0574d9614e85f894",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/leiter-privatkunden-m-w-d-%E2%80%93-menschen-begeistern-zukunft-gestalten-at-volksbank-eg-%C3%BCberlingen-4497521387"
+    "linkedin": "https://de.linkedin.com/jobs/view/projektleiter-m-w-d-sensorik-und-zielortungssysteme-robuste-navigation-at-diehl-defence-4497197995"
    },
-   "first_seen": "2026-12-05",
-   "carried_over": true
+   "first_seen": "2026-12-08"
   },
   {
-   "title": "Technical Assistant (m/f/d) 80-100 % | Behavioral dynamics in heterogeneous nematode groups",
-   "company": "Max Planck Society",
-   "location": "Constance, Baden-Württemberg, Germany",
+   "title": "Trainer und Projektmanager (m/w/d) im Customer Support",
+   "company": "Diehl Defence",
+   "location": "Überlingen, Baden-Württemberg, Germany",
    "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/technical-assistant-m-f-d-80-100-%25-behavioral-dynamics-in-heterogeneous-nematode-groups-at-max-planck-society-4496119862",
-   "posted": "2026-12-04",
+   "url": "https://de.linkedin.com/jobs/view/trainer-und-projektmanager-m-w-d-im-customer-support-at-diehl-defence-4497148094",
+   "posted": "2026-12-07",
    "salary": null,
    "via": null,
    "description": "",
@@ -1456,23 +583,22 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "16c076e7380238a8",
+   "id": "ce28ae5cffb4af13",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/technical-assistant-m-f-d-80-100-%25-behavioral-dynamics-in-heterogeneous-nematode-groups-at-max-planck-society-4496119862"
+    "linkedin": "https://de.linkedin.com/jobs/view/trainer-und-projektmanager-m-w-d-im-customer-support-at-diehl-defence-4497148094"
    },
-   "first_seen": "2026-12-05",
-   "carried_over": true
+   "first_seen": "2026-12-08"
   },
   {
-   "title": "Technical Assistant position (m/f/d) 80-100 % “Behavioral dynamics in heterogeneous nematode groups”",
-   "company": "Max Planck Institute of Animal Behavior",
-   "location": "Radolfzell, Baden-Württemberg, Germany",
+   "title": "Leiter Medienversorgung (m/w/d)",
+   "company": "Constellium",
+   "location": "Bodenseekreis, Baden-Württemberg, Germany",
    "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/technical-assistant-position-m-f-d-80-100-%25-%E2%80%9Cbehavioral-dynamics-in-heterogeneous-nematode-groups%E2%80%9D-at-max-planck-institute-of-animal-behavior-4498560228",
-   "posted": "2026-12-04",
+   "url": "https://de.linkedin.com/jobs/view/leiter-medienversorgung-m-w-d-at-constellium-4486833942",
+   "posted": "2026-12-08",
    "salary": null,
    "via": null,
    "description": "",
@@ -1481,73 +607,22 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "6cd16998669a384d",
+   "id": "591445a5c3611d93",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/technical-assistant-position-m-f-d-80-100-%25-%E2%80%9Cbehavioral-dynamics-in-heterogeneous-nematode-groups%E2%80%9D-at-max-planck-institute-of-animal-behavior-4498560228"
+    "linkedin": "https://de.linkedin.com/jobs/view/leiter-medienversorgung-m-w-d-at-constellium-4486833942"
    },
-   "first_seen": "2026-12-05",
-   "carried_over": true
+   "first_seen": "2026-12-08"
   },
   {
-   "title": "strokovni sodelavec VII/2-II",
-   "company": "Vlada Republike Slovenije",
-   "location": "Münsterlingen, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/strokovni-sodelavec-vii-2-ii-at-vlada-republike-slovenije-4497522513",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "Opis delovnega mesta Izbrani kandidat bo delo opravljal na delovnem mestu strokovni sodelavec VII/2-II ter bil uvrščen v skladu z določbami Zakona o skupnih temeljih sistema plač v javnem sektorju (ZSTSPJS, Uradni list RS, št. 95/24) v 21. plačni razred. Javni(a) uslužbenec(ka) pridobi pravico do izplačila osnovne plače postopno, na način iz 3. točke prvega odstavka 101. člena ZSTSPJS. Zahteve za prijavo Kandidati, ki se bodo prijavili na prosto delovno mesto, morajo izpolnjevati naslednje pogoje: višješolsko izobraževanje (prejšnje)/višješolska izobrazba (prejšnja)-(Vrsta izob. KLASIUS: 16102) ali specialistično izobraževanje po višješolski izobrazbi (prejšnje)/specializacija po višješolski izobrazbi (prejšnja)-(Vrsta izob. KLASIUS: 16201) ali visokošolsko strokovno izobraževanje (prejšnje)/visokošolska strokovna izobrazba (prejšnja)-(Vrsta izob. KLASIUS: 16202), ali visokošolsko strokovno izobraževanje (prva bolonjska stopnja)/visokošolska strokovna izobrazba (prva bolonjska stopnja)-(Vrsta izob. KLASIUS: 16203) ali visokošolsko univerzitetno izobraževanje (prva bolonjska stopnja)/visokošolska univerzitetna izobrazba (prva bolonjska stopnja)-(Vrsta izob. KLASIUS: 16204); najmanj 3 leta delovnih izkušenj; znanje uradnega jezika. Delovne naloge Delovne Naloge Izbranega Kandidata Na Delovnem Mestu Bodo izvajanje zahtevnih strokovnih nalog na delovnem področju, sodelovanje pri izvedbi postopkov, pripravi gradiva in vodenje potrebnih evidenc, priprava analiz podatkov iz delovnega področja, druge naloge po navodilu neposredno nadrejenega Prednosti pri izbiri V izbirnem postopku bodo imeli prednost pri izbiri kandidati z izkušnjami in znanji s področja: organizacije in koordinacije dela ter učinkovitega sodelovanja z različnimi deležniki; samostojnega izvajanja postopkov javnega naročanja; priprave dokumentacije v zvezi z oddajo javnih naročil ter pregleda in ocenjevanja ponudb; poznavanja prakse Državne revizijske komisije in postopkov pravnega varstva v javnem naročanju; priprave strokovnih mnenj, analiz in obrazložitev s področja javnega naročanja; poznavanja zakonodaje s področja javnega naročanja, urejanja voda in graditve objektov. Prosimo, da kandidati navedeno označijo v obrazcu »Vloga za zaposlitev«, pod točko 4 d). Postopek prijave Kandidat vloži prijavo v obvezno na obrazcu »Vloga za zaposlitev«, ki jo pošlje v zaprti ovojnici z označbo: »Za JO za DM strokovni sodelavec VII/2-II, (šifra DM: 1605), št. 110-18/2026 « na naslov: Direkcija RS za vode, Mariborska cesta 88, 3000 Celje, in sicer v roku 3 dni od javne objave. Javna objava je v celoti objavljena na osrednjem spletnem mestu državne uprave GOV.SI ter spletni strani Zavoda RS za zaposlovanje ter oglasni deski Zavoda RS za zaposlovanje. Za pisno obliko prijave se šteje tudi elektronska oblika, poslana na elektronski naslov : gp.drsv@gov.si, pri čemer veljavnost prijave ni pogojena z elektronskim podpisom. Kontaktna oseba za dodatne informacije Za dodatne informacije o izvedbi postopka zaposlitve dobite vsak delovni dan od 10. do 11. ure na telefonski številki 01 478 3163, ga. Sonja Brumat, informacije o delovnem področju na telefonski številki (01) 478 5205, dr. Urša Pavčič, vodja oddelka za javna naročila. Kontaktna oseba za dodatne informacije Sonja Brumat vodja po pooblastilu Oddelek za kadrovske zadeve 01 478 31 63 sonja.brumat@gov.si dr Urša Pavčič vodja Oddelek za javna naročila 01 478 52 05 Ursa.Pavcic@gov.si Besedilo in prijavni obrazec Besedilo objave JO 1605 (docx, 81 KB) Vloga za zaposlitev 1605 (docx, 89 KB) Show more Show less Seniority level Not Applicable Employment type Full-time Industries Government Administration Referrals increase your chances of interviewing at Vlada Republike Slovenije by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "7de9a9b715d7d357",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/strokovni-sodelavec-vii-2-ii-at-vlada-republike-slovenije-4497522513"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Uradni veterinar (DM 197), Oddelek za veterinarstvo, Območni urad Ljubljana, Inšpekcija za varno hrano, veterinarstvo in varstvo rastlin",
-   "company": "Vlada Republike Slovenije",
-   "location": "Münsterlingen, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/uradni-veterinar-dm-197-oddelek-za-veterinarstvo-obmo%C4%8Dni-urad-ljubljana-in%C5%A1pekcija-za-varno-hrano-veterinarstvo-in-varstvo-rastlin-at-vlada-republike-slovenije-4497521572",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "Nudimo varno in stabilno zaposlitev, možnost strokovnega in osebnega razvoja z rednimi izobraževanji ter udeležb na konferencah s področja dela, zagotavljanje pravice do odklopa, ki prispeva k lažjemu usklajevanju poklicnega in zasebnega življenja, možnost za različne oblike mobilnosti in karierni razvoj, koriščenje počitniških kapacitet, kolektivno dodatno pokojninsko zavarovanje, možnost pristopa h kolektivnemu nezgodnemu zavarovanju (tudi za družinske člane), imenovanje v uradniški naziv uradni veterinar III, z možnostjo napredovanja v uradniški naziv uradni veterinar II in uradni veterinar I, uvrstitev v 26. izhodiščni plačni razred naziva, kar znaša 2.649,02 eurov bruto (pri čemer se pravica do izplačila osnovne plače v vrednosti tega plačnega razreda pridobi postopno, na način iz 3. točke prvega odstavka 101. člena Zakona o skupnih temeljih sistema plač v javnem sektorju). Ob upoštevanju zakonskih pogojev je možna tudi uvrstitev v višji plačni razred od izhodiščnega, kot tudi prenos in napredovanje v višje plačne razrede. Ključne naloge Kandidat Bo Na Navedenem Delovnem Mestu Opravljal Naslednje Naloge opravljanje veterinarskih pregledov in certificiranje, jemanje uradnih vzorcev in izvajanje drugih inšpekcijskih nalog s področja dela organa, potrjevanje veterinarskih dokumentov, opravljanje pregledov na izvoru in namembnem kraju. Pogoji za opravljanje dela Kandidati, ki se bodo prijavili na prosto delovno mesto, morajo izpolnjevati naslednje pogoje: doktor veterinarske medicine /druga stopnja; smer: Veterinarstvo (KLASIUS: 0841), 5 let delovnih izkušenj, osnovna raven znanja tujega jezika, znanje iz 84. člena Zakona o veterinarskih merilih skladnosti, obvezno usposabljanje za imenovanje v naziv, strokovni izpit za inšpektorja, znanje uradnega jezika, državljanstvo Republike Slovenije, da oseba ni bila pravnomočno obsojena na nepogojno kazen več kot šest mesecev zapora zaradi naklepnega kaznivega dejanja, ki se preganja po uradni dolžnosti, da zoper osebo ni vložena pravnomočna obtožnica zaradi naklepnega kaznivega dejanja, ki se preganja po uradni dolžnosti. Več informacij o izpolnjevanju posameznega pogoja je na voljo v rubriki »Pojasnila« na dnu objave. V Elektronski Prijavi Mora Kandidat Navesti, Da Izpolnjuje pogoj glede predpisane izobrazbe, iz katere mora biti razvidna raven in smer izobrazbe, ter leto in ustanova, na kateri je bila izobrazba pridobljena; pogoj glede delovnih izkušenj, iz katerih je razvidno izpolnjevanje pogoja glede predpisanih delovnih izkušenj z opredelitvijo časa opravljanja dela in zahtevnosti dela glede na raven izobrazbe, ki se zahteva za opravljanje tega dela; vse ostale pogoje za razpisano delovno mesto. Postopek prijave in izbire Prijavo na javni natečaj kandidat odda v elektronski obliki preko portala eUprava, in sicer z uporabo spletnega obrazca, do katerega dostopa s klikom na gumb »e-Prijava na delovno mesto«, ki se nahaja na desni strani (na mobilnih napravah na dnu strani). Če kandidat prijave ne odda preko portala eUprava, se šteje, da ta ni bila vložena. Vloga mora biti popolna, saj se kandidatov k dopolnitvi prijave ne poziva. Prijavo je treba oddati najkasneje do 18. 12. 2026. Kandidati, ki oddajo pravočasno in popolno prijavo ter na podlagi prijave izkazujejo izpolnjevanje natečajnih pogojev, se uvrstijo v izbirni postopek. Kandidati, ki se ne uvrstijo v izbirni postopek, o tem prejmejo sklep. Izbirni postopek se izvaja v dveh delih. Prvi del izvaja Center za kadre, kjer kandidati opravljajo pisni preizkus osnovnega poznavanja državne ureditve in ureditve lokalne samouprave Republike Slovenije ter presojo temeljnih osebnih sposobnosti in veščin za opravljanje dela. Uspešni kandidati izbirni postopek nadaljujejo pri organu, ki je razpisal javni natečaj. Izbirni postopek pri organu lahko poteka v več fazah, v katerih se uporabljajo različne metode preverjanja strokovno usposobljenosti, kot sta na primer pisni preizkus in ustni razgovor. O ne(izbiri) kandidati prejmejo sklep. …",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "6c39c06bbe324266",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/uradni-veterinar-dm-197-oddelek-za-veterinarstvo-obmo%C4%8Dni-urad-ljubljana-in%C5%A1pekcija-za-varno-hrano-veterinarstvo-in-varstvo-rastlin-at-vlada-republike-slovenije-4497521572"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Mitarbeiterin/Mitarbeiter Betäubungsmitteldelikte",
-   "company": "Kanton Thurgau",
-   "location": "Frauenfeld, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/mitarbeiterin-mitarbeiter-bet%C3%A4ubungsmitteldelikte-at-kanton-thurgau-4495324215",
-   "posted": "2026-12-04",
+   "title": "Senior Technischer Spezialist QGrid Remote Service – Automation & Network Technology (m/w/d)",
+   "company": "Rolls-Royce",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/senior-technischer-spezialist-qgrid-remote-service-%E2%80%93-automation-network-technology-m-w-d-at-rolls-royce-4497121235",
+   "posted": "2026-12-08",
    "salary": null,
    "via": null,
    "description": "",
@@ -1556,165 +631,40 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "b6c381920e3ec7dd",
+   "id": "4103ccf0359888cf",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/mitarbeiterin-mitarbeiter-bet%C3%A4ubungsmitteldelikte-at-kanton-thurgau-4495324215"
+    "linkedin": "https://de.linkedin.com/jobs/view/senior-technischer-spezialist-qgrid-remote-service-%E2%80%93-automation-network-technology-m-w-d-at-rolls-royce-4497121235"
    },
-   "first_seen": "2026-12-05",
-   "carried_over": true
+   "first_seen": "2026-12-08"
   },
   {
-   "title": "Verwaltungsleiter/-in /Gemeindeschreiber/-in",
-   "company": "Kanton Thurgau",
-   "location": "Frauenfeld, Thurgau, Switzerland",
+   "title": "Leiter Agentur (alle)",
+   "company": "Jobup",
+   "location": "8201 Schaffhausen",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/verwaltungsleiter-in-gemeindeschreiber-in-at-kanton-thurgau-4497531901",
-   "posted": "2026-12-04",
+   "url": "https://www.jobup.ch/fr/emplois/detail/e37b57ac-fde4-4487-8858-b97ee01bc175/",
+   "posted": "2026-12-06",
    "salary": null,
    "via": null,
-   "description": "Die Politische Gemeinde Eschlikon sucht nach Vereinbarung eine Persönlichkeit, die unsere Gemeindeverwaltung führt und den Gemeinderat in seinen Geschäften berät. Verwaltungsleiter/-in / Gemeindeschreiber/-in 100% Zusammen mit den Abteilungsleitenden bilden Sie die Geschäftsleitung der Verwaltung. Sie koordinieren die Umsetzung der Beschlüsse des Gemeinderates und leiten die Abteilung Einwohner- und Behördendienste. Als Gemeindeschreiberin oder Gemeindeschreiber bereiten Sie die Sitzungen des Gemeinderates und die Gemeindeversammlungen vor und beraten die Behörden in fachlichen und rechtlichen Fragen. Ihr Führungs- und Gestaltungsbereich beinhaltet die stetige Weiterentwicklung der gesamten Verwaltungsorganisation. Sie verstehen sich als Dienstleister für den Gemeinderat, andere Behörden, die Einwohnerinnen und Einwohner sowie externe Organisationen und Partner. Die Vor- und Nachbereitung der Sitzungen des Gemeinderates sowie der Gemeindeversammlungen (mit Protokollführung), die rechtliche, fachliche und organisatorische Beratung und Unterstützung der Behörden sowie die Organisation der elektronischen Geschäftsführung sind Erfahrungsfelder, in welchen Sie eine hohe Kompetenz vorweisen. Ebenso sind Sie als Gemeindeschreiber/-in für die korrekte Abwicklung der Wahlen und Abstimmungen, das Einbürgerungsverfahren und die Aufsicht des Gastgewerbes verantwortlich. Dabei unterstützt Sie eine Mitarbeiterin im Kanzleiwesen. Für diese anspruchsvolle und umfassende Führungsaufgabe bringen Sie folgendes mit: Partizipativer und zielorientierter Führungsstil Mehrjährige Führungserfahrung in der kommunalen Verwaltung Überzeugende Beratungs- und Sozialkompetenz Teamfähigkeit Strukturierte Arbeitsweise und hohe Belastbarkeit Erfahrung in der Anwendung moderner ICT, insbesondere CMI Verständnis und Erfahrung für politische, wirtschaftliche und rechtliche Zusammenhänge Konzeptionelle Fähigkeiten und gute Kenntnisse im Projektmanagement Kommunikationsfähigkeit Wir Bieten Verantwortungsvolle, abwechslungsreiche Arbeiten mit weitem Gestaltungsspielraum Zeitgemässe Anstellungsbedingungen und gleitende Arbeitszeit Gute Arbeitsinfrastruktur Wir freuen uns auf Ihre Bewerbung. Bitte reichen Sie Ihre Unterlagen ausschliesslich elektronisch über den folgenden Link ein. Für Auskünfte stehen Ihnen Guido Grütter, Senior Berater Federas Beratung AG (079 828 04 92) oder Bernhard Braun, Gemeindepräsident Eschlikon (071 973 99 22), gerne zur Verfügung. Show more Show less Seniority level Not Applicable Employment type Part-time Industries Government Administration Referrals increase your chances of interviewing at Kanton Thurgau by 2x See who you know",
+   "description": "entreprises\n *  Responsabilité de la meilleure satisfaction client dans la zone d-agence comparée au marché\n *  Tu offres un service orienté solutions en toutes circonstances, avec pour objectif d-atteindre la meilleure satisfaction client\n *  Responsable de la direction personnelle et professionnelle, de l-<em>évaluation</em>",
    "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Part-time",
-    "applicants": "Be among the first 25 applicants"
+    "canton": "SH",
+    "query": "Evaluation",
+    "workload": "80-100 %",
+    "permanent": true,
+    "jobroom_id": "150fae33-ed24-4244-bf1b-e2a4532c3fdc"
    },
-   "id": "4dbe1c91a7f64229",
+   "id": "e263fc94e584dd16",
    "sources": [
-    "linkedin"
+    "jobroom"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/verwaltungsleiter-in-gemeindeschreiber-in-at-kanton-thurgau-4497531901"
+    "jobroom": "https://www.jobup.ch/fr/emplois/detail/e37b57ac-fde4-4487-8858-b97ee01bc175/"
    },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Lehrperson Mathematik",
-   "company": "Kanton Thurgau",
-   "location": "Frauenfeld, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/lehrperson-mathematik-at-kanton-thurgau-4497553149",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "Die Kantonsschule Frauenfeld ist eine zukunftsorientierte Schule mit den drei Abteilungen Gymnasium, Fachmittelschule und Informatikmittelschule. Unsere Schulgemeinschaft von rund 1000 Jugendlichen und Erwachsenen lernt und arbeitet in einer ausgezeichneten, gut erreichbaren Infrastruktur. Per Schuljahr 2027/28 suchen wir eine Lehrperson Mathematik 65% Ihr Profil Sie bringen ein abgeschlossenes Hochschulstudium und die Lehrberechtigung für die Sekundarstufe II mit oder befinden sich noch in der entsprechenden Ausbildung. Sie haben Freude daran, junge Menschen in ihrer Entwicklung zu begleiten und sich aktiv in die Schule einzubringen. Haben wir Ihr Interesse geweckt? Wir freuen uns über Ihre Bewerbung über das online-Portal des Kantons bis am 28. Dezember 2026. Ihr Kontakt www.kanti-frauenfeld.ch, Andreas Graf, Prorektor, Tel. 058 345 50 04, andreas.graf@kftg.ch. Show more Show less Seniority level Not Applicable Employment type Part-time Industries Government Administration Referrals increase your chances of interviewing at Kanton Thurgau by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Part-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "1501378f2e155908",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/lehrperson-mathematik-at-kanton-thurgau-4497553149"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Lehrperson Deutsch",
-   "company": "Kanton Thurgau",
-   "location": "Frauenfeld, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/lehrperson-deutsch-at-kanton-thurgau-4497552156",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "Die Kantonsschule Frauenfeld ist eine zukunftsorientierte Schule mit den drei Abteilungen Gymnasium, Fachmittelschule und Informatikmittelschule. Unsere Schulgemeinschaft von rund 1000 Jugendlichen und Erwachsenen lernt und arbeitet in einer ausgezeichneten, gut erreichbaren Infrastruktur. Per Schuljahr 2027/2 8 suchen wir eine Lehrperson Deutsch 55–80% Ihr Profil Sie bringen ein abgeschlossenes Hochschulstudium und die Lehrberechtigung für die Sekundarstufe II mit oder befinden sich noch in der entsprechenden Ausbildung. Sie haben Freude daran, junge Menschen in ihrer Entwicklung zu begleiten und sich aktiv in die Schule einzubringen. Wir freuen uns über Ihre Bewerbung über das online-Portal des Kantons bis am 28. Dezember 2026. Ihr Kontakt www.kanti-frauenfeld.ch, Andreas Graf, Prorektor, Tel. 058 345 50 04, andreas.graf@kftg.ch. Show more Show less Seniority level Not Applicable Employment type Part-time Industries Government Administration Referrals increase your chances of interviewing at Kanton Thurgau by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Part-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "615a3ec881122b40",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/lehrperson-deutsch-at-kanton-thurgau-4497552156"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Immobilienbewerter*in 80 – 100%",
-   "company": "St. Galler Kantonalbank AG",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/immobilienbewerter-in-80-%E2%80%93-100%25-at-st-galler-kantonalbank-ag-4482943424",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "3ce2ed20193e9c48",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/immobilienbewerter-in-80-%E2%80%93-100%25-at-st-galler-kantonalbank-ag-4482943424"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Laborant 80-100%",
-   "company": "gloor & lang Pharma and Biotech Recruiting",
-   "location": "St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/laborant-80-100%25-at-gloor-lang-pharma-and-biotech-recruiting-4498543481",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "b10b21f50a5ac018",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/laborant-80-100%25-at-gloor-lang-pharma-and-biotech-recruiting-4498543481"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
-  },
-  {
-   "title": "Mitarbeiter/-in Kanzlei mit Hauptsprache Französisch",
-   "company": "Bundesverwaltungsgericht – Federal Administrative Court",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-kanzlei-mit-hauptsprache-franz%C3%B6sisch-at-bundesverwaltungsgericht-%E2%80%93-federal-administrative-court-4497345839",
-   "posted": "2026-12-04",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "96d07bf5e3d0b986",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-kanzlei-mit-hauptsprache-franz%C3%B6sisch-at-bundesverwaltungsgericht-%E2%80%93-federal-administrative-court-4497345839"
-   },
-   "first_seen": "2026-12-05",
-   "carried_over": true
+   "first_seen": "2026-12-08"
   }
  ]
 }
