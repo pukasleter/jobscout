@@ -1,0 +1,623 @@
+{
+ "generated_at": "2026-12-09T12:57:01+00:00",
+ "stats": {
+  "raw_per_source": {
+   "arbeitsagentur": 222,
+   "google_jobs": "deaktiviert",
+   "linkedin": 250,
+   "jobroom": 26
+  },
+  "excluded": 369,
+  "unique": 110,
+  "new": 25,
+  "carried_over": 0
+ },
+ "errors": {},
+ "jobs": [
+  {
+   "title": "Integrationskoordination (w/m/d)",
+   "company": "ZfP Südwürttemberg",
+   "location": "88214 Ravensburg, Württemberg",
+   "country": "DE",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19200-zt0iqhhg9o-S",
+   "posted": null,
+   "salary": null,
+   "via": null,
+   "description": "Gute Arbeit. Faire Bezahlung. Tolle Benefits. Verlässlichkeit. Und viel Potenzial zur Weiterentwicklung. Das zeichnet das ZfP Südwürttemberg als Arbeitgeber in Psychiatrie und Psychosomatik aus.\nWir möchten Sie in unserem Team willkommen heißen, und zwar als\n# Integrationskoordination (w/m/d)\n### Region Ravensburg-Bodensee\nKennziffer: W130/26\nDiese Stelle ist unbefristet in Teilzeit (20 %) zum nächstmöglichen Termin für die Region Ravensburg-Bodensee zu besetzen.\n### Das erwartet Sie\nDas ZfP Südwürttemberg ist an rund 30 Standorten zwischen Stuttgart und dem Bodensee auf allen Gebieten der Psychiatrie und Psychosomatik tätig. Für 4000 Mitarbeitende sind wir ein attraktiver und verlässlicher Arbeitgeber. Maßnahmen zu Work-Life-Balance und ein umfangreiches Fort- und Weiterbildungsmanagement zeichnen uns aus.\nImmer mehr Menschen aus dem Ausland finden ihren Weg in die Pflege bei uns – über ein FSJ und die anschließende Ausbildung zum:zur Pflegefachmann:frau. Als Integrationskoordination sind Sie ihre zentrale Anlaufstelle beim Einstieg in das deutsche Bildungs- und Berufssystem.\n### Ihre Aufgaben\n- **Vor der Anreise:** Voraussetzungen klären (z. B. Masernschutz, Führungszeugnis, Anerkennung von Zertifikaten) und Anreise koordinieren\n- **Ankommen:** Unterstützung bei Wohnheim, Behördengängen, Bank und Krankenkasse\n- **Sprache:** Sprachkurse vermitteln und die Teilnahme begleiten\n- **Dazugehören:** Orientierung im ZfP und am Wohnort geben, Peergroup-Treffen organisieren\n- **Netzwerk:** Zusammenarbeit mit Praxiskoordination, Personalmanagement, Integrationsstellen und Vereinen\n- **Weiterentwicklung:** Mitwirkung an der Gestaltung der Integrationsangebote in der Region\n- **Ansprechperson:** feste Sprechstunden und Pflege des Intranet-Bereichs „Integration“\nDie Schwerpunkte werden entsprechend Stellenumfang und aktuellem Bedarf gemeinsam festgelegt.\n### Das bringen Sie mit\n- Wünschenswert: Hintergrund in Pflege, Pflegepädagogik oder Sozialer Arbeit\n- Offenheit, Einfühlungsvermögen und interkulturelle Kompetenz\n- Organisationstalent und Gelassenheit in Konfliktsituationen\n- Bereitschaft, sich in rechtliche Rahmenbedingungen einzuarbeiten\n- Gute Englischkenntnisse, weitere Fremdsprachen sind ein Plus\n- Fahrerlaubnis der Klasse B\n### Das bieten wir Ihnen\n- Eine sinnstiftende Aufgabe mit Gestaltungsspielraum\n- Flexible Einteilung der Arbeitszeit\n- Strukturierte Einarbeitung und feste Ansprechpersonen\n- Fortbildung, z. B. zu interkultureller Kompetenz\n- ZfP Jobticket – Bezuschussung zu Tickets für Bus und Bahn\n- Lebensarbeitszeitmodell ZEITplus – Berufliche Anforderungen und private Bedürfnisse in Einklang bringen\n### Bei Fragen\n**Nähere Auskünfte erteilt Ihnen gerne Hüsniye Bilgic, Pflegedirektorin Klinik II, 0751 – 7601 – 2534, [hüsniye.bilgic@zfp-zentrum.de](mailto:h%C3%BCsniye.bilgic@zfp-zentrum.de) oder Ruben Giesin, Geschäftsbereichsleitung Gemeindepsychiatrie Ravensburg-Bodensee, 0751 – 7601 – 2309, ruben.giesin@zfp-zentrum.de.**\nDie gegenseitigen Beziehungen richten sich nach dem TV-L. Unsere angebotenen Vollzeitstellen sind auch in Teilzeit zu besetzen. Chancengleichheit ist fester Bestandteil unserer Personalpolitik. Schwerbehinderte Menschen werden bei entsprechender Eignung bevorzugt berücksichtigt.\nBewerbungsfrist: 03.01.2027\nW130/26\n**[Hier](https://www.zfp-karriere.de/arbeitgeber-zfp/faq-zum-bewerbungsverfahren) beantworten wir Fragen zum Bewerbungsverfahren.**\n## Ihre Vorteile\n#### Zusatzurlaub für Pflegekräfte.\nPflegekräfte im ZfP Südwürttemberg erhalten einen Tag Zusatzurlaub.\n#### Gute Arbeit. Gutes Geld.\nUnsere Tarifverträge (TV-L) sichern ein gutes und faires Einkommen.\n#### Neu hier?\nMit einem Trainéeprogramm Psychiatrie qualifizieren wir Um- und Einsteiger:innen.\n**ZfP Südwürttemberg,\n Personalmanagement**\n Pfarrer-Leube-Straße 29\n 88427 Bad Schussenried\n [bewerbung@zfp-zentrum.de](mailto:bewerbung@zfp-web.de)",
+   "extra": {
+    "refnr": "19200-zt0iqhhg9o-S",
+    "query": "Chancengleichheit",
+    "befristung": null,
+    "arbeitszeit": null
+   },
+   "id": "ab15c8ab4a2b5d34",
+   "sources": [
+    "arbeitsagentur"
+   ],
+   "links": {
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19200-zt0iqhhg9o-S"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "BETRIEBSLEITER (m/w/d) für unsere Einrichtung APELOS Konstanz",
+   "company": "APELOS Therapie",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/betriebsleiter-m-w-d-f%C3%BCr-unsere-einrichtung-apelos-konstanz-at-apelos-therapie-4497454755",
+   "posted": "2026-12-08",
+   "salary": null,
+   "via": null,
+   "description": "\"SPÜRBAR BEWEGEND\" - JEDE EINRICHTUNG IN UNSEREM VERBUND! Willkommen bei APELOS Konstanz ! Seit mehr als 15 Jahren steht unsere Praxis in Konstanz-Fürstenberg für hochwertige Physiotherapie und Sporttherapie. Als Physiotherapeut erwartet dich bei uns ein vielseitiges Arbeitsumfeld mit spannenden Schwerpunkten wie Trainingstherapie, onkologische Trainingstherapie, physikalische Therapie und Prävention. Wir bieten das gesamte Spektrum der modernen Physiotherapie an – von Krankengymnastik (KG), Manueller Therapie (MT), Bobath und PNF bis hin zu Manueller Lymphdrainage (MLD), Klassischer Massage (KMT) und T-RENA. Darüber hinaus hast du die Möglichkeit, dich in Spezialgebieten wie CMD-Behandlungen oder Krankengymnastik am Gerät (KGG) weiterzuentwickeln. Zur Verstärkung unseres therapeutischen Teams suchen wir zum nächstmöglichen Zeitpunkt einen Betriebsleiter für unseren Standort in Konstanz (m/w/d)! Aufgabenprofil: Aktive Betriebsleitung in unseren Einrichtung APELOS Konstanz Steuerung und Ausüben des operativen Tagesgeschäfts Koordinieren und Überwachen einer optimalen Patientenauslastung Personalplanung und -Führung Enge Abstimmung mit dem Management der Muttergesellschaft Durchführung physiotherapeutischer Behandlungen mit den Schwerpunkten Trainingstherapie, Prävention, Neurologie und physikalischer Therapie Worauf es ankommt? Ausgebildeter und/oder staatlich anerkannter Physiotherapeut (m/w/d) Erste Führungserfahrung sind von Vorteil Anstellung in Vollzeit (40h) vorgesehen Bereitschaft zur Reisetätigkeit Jede Menge Spaß und Engagement, den Standort wachsen zu lasse ALLE VORTEILE IN UNSEREM VERBUND! Eigenes Tablet - Zur schnellen und papierlosen Dokumentation in Deinem Therapiealltag Fokus auf die Therapie - Unsere Rezeption und Zentrale übernehmen die komplette Terminorganisation, Abrechnung und Verwaltung für Dich Therapeuten-Board - Überregionaler interdisziplinärer Fachaustausch zu aktuellen Themen in der Therapie Fort- und Weiterbildungen - Zur Unterstützung Deiner persönlichen Entwicklung JobRad - Mobilität nicht nur für Dich sondern auch für ein weiteres Familienmitglied Betriebliche Altersvorsorge (BAV) - Verständlich erklärt und auf Dich zugeschnitten Teamevents - Von einer wertschätzenden Zusammenarbeit bis hin zu gemeinsamen Corporate Benefits - Exklusive Konditionen in zahlreichen Onlineshops, bei Veranstaltungen und Reisen Vereinbarkeit von Job & Familie - Wir begleiten Dich, wenn sich Dein Lebensmittelpunkt ändert. Über 80 Standorte bieten Dir einen Platz in unseren Teams Unbefristetes Arbeitsverhältnis - Sicherheit und Perspektive von Anfang an Über uns Genieße unseren schlanken Bewerbungsprozess: telefonisches Erstgespräch persönliches Kennenlernen individuelles Vertragsangebot Show more Show less Seniority level Associate Employment type Full-time Industries Hospitals and Health Care Referrals increase your chances of interviewing at APELOS Therapie by 2x See who you know",
+   "extra": {
+    "seniority": "Associate",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "fd2c5acba263db36",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/betriebsleiter-m-w-d-f%C3%BCr-unsere-einrichtung-apelos-konstanz-at-apelos-therapie-4497454755"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "Koordinator (m/w/d) im Fachbereich Jugend",
+   "company": "Bildungswerk der Bayerischen Wirtschaft (bbw-Gruppe)",
+   "location": "Singen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/koordinator-m-w-d-im-fachbereich-jugend-at-bildungswerk-der-bayerischen-wirtschaft-bbw-gruppe-4500066954",
+   "posted": "2026-12-08",
+   "salary": null,
+   "via": null,
+   "description": "Koor­di­nator (m/w/d) im Fach­be­reich Jugend Wer wir sind... Die Beruflichen Fortbildungszentren (bfz) gGmbH begleiten Menschen auf ihrem Weg in Ausbildung, Beruf und gesellschaftliche Teilhabe. Als Teil der bbw-Gruppe sind wir seit über 40 Jahren ein verlässlicher Partner der öffentlichen Hand, von Unternehmen und regionalen Netzwerken. Mit rund 170 Standorten und Außenstellen unterstützen wir Menschen aller Altersgruppen dabei, ihre beruflichen Ziele zu finden und zu erreichen. Um bestehende Angebote und zusätzliche Maßnahmen erfolgreich umzusetzen, möchten wir unser Team verstärken und suchen zum nächstmöglichen Zeitpunkt eine Koordination (m/w/d) für den Fachbereich Jugend in Teilzeit mit Dienstsitz in Singen. Bitte geben Sie Ihre möglichen Wochenstunden in der Bewerbung an. Die Position verbindet zunächst koordinative und operative Aufgaben und bietet die Perspektive, die Koordinationsverantwortung mit dem Wachstum des Fachbereichs schrittweise auszubauen. Freuen Sie sich auf eine verantwortungsvolle Aufgabe und die Möglichkeit, die Zukunft junger Menschen aktiv mitzugestalten. Berufliche Fortbildungszentren der Bayerischen Wirtschaft (bfz) gGmbH Dienstort: Singen Bewerbungsschluss: 22.12.2026 Aufga­ben­ge­biet Unterstützung der Leitung in allen organisatorischen und koordinativen Aufgabenbereichen im Jugendbereich Koordination und Kontrolle der vertragskonformen Durchführung von Maßnahmen / Projekten mit unterschiedlichen öffentlichen Auftraggebern Teiletatverantwortung Inhaltliche und strukturelle Weiterentwicklung des Fachbereichs Jugend Aufbau und Pflege der Kontakte zu Auftraggebern, Netzwerken und anderen Institutionen Gewinnung, Einarbeitung und Führung der zugeordneten Mitarbeiter*innen Durchführung von Jahresgesprächen Umsetzung des Führungsverständnisses Repräsentation des Fachbereichs gegenüber externen Partnern und lokalen Gremien Mitarbeiterkommunikation im operativen Tagesgeschäft Öffentlichkeitsarbeit in Absprache mit der Leitung Mitwirkung bei Gremien und Arbeitsgruppen Vertrauensvolle Zusammenarbeit mit den Betriebsratsgremien Administrative und organisatorische Aufgaben im Zuständigkeitsbereich Pflege, Anwendung und Verbesserung des Qualitätsmanagements Profil Abgeschlossenes Studium im pädagogischen, sozialwissenschaftlichen oder einer vergleichbaren Fachrichtung Möglichst mit einschlägiger Berufserfahrung im Bildungs- Jugendhilfe oder Arbeitsmarktkontext Erfahrung in der Arbeit mit Jugendlichen und jungen Erwachsenen Ausgeprägte organisatorische Fähigkeiten sowie sicheres Auftreten Eigenverantwortliche, lösungsorientierte und strukturierte Arbeitsweise Kenntnisse der öffentlichen geförderten Bildungs- Arbeitsmarkt- oder Jugendhilfelandschaft sind von Vorteil Wirtschaftliches Denken und Handeln Selbstständige und strukturierte Arbeitsweise Flexibilität und ausgeprägtes Organisationsgeschick Sicherer Umgang mit gängigen MS Office Anwendungen, SAP-Kenntnisse von Vorteil Angebot Flexible und familienfreundliche Arbeitszeitgestaltung, Teilzeitmodelle, Sabbatical 30 Tage Urlaub (bei einer 5-Tage-Woche), 24.12. & 31.12. frei, 2 zusätzliche Bonustage möglich, bezahlte Freistellung zu verschiedenen Anlässen Branchenübliche und tätigkeitsorientierte Vergütung, attraktive soziale Leistungen, vermögenswirksame Leistungen, private Krankenzusatzversicherung, Förderung für Weiterbildungen, Krankengeldzuschuss, Prämien Angebote zur Gesundheitsförderung, JobRad, betriebliche Altersvorsorge und Unfallversicherung modern ausgestattete Arbeitsplätze und eine offene, vertrauensvolle Arbeitsatmosphäre Zusammenarbeit in kleinen Teams, wertschätzende Unternehmenskultur und gleichzeitig die Vorteile einer großen, national und international auftretenden Unternehmensgruppe Sinnstiftende, anspruchsvolle und abwechslungsreiche Tätigkeiten mit viel Gestaltungsspielraum für eigene Ideen, Talente und Stärken Vielfältige berufliche Entwicklungschancen und zahlreiche Schulungsangebote in unserem Weiterbildungscampus Weitere …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "67bbf122fa054253",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/koordinator-m-w-d-im-fachbereich-jugend-at-bildungswerk-der-bayerischen-wirtschaft-bbw-gruppe-4500066954"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "Seniorenbeauftragte/r",
+   "company": "Stadt Friedrichshafen",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/seniorenbeauftragte-r-at-stadt-friedrichshafen-4499328186",
+   "posted": "2026-12-09",
+   "salary": null,
+   "via": null,
+   "description": "Friedrichshafen sucht Sie! Eine dynamische Stadt mit vielen Möglichkeiten – Friedrichshafen ist das wirtschaftliche Zentrum einer attraktiven Region direkt am Bodensee. Wir sind eine moderne Stadtverwaltung, die gesellschaftliche Vielfalt im Alltag lebt und eine Unternehmenskultur der gegenseitigen Wertschätzung pflegt. Rund 1.600 Mitarbeiterinnen und Mitarbeiter unserer Stadtverwaltung sorgen täglich für die Lebensqualität von rund 62.000 Einwohnern. Unterstützen Sie uns dabei. Wir haben im Amt für Gesellschaft, Bildung und Soziales - Abteilung Jugend, Familien und Senioren - zum nächstmöglichen Zeitpunkt folgende Stelle (m/w/d) zu besetzen: Seniorenbeauftragte/r Das Amt für Gesellschaft, Bildung und Soziales gestaltet mit seinem breiten Aufgabenspektrum aktiv das soziale Miteinander in unserer Stadt – und spiegelt damit die Vielfalt unserer Gesellschaft wider. Im Mittelpunkt steht das Ziel, allen Menschen – unabhängig von Alter, Geschlecht, Herkunft oder Lebenssituation – eine gleichberechtigte Teilhabe am städtischen Leben zu ermöglichen. Die Abteilung Jugend, Familien und Senioren der Stadt Friedrichshafen vereint die Offene Kinder- und Jugendarbeit sowie die Familien- und Seniorenarbeit und ist zuständig für das Jugendparlament und den Seniorenbeirat. Der Bereich Familien & Senioren unterstützt Familien in unterschiedlichen Lebenslagen durch Beratung, Informationen und vielfältige Treffangebote und stärkt insbesondere werdende und junge Eltern. Auch Seniorinnen und Senioren finden hier Orientierung und Angebote zur sozialen Teilhabe (bspw. der Seniorentreff Haus Sonnenuhr), Beratung im Alter sowie Anlaufstellen bei Fragen rund um Gesundheit, Wohnen oder persönliche Herausforderungen. Ihre Aufgaben Strategische Konzeptentwicklung mit internen und externen Partnern: Planung, Steuerung, Umsetzung, Evaluation und Weiterentwicklung unter Berücksichtigung seniorenpolitischer und gesellschaftlicher Entwicklungen Planung, Durchführung und Steuerung komplexer Projekte und Zertifizierungsprozesse einschließlich Fördermittelmanagement und Zuschusswesen Geschäftsführung Seniorenbeirat Organisation und Durchführung von Fachveranstaltungen, Vorträgen und Ausstellungen Entwicklung innovativer Maßnahmen zur Verbeserung der Vereinbarkeit von Familie, Beruf und Pflege in Abstimmung mit internen Partnern Vertretung des Aufgabengebietes in der Verwaltung und in Gremien sowie bei externen Partnern Kooperation und Netzwerkarbeit Eine Anpassung des Aufgabengebiets behalten wir uns vor. Ihr Profil Ein abgeschlossenes Hochschulstudium in Sozialer Arbeit, Sozialpädagogik, in einem anderen sozialwissenschaftlichen oder geisteswissenschaftlichem Studiengang oder vergleichbarer Fachrichtung Fundierte pädagogische, psychologische, soziologische und sozialmedizinische Kenntnisse sowie milieu-, lebensweltbezogenes- und gesellschaftsbezogenes Wissen Empathie, Kundenorientierung und Sensibilität im Umgang mit der Zielgruppe sowie eine wertschätzende Kommunikation im Rahmen der Einzelfallberatung Rechtskenntnisse (Sozialgesetzbücher, Pflegegesetze, Betreuungsrecht, etc.) Zielorientierte Leitung und Moderation von Klein- und Großgruppen sowie Gremien unter Einsetzung geeigneter Präsentationstechniken Fähigkeit zu ganzheitlichem und konzeptionellem Denken Hohes Maß an Eigeninitiative und Selbstorganisation sowie Lern- und Leistungsbereitschaft Durchsetzungsstärke, Kritik- und Teamfähigkeit Hohe Fähigkeiten im Bereich der Kommunikation Wir bieten Ihnen Einen (krisen-)sicheren modernen Arbeitsplatz mit einer unbefristeten Tätigkeit in Teilzeit und einem Beschäftigungsumfang von 50 % (19,5 Wochenstunden) Eine leistungsgerechte Vergütung bei Vorliegen der persönlichen und tariflichen Voraussetzungen bis Entgeltgruppe 10 TVöD inklusive Zusatzrente (ZVK), Leistungsentgelt, Vermögenswirksame Leistungen und Jahressonderzahlung. Letztere kann auf Wunsch in bis zu drei freie Tage umgewandelt werden. Ein abwechslungsreiches und interessantes Aufgabengebiet sowie eine …",
+   "extra": {
+    "seniority": "Entry level",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "161a5f16cfc0f891",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/seniorenbeauftragte-r-at-stadt-friedrichshafen-4499328186"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "Intern Human Resources (m/f/d)",
+   "company": "Nestlé",
+   "location": "Singen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/intern-human-resources-m-f-d-at-nestl%C3%A9-4500280188",
+   "posted": "2026-12-09",
+   "salary": null,
+   "via": null,
+   "description": "Welcome to the Home of Food at Nestlé! Together with 220 experts at our Nestlé Product Technology Centre for Food (NPTC Food), we are responsible for the innovation and renovation of culinary products. Every day, we embody the entrepreneurial mindset and transform science into technologies with the aim of delivering tasty and balanced meals with the highest levels of freshness and convenience. Most important facts at a glance Location: Singen, Germany Department: Human Resources Working time: full time Contract: Temporary, Internship (6 months) Start: As soon as possible How You'll Contribute And Help Us Grow As an HR Intern , you will become part of our HR team and gain hands-on experience across a broad range of strategic and operational topics. You will have the opportunity to take ownership of your own tasks and actively contribute to initiatives that shape the employee experience and development of our people. Shape the future of talent and performance: Contribute to the roll-out of a new talent and performance framework, including the preparation and coordination of trainings, communication materials. Enhance the employee experience: Review key moments along the employee journey, such as onboarding, returning from parental leave and offboarding, and help identify and implement opportunities to increase employee satisfaction and engagement. Support talent development: Support succession and development planning activities Develop our leaders: Support Leadership Development activities, with a particular focus on helping new Line Managers succeed in their roles. Experience HR in practice: Support the HR team in day-to-day operational and administrative activities across areas such as time management, compliance, recruitment and the annual performance cycle. Drive Learning & Development: Support Learning & Development activities, including the coordination of trainings, collaboration with employees on development needs, and the implementation of learning initiatives. What Will Make You a Great Fit Educational background: You are currently studying Human Resources, Business Administration, Psychology, Social Sciences or a related field. Passion for people: You are interested in HR, employee development and creating a positive employee experience. Hands-on mindset: You enjoy taking initiative, organizing activities and turning ideas into action. Communication: You communicate confidently and enjoy working with different stakeholders, from employees to Line Managers. Teamwork: You enjoy collaborating with others while also being comfortable taking ownership of your own tasks Digital skills: You are confident using AI tools and curious to explore new digital solutions. Language skills: Fluency in both German and English enables you to communicate effectively with our national and international stakeholders. Ready for the next steps? We look forward to receiving your application. Please apply online and include your earliest possible starting date and the preferred duration of your internship. Become part of something big Nestlé offers endless possibilities for you. We are a leader in nutrition, health and wellness with our brands that are loved around the world. A real opportunity to positively impact the lives of millions. From breakfast to dinner, from medical nutrition to healthy snacks for four-legged friends, from sustainable farming to eco-friendly packaging. So much is already here, now make it even better. In a team of diverse characters learning with and from each other - be a force for good. Show more Show less Seniority level Internship Employment type Internship Industries Food and Beverage Services Referrals increase your chances of interviewing at Nestlé by 2x See who you know",
+   "extra": {
+    "seniority": "Internship",
+    "employment_type": "Internship",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "10709b91a10bf647",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/intern-human-resources-m-f-d-at-nestl%C3%A9-4500280188"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "Projektmanager*in",
+   "company": "kpm3",
+   "location": "Diessenhofen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektmanager-in-at-kpm3-4499874872",
+   "posted": "2026-12-08",
+   "salary": null,
+   "via": null,
+   "description": "Andere haben verrückte Ideen. Wir bauen sie. Baust du mit? Wir suchen Verstärkung für unser kpm3-Team in Diessenhofen: Projektmanager*in – Temporäre Bauten (80–100 %) Vom Pavillon zur Kunstinstallation, vom Messebau zur Museumswelt, vom Modulbau zum Second Life. Wir realisieren als Generalunternehmer aussergewöhnliche Architektur. Kein Projekt wie das andere. Kein Tag nach Schema F. Dein Spielfeld: 70 % Projektmanagement – koordinieren, kalkulieren, verhandeln, organisieren und auf der Baustelle mit anpacken. 30 % Administration & Organisation – unser Team unterstützen und dafür sorgen, dass auch hinter den Kulissen alles rundläuft. Du bringst mit: ▪ Eine Ausbildung oder ein Studium im Bereich Bau, Holz oder Architektur ▪ Technisches Verständnis und Organisationstalent ▪ Neugier, Eigeninitiative und Lust auf Verantwortung ▪ Reisebereitschaft sowie gute Deutsch- und Englischkenntnisse Erste Berufserfahrung? Gerne. Frisch aus der Ausbildung oder dem Studium? Genauso gerne. Was dich bei uns erwartet? Aussergewöhnliche Projekte, kurze Wege, flexible Arbeitszeiten, persönliche Entwicklungsmöglichkeiten und ein Team, das gemeinsam anpackt. 📍 Diessenhofen, Schweiz 📩 Deine Bewerbung mit Motivationsschreiben an info@kpm3.com Wir freuen uns auf dich! kpm3 – integrate connect build #kpm3 #JoinOurTeam #Projektmanagement #TemporäreBauten #Architektur #WirSuchenDich Show more Show less Seniority level Entry level Employment type Other Industries Construction Referrals increase your chances of interviewing at kpm3 by 2x See who you know",
+   "extra": {
+    "seniority": "Entry level",
+    "employment_type": "Other",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "9a0f0bd0148a5c05",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektmanager-in-at-kpm3-4499874872"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "Fachspezialisten/-in Qualitäts- und Prozessmanagement",
+   "company": "Klinik St. Katharinental",
+   "location": "Diessenhofen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/fachspezialisten-in-qualit%C3%A4ts-und-prozessmanagement-at-klinik-st-katharinental-4500290087",
+   "posted": "2026-12-09",
+   "salary": null,
+   "via": null,
+   "description": "Im Zuge der Weiterentwicklung unseres Qualitätsmanagements und der gezielten Vorbereitung auf das EFQM-Assessment suchen wir zur Verstärkung unseres Direktionsstabs ab sofort oder nach Vereinbarung eine/n Fachspezialisten/-in Qualitäts- und Prozessmanagement 60-100% Sie übernehmen Mitwirkung bei der Weiterentwicklung des klinikinternen Qualitätsmanagements sowie bei der Vorbereitung und Umsetzung der EFQM-Rezertifizierung Initiierung, Planung, Koordination und Evaluation von Verbesserungsmassnahmen und -prozessen im Rahmen der klinikinternen KVP-Prozesse Begleitung und Unterstützung der Klinikdirektionsmitglieder bei der Entwicklung, Umsetzung und nachhaltigen Verankerung von Optimierungsvorhaben Entwicklung, Überarbeitung und Pflege von Konzepten, Richtlinien, Prozessbeschreibungen und weiteren organisatorischen Grundlagen Unterstützung bei der systematischen Erfassung, Auswertung und Aufbereitung von Qualitäts- und Prozesskennzahlen. Förderung einer kontinuierlichen Verbesserungs- und Qualitätskultur sowie Unterstützung der Mitarbeitenden und Führungskräfte bei der Umsetzung entsprechender Vorhaben Sie bringen mit Abgeschlossene höhere Ausbildung im Gesundheitswesen mit Schwerpunkt im Qualitäts- und Prozessmanagement Kenntnisse in Qualitätsmanagementsystemen, idealerweise EFQM, sowie in Methoden des kontinuierlichen Verbesserungsprozesses (KVP) Hohe Selbstständigkeit, Eigeninitiative und Umsetzungsstärke Ausgeprägte Kommunikations- und Moderationskompetenz sowie Freude an der bereichsübergreifenden Zusammenarbeit Stilsicheres Deutsch und eine adressatengerechte schriftliche Ausdrucksfähigkeit. Sicherer Umgang mit gängigen EDV-Anwendungen Darauf dürfen Sie sich freuen Ein vielseitiges Aufgabengebiet mit viel Eigenverantwortung und Fokus auf Teamwork wartet. Wir sind ein modernes, erfolgreiches und zukunftsorientiertes Unternehmen - auf Wunsch mit Parkplatz, sehr guter ÖV-Anbindung, firmeneigener Kita und gutem Personalrestaurant. Ihre Kontaktperson «Ich freue mich darauf, Sie kennenzulernen und Ihnen mehr über die Stelle und unser Team zu erzählen. Melden Sie sich gerne bei mir.» Dr. med. Stefan Goetz COO Reha +41 58 144 95 78 Die Klinik St. Katharinental stellt sich vor Die Klinik St. Katharinental in Diessenhofen ist ein Unternehmen der Spital Thurgau AG mit insgesamt 132 Betten. In historischer Umgebung des ehemaligen Klosters bieten wir die Bereiche muskuloskelettale, internistische, onkologische und geriatrische Rehabilitation, Akutrheumatologie sowie Langzeitpflege an. Jährlich betreuen wir rund 1’700 stationäre Rehabilitationspatienten und erbringen ein umfangreiches ambulantes Angebot. Neben der einmaligen Lage direkt am Rhein warten eine wertschätzende Kultur, multiprofessionelle Zusammenarbeit, umfangreiche Aus- und Weiterbildungsmöglichkeiten sowie attraktive Lohn- und Sozialleistungen. Als Mitarbeitende der Klinik St. Katharinental profitieren wir von den Benefits der Spital Thurgau AG. Wir bevorzugen Direktbewerbungen, Stellenvermittler verzichten bitte auf eine Kontaktaufnahme. ALLE UNSERE OFFENEN STELLEN Show more Show less Seniority level Not Applicable Employment type Part-time Industries Administrative and Support Services Referrals increase your chances of interviewing at Klinik St. Katharinental by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "dbf90f699a32e527",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/fachspezialisten-in-qualit%C3%A4ts-und-prozessmanagement-at-klinik-st-katharinental-4500290087"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "HR Beraterin / HR Berater",
+   "company": "Kantonsspital Winterthur",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/hr-beraterin-hr-berater-at-kantonsspital-winterthur-4499340318",
+   "posted": "2026-12-09",
+   "salary": null,
+   "via": null,
+   "description": "Du bist eine dienstleistungsorientierte, motivierte und engagierte Persönlichkeit und möchtest als HR Beraterin / HR Berater einiges mitgestalten? Dann bewirb dich auf diese Stelle in unserem Team. So sind wir gemeinschaftlich persönlich & fair einzigartig fortschrittlich Deine Aufgaben Du bist von A bis Z für dein zugeteiltes Bereichsportfolio zuständig und betreust die Linienvorgesetzten sowie die Mitarbeitenden in allen HR relevanten Themen Gemeinsam mit dem HR-Shared-Services-Team bist du für den gesamten Employee Life Cycle, von der Rekrutierung bis zum Austritt verantwortlich Du berätst und begleitest die Linie in arbeitsrechtlichen Prozessen und stellst eine professionelle Abwicklung sicher Dank deiner Beratungskompetenz in Personalprozessen unterstützt und schulst du Führungskräfte sowie Mitarbeitende kompetent Mit deiner Expertise gestaltest du unsere Personalprozesse und HR-Projekte aktiv mit und entwickelst sie weiter Am Dienstag und Freitag wünschen wir uns deine Präsenz vor Ort, an den übrigen Tagen ist nach Absprache im Team ein Homeoffice-Tag pro Woche möglich Dein Profil Für diese sehr anspruchsvolle und vielseitige Tätigkeit bringst du eine abgeschlossene Ausbildung als HR-Fachperson und mehrjährige Berufserfahrung in einer vergleichbaren Funktion mit Erfahrung im Gesundheitswesen und im Arbeitsrecht (insbesondere öffentliches Recht) sind von grossem Vorteil Du kommunizierst stilsicher, bist pflichtbewusst, dienstleistungsorientiert und schätzt die Zusammenarbeit im Team Dank deiner ausgeprägten Sozialkompetenz, deiner strukturierten und effizienten Arbeitsweise und deiner Diskretion behältst du auch in hektischen Situationen stets den Überblick und kommst durch deinen selbstbewussten und respektvollen Auftritt mit allen Hierarchiestufen zurecht Weiter besitzt du sehr gute MS-Office-Kenntnisse und hast idealerweise Erfahrung mit SAP SuccessFactors und der Personaleinsatzplanungssoftware PEP Polypoint Hast du noch Fragen? Gerne Kannst Du Dich Bei Mir Melden Isabelle Hess Leiterin HR Beratung Tel. 052 266 20 91 Show more Show less Seniority level Not Applicable Employment type Full-time Industries Hospitals and Health Care Referrals increase your chances of interviewing at Kantonsspital Winterthur by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "618c1cd8abdb571d",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/hr-beraterin-hr-berater-at-kantonsspital-winterthur-4499340318"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "Marketing & Eventkoordination",
+   "company": "Ceruno AG",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/marketing-eventkoordination-at-ceruno-ag-4497944628",
+   "posted": "2026-12-09",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "bbe2558a75a8a2a8",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/marketing-eventkoordination-at-ceruno-ag-4497944628"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "Assistenz Regionenbüro w/m/d",
+   "company": "fenaco",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/assistenz-regionenb%C3%BCro-w-m-d-at-fenaco-4499343558",
+   "posted": "2026-12-09",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "1a6ce809a7ef2a89",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/assistenz-regionenb%C3%BCro-w-m-d-at-fenaco-4499343558"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "Event Managerin / Event Manager",
+   "company": "Kantonsspital Winterthur",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/event-managerin-event-manager-at-kantonsspital-winterthur-4499337605",
+   "posted": "2026-12-09",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "189faee828357b2c",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/event-managerin-event-manager-at-kantonsspital-winterthur-4499337605"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "Executive Assistant and Office Engagement Coordinator (4-Day Workweek, Fri off) - 0.8 FTE",
+   "company": "AGCO Corporation",
+   "location": "Neuhausen, Schaffhausen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/executive-assistant-and-office-engagement-coordinator-4-day-workweek-fri-off-0-8-fte-at-agco-corporation-4490249329",
+   "posted": "2026-12-09",
+   "salary": null,
+   "via": null,
+   "description": "Not everyone can claim to feed the world, but it is part of our every day. Behind everything we do for our farmers, there is one AGCO team making it happen. We are proud to put our curiosity to work, building a better and more sustainable world. Join our extraordinary team today! Be the person who keeps the Neuhausen European Headquarter office thriving and colleagues connected. This varied, high-trust 80% role combines proactive site-lead support with hands-on ownership of workplace operations and employee experience. You will anticipate priorities, coordinate calendars and administrative processes, support governance activities, deliver seamless European Works Council and leadership meetings, and create a welcoming workplace. The position is based on site in Neuhausen for a minimum of three out of four working days each week and does not require regular business travel. Your Impact Site-lead support: Provide proactive, confidential administrative support to the Neuhausen Site Lead, including calendar coordination, appointments, presence planning, delegated requests and follow-up on priorities. Leadership administration: Support selected senior stakeholders with expenses, mobility-related administration, approvals and other recurring coordination needs. Governance and compliance: Coordinate legally reviewed wet-ink and electronic signatures, notarizations, apostilles, authorized-signatory registrations and circular resolutions. Finance and business administration: Create purchase orders, process invoices, support expense-system administration, handle delegated time approvals and coordinate tax-related documentation and attendance data. Leadership meetings: Plan annual and recurring leadership meetings, including participant logistics, rooms, catering, technology, interpretation, translations, materials and minutes. Provide monthly meeting coordination support for the visiting SVP Fendt/Valtra, including scheduling, participant coordination and on-site meeting arrangements. Office management: Run day-to-day Neuhausen office services, supplies, kitchens, mail and restricted deliveries; administer workplace and courier systems and coordinate IT or audiovisual support. Act as a trusted, responsive interface for leaders, employees, visitors, suppliers and external partners. Employee engagement, culture and office experience: Proactively drive employee engagement actions in alignment with the local HR Business Partner. Own the Neuhausen office experience in partnership with the RTO volunteer group and Facility Manager, and coordinate All Hands meetings, staff events, hospitality, communications and workplace-improvement initiatives. Your Experience And Qualification Several years of experience in executive assistance, office management or a comparable high-trust coordination role. Experience could also be gained in hospitality management sector. Demonstrated success supporting site or senior leaders and handling calendars, priorities and confidential information Experience with office operations, vendors, events, invoices, purchase orders, and governance-related administration. Advanced Microsoft 365 skills; confidence learning systems such as ServiceNow, SRM, expense, workplace-booking and courier platforms Fluent English and German; additional languages are an advantage Availability for an 80% workload, working on site in Neuhausen for at least three of the four working days each week. Relevant commercial or business qualification; a bachelor’s degree or equivalent experience is preferred Your Benefits Health Insurance Support: AGCO contributes CHF 250 per month toward your private health insurance Market-competitive compensation package including a variable pay component Attractive pension plan Highly international work environment in a future proof industry Your Workplace The work schedule is ideally Monday through Thursday, fostering close collaboration and teamwork with your amazing colleagues. The office is conveniently …",
+   "extra": {
+    "seniority": "Associate",
+    "employment_type": "Full-time",
+    "applicants": "73 applicants"
+   },
+   "id": "21d9395d3eb794ff",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/executive-assistant-and-office-engagement-coordinator-4-day-workweek-fri-off-0-8-fte-at-agco-corporation-4490249329"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "Verwaltungsleiter/in",
+   "company": "Kanton St.Gallen",
+   "location": "Wattwil, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/verwaltungsleiter-in-at-kanton-st-gallen-4499029063",
+   "posted": "2026-12-08",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "0fb49d25f722a9c2",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/verwaltungsleiter-in-at-kanton-st-gallen-4499029063"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "Projektassistentin / Projektassistent 80%",
+   "company": "Bildungsdirektion Kanton Zürich",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektassistentin-projektassistent-80%25-at-bildungsdirektion-kanton-z%C3%BCrich-4499033148",
+   "posted": "2026-12-08",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "5a95045d63ceabf8",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektassistentin-projektassistent-80%25-at-bildungsdirektion-kanton-z%C3%BCrich-4499033148"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "Recruiter",
+   "company": "SoTalent",
+   "location": "Bazenheid, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/recruiter-at-sotalent-4497499081",
+   "posted": "2026-12-08",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "7151a8811d63b04a",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/recruiter-at-sotalent-4497499081"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "Global PLM Coordinator (m/w/d)",
+   "company": "ifm",
+   "location": "Tettnang, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/global-plm-coordinator-m-w-d-at-ifm-4497461782",
+   "posted": "2026-12-08",
+   "salary": null,
+   "via": null,
+   "description": "Nur das, was man liebt, macht man wirklich mit 100% Leidenschaft und Herzblut. Als potenzieller Arbeitgeber fordern wir dazu auf, das zu tun, was man liebt. Und wir bieten dafür das Spielfeld. In einem internationalen, innovativen Unternehmen, in dem jede:r persönliche Stärken und Leidenschaften ausleben kann. Mit einer Arbeit, die sinnvoll ist, mit vielfältigen Aufgabenbereichen, Respekt, Offenheit, Vielfalt, Mut und Wertschätzung sowie viel Freiraum, sich weiterzuentwickeln. Denn bei ifm zu arbeiten heißt: Do what you love. Global PLM Coordinator (m/w/d) Kennziffer: 979 Die Aufgabe Business Partner für nicht serienfreie Artikel sowie Koordination von Muster- und Vorserienbauten am Campus Bodensee für die internationalen Divisionen Bearbeitung und Koordination von Produktänderungen im Rahmen von Produktneuanläufen sowie im Serienprozess Analyse, Gestaltung und kontinuierliche Optimierung bestehender Product-Lifecycle-Management- und Anlaufprozessen unter Berücksichtigung von Effizienz-, Qualitäts- und Kostenaspekten Zentraler Ansprechpartner für nationale und internationale Logistikkoordinatoren bei Fragen zu Prozessen, Governance, Standards und Methoden im Product Lifecycle Management Steuerung der standortübergreifenden Prozessgovernance sowie Sicherstellung der einheitlichen Anwendung definierter Standards und Prozesse innerhalb des internationalen Netzwerks Vorbereitung, Moderation und Nachbereitung von Regelmeetings im internationalen PLM-Umfeld Überführung von Projektergebnissen in nachhaltige operative Prozesse sowie Sicherstellung einer erfolgreichen Implementierung im Tagesgeschäft Das Profil Abgeschlossenes betriebswirtschaftliches Studium, idealerweise mit Schwerpunkt Supply Chain Management oder mehrere Jahre Berufserfahrung Erfahrung im Projektmanagement, idealerweise im Product Lifecycle Management Teamfähigkeit, Flexibilität sowie ein hohes Maß an Verantwortungsbewusstsein Analytische und prozessorientierte Denkweise sowie eine eigenverantwortliche und selbstständige Arbeitsweise Sehr gute Deutsch- und Englischkenntnisse (mindestens B2, idealerweise C1) Erfahrung im Umgang mit ERP-Systemen, idealerweise in SAP Wir Bieten Sicherheit eines international tätigen Familienunternehmens Vielseitiges Aufgabenfeld mit der Möglichkeit zur individuellen Weiterentwicklung je nach Vorkenntnissen und Interessen Individuelle fundierte Einarbeitung Flexible Arbeitszeiten mit Gleitzeitkonto sowie attraktive Home Office- & Remote-Angebote Unternehmensprämie, Weihnachts- und Urlaubsgeld Betriebliches Gesundheitsmanagement und diverse Fitness- und Sportangebote Weitere attraktive Angebote wie gemeinsame Events, Firmenfeiern, Sportveranstaltungen, Bike Leasing, Corporate Benefits, Betriebsrestaurant, Kinderferienbetreuung, Betriebliche Altersvorsorge, Berufsunfähigkeitsversicherung u.v.m. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Automation Machinery Manufacturing Referrals increase your chances of interviewing at ifm by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "7503b9699adf148f",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/global-plm-coordinator-m-w-d-at-ifm-4497461782"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "Quality Spezialist Digital Technology (w/m/d)",
+   "company": "Takeda",
+   "location": "Singen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/quality-spezialist-digital-technology-w-m-d-at-takeda-4491113363",
+   "posted": "2026-12-08",
+   "salary": null,
+   "via": null,
+   "description": "By clicking the “Apply” button, I understand that my employment application process with Takeda will commence and that the information I provide in my application will be processed in line with Takeda’s Privacy Notice and Terms of Use. I further attest that all information I submit in my employment application is true to the best of my knowledge. Job Description: Schreibe Geschichte. Gestalte die Zukunft.: : Du bist auf der Suche nach einem patientenorientierten, innovationsgetriebenen Unternehmen, das dich inspiriert und deine Karriere fördert? Dann nimm deine Zukunft in die Hand und werde Teil von Takeda als Quality Spezialist Digital Technology: : (w/m/d): Zur Verstärkung unseres Quality-Teams am Standort Singen suchen wir eine engagierte Persönlichkeit (w/m/d) mit Erfahrung im GMP-regulierten Umfeld und fundierten Kenntnissen in der IT-Qualitätssicherung und Computer System Validation (CSV). In dieser Rolle unterstützt Du die Implementierung, Validierung und den Betrieb GMP-relevanter IT-Systeme und Automatisierungslösungen. Dabei stellst Du die Einhaltung regulatorischer Anforderungen sowie interner Qualitätsstandards sicher und arbeitest eng mit verschiedenen Fachabteilungen und Projektteams zusammen. Was du beitragen wirst: QA-Ansprechpartner für GMP-Bereiche und Projektteams bei der Einführung, Änderung und Nutzung GMP-relevanter IT-Systeme, Automatisierungslösungen und neuer digitaler Anwendungen. QA-seitige Begleitung computergestützter Systeme über ihren Lebenszyklus – von der Bewertung der GMP-Relevanz und der Festlegung eines risikobasierten Validierungsansatzes über Änderungen und periodische Bewertungen bis zur Außerbetriebnahme. Frühzeitige Bewertung digitaler Vorhaben hinsichtlich ihrer beabsichtigten Nutzung, betroffener Prozesse und Daten, möglicher Qualitätsrisiken sowie der erforderlichen QA-Aktivitäten. QA-Vertretung in Projektteams zur Implementierung oder wesentlichen Änderung von IT-Systemen, digitalen Technologien und – in Zusammenarbeit mit den zuständigen Fachkollegen – Automatisierungslösungen. Beratung von Fachbereichen und Projektteams bei der Erstellung von Anforderungen, Risikoanalysen und Validierungsunterlagen, beispielsweise Validierungsplänen, URS, FMEA und Validierungsberichten. Prüfung und Genehmigung von CSV- und anderen qualitätsrelevanten Projektdokumenten entsprechend geltenden internen Verfahren. Bewertung von Anforderungen an Datenintegrität, Nachvollziehbarkeit und Datenflüsse, insbesondere bei Schnittstellen und systemübergreifenden digitalen Prozessen; Abstimmung mit den jeweils verantwortlichen Fach-, IT/OT- und Governance-Funktionen. QA-Unterstützung bei qualitätsrelevanten Änderungen, Abweichungen, Maßnahmen und periodischen Bewertungen GMP-relevanter Systeme. Mitwirkung an der Erstellung und Aktualisierung des IT-Validierungsmasterplans sowie an einheitlichen QA-Vorgehensweisen, Vorlagen und Entscheidungskriterien für digitale Vorhaben. Aufbau und Austausch von Wissen zu IT-Systemen, Automatisierung und digitalen Technologien innerhalb des Teams; Übernahme systemübergreifender Aufgaben und definierter Vertretungen entsprechend Einarbeitung und Qualifikation. In dieser Position berichtest du an den Team Lead IT QA. Was du zu Takeda mitbringst: Abgeschlossenes Ingenieur-, Informatik- oder naturwissenschaftliches Studium oder technische Ausbildung mit mehrjähriger Berufserfahrung Praktische Erfahrung in der Qualitätssicherung GMP-relevanter computergestützter Systeme, insbesondere in IT-QA, CSV und der Mitarbeit an Einführungs- oder Änderungsprojekten in der Pharmaindustrie Fundierte Kenntnisse der für die Aufgabe einschlägigen EU-GMP-Anforderungen, insbesondere zu computergestützten Systemen und Validierung, sowie der Grundsätze von Datenintegrität und pharmazeutischem Qualitätsrisikomanagement. Kenntnis von ISPE GAMP 5 als praxisorientierter Leitlinie für einen risikobasierten Umgang mit GxP-computergestützten Systemen. Erfahrung mit der risikobasierten Bewertung und …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "487f5fa36cd6e434",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/quality-spezialist-digital-technology-w-m-d-at-takeda-4491113363"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "System Administrator (m/w/d) Netzwerk",
+   "company": "SEITENBAU GmbH",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/system-administrator-m-w-d-netzwerk-at-seitenbau-gmbh-4500257627",
+   "posted": "2026-12-09",
+   "salary": null,
+   "via": null,
+   "description": "Du fühlst dich Im Linux-Umfeld zu Hause? Du arbeitest mit Begeisterung daran, den Netzwerk- und Serverbetrieb sicherzustellen und stetig zu optimieren? Dann bist du bei uns genau richtig! Für unseren Standort in Konstanz suchen wir ab sofort Unterstützung für unser 15-köpfiges IT-Service Team. Deine Aufgaben Du übernimmst die Betreuung und Konfiguration der bestehenden IT Landschaft und hast Lust darauf diese weiter voranzutreiben. Du bist mitverantwortlich für den reibungslosen Betrieb unserer IT-Infrastruktur. Du bringst deine Ideen ein, um die Virtualisierung der IT-Infrastruktur mittels Proxmox ständig weiterzuentwickeln. Du wirkst bei der Automatisierung bestehender Abläufe mit. Du unterstützt deine Kolleg:innen im Second- & Third -Level-Support. Das bringst du mit Eine abgeschlossene Ausbildung oder ein Studium im IT-Bereich oder fundierte IT-Kenntnisse als Quereinsteiger:in Begeisterung dafür, dich in Bereichen wie Netzwerktechnik, Server und Virtualisierungen sowie in Daten- und Netzsicherheit einzubringen und deine Ergebnisse zu dokumentieren Kenntnisse im Umgang mit Linux im Serverumfeld Hohe Motivation, dir durch vielseitige Weiterbildungsmöglichkeiten schnell neue Fähigkeiten anzueignen und Verantwortung zu übernehmen Freude daran, dich mit allen Komponenten eines Firmen-Netzwerks (WAN, LAN, WLAN, Routing, VPN) auseinanderzusetzen Kommunikationsstärke und Freude am Austausch mit internen und externen Stakeholdern über Tickets, Telefon und Mail Idealerweise erste Erfahrungen mit Automatisierungstools wie beispielsweise Ansible Teamorientiertes Denken und eine selbstständige Arbeitsweise Sehr gute Deutschkenntnisse in Wort und Schrift (mind. C1) Das bieten wir dir Als Teil eines selbstorganisierten Teams von 15 Personen kannst du dich stetig weiterentwickeln und deine kreativen Ideen einbringen. Deine Arbeitszeiten kannst du in Abstimmung mit deinem Team flexibel, ohne Kernzeiten gestalten. Du hast kurze Entscheidungswege und eine Zugehörigkeit: Bei SEITENBAU bist du kein Einzelkämpfer, sondern arbeitest im Team. Du trittst in ein wachsendes Unternehmen mit langfristiger Perspektive ein. Um optimale Arbeitsbedingungen zu ermöglichen, setzen wir uns für dich und deine Familie ein. Umfangreiche Benefits runden unser Angebot ab. Kontakt Deine Ansprechpartner:innen für Recruiting & Ausbildung Andre Lämmlen karriere@seitenbau.com Jonas Moser karriere@seitenbau.com Marie Braun karriere@seitenbau.com Katharina Mohring karriere@seitenbau.com Über uns SEITENBAU ist ein inhabergeführtes Unternehmen, das es seit 1996 gibt. Bei SEITENBAU arbeiten mehr als 300 kreative Köpfe an verschiedensten Softwarelösungen in Scrum Teams. Offene Kommunikation, vertrauensvolle Zusammenarbeit und eine gesunde Mischung aus Praxisbewährtem und cutting edge - das ist das Credo, nach dem wir erfolgreich und mit Spaß arbeiten. Falls du noch mehr über SEITENBAU erfahren möchtest - und das aus Mitarbeitersicht- besuch doch mal unsere kununu Seite. Show more Show less Seniority level Associate Employment type Full-time Industries IT Services and IT Consulting and Software Development Referrals increase your chances of interviewing at SEITENBAU GmbH by 2x See who you know",
+   "extra": {
+    "seniority": "Associate",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "ffab1c26d4d4f111",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/system-administrator-m-w-d-netzwerk-at-seitenbau-gmbh-4500257627"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "Dynamics 365 Technical Consultant (m/w/d)",
+   "company": "Rocken®",
+   "location": "Romanshorn, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/dynamics-365-technical-consultant-m-w-d-at-rocken%C2%AE-4499039176",
+   "posted": "2026-12-08",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "cb7d859720fd7307",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/dynamics-365-technical-consultant-m-w-d-at-rocken%C2%AE-4499039176"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "Projektleiter:in Prozess- und Anlagenautomation (m/w/d)",
+   "company": "Rocken®",
+   "location": "Eschlikon, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-in-prozess-und-anlagenautomation-m-w-d-at-rocken%C2%AE-4499357265",
+   "posted": "2026-12-09",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "55008eca94d01955",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-in-prozess-und-anlagenautomation-m-w-d-at-rocken%C2%AE-4499357265"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "Senior Lead Solution Architect",
+   "company": "avasis GmbH",
+   "location": "Berneck, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/senior-lead-solution-architect-at-avasis-gmbh-4499822675",
+   "posted": "2026-12-09",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "dc62f064abd30f2d",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/senior-lead-solution-architect-at-avasis-gmbh-4499822675"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "Product Manager Wireless Connectivity 100 %",
+   "company": "HUBER+SUHNER",
+   "location": "Herisau, Appenzell Outer-Rhoden, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/product-manager-wireless-connectivity-100-%25-at-huber%2Bsuhner-4497910473",
+   "posted": "2026-12-09",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "9901fcd40840ad2f",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/product-manager-wireless-connectivity-100-%25-at-huber%2Bsuhner-4497910473"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "Manager, QC Operations (eLIMS CoE)",
+   "company": "Johnson & Johnson MedTech",
+   "location": "Schaffhausen, Schaffhausen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/manager-qc-operations-elims-coe-at-johnson-johnson-medtech-4500007987",
+   "posted": "2026-12-08",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "e2c571f8b55832d1",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/manager-qc-operations-elims-coe-at-johnson-johnson-medtech-4500007987"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "Dipl. Exp. Anästhesiepflege HF (NDS) (a) 60-100%",
+   "company": "Hirslanden Klinik Stephanshorn",
+   "location": "9016 St. Gallen",
+   "country": "CH",
+   "url": "https://ohws.prospective.ch/public/v1/jobs/50bfc470-8410-4ad3-9a80-0093ade717c3",
+   "posted": "2026-12-09",
+   "salary": null,
+   "via": null,
+   "description": "So wurden wir auch von der Financial Times im Jahr 2021 als einer der \\<\\<Leader in <em>Diversity</em>\\>\\> der Gesundheitsbranche in Europa ausgezeichnet. #anä #pflege-ostschweiz\n<br />\n**Die Hirslanden-Gruppe** ist das grösste medizinische Netzwerk der Schweiz.",
+   "extra": {
+    "canton": "SG",
+    "query": "Chancengleichheit",
+    "workload": "60-100 %",
+    "permanent": true,
+    "jobroom_id": "5a78e47f-afb6-4e22-94a1-25dc9a2571a4"
+   },
+   "id": "d5cd266f4e536cbd",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://ohws.prospective.ch/public/v1/jobs/50bfc470-8410-4ad3-9a80-0093ade717c3"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "title": "Doctoresse/Médecin au recrutement à Mels",
+   "company": "Armée suisse - Base logistique de l'armée BLA",
+   "location": "8887 Mels",
+   "country": "CH",
+   "url": "https://ohws.prospective.ch/public/v1/jobs/30231599-447f-4641-84ef-7465235530cb",
+   "posted": "2026-12-09",
+   "salary": null,
+   "via": null,
+   "description": "**Mels \\| 40-50% \\|**\n****Ce à quoi vous pouvez contribuer****\n<br />\n* Exécution en toute autonomie d'examens médicaux auprès des conscrits\n* <em>Évaluation</em> de l'aptitude au service pour le service militaire et la protection civile\n* Direction d'une commission de visite sanitaire chargée de statuer sur",
+   "extra": {
+    "canton": "SG",
+    "query": "Evaluation",
+    "workload": "20-50 %",
+    "permanent": true,
+    "jobroom_id": "bde54627-9a1e-4e53-93f0-72f726004c7a"
+   },
+   "id": "34aa3d83e7b895cf",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://ohws.prospective.ch/public/v1/jobs/30231599-447f-4641-84ef-7465235530cb"
+   },
+   "first_seen": "2026-12-09"
+  }
+ ]
+}
