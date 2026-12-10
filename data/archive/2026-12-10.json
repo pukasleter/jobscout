@@ -1,0 +1,624 @@
+{
+ "generated_at": "2026-12-10T15:30:44+00:00",
+ "stats": {
+  "raw_per_source": {
+   "arbeitsagentur": 223,
+   "google_jobs": "deaktiviert",
+   "linkedin": 250,
+   "jobroom": 27
+  },
+  "excluded": 366,
+  "unique": 116,
+  "new": 25,
+  "carried_over": 0
+ },
+ "errors": {},
+ "jobs": [
+  {
+   "title": "Fremdsprachsekretär*in am Fachbereich Linguistik (w/m/d)",
+   "company": "Universität Konstanz",
+   "location": "78464 Konstanz",
+   "country": "DE",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19772-9a5mefzvda-S",
+   "posted": null,
+   "salary": null,
+   "via": null,
+   "description": "# Fremdsprachsekretär*in am Fachbereich Linguistik (w/m/d)\n### ### (Teilzeit 25 %, bis E 9a TV-L)\n**Kennziffer 2026/243. Die Stelle ist zum 01.04.2027 unbefristet zu besetzen.**\nDie Universität Konstanz ist eine dynamische und international erfolgreiche Forschungsuniversität mit etwa 10.000 Studierenden. Die Architektur der Campusuniversität fördert die interdisziplinäre Kooperation sowie die Gemeinschaft der Forschenden, Lehrenden und Studierenden. Die Universität Konstanz wird seit 2006 im Rahmen der Exzellenzstrategie gefördert.\nMit rund 3.500 Mitarbeitenden gehört die Universität Konstanz zu den größten Arbeitgebern der Region. In einer der schönsten Gegenden Deutschlands bieten wir flexible Arbeitszeitmodelle, vielfältige Weiterbildungs- und Gesundheitsangebote sowie attraktive Möglichkeiten zur Familienförderung.\nDie Stelle ist im Fremdsprachensekretariat der **Romanistischen Linguistik** bei Prof. Dr. Andrea Pešková im Fachbereich Linguistik angesiedelt.\n## Ihre Aufgaben\n- Allgemeine Sekretariatsaufgaben in den zugewiesenen Arbeitsgruppen\n- Verwaltung der Haushalts- und Drittmittelkonten\n- Verwaltungs- und Kommunikationsaufgaben in deutscher, englischer und einer weiteren modernen Fremdsprache\n- Vorbereiten von Verträgen, Organisation des Laborzugangs\n- Erledigung von Schriftverkehr in deutscher, englischer und einer weiteren Sprache\n- Organisation von Veranstaltungen\n- Betreuung von Webseiten\n## Ihr Profil\n- Abgeschlossene Ausbildung als Fremdsprachensekretär*in oder gleichwertige Kenntnisse und Erfahrungen\n- Beherrschung der gängigen Office-Software (Word, Excel, PowerPoint etc.) sowie sicherer Umgang mit dem Internet\n- Sichere Beherrschung der deutschen und englischen Sprache in Wort und Schrift\n- Gute Kenntnisse einer weiteren, für den Fachbereich Linguistik relevanten Sprache\n- Fähigkeit zum selbständigen und zuverlässigen Arbeiten\n- Organisationsgeschick\n- Soziale Kompetenz und ein freundliches Auftreten\n## Wir bieten Ihnen\n- Eine vielseitige und verantwortungsvolle Tätigkeit\n- Ein offenes, motiviertes und sehr kollegiales Team\n- Die kurzen Wege der Campus-Universität, die ein kommunikationsförderliches Umfeld schaffen\n- Fortbildungsangebote der Personalentwicklung sowie der Gesundheits- und Familienförderung\n- Angebote des Hochschulsports Hansefit/epassi und Corporate Benefits\n- Familienfreundlichkeit\n- Region mit hohem Freizeitwert\n- Zuschuss zum JobTicket BW, Deutschlandticket\n- Betriebliche Altersvorsorge (VBL)\n- Eingruppierung nach den tariflichen Bestimmungen des TV-L (je nach den persönlichen Voraussetzungen bis Entgeltgruppe 9a)\n[](https://www.uni-konstanz.de/personalabteilung/stellenangebote-1/die-universitaet-konstanz-als-arbeitgeberin/)\nBei Rückfragen steht Ihnen die Fachbereichsreferentin Frau Dr. Anika Lloyd-Smith, <referat.linguistik@uni-konstanz.de>, gerne als Ansprechperson zur Verfügung.\nWir freuen uns auf Ihre Bewerbung bis zum **10.01.2027** über unser [Online-Bewerbungsportal](https://stellen.uni-konstanz.de/de/jobposting/8fa6b9d30b5664f2e6d8d744122f0ef91f807b970/apply).\nDie Universität Konstanz engagiert sich für Gleichstellung, Diversity sowie die Vereinbarkeit von Beruf und Familie. Menschen mit einer Schwerbehinderung werden bei entsprechender Eignung vorrangig eingestellt (<sbv@uni-konstanz.de>, +49 7531 88-4016).",
+   "extra": {
+    "refnr": "19772-9a5mefzvda-S",
+    "query": "Gleichstellung",
+    "befristung": null,
+    "arbeitszeit": null
+   },
+   "id": "5129249f0d394d27",
+   "sources": [
+    "arbeitsagentur"
+   ],
+   "links": {
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19772-9a5mefzvda-S"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Pädagogische oder pflegerische Fachkraft (w/m/d)",
+   "company": "ZfP Südwürttemberg",
+   "location": "88214 Ravensburg, Württemberg",
+   "country": "DE",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19200-yfdw2lvqra-S",
+   "posted": null,
+   "salary": null,
+   "via": null,
+   "description": "Gute Arbeit. Faire Bezahlung. Tolle Benefits. Verlässlichkeit. Und viel Potenzial zur Weiterentwicklung. Das zeichnet das ZfP Südwürttemberg als Arbeitgeber in Psychiatrie und Psychosomatik aus.\nWir möchten Sie in unserem Team willkommen heißen, und zwar als\n# Pädagogische oder pflegerische Fachkraft (w/m/d)\n### Gemeindepsychiatrie Ravensburg-Bodensee in Ravensburg\nKennziffer: W132/26\nDiese Stelle ist unbefristet in Voll- oder Teilzeit zum nächstmöglichen Zeitpunkt in der Abteilung Anode in Ravensburg zu besetzen.\n### Das erwartet Sie\nDie Anode unterstützt in der Teilhabe beeinträchtigte suchtkranke Menschen in der besonderen Wohnform im Rahmen der Eingliederungshilfe. Die Unterstützungsleistungen erfolgen in Form von Basisversorgung, Assistenzleistungen im Wohn- und Sozialraum (AWS) und Pflegeleistungen.\n### Ihre Aufgaben\n- Sicherstellung der Basisversorgung im Rahmen von Schicht- und Bereitschaftsdiensten\n- Verantwortung als koordinierende Bezugsperson\n- Individuelle Assistenzleistungen\n- Maßnahmen der einfachsten Behandlungspflege\n- Krisenmanagement\n- Dokumentation im elektronischen Dokumentationssystem\n- Kooperation mit den Netzwerkpartnern\n### Das bringen Sie mit\n- Erfahrung in der Arbeit mit suchtkranken Menschen mit psychiatrischer Komorbidität\n- Eine abgeschlossene Ausbildung als Heilerziehungspfleger:in, Pflegefachkraft oder Erzieher:in\n- Eigenverantwortliches Arbeiten, Belastbarkeit und Flexibilität\n- Fahrerlaubnis Führerscheinklasse B\n### Das bieten wir Ihnen\n- Ein innovatives Arbeitsfeld in der Eingliederungshilfe nach SGB IX\n- Ein multiprofessionelles Team\n- Teamsupervision und Fachberatung\n- Sehr gute Fort- und Weiterbildungsmöglichkeiten\n- Einen Arbeitsplatz im Zentrum von Ravensburg\n- Interessante Angebote aus unserem betrieblichen Gesundheitsmanagement\n- Lebensarbeitszeitmodell ZEITplus – Berufliche Anforderungen und private Bedürfnisse in Einklang bringen\n- Teilzeit, Gleitzeit, Home-Office, Auszeit – Wir sind flexibel\n- Betriebliche Altersvorsorge (VBL)\n- 31 Tage Grundurlaub + Zusatzurlaub durch Schichtarbeit\n- Unterstützung bei der Wohnungssuche\n- Betriebsplätze in Kindertagesstätten und Angebote zur Kinderferienbetreuung\n- Entdecken Sie weitere Vorteile: [Jetzt einsteigen und profitieren](https://www.zfp-karriere.de/arbeitgeber-zfp/einsteigen-und-profitieren/)\n- Voraussichtliche Eingruppierung unter Berücksichtigung der individuellen Erfahrungen und Qualifikationen für pflegerische Fachkräfte in **KR 8** / Heilerziehungspfleger:in in **S8 a** / Erzieher:in in **S8 a**\n### Bei Fragen\n**Nähere Auskünfte erteilen Ihnen gerne Sabine Gnannt-Kroner, Abteilungsleitung Anode, Tel.: 0751 7601-2537 und Bernhard Schmid, Duale Teamleitung besondere Wohnform und AWS, Tel.: 0751 7601-5845.**\nDie gegenseitigen Beziehungen richten sich nach dem TV-L. Unsere angebotenen Vollzeitstellen sind auch in Teilzeit zu besetzen. Chancengleichheit ist fester Bestandteil unserer Personalpolitik. Schwerbehinderte Menschen werden bei entsprechender Eignung bevorzugt berücksichtigt.\nBewerbungsfrist: 03.01.2027\nW132/26\n**[Hier](https://www.zfp-karriere.de/arbeitgeber-zfp/faq-zum-bewerbungsverfahren) beantworten wir Fragen zum Bewerbungsverfahren.**\n## Ihre Vorteile\n#### Zusatzurlaub für Pflegekräfte.\nPflegekräfte im ZfP Südwürttemberg erhalten einen Tag Zusatzurlaub.\n#### Gute Arbeit. Gutes Geld.\nUnsere Tarifverträge (TV-L) sichern ein gutes und faires Einkommen.\n#### Neu hier?\nMit einem Trainéeprogramm Psychiatrie qualifizieren wir Um- und Einsteiger:innen.\n**ZfP Südwürttemberg,\n Personalmanagement**\n Pfarrer-Leube-Straße 29\n 88427 Bad Schussenried\n [bewerbung@zfp-zentrum.de](mailto:bewerbung@zfp-web.de)",
+   "extra": {
+    "refnr": "19200-yfdw2lvqra-S",
+    "query": "Chancengleichheit",
+    "befristung": null,
+    "arbeitszeit": null
+   },
+   "id": "02915affa64d21d1",
+   "sources": [
+    "arbeitsagentur"
+   ],
+   "links": {
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19200-yfdw2lvqra-S"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Technical Training Support (d/m/w)",
+   "company": "Airbus Defence and Space GmbH",
+   "location": "88090 Immenstaad am Bodensee",
+   "country": "DE",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-989383291-S",
+   "posted": null,
+   "salary": null,
+   "via": null,
+   "description": "#### Über uns\nAirbus ist Pionier einer nachhaltigen Luft- und Raumfahrt für eine sichere und vereinte Welt. Das Unternehmen arbeitet ständig an Innovationen für effiziente und technologisch fortschrittliche Lösungen in den Bereichen Luft- und Raumfahrt, Verteidigung sowie vernetzte Dienstleistungen. Airbus bietet moderne und treibstoffeffiziente Verkehrsflugzeuge sowie dazugehörige Dienstleistungen an. Airbus ist auch führend in Europa im Bereich Verteidigung und Sicherheit und eines der größten Raumfahrtunternehmen der Welt. Im Bereich Hubschrauber stellt Airbus die weltweit effizientesten Lösungen und Dienstleistungen für zivile und militärische Hubschrauber bereit.\n#### Tätigkeitsbeschreibung\nZur Unterstützung der Training Academy sucht Airbus Defence and Space eine/n\n# **Technical Training Support (d/m/w)**\nFür Airbus Defence and Space in Friedrichshafen suchen wir für den Bereich „Services &amp; Standardization\" in der Abteilung „Training\" eine/n Technical Training Support (d/m/w).\nDiese Stelle ist auch mit reduzierter Wochenarbeitszeit und angepasstem Aufgabenbereich möglich.\n## **Dein Standort**\nAm Airbus-Standort in Friedrichshafen arbeitest du dort, wo die Zukunft von Connected Intelligence, Space und Air Power entsteht. In einer Umgebung, die Weitblick bietet, gestaltest du technologische Innovationen über Domänen hinweg.\nUnser Standort lebt vom Dialog: Auf dem Campus triffst du auf ein einzigartiges Netzwerk aus Experten für Satellitentechnik, militärische Luftfahrt, Cyber-Security, Künstliche Intelligenz sowie Combat Cloud und Ground Support von morgen. Auch unsere Zusammenarbeit ist geprägt von Dynamik – in agilen Teams widmen wir uns den komplexesten Fragestellungen, von KI-gestützter Erdbeobachtung bis zur sicheren Cloud-Architektur. Wer technologische Exzellenz und interdisziplinäre Zusammenarbeit sucht, findet hier das ideale Umfeld.\n## **Unsere Benefits für dich**\n- **Faire Vergütung &amp; Extras:** Attraktive Vergütung und individuelle Zusatzleistungen, z. B. betriebliche Vorsorgemodelle, Mobilitätsangebote (bspw. Fahrradleasing) oder Mitarbeitervorteile bei kooperierenden Unternehmen gemäß unseren jeweils gültigen Richtlinien.\n- **Zeit für dich (und deine Angehörigen):** 30 Tage Jahresurlaub gem. Tarifvertrag (35h/Woche); Vereinbarkeit von Familie &amp; Beruf (Gleitzeit, mobiles Arbeiten, Teilzeit, Jobsharing, Sabbatical)\n- **Weiterkommen leicht gemacht:** Ausgezeichnete Weiterbildungsmöglichkeiten und internationale, konzernweite Entwicklungsperspektiven\n- **Wohlfühlen am Arbeitsplatz:** Betriebsarzt; umfassendes Gesundheitsangebot (Sportkurse, Präventionsangebote, uvm.), Kantine und Cafeteria, teils standortnaher Kindergarten\n- **Vielfalt verbindet:** Arbeiten in einem diversen Umfeld, mit mehr als 140 Nationalitäten, in dem Austausch, Unterstützung und Vielfalt gelebt wird\n## **Deine Aufgaben und Verantwortlichkeiten**\n- Technische Unterstützung bei der Durchführung von Schulungskursen für hochkomplexe Systeme (Hardware und Software) mit einer Vielzahl an Schnittstellen, sowie Bewertung der Lernenden\n- Demonstration und Anleitung der Teilnehmer bei Wartungs- und Instandsetzungstätigkeiten an elektrisches und mechanisches System sowie Klimaanlagen.\n- Technische Vorbereitung des Systems zur Schulung\n- Unterstützung bei der Erstellung von Unterrichtsdokumentation (Schulungshandbuch, Präsentationen, Handouts, Technischer Dokumentation)\n## **Erforderliche Kenntnisse und Qualifikationen**\n- Ausbildung abgeschlossen als Techniker, oder vergleichbare Qualifikation\n- Erfahrung in der Wartung elektrischer und mechanischer Systeme\n- Erfahrung in der Wartung von Klimaanlagen (Kälteschein)\n- Hohe Reisebereitschaft (50-70%)\n- IT Grundkenntnisse (Microsoft Office)\n- Beharrlichkeit und Durchsetzungsvermögen\n- Spaß an der Arbeit im Team und mit Kunden\n- Verhandlungssichere Deutsch- und gute Englischkenntnisse\nKeine 100%ige Übereinstimmung? Kein Grund zur Sorge! Airbus unterstützt deine persönliche Entwicklung mit …",
+   "extra": {
+    "refnr": "16947-989383291-S",
+    "query": "Diversity",
+    "befristung": null,
+    "arbeitszeit": null
+   },
+   "id": "bbcb6289d16cdec2",
+   "sources": [
+    "arbeitsagentur"
+   ],
+   "links": {
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-989383291-S"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "THW-2026-355 - Bürosachbearbeitung Ortsverband (m/w/d)",
+   "company": "Bundesverwaltungsamt",
+   "location": "88074 Meckenbeuren",
+   "country": "DE",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004138524-S",
+   "posted": null,
+   "salary": null,
+   "via": null,
+   "description": "Jetzt, hier und überall auf der Welt ist das Technische Hilfswerk im Einsatz. Mit rund 88.000 ehrenamtlichen Helferinnen und Helfern sowie rund 2.200 hauptamtlichen Beschäftigten helfen wir Menschen in Notsituationen, Katastrophen- und Zivilschutzfällen – technisch, logistisch oder humanitär. Unsere Mitarbeiterinnen und Mitarbeiter bewähren sich in Extremsituationen vor Ort genauso gut wie in der Ausbildung oder der Verwaltung. Wollen Sie Teil dieser einzigartigen Gemeinschaft sein? Dann bewerben Sie sich. Jetzt!\n**Bürosachbearbeitung Ortsverband (m/w/d)**\n**am Standort Friedrichshafen**\nEG 7 TVöD (Bund) - Unbefristet\nKennnummer THW-2026-355\nSofern Sie Beamtin/Beamter sind, kann eine Übernahme innerhalb Ihrer aktuellen Besoldungsgruppe bis maximal zur Besoldungsgruppe A 7 BBesO geprüft werden.\n**Folgende Aufgaben übernehmen Sie:**\n- Individuelle Betreuung und Begleitung der Bundesfreiwilligendienstleistenden (Bufdis)\n- Mitarbeit bei Bewerbungs- und Einstellungsverfahren der Bufdis\n- Unterstützung der ehrenamtlichen Kräfte bei auszuübenden Tätigkeiten, wie z.B. Terminkoordination von Ausbildungsmaßnahmen oder Unterstützung von Ausstattungsprüfungen\n- Organisation von Werbemitteln sowie Begleitung der Werbemaßnahmen\n- Mitwirkung bei Verwaltungs- und Einsatzaufgaben der Ortsverbände, wie z.B. Terminkoordination, Protokollführung und Datenpflege\n- Begleitung und Unterstützung von Sicherheits- und Gesundheitsschutz-Begehungen in den Ortsverbänden\n- Kontrolle der Liegenschaften sowie Anleitung externer Dienstleistenden bei Reinigungs- oder Reparaturmaßnahmen\n- Führung von Dienstfahrzeugen (ggf. auch über 3,5t, sofern Führerschein vorhanden)\n**Sie bringen mit:**\n- Abgeschlossene Berufsausbildung mit mind. 3-jähriger Regelausbildungszeit im kaufmännischen Bereich oder der öffentlichen Verwaltung oder\n- Eine andere abgeschlossene Berufsausbildung mit mind. 3-jähriger Regelausbildungszeit, verbunden mit nachgewiesener Erfahrung im kaufmännischen Bereich oder der öffentlichen Verwaltung\n- Erfahrung in der Arbeit mit jungen Menschen, z. B. als Ausbilder/in (beruflich oder ehrenamtlich)\n- Ausgeprägte Kommunikations- und Konfliktfähigkeit, Diversity-Kompetenz sowie Organisations- und Koordinierungsfähigkeit\n- Gute MS-Office Kenntnisse sowie Fahrerlaubnis der Klasse III bzw. B oder BE\n- Bereitschaft, die Ortsverbände im Regionalbereich (ggf. auch außerhalb dessen) zu besuchen sowie zur engen und kooperativen Zusammenarbeit mit THW-Helferinnen und THW-Helfern\n- Bereitschaft, bei Bedarf auch außerhalb der üblichen Arbeitszeit Dienst zu leisten und erreichbar zu sein (z. B. im Einsatzfall), zur Mitarbeit im Leitungs- und Koordinierungsstab (LuK) und zum Tragen von Dienst- bzw. Einsatzbekleidung zu bestimmten Anlässen\n**Das bieten wir Ihnen:**\n- Zukunftssicherheit\n- Flexible Arbeitszeiten mit Zeitkonto\n- Betriebliche Altersvorsorge und vermögenswirksame Leistungen\n- Telearbeit und mobiles Arbeiten\n- Zusammenarbeit mit dem Ehrenamt\n- Persönliche Entwicklung\n- Fort- und Weiterbildungsmöglichkeiten\n- Einsatzqualifikation\n- Vergütung nach TVöD\n- Spannende Reisetätigkeiten\n- Internationale Projekte\n- Möglichkeit zur Verbeamtung\n- Deutschlandticket/ Jobticket\nDas Technische Hilfswerk fällt unter das Masernschutzgesetz. Alle Mitarbeitenden müssen vor Einstellung einen Immunitätsnachweis oder eine medizinische Kontraindikation nachweisen. Bei Personen, die vor dem 31.12.1970 geboren sind, wird von einem natürlichen Masernschutz ausgegangen, sodass kein Nachweis erforderlich ist.\nDas Technische Hilfswerk steht für Vielfalt und Chancengerechtigkeit.\nBei uns finden Sie spannende Aufgaben in einem einzigartigen Umfeld. Für uns ist der Job nicht nur ein Job: Wir unterstützen die Vereinbarkeit von Familie, Pflegeaufgaben und Beruf, z. B. durch Telearbeit, mobiles Arbeiten und flexible Arbeitszeitgestaltung. Wir sind davon überzeugt, dass gemischte Teams die besten Ergebnisse erzielen und fördern Diversität in jeder Form.\nDie ausgeschriebene Stelle ist für …",
+   "extra": {
+    "refnr": "10001-1004138524-S",
+    "query": "Diversity",
+    "befristung": null,
+    "arbeitszeit": null
+   },
+   "id": "15334c6f9c5629ab",
+   "sources": [
+    "arbeitsagentur"
+   ],
+   "links": {
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004138524-S"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Data Scientist (m/w/x) Space Systems",
+   "company": "SII Germany",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/data-scientist-m-w-x-space-systems-at-sii-germany-4500429737",
+   "posted": "2026-12-09",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "d0037fa1356a66a9",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/data-scientist-m-w-x-space-systems-at-sii-germany-4500429737"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Technical Business Manager (Junior) | Industry",
+   "company": "agap2 Germany",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/technical-business-manager-junior-industry-at-agap2-germany-4500682275",
+   "posted": "2026-12-10",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "ad4b5ef74856a705",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/technical-business-manager-junior-industry-at-agap2-germany-4500682275"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Critical Infrastructure Specialist (w/m/d)",
+   "company": "Takeda",
+   "location": "Singen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/critical-infrastructure-specialist-w-m-d-at-takeda-4500652479",
+   "posted": "2026-12-10",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "c5f151ca206ee8cb",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/critical-infrastructure-specialist-w-m-d-at-takeda-4500652479"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Konfigurationsverantwortlicher Qualitätsmanagement (m/w/d)",
+   "company": "Rheinmetall",
+   "location": "Meckenbeuren, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/konfigurationsverantwortlicher-qualit%C3%A4tsmanagement-m-w-d-at-rheinmetall-4498729932",
+   "posted": "2026-12-10",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "a0489af55f2b58e1",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/konfigurationsverantwortlicher-qualit%C3%A4tsmanagement-m-w-d-at-rheinmetall-4498729932"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Projektleiter*in Ladeinfrastruktur und Batteriespeicher",
+   "company": "AVIA VOLT Suisse AG",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-in-ladeinfrastruktur-und-batteriespeicher-at-avia-volt-suisse-ag-4500840254",
+   "posted": "2026-12-10",
+   "salary": null,
+   "via": null,
+   "description": "Deine Mission Projekte führen: Du planst, steuerst und überwachst Projekte für Ladeinfrastruktur und Batteriespeicher, von der Standortanalyse bis zur Inbetriebnahme. Wege ebnen: Du koordinierst Netzanschluss und Bewilligungen und führst Netzbetreiber, Behörden, Lieferanten und Installationspartner. Kurs halten: Du verantwortest Termine, Kosten, Qualität und Risiken und berichtest transparent an Geschäftsleitung und Kundschaft. Kundschaft begleiten: Du bist während des ganzen Projekts die Ansprechperson und rechnest die Leistungen gemeinsam mit dem Verkauf ab. Qualität sichern: Du stellst die Integration in Energiemanagement und Backend sicher, dokumentierst sauber und hältst Normen und Sicherheitsvorgaben ein. Zukunft mitgestalten: Du entwickelst Projektstandards, Prozesse und Vorlagen weiter und unterstützt das Produktmanagement bei neuen Produkten. Das bringst du mit Technisches Studium (idealerweise Elektro- oder Energietechnik) oder technische Grundausbildung mit Weiterbildung auf Stufe HF oder gleichwertig Mehrjährige Erfahrung in der Projektleitung, idealerweise in Energie, Elektroinstallation, Bau oder E-Mobilität Kenntnisse in Ladetechnik (AC/DC, OCPP, Lastmanagement) und Normen (NIV, NIN), erste Erfahrung mit Batteriespeichern Erfahrung mit Netzanschlüssen, Bewilligungsverfahren und der Zusammenarbeit mit Netzbetreibern Sicherer Umgang mit MS Office und Projektmanagement-Tools, sehr gute Deutschkenntnisse, Französisch und Englisch von Vorteil Strukturiert, selbständig und kundenorientiert: Du bist Teamplayer, packst gerne mit an und fühlst dich in einem kleinen, dynamischen Team wohl Das bieten wir dir Schlüsselrolle in einem Zukunftsmarkt: von der Wallbox in der Einstellhalle bis zum Schnellladepark Viel Eigenverantwortung: Du setzt deine Projekte selbständig um und beauftragst externe Partner Kurze Wege: flache Hierarchien und schnelle Entscheidungen Engagiertes Team mit Start-up-Spirit und unternehmerischer Kultur Ein Umfeld, das Ideen will: Du prägst Projektmethodik und Standards mit Fachliche und persönliche Weiterentwicklung, zeitgemässe Anstellungsbedingungen und attraktive Benefits Bereit, die neue Mobilität mitzugestalten? Mehr über uns erfährst du auf www.aviavolt.ch Fragen zur Stelle? Martin Ammann beantwortet gerne deine Fragen: 079 536 74 66 martin.ammann@aviavolt.ch Martin und sein Team freuen sich, dich persönlich kennenzulernen! Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Services for Renewable Energy Referrals increase your chances of interviewing at AVIA VOLT Suisse AG by 2x See who you know",
+   "extra": {
+    "seniority": "Mid-Senior level",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "93952f9d5751c0af",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-in-ladeinfrastruktur-und-batteriespeicher-at-avia-volt-suisse-ag-4500840254"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Qualification & Commissioning Specialist (m/w/d) - 100%",
+   "company": "SteelcoBelimed",
+   "location": "Sulgen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/qualification-commissioning-specialist-m-w-d-100%25-at-steelcobelimed-4490885677",
+   "posted": "2026-12-10",
+   "salary": null,
+   "via": null,
+   "description": "Die Belimed Life Science AG mit Hauptsitz in Sulgen (CH) ist als eigenständige Aktiengesellschaft innerhalb der SteelcoBelimed Gruppe tätig. Die international agierende Unternehmensgruppe SteelcoBelimed Life Science beschäftigt weltweit über 500 Mitarbeitende und zählt zu den führenden Anbietern im Sonderanlagenbau zur maschinellen Reinigung und Sterilisation in den Bereichen Life Science, Pharma, Biopharma und Kosmetik. Die SteelcoBelimed Life Science Gruppe beschäftigt zusammen mit der Business Units SteelcoBelimed Infection Control weltweit mehr als 2200 Mitarbeitende an 27 Standorten in Europa, Amerika und Asien. Lust auf Arbeiten mit heissem Dampf und reinstem Wasser? Dann bewerben Sie sich bei uns. Ihre Aufgaben Die Inbetriebnahme und Qualifizierung anspruchsvoller Sterilisationsanlagen für die Pharmaindustrie stehen im Mittelpunkt dieser vielseitigen Position. Gesucht wird eine technisch versierte Persönlichkeit, die mit Fachwissen, Präzision und Eigenverantwortung zur Sicherstellung unserer hohen Qualitätsstandards beiträgt. Selbständige Erstinbetriebnahme und Qualifizierung unserer Sterilisationsanlagen am Produktionsstandort Sulgen Überprüfung der mechanischen und elektrischen Installationen sowie der verfahrenstechnischen Funktionen Durchführung von Kalibrierungen, umfassenden Funktionstests und deren detaillierter Dokumentation Planung und Durchführung von Werksabnahmen (FAT) gemeinsam mit unseren Kunden Durchführung von Maschinenabnahmen (SAT) direkt beim Kunden vor Ort Unterstützung bei der Aus- und Weiterbildung von Qualifizierungstechnikern Internationale Reisetätigkeit von ca. 15–25 % für Kundenabnahmen vor Ort Ihr Profil Abgeschlossene technische Ausbildung im Bereich Mechatronik, Elektrotechnik oder einer vergleichbaren Fachrichtung Mehrjährige Berufserfahrung in der Inbetriebnahme und Qualifizierung von Maschinen und Anlagen, idealerweise in der Pharmaindustrie Fundierte Kenntnisse in den Bereichen Mechanik, Elektrotechnik und Programmierung Kenntnisse der GMP-Richtlinien, idealerweise ergänzt durch Erfahrung mit GAMP Gute Deutsch- und Englischkenntnisse sowie sicherer Umgang mit MS Office Selbständige, strukturierte und verantwortungsbewusste Arbeitsweise mit hohem Qualitätsanspruch Ausgeprägte Kundenorientierung, Kommunikationsstärke und Teamfähigkeit Bereitschaft zu internationalen Dienstreisen (15–25 %) Unser Angebot Bei uns erwartet Sie mehr als nur ein Arbeitsplatz – Sie werden Teil eines Teams, das Zusammenhalt, Entwicklung und Freude an der Arbeit lebt. Wir unterstützen Sie aktiv auf Ihrem Karriereweg, fördern Ihre Weiterbildung und Sprachkenntnisse und sorgen mit einer abteilungsübergreifenden Einarbeitung und individuellen Einführungsplänen für einen gelungenen Start. Neben spannenden Aufgaben profitieren Sie von attraktiven Benefits: vergünstigten Fitnessabos, kostenlosen Parkplätzen, Rabatten auf Miele-Produkte, vollem Lohn bei Mutter- und Vaterschaftsurlaub sowie 90 Tagen 100 % Lohnfortzahlung bei Unfall oder Krankheit. Und weil Erfolg im Team noch schöner ist, geniessen wir gemeinsame Momente – ob beim Kaffee zwischendurch oder bei der Feierabendrunde am hauseigenen Kulturplatz. Werden Sie Teil unseres erfolgreichen Teams und bringen Sie Ihre Karriere voran. ONLINE BEWERBEN → Show more Show less Seniority level Not Applicable Employment type Full-time Industries Machinery Manufacturing Referrals increase your chances of interviewing at SteelcoBelimed by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "19afdaad981a471e",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/qualification-commissioning-specialist-m-w-d-100%25-at-steelcobelimed-4490885677"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Dokumentenmanager:in – Bussnang",
+   "company": "Stadler",
+   "location": "Bussnang, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/dokumentenmanager-in-%E2%80%93-bussnang-at-stadler-4497613964",
+   "posted": "2026-12-10",
+   "salary": null,
+   "via": null,
+   "description": "DEINE AUFGABENBEREICHE Bereitstellung der Lieferung der Gesamtdokumentation unserer Fahrzeuge Unterstützung und Beratung der Gesamt und Teilprojektleitung im Bereich Dokumentenmanagement Verantwortlich für die Beauftragung der Unterlieferanten in Bezug auf die Gesamtdokumentation Überwachung der Liefertermine und der Dokumentationseingänge Koordination der inhaltlichen Prüfung durch die jeweiligen Fachspezialisten Überwachung der an die Lieferanten gestellte Korrekturen DEINE BERUFLICHEN ERFAHRUNGEN Abgeschlossene technische oder kaufmanische Ausbildung mit einigen Jahren Berufserfahrung Dienstleistungs- und lösungsorientiere Arbeitsweise gegenüber den Stakeholdern Gute Kenntnisse im Umgang der relevanten IT-Anwendungen Sehr gute Deutsch- und Englischkenntnisse in Wort und Schrift, weitere Fremdsprachen von Vorteil Ähnliche Stellen Show more Show less Seniority level Not Applicable Employment type Full-time Industries Railroad Equipment Manufacturing Referrals increase your chances of interviewing at Stadler by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "dae74101eab4ef4e",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/dokumentenmanager-in-%E2%80%93-bussnang-at-stadler-4497613964"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Process Owner Category- und Supply Chain Management",
+   "company": "Fust",
+   "location": "Oberbüren, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/process-owner-category-und-supply-chain-management-at-fust-4500694103",
+   "posted": "2026-12-10",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "f340a8db9a82aa42",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/process-owner-category-und-supply-chain-management-at-fust-4500694103"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Servicemanager mit Projektanteil (m/w/d)",
+   "company": "Ceruno AG",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/servicemanager-mit-projektanteil-m-w-d-at-ceruno-ag-4498393458",
+   "posted": "2026-12-10",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "df3407b314ee6448",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/servicemanager-mit-projektanteil-m-w-d-at-ceruno-ag-4498393458"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Sterility Assurance Roadmap Program – Global Topic Lead",
+   "company": "CSL",
+   "location": "St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/sterility-assurance-roadmap-program-%E2%80%93-global-topic-lead-at-csl-4500699507",
+   "posted": "2026-12-10",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "c34dbcad875b3ad4",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/sterility-assurance-roadmap-program-%E2%80%93-global-topic-lead-at-csl-4500699507"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Projektleiter:in – Inklusive Lehre 80 - 100 %",
+   "company": "EnableMe",
+   "location": "St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-in-%E2%80%93-inklusive-lehre-80-100-%25-at-enableme-4500825356",
+   "posted": "2026-12-10",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "6de075d1290d0bc0",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-in-%E2%80%93-inklusive-lehre-80-100-%25-at-enableme-4500825356"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "MSAT Innovation Laboratory & Scale-Out Lead (m/w/d)",
+   "company": "EFOR",
+   "location": "Schaffhausen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/msat-innovation-laboratory-scale-out-lead-m-w-d-at-efor-4499709180",
+   "posted": "2026-12-10",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "724841a82e91d5b5",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/msat-innovation-laboratory-scale-out-lead-m-w-d-at-efor-4499709180"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Global Product Manager, Diamides",
+   "company": "FMC Corporation",
+   "location": "Schaffhausen, Schaffhausen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/global-product-manager-diamides-at-fmc-corporation-4498309788",
+   "posted": "2026-12-09",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "372e4178b9d924a0",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/global-product-manager-diamides-at-fmc-corporation-4498309788"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Leitung Alltagsbegleitung (m/w/d)",
+   "company": "Evangelische Heimstiftung GmbH",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/leitung-alltagsbegleitung-m-w-d-at-evangelische-heimstiftung-gmbh-4498719222",
+   "posted": "2026-12-10",
+   "salary": null,
+   "via": null,
+   "description": "Leitung Alltagsbegleitung (m/w/d) Vollzeit, Teilzeit | unbefristet Königin Paulinenstift, Friedrichshafen Stell dir vor, du arbeitest für das größte diakonische Pflegeunternehmen in Baden-Württemberg mit 170 Einrichtungen und 11.350 Mitarbeitenden. Stell dir vor, du kannst Großartiges leisten, Sinn stiften und Verantwortung für unsere Zukunft übernehmen. Stell dir vor, deine Arbeit macht den Unterschied. Das ist die Evangelische Heimstiftung – ein Arbeitgeber nach deinen Vorstellungen. Wir suchen eine Leitung Alltagsbegleitung (m/w/d) für das Königin Paulinenstift in Friedrichshafen in Teilzeit/Vollzeit (20-39 Stunden/Woche). Was du machst Du organisierst und planst die Betreuung durch die Alltagsbegleitungen. Du wirkst in der Personalgewinnung mit und führst deine Mitarbeitenden zu guten Leistungen. Außerdem unterstützt du fachlich bei der Planung und Durchführung der Betreuungsangebote. Was wir uns vorstellen Abgeschlossene 3-jährige Berufsausbildung oder Studium im Bereich Hauswirtschaft, Soziale Arbeit, Therapie oder Pflege gerne mit der Weiterbildung zur Meisterin/Betriebsleiterin (m/w/d) oder eine vergleichbare Qualifikation Bereitschaft, sich in die hauswirtschaftlichen und betreuungsrelevanten Themenstellungen im Rahmen des Wohngruppenkonzeptes der Evangelischen Heimstiftung einzuarbeiten Leitungs- und Führungserfahrung Verantwortungsbewusstsein, Professionalität und lösungsorientiertes Handeln Kommunikationsfähigkeit, Teamgeist und Empathie Was du dir vorstellst Attraktive Bezahlung nach Tarif : Bei uns gelten die verbindlichen Arbeitsvertragsrichtlinien der Diakonie Deutschland. Jahressonderzahlung : Du bekommst pro Jahr bis zu ein Monatsgehalt als Extra-Zahlung. Zahlreiche Zulagen und Zuschläge : Z.B. Schichtzulage, Wechselschichtzulage, Kinderzuschlag, Stand-​by-​Dienste und für kurzfristiges Einspringen. 31 Tage Erholungsurlaub : Bei einer 5-Tage-Woche. Für Nachtarbeit bekommst du zusätzlichen Urlaub. Flexible Arbeitszeitmodelle : Wir bieten dir viele Teilzeitmöglichkeiten, Eltern-​ oder Springerdienste. Coaching : Wir unterstützen dich mit professionellem Coaching in deinem Führungsalltag. Entwicklungsprogramme für Führungskräfte : Du kannst dich in unserem CAREer- und Traineeprogramm weiterentwickeln. Fahrradleasing : Wir bieten dir ein gutes Angebot zum Fahrradleasing. Corporate Benefits : Bei uns bekommst du Zugang zu vielen Rabatten für Mitarbeitende. Mobilitätszuschuss : Wir bezahlen dir einen Zuschuss für dein Deutschland-Ticket. Betriebliche Altersvorsorge : Du wirst bei einer Zusatzversorgungskasse (ZVK) versichert. Aus unseren Beiträgen und einem kleinen Eigenanteil erhältst du später eine Betriebsrente. Kostenlose Getränke : Du bekommst überall kostenlos Kaffee, Wasser und Tee. Die besten Personalschlüssel : Damit du Zeit hast für Gute Pflege und Betreuung. Wo stellst du dich vor Evangelische Heimstiftung Königin Paulinenstift | Moritz Bachmann Friedrichstraße 25 | 88045 Friedrichshafen Tel. 07541 2078-0 Show more Show less Seniority level Not Applicable Employment type Full-time Industries Non-profit Organizations Referrals increase your chances of interviewing at Evangelische Heimstiftung GmbH by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "74784a42cf0cb4c5",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/leitung-alltagsbegleitung-m-w-d-at-evangelische-heimstiftung-gmbh-4498719222"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Consulente HR",
+   "company": "Bundesverwaltung",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/consulente-hr-at-bundesverwaltung-4499637146",
+   "posted": "2026-12-10",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "c8c21bc1ba4911e4",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/consulente-hr-at-bundesverwaltung-4499637146"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Co-Founder",
+   "company": "Ginger & Fred GmbH",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/co-founder-at-ginger-fred-gmbh-4498702535",
+   "posted": "2026-12-10",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "8dd066a3f0d4b451",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/co-founder-at-ginger-fred-gmbh-4498702535"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Trainer:in Fahrbahn",
+   "company": "Deutsche Bahn",
+   "location": "Bodman-Ludwigshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/trainer-in-fahrbahn-at-deutsche-bahn-4476530787",
+   "posted": "2026-12-10",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "5d22630d288ee65f",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/trainer-in-fahrbahn-at-deutsche-bahn-4476530787"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Sachgebietsleiter Kreiskasse (m/w/d)",
+   "company": "Landratsamt Bodenseekreis",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/sachgebietsleiter-kreiskasse-m-w-d-at-landratsamt-bodenseekreis-4500658638",
+   "posted": "2026-12-10",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "3aa5c70c11fccfc0",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/sachgebietsleiter-kreiskasse-m-w-d-at-landratsamt-bodenseekreis-4500658638"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Pflegehilfskraft - Jobbird.com",
+   "company": "Jobster",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/pflegehilfskraft-jobbird-com-at-jobster-4499675499",
+   "posted": "2026-12-10",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "04b9b507f6553727",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/pflegehilfskraft-jobbird-com-at-jobster-4499675499"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Leitung der Regionalstelle Berufs-, Studien- und Laufbahnberatung St.Gallen (m/w/d)",
+   "company": "Kanton St.Gallen",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/leitung-der-regionalstelle-berufs-studien-und-laufbahnberatung-st-gallen-m-w-d-at-kanton-st-gallen-4499659102",
+   "posted": "2026-12-10",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "ee9ef91e79aac648",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/leitung-der-regionalstelle-berufs-studien-und-laufbahnberatung-st-gallen-m-w-d-at-kanton-st-gallen-4499659102"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "title": "Administrator/-in Personalienaufnahme Fachbereich Betrieb",
+   "company": "Staatssekretariat für Migration SEM",
+   "location": "9450 Lüchingen",
+   "country": "CH",
+   "url": "https://ohws.prospective.ch/public/v1/jobs/dad39750-4009-4e60-9703-f2d72205c30d",
+   "posted": "2026-12-10",
+   "salary": null,
+   "via": null,
+   "description": ".\n* **Gelebte Vielfalt** Dank <em>Chancengleichheit</em> entfalten wir unsere Kompetenzen und bringen unterschiedliche Perspektiven ein.\n* **Gesund am Arbeitsplatz** Wir unterstützen und beraten unsere Mitarbeitenden im Bereich der physischen und psychischen Gesundheit.",
+   "extra": {
+    "canton": "SG",
+    "query": "Chancengleichheit",
+    "workload": "80-80 %",
+    "permanent": false,
+    "jobroom_id": "d5e2f575-4cb4-4bd6-a57e-0325a176d42c"
+   },
+   "id": "10945cfeb4c89020",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://ohws.prospective.ch/public/v1/jobs/dad39750-4009-4e60-9703-f2d72205c30d"
+   },
+   "first_seen": "2026-12-10"
+  }
+ ]
+}
