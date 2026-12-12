@@ -1,151 +1,26 @@
 {
- "generated_at": "2026-12-11T16:33:51+00:00",
+ "generated_at": "2026-12-12T15:42:16+00:00",
  "stats": {
   "raw_per_source": {
-   "arbeitsagentur": 221,
+   "arbeitsagentur": 218,
    "google_jobs": "deaktiviert",
-   "linkedin": 172,
-   "jobroom": 30
+   "linkedin": 250,
+   "jobroom": 27
   },
-  "excluded": 286,
-  "unique": 118,
-  "new": 32,
+  "excluded": 372,
+  "unique": 104,
+  "new": 20,
   "carried_over": 0
  },
  "errors": {},
  "jobs": [
   {
-   "title": "Standesbeamtin (m/w/d)",
-   "company": "Stadtverwaltung Konstanz",
-   "location": "Konstanz",
-   "country": "DE",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004145966-S",
-   "posted": null,
-   "salary": null,
-   "via": null,
-   "description": "Das Standesamt Konstanz - vielseitig, lebendig und nah am Menschen. Wir begleiten Menschen in besonderen Lebensmomenten: von der Geburt über die Eheschließung bis zum Sterbefall.\nUnser vielseitiges Aufgabengebiet umfasst auch Namensänderungen, Vaterschaftsanerkennungen und anspruchsvolle internationale Personenstandsfälle.\nDabei verbinden wir spannende rechtliche Aufgaben mit persönlichem Kontakt zu Menschen. Wir arbeiten modern, serviceorientiert und im Team- mit dem Anspruch, unsere Stadt und ihre Bürgerinnen und Bürger bestmöglich zu unterstützen.\n**DIE STADT KONSTANZ SUCHT ZUM NÄCHSTMÖGLICHEN ZEITPUNKT:**\n**Standesbeamtin (m/w/d)**\n### Das bieten wir:\n- Eine unbefristete Vollzeitstelle (38,5 / 41 Std./Woche)\n- Eine Vergütung bis Entgeltgruppe 9c TVÖD bzw. Besoldungsgruppe A 10 gD LBesG\n- Flexible Arbeitszeiten ohne feste Kernzeit\n- Vielfältige Fort- und Weiterbildungen\n- Homeoffice und mobiles Arbeiten\n- **Mobilitätszuschuss:**\nJobticket-Zuschuss zum ÖPNV\n- **Betriebliche Gesundheitsförderung:**\nIhre Gesundheit liegt uns am Herzen. Daher bieten wir verschiedene Gesundheitsförderungsprogramme an – inklusive Firmenfitness mit Epassi (ehemals Hansefit)\n### Mit den Aufgabenschwerpunkten:\n- Beurkundung von Personenstandsfällen\n- Vorbereitung und Durchführung von Eheschließungen,\nNamensänderungen und Vaterschaftsanerkennungen\n- Umfassende Beratung der Bürgerinnen und Bürger\n### Das bringen Sie mit:\n- Ein abgeschlossenes Studium Bachelor of Arts Public Management oder einen Abschluss als Verwaltungsfachwirt/-in\n- Die Bestellung als Standesbeamter/-in (m/w/d) sowie aktuelle Kenntnisse im Personenstandsrecht und angrenzenden Rechtsgebieten im Standesamtswesen sind von Vorteil\n- Selbständige, strukturierte und sorgfältige Arbeitsweise\n- Ein hohes Maß an Verantwortungsbewusstsein, Eigeninitiative und Entscheidungsfähigkeit\n- Freundliches, sicheres und verbindliches Auftreten sowie Freude an der Beratung und am Umgang mit Menschen\n- Bereitschaft zur Übernahme von Diensten bei Bedarf auch außerhalb der üblichen Arbeitszeiten sowie an Wochenenden\n**KONTAKT:**\nMichael Schatz\nStandesamt\n07531 900 2372\n**BEWERBUNG & WEITERE INFOS:**\nDie Vorstellungsgespräche sind für den 01.02.2027 vorgesehen.\nBewerben Sie sich bis zum 10.01.2027 unter Angabe der **Kennzahl 202-2027**.\nDie Stadtverwaltung Konstanz als Unterzeichnerin der Charta der Vielfalt fördert Gleichstellung und Diversität. Daher laden wir alle qualifizierten Personen ein, sich um die ausgeschriebene Position zu bewerben, unabhängig von Geschlecht, ethnischer und sozialer Herkunft, Religion / Weltanschauung, Behinderung, Alter sowie sexueller Identität.\nWeitere Infos zum Arbeitgeber Stadt Konstanz finden Sie unter [konstanz.de/karriere](https://www.konstanz.de/karriere/).\nDas Stellenangebot mit der Möglichkeit zur direkten Online-Bewerbung finden Sie unter [Standesbeamtin (m/w/d) | Bewerbungsportal](https://konstanz.bewerbung.dvvbw.de/2773-standesbeamtin-m-w-d/de/job.html)",
-   "extra": {
-    "refnr": "10001-1004145966-S",
-    "query": "Gleichstellung",
-    "befristung": null,
-    "arbeitszeit": null
-   },
-   "id": "012b95dd730143f1",
-   "sources": [
-    "arbeitsagentur"
-   ],
-   "links": {
-    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004145966-S"
-   },
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "FACHKRAFT (M/W/D) FÜR DIE WIRTSCHAFTLICHE JUGENDHILFE I",
-   "company": "Stadtverwaltung Konstanz",
-   "location": "Konstanz",
-   "country": "DE",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004149054-S",
-   "posted": null,
-   "salary": null,
-   "via": null,
-   "description": "Das Sachgebiet \"Wirtschaftliche Jugendhilfe I\" ist Teil der Abteilung Jugendhilfe im Sozial- und Jugendamt der Stadt Konstanz und für die verwaltungsrechtlichen und finanziellen Leistungen zur Betreuung von Kindern in Kindertagesstätten und Tagespflege zuständig.\nIn unserer Arbeit setzen wir vielseitige, rechtlich anspruchsvolle und  verantwortungsvolle Verwaltungsaufgaben um.\nFühlen Sie sich angesprochen und haben Sie Interesse unser Team mit Ihren Fachkenntnissen zu verstärken? Dann sind Sie bei uns richtig und wir freuen uns auf Ihre Bewerbung.\nDIE STADT KONSTANZ SUCHT ZUM 01.04.2027:\n**FACHKRAFT (M/W/D) FÜR DIE WIRTSCHAFTLICHE JUGENDHILFE I**\n### Mit den Aufgabenschwerpunkten:\n- Selbständige Bearbeitung von Anträgen auf Zuschüsse zu Kita-Beiträgen, Schulkindbetreuung und für Ferienfreizeiten\n- Bearbeitung von Anträgen auf Betreuung in Kindertagespflege\n- Realisierung/Durchsetzung von Ansprüchen (Rückgriff)\n- Stichprobenprüfung von Einkommenserklärungen\n### DAS BIETEN WIR:\n- Eine für die Dauer der Elternzeit befristete Teilzeitstelle mit 40 % (15,6 Std./Woche)\n- Eine Vergütung bis EG 9a TVöD (1.463 € - 1.991 €) – je nach fachlicher Qualifikation\n- Jahressonderzahlung und Leistungsentgelt\n- Eine verantwortungsvolle und spannende Tätigkeit mit Gestaltungsspielräumen in einem innovations- und zukunftsorientierten Umfeld\n- Betriebliche Altersvorsorge\n- **Flexible Arbeitszeiten (6.30 Uhr - 19 Uhr) und Homeoffice-Option:**\nWir bieten Ihnen die Möglichkeit, Ihre Arbeit flexibel zu gestalten, um eine optimale Balance zwischen Beruf und Privatleben zu erreichen\n- **Betriebliche Gesundheitsförderung:**\nIhre Gesundheit liegt uns am Herzen. Daher bieten wir verschiedene Gesundheitsförderungsprogramme an – inklusive Firmenfitness mit Epassi (ehemals Hansefit)\n- **Mobilitätszuschuss:**\nJobticket-Zuschuss zum ÖPNV\n- Fachliche und überfachliche Weiterbildungsmöglichkeiten\n### DAS BRINGEN SIE MIT:\n- Abgeschlossene Ausbildung zum/r Verwaltungsfachangestellten oder vergleichbare Ausbildung\n- Erfahrungen/Kenntnisse im Sozialhilferecht\n- Die Bereitschaft und Fähigkeit, sich selbständig und schnell in den Aufgabenbereich und in die hierfür benötigten Gesetze und Richtlinien einzuarbeiten\n- Sicherer Umgang mit MS-Office\n- Verantwortungsbewusstsein, Flexibilität, Entscheidungsfreude, Belastbarkeit, Lernbereitschaft und teamorientiertes Arbeiten\n- Respekt vor Personen in schwierigen Lebenslagen\n**KONTAKT:**\nBei Fragen zum Aufgabengebiet:\nBarbara Behrensmeier\nSozial- und Jugendamt, Abt. Jugendhilfe\n07531 900 2416\n**BEWERBUNG & WEITERE INFOS:**\nBewerben Sie sich bis zum **10.01.2027** unter Angabe der **Kennzahl 800-2027**.\nDie Stadtverwaltung Konstanz als Unterzeichnerin der Charta der Vielfalt fördert Gleichstellung und Diversität. Daher laden wir alle qualifizierten Personen ein, sich um die ausgeschriebene Position zu bewerben, unabhängig von Geschlecht, ethnischer und sozialer Herkunft, Religion / Weltanschauung, Behinderung, Alter sowie sexueller Identität.\nDie Vorstellungsgespräche sind für den 26.01.2027 vorgesehen.\nWeitere Infos zum Arbeitgeber Stadt Konstanz finden Sie unter [konstanz.de/karriere](https://www.konstanz.de/karriere/).\nDas Stellenangebot mit der Möglichkeit zur direkten Online-Bewerbung finden Sie unter [Fachkraft (m/w/d) für die Wirtschaftliche Jugendhilfe I | Bewerbungsportal](https://konstanz.bewerbung.dvvbw.de/2775-fachkraft-m-w-d-fuer-die-wirtschaftliche-jugendhilfe-i/de/job.html).",
-   "extra": {
-    "refnr": "10001-1004149054-S",
-    "query": "Gleichstellung",
-    "befristung": null,
-    "arbeitszeit": null
-   },
-   "id": "a1213a8cc7427155",
-   "sources": [
-    "arbeitsagentur"
-   ],
-   "links": {
-    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004149054-S"
-   },
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "LEITERIN (M/W/D) DER MUSEUMSPÄDAGOGIK UND DES BUCHUNGSDIENSTES (50 %)",
-   "company": "Stadtverwaltung Konstanz",
-   "location": "Konstanz",
-   "country": "DE",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004149206-S",
-   "posted": null,
-   "salary": null,
-   "via": null,
-   "description": "Die **Stadt Konstanz** als größte Stadt am Bodensee zeichnet sich durch wirtschaftliche Dynamik, kulturellen Reichtum, einen hohen Freizeitwert sowie als lebendige Touristen- und Einkaufsstadt aus. Konstanz ist Hochschulstandort mit einer Universität und einer Hochschule für Technik, Wirtschaft und Gestaltung und verfügt über eine Vielfalt von weiterführenden Schulen sowie ausgezeichneten Einrichtungen der Kinderbetreuung. Die **Städtischen Museen** (Rosgartenmuseum, Wessenberg-Galerie, Bodensee-Naturmuseum, Hus-Haus) sammeln, bewahren, erhalten und präsentieren wertvolle Kunst- und Naturschätze aus der reichen Vergangenheit von Stadt und Region, sowie Exponate der Alltagskultur und stadtgeschichtliche Relikte.\nDas 1870 gegründete kunst-, kultur- und regionalgeschichtlich ausgerichtete Rosgartenmuseum will das Profil seiner Kunst- und Geschichtsvermittlung schärfen und sein Buchungsgeschäft für Gruppen ausbauen.\nWenn das für Sie interessant klingt, freuen wir uns auf Ihre Bewerbung.\nDIE STADT KONSTANZ SUCHT ZUM 01.04.2027:\n**LEITERIN (M/W/D) DER MUSEUMSPÄDAGOGIK UND DES BUCHUNGSDIENSTES (50 %)**\n### Mit den Aufgabenschwerpunkten:\n- Konzeption und organisatorische Umsetzung des Kunst- und Geschichtsvermittlungsangebots für Kinder, Jugendliche, Erwachsene und Familien sowie inklusive Angebote\n- Ausbildung und Einsatz freier MitarbeiterInnen in der Geschichts- und Kunstvermittlung\n- Beteiligung an der Planung und Durchführung von Rahmenprogrammen der jährlichen Sonderausstellungen, häufig in Kooperation mit anderen Partnern\n- Öffentlichkeitsarbeit für Ihre Angebote: Medienarbeit, Newsletter, Website, soziale Medien, Flyer\n- Organisation, Kalkulation, Personaleinsatz und Betreuung von Gruppenbuchungen im Rosgartenmuseum mit eigener Museumsgastronomie\n- Betreuung der Fachbibliothek des Museums\n### DAS BIETEN WIR:\n- Eine unbefristete Teilzeitstelle mit 50 % (19,5 Std./Woche)\n- Eine Vergütung bis EG 10 TVöD (2.062 € - 2.876 €) – je nach fachlicher Qualifikation\n- Jahressonderzahlung und Leistungsentgelt\n- Hohe Eigenverantwortlichkeit und dynamische Weiterentwicklung der Angebote und Formate in einem engagierten Team\n- Betriebliche Altersvorsorge\n- **Betriebliche Gesundheitsförderung:**\nIhre Gesundheit liegt uns am Herzen. Daher bieten wir verschiedene Gesundheitsförderungsprogramme an – inklusive Firmenfitness mit Epassi (ehemals Hansefit)\n- **Mobilitätszuschuss:**\nJobticket-Zuschuss zum ÖPNV\n- Fachliche Weiterbildungsmöglichkeiten und Fortbildungsprogramme\n### DAS BRINGEN SIE MIT:\n- Ein abgeschlossenes Studium der Kunstgeschichte, LKM, Geschichte oder Kunstpädagogik und nachgewiesene Erfahrung in der Museumspädagogik/Vermittlungsarbeit/Öffentlichkeitsarbeit\n- Solide Kenntnisse der Kunstgeschichte und Geschichte der Bodenseeregion und der Stadt Konstanz\n- Die Fähigkeit, gut und frei vor Publikum zu sprechen (auch in einer Fremdsprache), eine strukturierte Arbeitsweise und Organisationsgeschick\n- Kenntnisse des Museumsmanagements und der Bürokommunikation und Ihre Bereitschaft zur Arbeit auch außerhalb regulärer Arbeitszeiten setzen wir voraus\n**KONTAKT:**\nBei Fragen zum Aufgabengebiet:\nDr. Tobias Engelsing\nStädtische Museen\n07531 900 2246\n**BEWERBUNG & WEITERE INFOS:**\nBewerben Sie sich bis zum **10.01.2027** unter Angabe der **Kennzahl 700-2027**.\nDie Stadtverwaltung Konstanz als Unterzeichnerin der Charta der Vielfalt fördert Gleichstellung und Diversität. Daher laden wir alle qualifizierten Personen ein, sich um die ausgeschriebene Position zu bewerben, unabhängig von Geschlecht, ethnischer und sozialer Herkunft, Religion / Weltanschauung, Behinderung, Alter sowie sexueller Identität.\nDie Vorstellungsgespräche sind für den 18.01.2027 vorgesehen.\nWeitere Infos zum Arbeitgeber Stadt Konstanz finden Sie unter [konstanz.de/karriere](https://www.konstanz.de/karriere/).\nDas Stellenangebot mit der Möglichkeit zur direkten Online-Bewerbung finden Sie unter [Leiterin (m/w/d) der Museumspädagogik und des Buchungsdienstes (50 %) | …",
-   "extra": {
-    "refnr": "10001-1004149206-S",
-    "query": "Gleichstellung",
-    "befristung": null,
-    "arbeitszeit": null
-   },
-   "id": "74ee8c0eb7f84e75",
-   "sources": [
-    "arbeitsagentur"
-   ],
-   "links": {
-    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004149206-S"
-   },
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "MITARBEIT THEATERKASSE (M/W/D) IN TEILZEIT AM THEATER KONSTANZ",
-   "company": "Stadtverwaltung Konstanz",
-   "location": "Konstanz",
-   "country": "DE",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004149130-S",
-   "posted": null,
-   "salary": null,
-   "via": null,
-   "description": "Das Theater Konstanz ist ein Regiebetrieb der Stadt Konstanz. Es ist ein Schauspielhaus mit drei Spielstätten und Open-Air-Spielbetrieb im Sommer.\nAls Mitglied des Verkaufsteams sind Sie die erste Anlaufstelle für unser Publikum. Ihre fachkundige, serviceorientierte Beratung zu Preisen, Sitzplatzwahl und Stückinhalt zu unseren Inszenierungen steht immer am Beginn eines gelungenen Theatererlebnisses. Sie beantworten vielfältige Fragen und bearbeiten Kundenanfragen und Reklamationen. Darüber hinaus führen Sie Kassenabrechnungen durch und erledigen Büroarbeiten.\nWerden Sie Teil unseres Teams. Wir freuen uns auf Ihre Bewerbung.\nDIE STADT KONSTANZ SUCHT ZUM 15.02.2027:\n**MITARBEIT THEATERKASSE (M/W/D) IN TEILZEIT AM THEATER KONSTANZ**\n### Mit den Aufgabenschwerpunkten:\n- Beratung und Information des Publikums – telefonisch, persönlich und schriftlich\n- Reservierung und Verkauf von Tickets und Abos über unsere Ticketsoftware\n- Tageskasse im KulturKiosk sowie an der Abendkasse bei Veranstaltungen in den unterschiedlichen Spielstätten\n### DAS BIETEN WIR:\n- Eine unbefristete Teilzeitstelle mit 50 % (19,5 Std./Woche)\n- Eine Vergütung nach Tarifvertrag für den öffentlichen Dienst (TVöD) abhängig von Ihrer beruflichen Erfahrung bis EG 6 TVöD (Monatsgehalt 1.620 € - 1.963 €). Zulagen für Dienste am Wochenende und Feiertagen\n- Die Arbeitseinteilung erfolgt monatlich im Dienstplan. Die Arbeitszeiten sind abhängig vom Spielbetrieb, den Öffnungszeiten der Theaterkasse und Ihren Verfügbarkeiten. Montags ist die Theaterkasse geschlossen\n- 31 Tage Urlaub in den Theaterferien\n- Tarifliche Jahressonderzahlung, Leistungsentgelt, betriebliche Altersvorsorge und vermögenswirksame Leistungen\n- Eine Mitarbeit in einem engagierten Team und ein kollegiales Arbeitsumfeld: Gemeinsamer Spielzeitstart, Betriebsausflüge, Weihnachtsfeiern und Abwechslung zwischen Alltag und Premierenvorfreude\n- **Betriebliche Gesundheitsförderung:**\nIhre Gesundheit liegt uns am Herzen. Daher bieten wir verschiedene Gesundheitsförderungsprogramme an – inklusive Firmenfitness mit Epassi (ehemals Hansefit)\n- **Mobilitätszuschuss:**\nJobticket-Zuschuss zum ÖPNV\n### DAS BRINGEN SIE MIT:\n- Eine organisatorisch-kaufmännische Ausbildung oder vergleichbare Qualifikation\n- Zuverlässige, selbstständige und gleichzeitig teamorientierte Arbeitsweise\n- Freude am direkten Kundenkontakt, hohe Service- und Kundenorientierung\n- Gutes Zahlenverständnis, sorgfältige Abwicklung der Kassenvorgänge und Kassenabrechnungen\n- Organisationsgeschick und rasche Auffassungsgabe\n- Diskretion und Sensibilität im Umgang mit personenbezogenen Daten\n- Sehr gute Deutschkenntnisse in Wort und Schrift\n- Versierter Umgang mit MS-Office-Anwendungen und die Bereitschaft, sich schnell in neue Softwarelösungen einzuarbeiten (z. B. Ticketing-Software)\n- Professioneller Umgang mit Stress-Situationen\n- Freude und Interesse an der Theaterarbeit\n**KONTAKT:**\nBei Fragen zum Aufgabengebiet:\nEvelyn Fischer\nTheater Konstanz\n07531 900 2113\n**BEWERBUNG & WEITERE INFOS:**\nBewerben Sie sich bis zum **06.01.2027** unter Angabe der **Kennzahl 701-2027**.\nDie Stadtverwaltung Konstanz als Unterzeichnerin der Charta der Vielfalt fördert Gleichstellung und Diversität. Daher laden wir alle qualifizierten Personen ein, sich um die ausgeschriebene Position zu bewerben, unabhängig von Geschlecht, ethnischer und sozialer Herkunft, Religion / Weltanschauung, Behinderung, Alter sowie sexueller Identität.\nDie Vorstellungsgespräche sind für den 25.01.2027 vorgesehen.\nWeitere Infos zum Arbeitgeber Stadt Konstanz finden Sie unter [konstanz.de/karriere](https://www.konstanz.de/karriere/).\nDas Stellenangebot mit der Möglichkeit zur direkten Online-Bewerbung finden Sie unter [Mitarbeit Theaterkasse (m/w/d) in Teilzeit am Theater Konstanz | Bewerbungsportal](https://konstanz.bewerbung.dvvbw.de/2774-mitarbeit-theaterkasse-m-w-d-in-teilzeit-am-theater-konstanz/de/job.html).",
-   "extra": {
-    "refnr": "10001-1004149130-S",
-    "query": "Gleichstellung",
-    "befristung": null,
-    "arbeitszeit": null
-   },
-   "id": "2bee72d2fbcd8a0b",
-   "sources": [
-    "arbeitsagentur"
-   ],
-   "links": {
-    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004149130-S"
-   },
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "Dezernent/in (w/m/d) für Finanzen, Kreisschulen und Immobilien",
-   "company": "Landratsamt Ravensburg",
-   "location": "Ravensburg, Württemberg",
-   "country": "DE",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209005598-S",
-   "posted": null,
-   "salary": null,
-   "via": null,
-   "description": "Wir gestalten mit unseren rund 1.700 Mitarbeitenden unseren Landkreis, der Teil der wirtschaftlich starken und schönen Region Bodensee-Oberschwaben ist.\n### Dezernent/in (w/m/d) für Finanzen, Kreisschulen und Immobilien\n**zum nächstmöglichen Zeitpunkt, in Vollzeit**\nDas Dezernat für Finanzen, Kreisschulen und Immobilien umfasst einen vielfältigen Aufgabenbereich mit dem Amt für Finanzen, Beteiligungen und Kreislaufwirtschaft, dem Amt für Kreisschulen und dem Eigenbetrieb Immobilien.\nDas Dezernat bündelt die zentralen Aufgaben der Finanzverwaltung, der schulischen Infrastruktur sowie des kreiseigenen Gebäudemanagements im Landkreis Ravensburg.  Es ist insbesondere für die Entwicklung der strategischen Ausrichtung des Landkreises, die Bewertung langfristiger Chancen und Risiken verantwortlich und gestaltet sowie betreut die Weiterentwicklung der Kreisschulen.  Darüber hinaus übernimmt das Dezernat die Verwaltung, Bewirtschaftung, Instandhaltung und strategische Entwicklung der landkreiseigenen Immobilien und trägt damit zur wirtschaftlichen, zukunftsorientierten und bürgernahen Aufgabenerfüllung bei.\nAls Mitglied des Verwaltungsvorstandes verstehen Sie es als Ihre zentrale Aufgabe, Ihr Dezernat fit für die Zukunft zu machen.  Sie wissen Ihre Kollegen/innen, Mitarbeiter/innen und weitere relevante Akteure aus Politik, Gesellschaft und Wirtschaft optimal miteinander zu vernetzen, für Ihre durchdachten strategischen Ideen zu begeistern und so im Rahmen anstehender Prozesse mitzunehmen.\nDas Landratsamt Ravensburg versteht sich als moderner Dienstleister und mitarbeiterorientierter Arbeitgeber.\n**Ihre Aufgaben bei uns**\n- Zukunftsorientiertes Management und strategische Weiterentwicklung des Dezernats mit seinen 3 Organisationseinheiten, insbesondere Entwicklung übergreifender Ziele sowie Steuerung zentraler Zukunftsthemen\n- Verantwortung der strategischen Ausrichtung und zukunftsfähigen Weiterentwicklung des Landkreises sowie Verknüpfung finanzieller und struktureller Perspektiven mit einer vorausschauenden Finanzsteuerung\n- Betreuung und Weiterentwicklung der Kreisschulen sowie die Verwaltung und Bewirtschaftung der kreiseigenen Immobilien\n- Motivierende und wertschätzende Führung der ca. 140 Mitarbeitenden des Dezernats\n- Vertrauensvolle und professionelle Zusammenarbeit mit dem Verwaltungsvorstand, mit den Ämtern im Hause und sonstigen Institutionen\n**Unser Angebot**\n- Eine vielfältige und abwechslungsreiche Tätigkeit als Dezernent/in am Dienstort Ravensburg (20 Kilometer vom Bodensee und 40 Kilometer von den Allgäuer Alpen entfernt), eines der vierzehn Oberzentren des Landes Baden-Württemberg, Kern des zentralen Verdichtungsraums (mit 100.000 Einwohnern) des Landkreises und Standort mehrerer Hochschulen\n- Im Beamtenverhältnis in der Besoldungsgruppe B 2 LBesGBW (9.391,29 €) bzw. alternativ als Beschäftigte/r in einer vergleichbaren Eingruppierung\n- Arbeiten in einem modernen Dienstleistungsbetrieb, in dem eine vertrauensvolle und partnerschaftliche Zusammenarbeit keine Schlagworte sind, sondern gelebt werden\n- Raum für Ihre berufliche und persönliche Entwicklung, verschiedene Arbeitszeitmodelle, Homeoffice, eine attraktive Altersvorsorge, ein Job-Ticket, Firmenfitness, Job-Fahrrad u.v.m.\n**Ihr Profil**\n- Eine aktuelle Tätigkeit im höheren öffentlichen Dienst oder ein für den höheren öffentlichen Dienst befähigender Hochschulabschluss (nach § 15 LBG BW) oder ein erfolgreich abgeschlossenes Studium der Rechtswissenschaften (Zweites Staatsexamen)\n- Mehrjährige Führungserfahrung sowie ein ausgeprägtes Verständnis für kommunale Strukturen und Entscheidungswege Verhandlungsgeschick\n- Ausgeprägtes strategisches Denkvermögen und kreatives\n- Klarheit, Geschwindigkeit und Konsequenz im Sinne von \"Anpacken und Umsetzen\"\n- Vorausschauende und authentische Kommunikation sowie ein gutes Gespür für die Belange des Landkreises und seiner Mitarbeitenden\n**Gestalten Sie unseren Landkreis mit.**\nWir freuen uns auf Ihre Bewerbung bis …",
-   "extra": {
-    "refnr": "10000-1209005598-S",
-    "query": "Chancengleichheit",
-    "befristung": null,
-    "arbeitszeit": null
-   },
-   "id": "0ffc029bcee6ad3e",
-   "sources": [
-    "arbeitsagentur"
-   ],
-   "links": {
-    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209005598-S"
-   },
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "Akademische*r Mitarbeiter*in (w/m/d)",
-   "company": "University of Konstanz",
+   "title": "(zukünftiger) Kampfsport Trainer für Kinder und Erwachsene - Vollzeit (m/w/d)",
+   "company": "Sportschule DEFCON",
    "location": "Constance, Baden-Württemberg, Germany",
    "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/akademische-r-mitarbeiter-in-w-m-d-at-university-of-konstanz-4501385062",
-   "posted": "2026-12-11",
+   "url": "https://de.linkedin.com/jobs/view/zuk%C3%BCnftiger-kampfsport-trainer-f%C3%BCr-kinder-und-erwachsene-vollzeit-m-w-d-at-sportschule-defcon-4501718102",
+   "posted": "2026-12-12",
    "salary": null,
    "via": null,
    "description": "",
@@ -154,21 +29,21 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "bc4e141da99aed13",
+   "id": "440e9230d1d79dfb",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/akademische-r-mitarbeiter-in-w-m-d-at-university-of-konstanz-4501385062"
+    "linkedin": "https://de.linkedin.com/jobs/view/zuk%C3%BCnftiger-kampfsport-trainer-f%C3%BCr-kinder-und-erwachsene-vollzeit-m-w-d-at-sportschule-defcon-4501718102"
    },
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-12"
   },
   {
-   "title": "Zytologieassistenz (m/w/d)",
-   "company": "amedes-Gruppe",
-   "location": "Wasserburg (Bodensee), Bavaria, Germany",
+   "title": "Sozialarbeiter/Sozialpädagoge (m/w/d) für das Kinderschutzteam",
+   "company": "Landratsamt Bodenseekreis",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
    "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/zytologieassistenz-m-w-d-at-amedes-gruppe-4499148207",
+   "url": "https://de.linkedin.com/jobs/view/sozialarbeiter-sozialp%C3%A4dagoge-m-w-d-f%C3%BCr-das-kinderschutzteam-at-landratsamt-bodenseekreis-4501539878",
    "posted": "2026-12-11",
    "salary": null,
    "via": null,
@@ -178,142 +53,22 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "200b8cab73131aac",
+   "id": "3b4b3b9d91272d37",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/zytologieassistenz-m-w-d-at-amedes-gruppe-4499148207"
+    "linkedin": "https://de.linkedin.com/jobs/view/sozialarbeiter-sozialp%C3%A4dagoge-m-w-d-f%C3%BCr-das-kinderschutzteam-at-landratsamt-bodenseekreis-4501539878"
    },
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-12"
   },
   {
-   "title": "Referent - UE (159), Oddelek za javne listine",
-   "company": "Vlada Republike Slovenije",
-   "location": "Münsterlingen, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/referent-ue-159-oddelek-za-javne-listine-at-vlada-republike-slovenije-4499780505",
-   "posted": "2026-12-11",
-   "salary": null,
-   "via": null,
-   "description": "Nudimo varno in stabilno zaposlitev, možnost strokovnega in osebnega razvoja z rednimi izobraževanji ter udeležb na konferencah s področja dela, koriščenje počitniških kapacitet, kolektivno dodatno pokojninsko zavarovanje, imenovanje v uradniški naziv referent UE III, z možnostjo napredovanja v uradniški naziv referent UE II in referent UE I, uvrstitev v 13. izhodiščni plačni razred naziva, kar znaša 1.803,85 eurov bruto (pri čemer se pravica do izplačila osnovne plače v vrednosti tega plačnega razreda pridobi postopno, na način iz 3. točke prvega odstavka 101. člena Zakona o skupnih temeljih sistema plač v javnem sektorju). Ob upoštevanju zakonskih pogojev je možna tudi uvrstitev v višji plačni razred od izhodiščnega, kot tudi prenos in napredovanje v višje plačne razrede. Ključne naloge Kandidat Bo Na Navedenem Delovnem Mestu Opravljal Naslednje Naloge izdajanje odločb na predpisanih obrazcih na prvi stopnji, opravljanje enostavnih upravnih nalog, vodenje enostavnih upravnih postopkov na prvi stopnji, opravljanje dejanj v zvezi z izdajanjem potrdil iz upravnih evidenc, opravljanje nalog povezanih z blagajniškem poslovanjem in vodenjem evidence izdanega materiala, opravljanje dela na krajevnih uradih, opravljanje drugih nalog po nalogu vodje oddelka, sektorja ali načelnika. Pogoji za opravljanje dela Kandidati, ki se bodo prijavili na prosto delovno mesto, morajo izpolnjevati naslednje pogoje: najmanj: 15001 Srednje tehniško in drugo strokovno izobraževanje/srednja strokovna izobrazba 15002 Srednje splošno izobraževanje/srednja splošna izobrazba, 6 mesecev delovnih izkušenj, obvezno usposabljanje za imenovanje v naziv, strokovni izpit iz upravnega postopka prve stopnje, znanje uradnega jezika, državljanstvo Republike Slovenije, da oseba ni bila pravnomočno obsojena na nepogojno kazen več kot šest mesecev zapora zaradi naklepnega kaznivega dejanja, ki se preganja po uradni dolžnosti, da zoper osebo ni vložena pravnomočna obtožnica zaradi naklepnega kaznivega dejanja, ki se preganja po uradni dolžnosti. Več informacij o izpolnjevanju posameznega pogoja je na voljo v rubriki »Pojasnila« na dnu objave. V Elektronski Prijavi Mora Kandidat Navesti, Da Izpolnjuje pogoj glede predpisane izobrazbe, iz katere mora biti razvidna raven in smer izobrazbe, ter leto in ustanova, na kateri je bila izobrazba pridobljena; pogoj glede delovnih izkušenj, iz katerih je razvidno izpolnjevanje pogoja glede predpisanih delovnih izkušenj z opredelitvijo časa opravljanja dela in zahtevnosti dela glede na raven izobrazbe, ki se zahteva za opravljanje tega dela; vse ostale pogoje za razpisano delovno mesto. Postopek prijave in izbire Prijavo na javni natečaj kandidat odda v elektronski obliki preko portala eUprava, in sicer z uporabo spletnega obrazca, do katerega dostopa s klikom na gumb »e-Prijava na delovno mesto«, ki se nahaja na desni strani (na mobilnih napravah na dnu strani). Če kandidat prijave ne odda preko portala eUprava, se šteje, da ta ni bila vložena. Vloga mora biti popolna, saj se kandidatov k dopolnitvi prijave ne poziva. Prijavo je treba oddati najkasneje do 19. 12. 2026. Kandidati, ki oddajo pravočasno in popolno prijavo ter na podlagi prijave izkazujejo izpolnjevanje natečajnih pogojev, se uvrstijo v izbirni postopek. Kandidati, ki se ne uvrstijo v izbirni postopek, o tem prejmejo sklep. Izbirni postopek se izvaja v dveh delih. Prvi del izvaja Center za kadre, kjer kandidati opravljajo pisni preizkus osnovnega poznavanja državne ureditve in ureditve lokalne samouprave Republike Slovenije ter presojo temeljnih osebnih sposobnosti in veščin za opravljanje dela. Uspešni kandidati izbirni postopek nadaljujejo pri organu, ki je razpisal javni natečaj. Izbirni postopek pri organu lahko poteka v več fazah, v katerih se uporabljajo različne metode preverjanja strokovno usposobljenosti, kot sta na primer pisni preizkus in ustni razgovor. O ne(izbiri) kandidati prejmejo sklep. Kontaktna oseba za dodatne informacije Marija Likar Informacije o …",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "bbe2871690aa110d",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/referent-ue-159-oddelek-za-javne-listine-at-vlada-republike-slovenije-4499780505"
-   },
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "Svetovalec za pomoč strankam (235), Glavna pisarna",
-   "company": "Vlada Republike Slovenije",
-   "location": "Münsterlingen, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/svetovalec-za-pomo%C4%8D-strankam-235-glavna-pisarna-at-vlada-republike-slovenije-4499786343",
-   "posted": "2026-12-11",
-   "salary": null,
-   "via": null,
-   "description": "Nudimo varno in stabilno zaposlitev, možnost strokovnega in osebnega razvoja z rednimi izobraževanji, delo v manjšem oddelku, kjer je preglednost večja, kar vam bo omogočalo jasnejši vpogled v cilje, naloge in rezultate, zagotavljanje pravice do odklopa, možnost za različne oblike mobilnosti in karierni razvoj, koriščenje počitniških kapacitet, kolektivno dodatno pokojninsko zavarovanje, imenovanje v uradniški naziv svetovalec III, z možnostjo napredovanja v uradniški naziv svetovalec II in svetovalec I, uvrstitev v 17. izhodiščni plačni razred naziva, kar znaša 2.030,25 eurov bruto (pri čemer se pravica do izplačila osnovne plače v vrednosti tega plačnega razreda pridobi postopno, na način iz 3. točke prvega odstavka 101. člena Zakona o skupnih temeljih sistema plač v javnem sektorju). Ob objavi javnega natečaja znaša osnovna plača 1.898,86 evrov bruto. Ob upoštevanju zakonskih pogojev je možna tudi uvrstitev v višji plačni razred od izhodiščnega, kot tudi prenos in napredovanje v višje plačne razrede. Ključne naloge Kandidat Bo Na Navedenem Delovnem Mestu Opravljal Naslednje Naloge zagotavljanje splošnih informacij o upravnih storitvah, izdajanje potrdil iz zahtevnih evidenc oz. o dejstvih, o katerih organ ne vodi evidence, zbiranje, urejanje in priprava podatkov za oblikovanje zahtevnejših gradiv, samostojno oblikovanje manj zahtevnih gradiv s predlogi ukrepov, opravljanje drugih upravnih nalog podobne zahtevnosti. Pogoji za opravljanje dela Kandidati, ki se bodo prijavili na prosto delovno mesto, morajo izpolnjevati naslednje pogoje: najmanj: 16201 Specialistično izobraževanje po višješolski izobrazbi (prejšnje)/specializacija po višješolski izobrazbi (prejšnja) 16202 Visokošolsko strokovno izobraževanje (prejšnje)/visokošolska strokovna izobrazba (prejšnja) 16203 Visokošolsko strokovno izobraževanje (prva bolonjska stopnja)/visokošolska strokovna izobrazba (prva bolonjska stopnja) 16204 Visokošolsko univerzitetno izobraževanje (prva bolonjska stopnja)/visokošolska univerzitetna izobrazba (prva bolonjska stopnja), 7 mesecev delovnih izkušenj, obvezno usposabljanje za imenovanje v naziv, Strokovni izpit iz upravnega postopka druge stopnje, znanje uradnega jezika, državljanstvo Republike Slovenije, da oseba ni bila pravnomočno obsojena na nepogojno kazen več kot šest mesecev zapora zaradi naklepnega kaznivega dejanja, ki se preganja po uradni dolžnosti, da zoper osebo ni vložena pravnomočna obtožnica zaradi naklepnega kaznivega dejanja, ki se preganja po uradni dolžnosti. Več informacij o izpolnjevanju posameznega pogoja je na voljo v rubriki »Pojasnila« na dnu objave. V Elektronski Prijavi Mora Kandidat Navesti, Da Izpolnjuje pogoj glede predpisane izobrazbe, iz katere mora biti razvidna raven in smer izobrazbe, ter leto in ustanova, na kateri je bila izobrazba pridobljena, pogoj glede delovnih izkušenj, iz katerih je razvidno izpolnjevanje pogoja glede predpisanih delovnih izkušenj z opredelitvijo časa opravljanja dela in zahtevnosti dela glede na raven izobrazbe, ki se zahteva za opravljanje tega dela, vse ostale pogoje za razpisano delovno mesto. Postopek prijave in izbire Prijavo na javni natečaj kandidat odda v elektronski obliki preko portala eUprava, in sicer z uporabo spletnega obrazca, do katerega dostopa s klikom na gumb »e-Prijava na delovno mesto«, ki se nahaja na desni strani (na mobilnih napravah na dnu strani). Če kandidat prijave ne odda preko portala eUprava, se šteje, da ta ni bila vložena. Vloga mora biti popolna, saj se kandidatov k dopolnitvi prijave ne poziva. Prijavo je treba oddati najkasneje do 19. 12. 2026. Kandidati, ki oddajo pravočasno in popolno prijavo ter na podlagi prijave izkazujejo izpolnjevanje natečajnih pogojev, se uvrstijo v izbirni postopek. Kandidati, ki se ne uvrstijo v izbirni postopek, o tem prejmejo sklep. Izbirni postopek se izvaja v dveh delih. Prvi del izvaja Center za kadre, kjer kandidati opravljajo pisni preizkus osnovnega poznavanja državne ureditve in ureditve lokalne …",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "5187096ce48e57fb",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/svetovalec-za-pomo%C4%8D-strankam-235-glavna-pisarna-at-vlada-republike-slovenije-4499786343"
-   },
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "Jurist/in",
-   "company": "Kanton Thurgau",
-   "location": "Frauenfeld, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/jurist-in-at-kanton-thurgau-4499796459",
-   "posted": "2026-12-11",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "8dfe1f6092883cbb",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/jurist-in-at-kanton-thurgau-4499796459"
-   },
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "Referent - UE (307), Sektor za javne listine",
-   "company": "Vlada Republike Slovenije",
-   "location": "Münsterlingen, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/referent-ue-307-sektor-za-javne-listine-at-vlada-republike-slovenije-4499779565",
-   "posted": "2026-12-11",
-   "salary": null,
-   "via": null,
-   "description": "Nudimo varno in stabilno zaposlitev, koriščenje počitniških kapacitet, kolektivno dodatno pokojninsko zavarovanje, imenovanje v uradniški naziv referent - UE III, z možnostjo napredovanja v uradniški naziv referent - UE II in referent - UE I, uvrstitev v 8. izhodiščni plačni razred naziva, kar znaša 1.556,02 eurov bruto (pri čemer se pravica do izplačila osnovne plače v vrednosti tega plačnega razreda pridobi postopno, na način iz 3. točke prvega odstavka 101. člena Zakona o skupnih temeljih sistema plač v javnem sektorju). Ob upoštevanju zakonskih pogojev je možna tudi uvrstitev v višji plačni razred od izhodiščnega, kot tudi prenos in napredovanje v višje plačne razrede. Ključne naloge Kandidat Bo Na Navedenem Delovnem Mestu Opravljal Naslednje Naloge izdajanje odločb na predpisanih obrazcih na prvi stopnji, opravljanje enostavnih upravnih nalog, opravljanje dejanj v zvezi z izdajanjem potrdil iz enostavnih evidenc, vodenje enostavnih upravnih postopkov na prvi stopnji s področja upravnih notranjih zadev, upravne overitve. Pogoji za opravljanje dela Kandidati, ki se bodo prijavili na prosto delovno mesto, morajo izpolnjevati naslednje pogoje: najmanj: Srednje tehniško in drugo strokovno izobraževanje/srednja strokovna izobrazba ali Srednje splošno izobraževanje/srednja splošna izobrazba; 1 leto delovnih izkušenj, obvezno usposabljanje za imenovanje v naziv strokovni izpit iz upravnega postopka prve stopnje znanje uradnega jezika, državljanstvo Republike Slovenije, da oseba ni bila pravnomočno obsojena na nepogojno kazen več kot šest mesecev zapora zaradi naklepnega kaznivega dejanja, ki se preganja po uradni dolžnosti, da zoper osebo ni vložena pravnomočna obtožnica zaradi naklepnega kaznivega dejanja, ki se preganja po uradni dolžnosti. Več informacij o izpolnjevanju posameznega pogoja je na voljo v rubriki »Pojasnila« na dnu objave. V Elektronski Prijavi Mora Kandidat Navesti, Da Izpolnjuje pogoj glede predpisane izobrazbe, iz katere mora biti razvidna raven in smer izobrazbe, ter leto in ustanova, na kateri je bila izobrazba pridobljena; pogoj glede delovnih izkušenj, iz katerih je razvidno izpolnjevanje pogoja glede predpisanih delovnih izkušenj z opredelitvijo časa opravljanja dela in zahtevnosti dela glede na raven izobrazbe, ki se zahteva za opravljanje tega dela; vse ostale pogoje za razpisano delovno mesto. Zaželena znanja, osebne sposobnosti in veščine ter prednostni kriteriji Prednost Bodo Imeli Kandidati z ustreznimi delovnimi izkušnjami v državni upravi. Postopek prijave in izbire Prijavo na javni natečaj kandidat odda v elektronski obliki preko portala eUprava, in sicer z uporabo spletnega obrazca, do katerega dostopa s klikom na gumb »e-Prijava na delovno mesto«, ki se nahaja na desni strani (na mobilnih napravah na dnu strani). Če kandidat prijave ne odda preko portala eUprava, se šteje, da ta ni bila vložena. Vloga mora biti popolna, saj se kandidatov k dopolnitvi prijave ne poziva. Prijavo je treba oddati najkasneje do 19. 12. 2026. Kandidati, ki oddajo pravočasno in popolno prijavo ter na podlagi prijave izkazujejo izpolnjevanje natečajnih pogojev, se uvrstijo v izbirni postopek. Kandidati, ki se ne uvrstijo v izbirni postopek, o tem prejmejo sklep. Izbirni postopek se izvaja v dveh delih. Prvi del izvaja Center za kadre, kjer kandidati opravljajo pisni preizkus osnovnega poznavanja državne ureditve in ureditve lokalne samouprave Republike Slovenije ter presojo temeljnih osebnih sposobnosti in veščin za opravljanje dela. Uspešni kandidati izbirni postopek nadaljujejo pri organu, ki je razpisal javni natečaj. Izbirni postopek pri organu lahko poteka v več fazah, v katerih se uporabljajo različne metode preverjanja strokovno usposobljenosti, kot sta na primer pisni preizkus in ustni razgovor. O ne(izbiri) kandidati prejmejo sklep. Kontaktna oseba za dodatne informacije Nina Hlastec Informacije o delovnem področju in izvedbi javnega natečaja pri organu 03 426 54 34 nina.hlastec@gov.si Jasna Vratanar …",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "3bd6274f3fd6145c",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/referent-ue-307-sektor-za-javne-listine-at-vlada-republike-slovenije-4499779565"
-   },
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "Sekretar (703), Služba za mednarodne in evropske zadeve",
-   "company": "Vlada Republike Slovenije",
-   "location": "Münsterlingen, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/sekretar-703-slu%C5%BEba-za-mednarodne-in-evropske-zadeve-at-vlada-republike-slovenije-4499790018",
-   "posted": "2026-12-11",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "dacae9f20fbc336e",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/sekretar-703-slu%C5%BEba-za-mednarodne-in-evropske-zadeve-at-vlada-republike-slovenije-4499790018"
-   },
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "Senior Fachberater Baufinanzierung (m/w/d)",
-   "company": "Sparkasse Bodensee",
-   "location": "Constance, Baden-Württemberg, Germany",
+   "title": "Fachkraft für Pflanzenbauberatung und Agrarkontrollen (w/m/d)",
+   "company": "Landratsamt Konstanz",
+   "location": "Stockach, Baden-Württemberg, Germany",
    "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/senior-fachberater-baufinanzierung-m-w-d-at-sparkasse-bodensee-4500897006",
-   "posted": "2026-12-10",
+   "url": "https://de.linkedin.com/jobs/view/fachkraft-f%C3%BCr-pflanzenbauberatung-und-agrarkontrollen-w-m-d-at-landratsamt-konstanz-4499524055",
+   "posted": "2026-12-11",
    "salary": null,
    "via": null,
    "description": "",
@@ -322,22 +77,94 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "8e0438f73bd1325d",
+   "id": "aca7b0102e041ab8",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/senior-fachberater-baufinanzierung-m-w-d-at-sparkasse-bodensee-4500897006"
+    "linkedin": "https://de.linkedin.com/jobs/view/fachkraft-f%C3%BCr-pflanzenbauberatung-und-agrarkontrollen-w-m-d-at-landratsamt-konstanz-4499524055"
    },
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-12"
   },
   {
-   "title": "Schulische/-r Heilpädagogin/-e 80-95% Kleingruppenschule Primar per SJ 2027/28",
+   "title": "Product Manager (m/w/d)",
+   "company": "SDS Swiss Dental Solutions AG",
+   "location": "Kreuzlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/product-manager-m-w-d-at-sds-swiss-dental-solutions-ag-4492823529",
+   "posted": "2026-12-12",
+   "salary": null,
+   "via": null,
+   "description": "Einleitung SDS SWISS DENTAL SOLUTIONS ist ein junges, hochinnovatives und schnell wachsendes MedTech-Unternehmen mit einem motivierten Team rund um das Thema dentale Keramikimplantate. Wir sind führend in der Entwicklung, Herstellung und dem Vertrieb von Keramikzahnimplantaten aus dem Hochleistungswerkstoff Zirkonium-Dioxid und entwickeln in unserer SWISS BIOHEALTH CLINIC neue Behandlungskonzepte der biologischen Zahnheilkunde. Als Marktführer für dentale Zirkonimplantate vermarktet SDS sein umfangreiches Produktportfolio bereits in über 30 Ländern. Wir möchten unseren Erfolgskurs weiter ausbauen und suchen ab sofort zur Verstärkung unseres Teams für den Standort Kreuzlingen eine(n) Product Manager (m/w/d) mit Pensum 100% Ihre Aufgaben Als Product Manager (m/w/d) verantworten Sie unser Portfolio an dentalen Zirkonimplantaten – von der Idee bis zur Markteinführung und Pflege – und sind die zentrale Schnittstelle zwischen Entwicklung, Marketing, Vertrieb und Produktion. Strategie und Markt Planung, Steuerung und Kontrolle des Produktlebenszyklus (von der Idee bis zur Markteinführung und Pflege) Durchführung von Markt- und Wettbewerbsanalysen zur Identifikation von Trends und Chancen Erstellung von Produktstrategien, Businessplänen und Preisstrategien Mitgestaltung der Produktstrategie und der Innovationsprozesse im Unternehmen mit hohem Gestaltungsspielraum Digitale Planung Konzeption, Weiterentwicklung und Verankerung der digitalen Planung als festen Bestandteil unserer Produktstrategie, Produktentwicklung und Vermarktung Produktlaunch und Performance Koordination und Organisation von Produktlaunches inklusive Erstellung von Vermarktungskonzepten Begleitung der internationalen Markteinführung und Betreuung unserer Märkte in über 30 Ländern in Abstimmung mit Vertrieb und Partnern Definition und Umsetzung von Trainingskonzepten für das Sales Team Monitoring der Produktperformance (KPIs, Absatz, Marge, Kundenzufriedenheit) Steuerung von Produktanpassungen und Weiterentwicklungen basierend auf Kundenfeedback Schnittstellen und Zusammenarbeit Definition von Produktanforderungen und enge Zusammenarbeit mit Entwicklung, Vertrieb, Marketing und Produktion Schnittstellenfunktion zwischen Entwicklung, Marketing und Vertrieb Zusammenarbeit mit Kunden und Meinungsbildnern (Key Opinion Leaders) zur Gewinnung von Marktfeedback und zur Positionierung unserer Produkte Schulung interner Teams (z. B. Vertrieb, Support) zu Produktfeatures und Nutzenargumentationen Ihr Profil Ausbildung und Erfahrung Abgeschlossenes Studium im Bereich Betriebswirtschaft, Wirtschaftsingenieurwesen, Marketing oder vergleichbare Qualifikation Mehrjährige Berufserfahrung im Produktmanagement oder in verwandten Bereichen Idealerweise Erfahrung im MedTech- oder Dentalumfeld sowie Verständnis für regulatorische Anforderungen an Medizinprodukte (z. B. MDR) Strategie und Markt Fundierte Kenntnisse in Marktanalyse, Produktstrategie und Projektmanagement Ausgeprägte analytische und strategische Denkweise Kundenorientiertes Handeln und Gespür für Markttrends Digitale Planung Sicherer Umgang mit Datenanalyse und gängigen Office- und CRM-Tools zur Auswertung von KPIs, Absatz und Marge; Affinität zu digitalen Planungs-Workflows in der Zahnmedizin Produktlaunch und Performance Strukturierte, eigenverantwortliche und zielorientierte Arbeitsweise Schnittstellen und Zusammenarbeit Hohes Maß an Eigeninitiative und Verantwortungsbewusstsein sowie die Fähigkeit, Entwicklung, Marketing und Vertrieb zu einem gemeinsamen Produktziel zu führen Kommunikationsstärke und Freude am Austausch mit Kunden und Meinungsbildnern Erfahrung im internationalen Umfeld und interkulturelle Kompetenz Fliessende Deutsch- und Englischkenntnisse in Wort und Schrift; weitere Sprachen sind von Vorteil Wir bieten Ein innovatives Produkt mit starken Wachstumsaussichten im MedTech-Markt Ein internationales Arbeitsumfeld mit Produkten, die bereits in über 30 Ländern vertrieben werden Ein eigenverantwortliches …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "60 applicants"
+   },
+   "id": "5659fe7bcbf82e29",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/product-manager-m-w-d-at-sds-swiss-dental-solutions-ag-4492823529"
+   },
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Kursleiter/in Deutsch als Fremd- und Zweitsprache (DaF/DaZ) Lernedeutsch.ch",
+   "company": "Lernwerkstatt Olten",
+   "location": "Wil, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/kursleiter-in-deutsch-als-fremd-und-zweitsprache-daf-daz-%0Alernedeutsch-ch-at-lernwerkstatt-olten-4501513680",
+   "posted": "2026-12-11",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "64a84ec6ba77b7fa",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/kursleiter-in-deutsch-als-fremd-und-zweitsprache-daf-daz-%0Alernedeutsch-ch-at-lernwerkstatt-olten-4501513680"
+   },
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Supervisor Microbiology - Environmental Monitoring & Hygiene",
+   "company": "Ophtapharm, a Sentiss Company",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/supervisor-microbiology-environmental-monitoring-hygiene-at-ophtapharm-a-sentiss-company-4499174614",
+   "posted": "2026-12-11",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "e931c503b7c4e29b",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/supervisor-microbiology-environmental-monitoring-hygiene-at-ophtapharm-a-sentiss-company-4499174614"
+   },
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Mitarbeiter*innen Begleitetes Wohnen im Stundenlohn Kanton St. Gallen",
    "company": "Equal.Jobs",
-   "location": "Winterthur, Zurich, Switzerland",
+   "location": "St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/schulische-r-heilp%C3%A4dagogin-e-80-95%25-kleingruppenschule-primar-per-sj-2027-28-at-equal-jobs-4501330416",
-   "posted": "2026-12-11",
+   "url": "https://ch.linkedin.com/jobs/view/mitarbeiter-innen-begleitetes-wohnen-im-stundenlohn-kanton-st-gallen-at-equal-jobs-4501597618",
+   "posted": "2026-12-12",
    "salary": null,
    "via": null,
    "description": "",
@@ -346,22 +173,22 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "11a1c4cf22379c2d",
+   "id": "6e7c39265ca85ffa",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/schulische-r-heilp%C3%A4dagogin-e-80-95%25-kleingruppenschule-primar-per-sj-2027-28-at-equal-jobs-4501330416"
+    "linkedin": "https://ch.linkedin.com/jobs/view/mitarbeiter-innen-begleitetes-wohnen-im-stundenlohn-kanton-st-gallen-at-equal-jobs-4501597618"
    },
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-12"
   },
   {
-   "title": "Gruppenleitung 80 - 100% (w/m)",
-   "company": "kiana group ag",
-   "location": "Winterthur, Zurich, Switzerland",
+   "title": "Business Process Consultant (all genders)",
+   "company": "valantic",
+   "location": "St Gallen, St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/gruppenleitung-80-100%25-w-m-at-kiana-group-ag-4499731853",
-   "posted": "2026-12-10",
+   "url": "https://ch.linkedin.com/jobs/view/business-process-consultant-all-genders-at-valantic-4438414448",
+   "posted": "2026-12-12",
    "salary": null,
    "via": null,
    "description": "",
@@ -370,21 +197,21 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "761dddf52e3cb238",
+   "id": "d1e78ecfdef8d5dc",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/gruppenleitung-80-100%25-w-m-at-kiana-group-ag-4499731853"
+    "linkedin": "https://ch.linkedin.com/jobs/view/business-process-consultant-all-genders-at-valantic-4438414448"
    },
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-12"
   },
   {
-   "title": "Programmassistenz für CAS Weiterbildungslehrgänge (m/w/d)",
+   "title": "Administrative Assistentin / Assistenten (m/w/d)",
    "company": "Universität St.Gallen (HSG)",
    "location": "St Gallen, St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/programmassistenz-f%C3%BCr-cas-weiterbildungslehrg%C3%A4nge-m-w-d-at-universit%C3%A4t-st-gallen-hsg-4501342840",
+   "url": "https://ch.linkedin.com/jobs/view/administrative-assistentin-assistenten-m-w-d-at-universit%C3%A4t-st-gallen-hsg-4501511043",
    "posted": "2026-12-11",
    "salary": null,
    "via": null,
@@ -394,21 +221,21 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "859111900f057dff",
+   "id": "8f1e477205a876ba",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/programmassistenz-f%C3%BCr-cas-weiterbildungslehrg%C3%A4nge-m-w-d-at-universit%C3%A4t-st-gallen-hsg-4501342840"
+    "linkedin": "https://ch.linkedin.com/jobs/view/administrative-assistentin-assistenten-m-w-d-at-universit%C3%A4t-st-gallen-hsg-4501511043"
    },
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-12"
   },
   {
-   "title": "Assistenz Abteilung Verkehr und Infrastrukturbau, 80 - 100 %",
-   "company": "Kanton Schaffhausen",
-   "location": "Schaffhausen, Switzerland",
+   "title": "Fachberatung Ausstellung Sanitär und Platten (w/m/d) 100%",
+   "company": "BMS Building Materials Suisse",
+   "location": "Winterthur, Zurich, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/assistenz-abteilung-verkehr-und-infrastrukturbau-80-100-%25-at-kanton-schaffhausen-4500160483",
+   "url": "https://ch.linkedin.com/jobs/view/fachberatung-ausstellung-sanit%C3%A4r-und-platten-w-m-d-100%25-at-bms-building-materials-suisse-4501501834",
    "posted": "2026-12-11",
    "salary": null,
    "via": null,
@@ -418,22 +245,46 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "2c10a51f03869e8b",
+   "id": "29ad9e347b060e02",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/assistenz-abteilung-verkehr-und-infrastrukturbau-80-100-%25-at-kanton-schaffhausen-4500160483"
+    "linkedin": "https://ch.linkedin.com/jobs/view/fachberatung-ausstellung-sanit%C3%A4r-und-platten-w-m-d-100%25-at-bms-building-materials-suisse-4501501834"
    },
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-12"
   },
   {
-   "title": "Fachperson Stiftungsfundraising / Major Donor Fundraising (m/w/d) 80-100%",
-   "company": "HSG Foundation",
-   "location": "St Gallen, St Gallen, Switzerland",
+   "title": "Master Thesis: RAG App (d/f/m)",
+   "company": "Airbus Defence and Space",
+   "location": "Immenstaad am Bodensee, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/master-thesis-rag-app-d-f-m-at-airbus-defence-and-space-4499515521",
+   "posted": "2026-12-12",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "6bf7b072918e9a7f",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/master-thesis-rag-app-d-f-m-at-airbus-defence-and-space-4499515521"
+   },
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "EHS Process Safety Manager",
+   "company": "Johnson & Johnson Innovative Medicine",
+   "location": "Schaffhausen, Schaffhausen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/fachperson-stiftungsfundraising-major-donor-fundraising-m-w-d-80-100%25-at-hsg-foundation-4501350098",
-   "posted": "2026-12-11",
+   "url": "https://ch.linkedin.com/jobs/view/ehs-process-safety-manager-at-johnson-johnson-innovative-medicine-4492973051",
+   "posted": "2026-12-12",
    "salary": null,
    "via": null,
    "description": "",
@@ -442,22 +293,22 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "390331913319a9a5",
+   "id": "914cbe548255d425",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/fachperson-stiftungsfundraising-major-donor-fundraising-m-w-d-80-100%25-at-hsg-foundation-4501350098"
+    "linkedin": "https://ch.linkedin.com/jobs/view/ehs-process-safety-manager-at-johnson-johnson-innovative-medicine-4492973051"
    },
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-12"
   },
   {
-   "title": "Logopädin/Logopäde 50% Kleingruppenschule Primar per SJ 2027/28",
+   "title": "Sachbearbeiter:in GIS (80%)",
    "company": "Equal.Jobs",
    "location": "Winterthur, Zurich, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/logop%C3%A4din-logop%C3%A4de-50%25-kleingruppenschule-primar-per-sj-2027-28-at-equal-jobs-4501318818",
-   "posted": "2026-12-11",
+   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-gis-80%25-at-equal-jobs-4501700470",
+   "posted": "2026-12-12",
    "salary": null,
    "via": null,
    "description": "",
@@ -466,22 +317,22 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "292c6489112d7a49",
+   "id": "96251bf321a9c843",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/logop%C3%A4din-logop%C3%A4de-50%25-kleingruppenschule-primar-per-sj-2027-28-at-equal-jobs-4501318818"
+    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-gis-80%25-at-equal-jobs-4501700470"
    },
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-12"
   },
   {
-   "title": "Berater (w/m/d) Private Banking / Privatkunden Oberer Zürichsee und Zürcher Oberland",
-   "company": "Helvetia Schweiz",
-   "location": "Rapperswil, St Gallen, Switzerland",
+   "title": "AI Trainer (Gen.AI, Claude, Cowork/Code, AI Tools, external)",
+   "company": "dreamleap",
+   "location": "Winterthur, Zurich, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/berater-w-m-d-private-banking-privatkunden-oberer-z%C3%BCrichsee-und-z%C3%BCrcher-oberland-at-helvetia-schweiz-4468673971",
-   "posted": "2026-12-11",
+   "url": "https://ch.linkedin.com/jobs/view/ai-trainer-gen-ai-claude-cowork-code-ai-tools-external-at-dreamleap-4501729086",
+   "posted": "2026-12-12",
    "salary": null,
    "via": null,
    "description": "",
@@ -490,302 +341,158 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "9dfc4b69ddc06c80",
+   "id": "a04bc948588dfd45",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/berater-w-m-d-private-banking-privatkunden-oberer-z%C3%BCrichsee-und-z%C3%BCrcher-oberland-at-helvetia-schweiz-4468673971"
+    "linkedin": "https://ch.linkedin.com/jobs/view/ai-trainer-gen-ai-claude-cowork-code-ai-tools-external-at-dreamleap-4501729086"
    },
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-12"
   },
   {
-   "title": "Profesor/a de Español para Schaffhausen- Suiza",
-   "company": "SOY HEADHUNTER",
-   "location": "Schaffhausen, Schaffhausen, Switzerland",
+   "title": "Senior Projektmanager OEM",
+   "company": "V-ZUG",
+   "location": "Sulgen, Thurgau, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/profesor-a-de-espa%C3%B1ol-para-schaffhausen-suiza-at-soy-headhunter-4483340311",
+   "url": "https://ch.linkedin.com/jobs/view/senior-projektmanager-oem-at-v-zug-4500170255",
    "posted": "2026-12-11",
    "salary": null,
    "via": null,
-   "description": "",
+   "description": "V-ZUG Kühltechnik AG Wir sind eine Tochtergesellschaft der V-ZUG AG. Wir entwickeln und produzieren Kühl- und Gefriergeräte sowie Weinkühler an unserem Standort in Sulgen. Dabei zählen Präzision, Qualität und Zuverlässigkeit. Genauso wichtig sind Menschen, die Verantwortung übernehmen, gemeinsam Lösungen entwickeln und kontinuierlich besser werden wollen. Zur Verstärkung unseres Teams suchen wir eine engagierte und durchsetzungsstarke Persönlichkeit, die komplexe Produktentwicklungsprojekte im internationalen Umfeld souverän steuert und erfolgreich mit externen Partnern zusammenarbeitet. Das bietet dir die Stelle Entwicklung der nächsten Gerätegeneration Du leitest komplexe Co-Development-Projekte mit OEM-Partnern von der Konzeptphase bis zur Validierung und Serienüberführung Hierfür: koordinierst entsprechend die Beiträge von V-ZUG, V-ZUG Kühltechnik und OEM-Partnern erarbeitest und vereinbarst mit den Beteiligten klare Projektziele, Anforderungen, Liefergegenstände, Verantwortlichkeiten, Ressourcen, Kosten und verbindliche Meilensteine steuerst und überwachst den vereinbarten Scope und Terminplan konsequent. Erkennst Abweichungen und Abhängigkeiten frühzeitig und forderst verbindliche Massnahmen ein prüfst Änderungsanträge mit den Fachbereichen und OEM-Partnern hinsichtlich Auswirkungen auf Scope, Termine, Kosten, Qualität und Risiken und führst dokumentierte Entscheidungen herbei Serienentwicklung und Qualität im Feld Zudem koordinierst du Serienentwicklungs- und Änderungsaktivitäten für bestehende OEM-Kühlgeräte mit OEM-Partnern und den zuständigen internen Bereichen und beurteilst gemeinsam mit den Partnern die Priorisierung zwischen Serienentwicklungs- und Neuentwicklungsthemen entsprechend Dringlichkeit und Ressourcenverfügbarkeit Du analysierst Qualitäts- und Felddaten regelmässig gemeinsam mit Qualitätssicherung und dem Kundendienst, priorisierst den Handlungsbedarf und koordinierst das weitere Vorgehen. Dabei reagierst du flexibel bei dringenden Themenstellungen und führst Lösungen herbei Du verfolgst die Umsetzung und Wirksamkeitsprüfung der Massnahmen und sorgst für transparente Kommunikation über Status, Risiken und offene Punkte Das bringst du für die Stelle mit Du verfügst über ein abgeschlossenes technisches Studium, beispielsweise in Maschinenbau, Mechatronik oder Elektrotechnik, oder bringst eine vergleichbare technische Qualifikation mit entsprechender Praxiserfahrung mit Du hast mehrere Jahre Erfahrung in der Leitung komplexer Produktentwicklungsprojekte im internationalen Industrieumfeld und arbeitest dabei erfolgreich mit externen Entwicklungspartnern, Lieferanten oder OEM-Partnern zusammen. Du kennst die Betreuung von Serienprodukten und hast Erfahrung in der strukturierten Analyse und Lösung von Qualitätsproblemen, idealerweise auf Basis von Felddaten und in enger Zusammenarbeit mit externen Partnern Du bist es gewohnt, Projektstatus, Risiken und Entscheidungsgrundlagen adressatengerecht aufzubereiten und regelmässig bis auf C-Level zu rapportieren Du verfügst über ein gutes Verständnis für mechatronische Systeme sowie deren Entwicklung, Validierung und Überführung in die Serienproduktion. Erfahrung im Bereich Kühlgeräte oder in der Gebrauchsgüterindustrie ist von Vorteil Du kommunizierst stilsicher in Deutsch und Englisch. Italienischkenntnisse sind ein grosses Plus Du bewegst dich sicher im internationalen Umfeld und nutzt deine interkulturelle Kompetenz, dein Verhandlungsgeschick und deine kommunikative Stärke, um insbesondere mit italienischen Geschäftspartnern tragfähige Beziehungen aufzubauen Du überzeugst durch eine verbindliche und durchsetzungsstarke Persönlichkeit, gepaart mit Wertschätzung, analytischem Denken, einer strukturierten Arbeitsweise sowie hoher Lösungsorientierung - auch unter Zeitdruck Du bist bereit, je nach Projektbedarf zu reisen und die Zusammenarbeit mit OEM-Partnern vor Ort aktiv zu pflegen (ca. 10–30 % Reisetätigkeit) Noch nicht überzeugt? V-ZUG bietet dir mehr als nur …",
    "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
+    "seniority": "Not Applicable",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
    },
-   "id": "77318800c03531db",
+   "id": "6e0a516c3a200ce6",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/profesor-a-de-espa%C3%B1ol-para-schaffhausen-suiza-at-soy-headhunter-4483340311"
+    "linkedin": "https://ch.linkedin.com/jobs/view/senior-projektmanager-oem-at-v-zug-4500170255"
    },
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-12"
   },
   {
-   "title": "Pflegehelferin/Pflegerhelfer SRK 80-100%",
-   "company": "Tertianum Parco Maraini",
-   "location": "Egnach, Thurgau, Switzerland",
+   "title": "Sachbearbeiter:in Rechnungswesen/Finanzen und Personal (80 %, befristet)",
+   "company": "Equal.Jobs",
+   "location": "Winterthur, Zurich, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/pflegehelferin-pflegerhelfer-srk-80-100%25-at-tertianum-parco-maraini-4501326291",
-   "posted": "2026-12-11",
+   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-rechnungswesen-finanzen-und-personal-80-%25-befristet-at-equal-jobs-4501590775",
+   "posted": "2026-12-12",
    "salary": null,
    "via": null,
-   "description": "",
+   "description": "Profil. richtet sich an Jugendliche und junge Erwachsene, die nach der obligatorischen Schulzeit noch Unterstützung bei der Vorbereitung auf eine berufliche Grundbildung benötigen. Dazu gehören auch neu zugewanderte Jugendliche und junge Erwachsene. Wir begleiten sie individuell bei der Berufsorientierung und Lehrstellensuche, fördern ihre fachlichen, sprachlichen, persönlichen und sozialen Kompetenzen und bereiten sie gezielt auf den Einstieg in die Berufsbildung vor. Sie arbeiten gerne selbstständig, behalten den Überblick und schätzen eine vielseitige Tätigkeit? Dann freuen wir uns, wenn Sie unser Team bei Profil. mit Ihrem Fachwissen und Engagement unterstützen. Wir suchen per 4. Januar 2027 oder nach Vereinbarung eine engagierte, teamorientierte und proaktive Persönlichkeit zur Unterstützung und Vertretung innerhalb unseres Teams. Die Stelle ist vorerst bis im Frühling 2027 befristet. Je nach Dauer der Abwesenheit besteht die Möglichkeit einer Verlängerung. Ihre Aufgaben Administrative, organisatorische und beratende Unterstützung des Rektorats, der Abteilungsleitungen und der Verwaltung Selbstständige Bearbeitung der Personaladministration sowie Mitwirkung bei der Weiterentwicklung von HR-Prozessen Selbstständige Führung und Bearbeitung des Finanz- und Rechnungswesens, insbesondere in den Bereichen Budgetierung, Finanzplanung und Jahresabschluss Übernahme weiterer administrativer und organisatorischer Aufgaben Ihr Profil Kaufmännische Grundausbildung mit entsprechender Weiterbildung oder Berufserfahrung sowie fundierte Kenntnisse in der Personaladministration und im Finanz- und Rechnungswesen Selbstständige, strukturierte und zuverlässige Arbeitsweise mit ausgeprägtem Zahlenverständnis, Eigeninitiative und der Fähigkeit, sich benötigte Informationen selbstständig zu beschaffen Dienstleistungsorientierte, diskrete und kommunikative Persönlichkeit mit Freude an der Zusammenarbeit Sicherer Umgang mit digitalen Arbeitsmitteln Was bieten wir Eine sinnstiftende Tätigkeit, mit der Sie einen wichtigen Beitrag zur beruflichen und persönlichen Entwicklung von Jugendlichen leisten Ein kollegiales Umfeld mit enger Zusammenarbeit im Kaderteam Eine vielseitige und verantwortungsvolle Funktion mit Gestaltungsspielraum Attraktive Arbeitsbedingungen mit zeitgemässen Anstellungs- und Weiterbildungsmöglichkeiten Kontakt Ihre Fragen zur Stelle beantwortet Ihnen gerne Steven Leung, Rektor, Telefon 052 267 41 98. Mehr erfahren? https://stadt.winterthur.ch/ Wir freuen uns auf Ihre Online-Bewerbung. Show more Show less Seniority level Not Applicable Employment type Part-time Industries Technology, Information and Internet Referrals increase your chances of interviewing at Equal.Jobs by 2x See who you know",
    "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
+    "seniority": "Not Applicable",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
    },
-   "id": "2f9f23b2514c8d5b",
+   "id": "2c16d1aace99fdd5",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/pflegehelferin-pflegerhelfer-srk-80-100%25-at-tertianum-parco-maraini-4501326291"
+    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-rechnungswesen-finanzen-und-personal-80-%25-befristet-at-equal-jobs-4501590775"
    },
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-12"
   },
   {
-   "title": "Svetovalec (384), Služba za upravno pravne zadeve",
-   "company": "Vlada Republike Slovenije",
-   "location": "Münsterlingen, Thurgau, Switzerland",
+   "title": "Sachbearbeiter/in Front Desk Notariat (m/w/d)",
+   "company": "Kanton St.Gallen",
+   "location": "St Gallen, St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/svetovalec-384-slu%C5%BEba-za-upravno-pravne-zadeve-at-vlada-republike-slovenije-4499770803",
+   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-front-desk-notariat-m-w-d-at-kanton-st-gallen-4500183413",
    "posted": "2026-12-11",
    "salary": null,
    "via": null,
-   "description": "Nudimo varno in stabilno zaposlitev, možnost strokovnega in osebnega razvoja z rednimi izobraževanji ter udeležb na konferencah s področja dela, zagotavljanje pravice do odklopa, možnost za različne oblike mobilnosti in karierni razvoj, koriščenje počitniških kapacitet, kolektivno dodatno pokojninsko zavarovanje, kolektivno zdravstveno zavarovanje Specialisti, certifikat Družini prijazno podjetje, zaposlujemo po načelu nediskriminatornosti in enakih možnosti, imenovanje v uradniški naziv svetovalec III, z možnostjo napredovanja v uradniški naziv svetovalec II in svetovalec I, uvrstitev v 17. izhodiščni plačni razred naziva, kar znaša 2030,25 eurov bruto (pri čemer se pravica do izplačila osnovne plače v vrednosti tega plačnega razreda pridobi postopno, na način iz 3. točke prvega odstavka 101. člena Zakona o skupnih temeljih sistema plač v javnem sektorju). Ob upoštevanju zakonskih pogojev je možna tudi uvrstitev v višji plačni razred od izhodiščnega, kot tudi prenos in napredovanje v višje plačne razrede. Ključne naloge Kandidat Bo Na Navedenem Delovnem Mestu Opravljal Naslednje Naloge zbiranje, urejanje in priprava podatkov za oblikovanje zahtevnejših gradiv, kot so letna statistična poročila, druga poročila in analize z delovnega področja službe, samostojno oblikovanje manj zahtevnih gradiv, kot so dopisi, pozivi, odgovori strankam in upravnim organom ter drugi dokumenti v upravnem postopku, pomoč pri pripravi predpisov in drugih zahtevnejših gradiv z delovnega področja ministrstva, vodenje zahtevnih prvostopenjskih in drugostopenjskih upravnih postopkov in priprava osnutkov upravnih aktov s področja kmetijske politike in drugih upravno-pravnih postopkov s področja službe, opravljanje drugih upravnih nalog podobne zahtevnosti po navodilu vodje službe. Pogoji za opravljanje dela Kandidati, ki se bodo prijavili na prosto delovno mesto, morajo izpolnjevati naslednje pogoje: Najmanj: 16201 Specialistično izobraževanje po višješolski izobrazbi (prejšnje)/specializacija po višješolski izobrazbi (prejšnja) 16202 Visokošolsko strokovno izobraževanje (prejšnje)/visokošolska strokovna izobrazba (prejšnja) 16203 Visokošolsko strokovno izobraževanje (prva bolonjska stopnja)/visokošolska strokovna izobrazba (prva bolonjska stopnja) 16204 Visokošolsko univerzitetno izobraževanje (prva bolonjska stopnja)/visokošolska univerzitetna izobrazba (prva bolonjska stopnja), smer izobrazbe: Pravo (Klasius P 16: 0421), 7 mesecev delovnih izkušenj, obvezno usposabljanje za imenovanje v naziv, strokovni izpit iz upravnega postopka druge stopnje, znanje uradnega jezika, državljanstvo Republike Slovenije, da oseba ni bila pravnomočno obsojena na nepogojno kazen več kot šest mesecev zapora zaradi naklepnega kaznivega dejanja, ki se preganja po uradni dolžnosti, da zoper osebo ni vložena pravnomočna obtožnica zaradi naklepnega kaznivega dejanja, ki se preganja po uradni dolžnosti. Več informacij o izpolnjevanju posameznega pogoja je na voljo v rubriki »Pojasnila« na dnu objave. V Elektronski Prijavi Mora Kandidat Navesti, Da Izpolnjuje pogoj glede predpisane izobrazbe, iz katere mora biti razvidna raven in smer izobrazbe, ter leto in ustanova, na kateri je bila izobrazba pridobljena; pogoj glede delovnih izkušenj, iz katerih je razvidno izpolnjevanje pogoja glede predpisanih delovnih izkušenj z opredelitvijo časa opravljanja dela in zahtevnosti dela glede na raven izobrazbe, ki se zahteva za opravljanje tega dela; vse ostale pogoje za razpisano delovno mesto. Postopek prijave in izbire Prijavo na javni natečaj kandidat odda v elektronski obliki preko portala eUprava, in sicer z uporabo spletnega obrazca, do katerega dostopa s klikom na gumb »e-Prijava na delovno mesto«, ki se nahaja na desni strani (na mobilnih napravah na dnu strani). Če kandidat prijave ne odda preko portala eUprava, se šteje, da ta ni bila vložena. Vloga mora biti popolna, saj se kandidatov k dopolnitvi prijave ne poziva. Prijavo je treba oddati najkasneje do 19. 12. 2026. Kandidati, …",
+   "description": "Als der fünftgrösste Kanton der Schweiz mit rund 6000 Mitarbeitenden setzen wir uns bei der Kantonsverwaltung für das Gemeinwohl der Gesellschaft ein. Mit einer beeindruckenden Vielfalt an Leistungen betrifft unserer Arbeit alle Bereiche des Lebens, sei es Bildung, Wirtschaft, Recht, Sicherheit, Natur, Gesundheit, Bau, Kultur und Finanzen. Mit unserer sinnstiftenden Arbeit hinterlassen wir täglich einen kleinen Fussabdruck, da diese für über eine halbe Millionen Menschen relevant ist. Wir suchen per 1. Februar 2027 oder nach Vereinbarung für den Standort St.Gallen eine/n Ihre Aufgaben Auskunftserteilung und Beratung der Kundinnen und Kunden im Erb- und Handelsrecht (Telefon/Empfang) Bearbeitung des Posteingangs sowie der Info E-Mails Allgemeine Sekretariatsaufgaben wie Terminvereinbarungen für die Abteilungsleitenden, Empfang und Entgegennahme von Telefonanrufen und deren Bearbeitung Vorbereitung von Beglaubigungen von Unterschriften für internen und externen Gebrauch Vorbereitung von erbrechtlichen Verfügungen (Testamentseröffnungen, Erbbescheinigungen) bis zur Unterschriftsreife mit selbständiger Durchführung der damit einhergehenden Erbenermittlungen Vorbereitung öffentlicher Urkunden und Beglaubigungen Mitbetreuung und Ausbildung der Lernenden Was Sie auszeichnet Abgeschlossene kaufmännische Ausbildung, Erfahrung in einem juristischen Umfeld mit Kundenkontakt von Vorteil Du bist eine dynamische Person, die eine hohe Lernbereitschaft mitbringt und auf unterschiedliche und sich ändernde Sachverhalte flexibel reagiert Professioneller Umgang mit Kunden Exakte und kundenorientierte Arbeitsweise Sprachliche Gewandtheit (Deutsch) in Wort und Schrift, Kenntnisse weiterer Sprachen von Vorteil Mit deinem Wissen und Können trägst du zu einer guten Zusammenarbeit und Weiterentwicklung des Teams bei Unsere Benefits Eine vielfältige, herausfordernde Tätigkeit in einem spannenden gesellschaftlichen Umfeld und einem erfahrenen Team Eine hohe Selbständigkeit mit Eigenverantwortung Gute Weiterbildungsmöglichkeiten Ansprechender Arbeitsplatz in der Nähe des Hauptbahnhofs St.Gallen mit zeitgemässen Arbeitsbedingungen Show more Show less Seniority level Not Applicable Employment type Full-time Industries Executive Offices Referrals increase your chances of interviewing at Kanton St.Gallen by 2x See who you know",
    "extra": {
     "seniority": "Not Applicable",
     "employment_type": "Full-time",
     "applicants": "Be among the first 25 applicants"
    },
-   "id": "d5a30c7fad6dc590",
+   "id": "b1a49b71f4c1a647",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/svetovalec-384-slu%C5%BEba-za-upravno-pravne-zadeve-at-vlada-republike-slovenije-4499770803"
+    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-front-desk-notariat-m-w-d-at-kanton-st-gallen-4500183413"
    },
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-12"
   },
   {
-   "title": "Lehrperson Geografie",
-   "company": "Kanton Thurgau",
-   "location": "Frauenfeld, Thurgau, Switzerland",
+   "title": "Schadenmitarbeiter (w/m/d) Generalagentur Rapperswil-Glarus",
+   "company": "die Mobiliar",
+   "location": "Rapperswil, St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/lehrperson-geografie-at-kanton-thurgau-4497534861",
-   "posted": "2026-12-10",
+   "url": "https://ch.linkedin.com/jobs/view/schadenmitarbeiter-w-m-d-generalagentur-rapperswil-glarus-at-die-mobiliar-4499177859",
+   "posted": "2026-12-11",
    "salary": null,
    "via": null,
-   "description": "Die Kantonsschule Frauenfeld ist eine zukunftsorientierte Schule mit den drei Abteilungen Gymnasium, Fachmittelschule und Informatikmittelschule. Unsere Schulgemeinschaft von rund 1000 Jugendlichen und Erwachsenen lernt und arbeitet in einer ausgezeichneten, gut erreichbaren Infrastruktur. Per Schuljahr 2027/28 suchen wir eine Lehrperson Geografie 50–70% Ihr Profil Sie bringen ein abgeschlossenes Hochschulstudium und die Lehrberechtigung für die Sekundarstufe II mit oder befinden sich noch in der entsprechenden Ausbildung. Sie haben Freude daran, junge Menschen in ihrer Entwicklung zu begleiten und sich aktiv in die Schule einzubringen. Haben wir Ihr Interesse geweckt? Dann freuen wir uns auf Ihre Bewerbung über das online-Portal des Kantons bis am 28. Dezember 2026. Ihr Kontakt www.kanti-frauenfeld.ch, Andreas Graf, Prorektor, Tel. 058 345 50 04, andreas.graf@kftg.ch. Show more Show less Seniority level Not Applicable Employment type Part-time Industries Government Administration Referrals increase your chances of interviewing at Kanton Thurgau by 2x See who you know",
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "0608f9422328f036",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/schadenmitarbeiter-w-m-d-generalagentur-rapperswil-glarus-at-die-mobiliar-4499177859"
+   },
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Mitarbeiter:in Service Contact Center",
+   "company": "V-ZUG",
+   "location": "Gossau, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-service-contact-center-at-v-zug-4500157921",
+   "posted": "2026-12-11",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "4b74cf6d352edbd0",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-service-contact-center-at-v-zug-4500157921"
+   },
+   "first_seen": "2026-12-12"
+  },
+  {
+   "title": "Sozialarbeiterin / Sozialarbeiter 50 - 60%",
+   "company": "Equal.Jobs",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/sozialarbeiterin-sozialarbeiter-50-60%25-at-equal-jobs-4501704079",
+   "posted": "2026-12-12",
+   "salary": null,
+   "via": null,
+   "description": "Für unsere Akutstation für Menschen mit Demenz am Standort Winterthur-Wülflingen suchen wir Sie Sozialarbeiterin / Sozialarbeiter 50 - 60% Winterthur Auf der Akutstation für Menschen mit Demenz bieten wir 16 Behandlungsplätze für Menschen mit einer manifestierten Demenzdiagnose, die sich in einer temporären psychischen Krise befinden und einen geschützten Rahmen im akutpsychiatrischen Setting benötigen. Das interprofessionelle Team behandelt die Patienten unter engem Einbezug der Angehörigen, Zuweisenden und Nachbehandelnden. Durch medizinische, psychiatrische, pflegerische, sozialdienstliche und therapeutische Massnahmen wird ein individueller Behandlungsplan für jeden Patienten erstellt und ein zielgerichtetes Austrittsmanagement verfolgt. Das sind Ihre Aufgaben Soziale Beratung und Begleitung von älteren Patientinnen und Patienten mit einer Demenzerkrankung und deren sozialem Umfeld Interinstitutionelle Netzwerkarbeit (Behörden, Ämter, Wohneinrichtungen, ambulante Angebote, Beistände) Vermittlungs- und Triageaufgaben sowie Angehörigenarbeit Beteiligung an der Weiterentwicklung von Dienstleistungen der Sozialberatung, Mitarbeit in Projekten und Arbeitsgruppen Das bringen Sie mit Abschluss an einer Hochschule für Soziale Arbeit (BSc) Kompetenz in interprofessioneller Zusammenarbeit und gute kommunikative und soziale Fähigkeiten Hohe Eigenverantwortung sowie eine selbstständige Arbeitsweise Kenntnisse sozialer Problemstellungen von älteren Menschen und ihren Angehörigen Belastbare und flexible Persönlichkeit mit Interesse an Problemstellungen psychisch erkrankter älterer Menschen und ihren Angehörigen Das können Sie erwarten Ein interessantes, vielfältiges Arbeitsfeld in einem netzwerkorientierten, innovativen Betrieb Gute Zusammenarbeit in interprofessionellen Teams und Einbezug in motiviertes Sozialberatungsteam Fachliche Fort- und Weiterbildung sowie Supervision Personalrestaurant Kinderkrippe mit Subventionsmöglichkeit in unmittelbarer Nähe des Arbeitsplatzes Attraktiver Arbeitsplatz mit guten Verbindungen an den öffentlichen Verkehr Eintritt per 1. April oder nach Vereinbarung Ihr Kontakt Annalotte Wurst, Leiterin Sozialberatung, T 052 264 35 16 Bewerbung Wir berücksichtigen nur vollständige Bewerbungsunterlagen. Massgeblich sind die hier aufgeführten Unterlagen. Für diese Position erwarten wir zudem Ihr Motivationsschreiben. Dossiers von Personalvermittlern berücksichtigen wir nicht. Die ipw behandelt Menschen mit allen psychiatrischen Krankheitsbildern von der Kindheit bis ins hohe Alter. Rund 1000 Mitarbeitende sind in den ambulanten, tagesklinischen, stationären und aufsuchenden Angeboten der ipw in Winterthur, Bülach, Dielsdorf und Glattbrugg tätig. Weil es uns alle braucht. Show more Show less Seniority level Not Applicable Employment type Part-time Industries Technology, Information and Internet Referrals increase your chances of interviewing at Equal.Jobs by 2x See who you know",
    "extra": {
     "seniority": "Not Applicable",
     "employment_type": "Part-time",
     "applicants": "Be among the first 25 applicants"
    },
-   "id": "6f04e61d7093efd8",
+   "id": "2e6925f66a6d6e86",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/lehrperson-geografie-at-kanton-thurgau-4497534861"
+    "linkedin": "https://ch.linkedin.com/jobs/view/sozialarbeiterin-sozialarbeiter-50-60%25-at-equal-jobs-4501704079"
    },
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "Lehrperson Chemie",
-   "company": "Kanton Thurgau",
-   "location": "Frauenfeld, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/lehrperson-chemie-at-kanton-thurgau-4497554096",
-   "posted": "2026-12-10",
-   "salary": null,
-   "via": null,
-   "description": "Die Kantonsschule Frauenfeld ist eine zukunftsorientierte Schule mit den drei Abteilungen Gymnasium, Fachmittelschule und Informatikmittelschule. Unsere Schulgemeinschaft von rund 1000 Jugendlichen und Erwachsenen lernt und arbeitet in einer ausgezeichneten, gut erreichbaren Infrastruktur. Per Schuljahr 2027/28 suchen wir eine Lehrperson Chemie ca. 60 – 80 % im Herbstsemester, ca. 35 – 45 % im Frühlingssemester Ihr Profil Sie bringen ein abgeschlossenes Hochschulstudium und die Lehrberechtigung für die Sekundarstufe II mit oder befinden sich noch in der entsprechenden Ausbildung. Sie haben Freude daran, junge Menschen in ihrer Entwicklung zu begleiten und sich aktiv in die Schule einzubringen. Haben wir Ihr Interesse geweckt? Wir freuen uns über Ihre Bewerbung über das online-Portal des Kantons bis am 28. Dezember 2026. Ihr Kontakt www.kanti-frauenfeld.ch, Andreas Graf, Prorektor, Tel. 058 345 50 04, andreas.graf@kftg.ch. Show more Show less Seniority level Not Applicable Employment type Part-time Industries Government Administration Referrals increase your chances of interviewing at Kanton Thurgau by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Part-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "407236cd00825669",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/lehrperson-chemie-at-kanton-thurgau-4497554096"
-   },
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "Lehrperson Sport",
-   "company": "Kanton Thurgau",
-   "location": "Frauenfeld, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/lehrperson-sport-at-kanton-thurgau-4499711632",
-   "posted": "2026-12-10",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "245c2bd0bf74ba79",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/lehrperson-sport-at-kanton-thurgau-4499711632"
-   },
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "Svetovalec v Oddelku za splošne zadeve - pripravnik",
-   "company": "Vlada Republike Slovenije",
-   "location": "Münsterlingen, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/svetovalec-v-oddelku-za-splo%C5%A1ne-zadeve-pripravnik-at-vlada-republike-slovenije-4499781609",
-   "posted": "2026-12-11",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "49939832e83ff30e",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/svetovalec-v-oddelku-za-splo%C5%A1ne-zadeve-pripravnik-at-vlada-republike-slovenije-4499781609"
-   },
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "Lehrperson Englisch (Stellvertretung)",
-   "company": "Kanton Thurgau",
-   "location": "Frauenfeld, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/lehrperson-englisch-stellvertretung-at-kanton-thurgau-4497539617",
-   "posted": "2026-12-10",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "27b7643b95819002",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/lehrperson-englisch-stellvertretung-at-kanton-thurgau-4497539617"
-   },
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "Offsetdrucker (m/w/d) in 78333 Stockach",
-   "company": "Dippel Personalmanagement GmbH",
-   "location": "Stockach, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/offsetdrucker-m-w-d-in-78333-stockach-at-dippel-personalmanagement-gmbh-4501364130",
-   "posted": "2026-12-11",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "aa5832ddf53a6899",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/offsetdrucker-m-w-d-in-78333-stockach-at-dippel-personalmanagement-gmbh-4501364130"
-   },
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "Medienberater (m/w/d)",
-   "company": "Instaffo",
-   "location": "Singen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/medienberater-m-w-d-at-instaffo-4476928478",
-   "posted": "2026-12-11",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "e72621d0e2e32115",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/medienberater-m-w-d-at-instaffo-4476928478"
-   },
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "Leitung Alltagsbegleitung (m/w/d)",
-   "company": "Diakonie Württemberg",
-   "location": "Friedrichshafen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/leitung-alltagsbegleitung-m-w-d-at-diakonie-w%C3%BCrttemberg-4499720534",
-   "posted": "2026-12-10",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "24fd59ef102d3d65",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/leitung-alltagsbegleitung-m-w-d-at-diakonie-w%C3%BCrttemberg-4499720534"
-   },
-   "first_seen": "2026-12-11"
-  },
-  {
-   "title": "Mitarbeiterin (m/w/d) Betreuung im Bewohnerservice Augustinum Seniorenresidenz Meersburg",
-   "company": "Diakonie Württemberg",
-   "location": "Meersburg, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/mitarbeiterin-m-w-d-betreuung-im-bewohnerservice-augustinum-seniorenresidenz-meersburg-at-diakonie-w%C3%BCrttemberg-4499713980",
-   "posted": "2026-12-10",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "d6b94cc6b143f6e5",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/mitarbeiterin-m-w-d-betreuung-im-bewohnerservice-augustinum-seniorenresidenz-meersburg-at-diakonie-w%C3%BCrttemberg-4499713980"
-   },
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-12"
   }
  ]
 }
