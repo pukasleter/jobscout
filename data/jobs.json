@@ -1,19 +1,384 @@
 {
- "generated_at": "2026-12-12T15:42:16+00:00",
+ "generated_at": "2026-12-13T14:35:10+00:00",
  "stats": {
   "raw_per_source": {
-   "arbeitsagentur": 218,
+   "arbeitsagentur": 217,
    "google_jobs": "deaktiviert",
-   "linkedin": 250,
-   "jobroom": 27
+   "linkedin": 218,
+   "jobroom": 24
   },
-  "excluded": 372,
-  "unique": 104,
-  "new": 20,
-  "carried_over": 0
+  "excluded": 346,
+  "unique": 97,
+  "new": 15,
+  "carried_over": 20
  },
  "errors": {},
  "jobs": [
+  {
+   "title": "Privatlehrer/Nanny (m/w/d) für gehobenen Privathaushalt",
+   "company": "OPMG GmbH",
+   "location": "88662 Überlingen, Bodensee",
+   "country": "DE",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/21115-BB-637120-7878-8879-S",
+   "posted": null,
+   "salary": null,
+   "via": null,
+   "description": "Für einen gehobenen Privathaushalt suchen wir eine erfahrene Tutorin bzw. Nanny (m/w/d) zur individuellen Betreuung der Kinder. Sie übernehmen die Hausaufgabenbetreuung, bereiten Prüfungen vor und etablieren eine verlässliche Lernroutine. Mit Empathie, Geduld und einer liebevoll konsequenten Haltung fördern Sie die Selbstständigkeit der Kinder und wecken nachhaltige Freude am Lernen.\nDAS IST OPMG\nHandverlesenes Personal für Entscheidungs­träger:innern von Weltrang\nWir begleiten Sie auch über die erfolgreiche Vermittlung hinaus. Als Personalvermittler für den UHNW-Bereich, die als Mediator:innen und Partner:innen auch nach der Vermittlung für Ihre Wünsche und Anliegen da sind.\nTalente, die einen Unterschied machen\nUnsere Kandidat:innen bringen wertvolle Erfahrungen, einen Wertekompass und das Verständnis für Ihre Lebensrealität mit. Jede:r Kandidat:in wird von uns umfassend geprüft - von polizeilichen Führungszeugnissen über finanzielle Stabilität bis hin zu allen Referenzen.\nExpertise, die Vertrauen schafft\nUnsere Personalvermittler:innen kommen aus der Spitzengastronomie, Luxushotellerie und exklusiven Privathaushalten. Sie sind weltweit im Einsatz und haben langjährige Erfahrung im UHNW-Bereich. So verstehen sie besondere Anforderungen und die hohen Standards unserer Kund:innen.\nStartdatum:\n * Ab sofort oder nach Vereinbarung\nGehalt:\n * Eine attraktive monatliche Bruttovergütung ab €5.500 , die individuell auf Ihre persönlichen Erfahrungen, fachlichen Qualifikationen und Kompetenzen abgestimmt wird\nArbeitszeiten:\n * Die Arbeitszeit umfasst 40 Wochenstunden, verteilt auf fünf Arbeitstage\n * Da sich die Tätigkeit am Schul- und Familienalltag orientiert, wird Ihre Bereitschaft, gelegentlich auch in den Abendstunden oder an Wochenenden flexibel zu unterstützen, sehr geschätzt\nAufgaben:\nSchulische Begleitung und individuelle Förderung - der Schwerpunkt Ihrer Tätigkeit\n * Eigenständige Gestaltung des Nachhilfe- und Förderunterrichts mit fachlich fundierter Vermittlung und Vertiefung schulischer Lerninhalte, insbesondere in Deutsch, Mathematik und Englisch\n * Individuelle Förderung der Kinder entsprechend ihrem Lernstand, ihren Stärken und persönlichen Entwicklungsbedürfnissen\n * Schaffung einer verlässlichen Lernstruktur mit festen Lernzeiten, kontinuierlicher Hausaufgabenbegleitung und altersgerechten Lernangeboten, auch während der Schulferien\n * Vorausschauende und strukturierte Vorbereitung auf Klassenarbeiten, Tests und schulische Übergänge\n * Spielerische und motivierende Vermittlung von Lernmethoden sowie Förderung von Lesefreude, sprachlicher Entwicklung und natürlicher Neugier\n * Vertrauensvoller Austausch mit den Eltern und nach Absprache mit den Lehrkräften sowie regelmäßige Rückmeldungen zur schulischen Entwicklung der Kinder\nFörderung von Selbstständigkeit und Eigenverantwortung\n * Liebevoll konsequente Anleitung der Kinder zur eigenständigen Organisation ihrer schulischen Aufgaben und persönlichen Materialien\n * Entwicklung altersgerechter Routinen und Wochenstrukturen, die den Kindern Orientierung geben und ihr Zeitmanagement stärken\n * Verlässliche Begleitung des Schulalltags mit dem Ziel, dass die Kinder gut vorbereitet, organisiert und pünktlich in der Schule ankommen\nHerzliche Begleitung im Alltag\n * Aufmerksame und fürsorgliche Begleitung der Kinder durch ihren Tagesablauf, von der Morgen- bis zur Abendroutine\n * Begleitung bei Mahlzeiten, Freizeitaktivitäten, Terminen und gemeinsamen Ausflügen\n * Schaffung eines vertrauensvollen und beständigen Umfelds, in dem sich die Kinder wohlfühlen, entfalten und zunehmend selbstständig entwickeln können\n *\nAnforderungen:\n * Ein abgeschlossenes Lehramts- oder pädagogisches Studium, beispielsweise im Bereich Grundschule, Sekundarstufe, Erziehungs- oder Sozialwissenschaften, oder eine vergleichbare Qualifikation mit fundierter Unterrichts- und Nachhilfeerfahrung\n * Mindestens drei bis fünf Jahre Berufserfahrung im Unterrichten, in der Nachhilfe oder als Gouvernante bzw. …",
+   "extra": {
+    "refnr": "21115-BB-637120-7878-8879-S",
+    "query": "Sozialwissenschaften",
+    "befristung": null,
+    "arbeitszeit": null
+   },
+   "id": "c0b8b8cbac7d4476",
+   "sources": [
+    "arbeitsagentur"
+   ],
+   "links": {
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/21115-BB-637120-7878-8879-S"
+   },
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Teilzeit Social Media Manager:in (10h - 15h / Woche)",
+   "company": "flowbild",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/teilzeit-social-media-manager-in-10h-15h-woche-at-flowbild-4499576174",
+   "posted": "2026-12-12",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "4e2de7fced8529a9",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/teilzeit-social-media-manager-in-10h-15h-woche-at-flowbild-4499576174"
+   },
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Junior Founder's Associate Internship (20-30%)",
+   "company": "SpeakersMate",
+   "location": "St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/junior-founder-s-associate-internship-20-30%25-at-speakersmate-4501719709",
+   "posted": "2026-12-12",
+   "salary": null,
+   "via": null,
+   "description": "🎤 Junior Founder's Associate Internship (12 months, 20% to 30% next to your studies) Please note that this internship is currently only offered as a volunteer internship (it is unpaid). About SpeakersMate SpeakersMate is the speaker bureau of LocalBini AG. Local historians, chefs, architects, scientists and other personalities from our network of 3,000+ vetted locals give talks for companies, events, associations, hotels, cruise lines and tour operators in 210+ European cities. You pick the talk. We bring the expert. speakersmate.com We are looking for an Assistant to the Management Team to join at the start and help bring the talks to the people who book them. What You'll Do Business development: build target lists, call and write to companies, event agencies, associations, hotels and cruise lines, follow up, prepare proposals. Social media and communication: run our LinkedIn, Instagram and TikTok channels, write newsletter texts and talk descriptions. Storytelling: help our speakers put their talk into two sentences that make a client say yes. Keep requests, contacts and follow-ups in order in our CRM. Who You Are A student, recent graduate or career changer with a real interest in business development and storytelling. Rather extrovert and enjoy communicating with others in German and English. Organised, self-driven, curious about Europe's cities and their people. At home with AI tools in your daily work. The Setup 12 month internship, 20 to 30%, one to one and a half days a week on days of your choice, Monday to Friday. In our office in St. Gallen; laptop and phone provided there. Volunteer internship (unpaid); the goal is a paid role - if you will be interested - once the first clients start to book. Start: February 2027 or by arrangement. What We Offer Direct work with the management team on a brand that just went live. Your own prospect list, your own channels, your own results. Insight into a network of 3,000+ locals in 210+ cities and our partners. Hands-on training in sales, CRM, newsletter, social media and AI tools, plus a reference. 🎤 Join us if you believe the best talks come from people who know their city. 👉 Ready to help build SpeakersMate? Let's talk. Send a short note and your CV to application (at) localbini.com, subject \"SpeakersMate Internship\". Show more Show less Seniority level Internship Employment type Internship Industries Events Services Referrals increase your chances of interviewing at SpeakersMate by 2x See who you know",
+   "extra": {
+    "seniority": "Internship",
+    "employment_type": "Internship",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "132558d3499ef972",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/junior-founder-s-associate-internship-20-30%25-at-speakersmate-4501719709"
+   },
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Mitarbeiterin Fakturierung und Patientenadministration m/w, 40-60% - temporär",
+   "company": "Gi Group",
+   "location": "Niederuzwil, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/mitarbeiterin-fakturierung-und-patientenadministration-m-w-40-60%25-tempor%C3%A4r-at-gi-group-4498687983",
+   "posted": "2026-12-12",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "7347dfc0d8bc932a",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/mitarbeiterin-fakturierung-und-patientenadministration-m-w-40-60%25-tempor%C3%A4r-at-gi-group-4498687983"
+   },
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Leitung (w/m/d) inklusive Tagespflege in Teilzeit",
+   "company": "Caritasverband Hochrhein",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/leitung-w-m-d-inklusive-tagespflege-in-teilzeit-at-caritasverband-hochrhein-4501756502",
+   "posted": "2026-12-13",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "00ab868b1de015c9",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/leitung-w-m-d-inklusive-tagespflege-in-teilzeit-at-caritasverband-hochrhein-4501756502"
+   },
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Store Supervisor (m/w/d) - Radolfzell",
+   "company": "Skechers",
+   "location": "Radolfzell, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/store-supervisor-m-w-d-radolfzell-at-skechers-4432810196",
+   "posted": "2026-12-12",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "99805c8e8617576c",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/store-supervisor-m-w-d-radolfzell-at-skechers-4432810196"
+   },
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Applikationsbetreuer:in ERP & Schnittstellen (m/w/d)",
+   "company": "Rocken®",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/applikationsbetreuer-in-erp-schnittstellen-m-w-d-at-rocken%C2%AE-4500911616",
+   "posted": "2026-12-13",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "761b3e18a4943cb5",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/applikationsbetreuer-in-erp-schnittstellen-m-w-d-at-rocken%C2%AE-4500911616"
+   },
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Technical Project Leader / NPI Project Leader (m/w/d)",
+   "company": "Brooks Automation",
+   "location": "Kreuzlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/technical-project-leader-npi-project-leader-m-w-d-at-brooks-automation-4491902627",
+   "posted": "2026-12-12",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "e8659aacc16dabcf",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/technical-project-leader-npi-project-leader-m-w-d-at-brooks-automation-4491902627"
+   },
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Leiter:in Bereich Soziale Dienste (100 %)",
+   "company": "Equal.Jobs",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/leiter-in-bereich-soziale-dienste-100-%25-at-equal-jobs-4501766499",
+   "posted": "2026-12-13",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "7524ecc93943b29b",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/leiter-in-bereich-soziale-dienste-100-%25-at-equal-jobs-4501766499"
+   },
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Treuhänder/Treuhänderin",
+   "company": "WIESER Treuhand Gruppe",
+   "location": "Sankt Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/treuh%C3%A4nder-treuh%C3%A4nderin-at-wieser-treuhand-gruppe-4495830633",
+   "posted": "2026-12-13",
+   "salary": null,
+   "via": null,
+   "description": "Kluge Köpfe statt grauer Mäuse Nach diesem Motto suchen wir, eine renommierte und etablierte Treuhand-Boutique am Hauptbahnhof St. Gallen, eine lernbereite, erfolgshungrige und entwicklungsfähige Persönlichkeit mit Spass am Beruf und Engagement für die selbständige Betreuung unserer anspruchsvollen internationalen Kunden von A bis Z. Unser Bewerbungsverfahren ist einfach, transparent und speditiv. Du bekommst eine ehrliche und offene Antwort ohne billige Floskeln. Treuhänder/Treuhänderin 80 – 100% Wenn Du auf Hierarchien von Grossfirmen verzichten kannst, mit Fachkompetenz überzeugst, sorgfältig papierlos arbeiten kannst, ein Teamplayer bist, über analytisches und unternehmerisches Denken verfügst, deutscher Muttersprache sowie schriftlich versiert bist, solltest Du Dich diskret und unverbindlich bei Stefan Wieser stefan.wieser@wieser-ag.ch melden. Du kannst auf unsere Unterstützung zählen, wenn Du Dich im Treuhandbereich entwickeln und weiterbilden möchtest. Anforderungen Du verfügst über den eidgenössischem Fachausweis als Treuhänder/in (oder in Weiterbildung zum eidgenössischem Fachausweis) und einige Jahre Berufserfahrung. Show more Show less Seniority level Executive Employment type Full-time Referrals increase your chances of interviewing at WIESER Treuhand Gruppe by 2x See who you know",
+   "extra": {
+    "seniority": "Executive",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "dd092deea289d9e5",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/treuh%C3%A4nder-treuh%C3%A4nderin-at-wieser-treuhand-gruppe-4495830633"
+   },
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Projektleiter Lüftung / Klimaanlagen (m/w/d)",
+   "company": "Rocken®",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-l%C3%BCftung-klimaanlagen-m-w-d-at-rocken%C2%AE-4500916362",
+   "posted": "2026-12-13",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "529f87865a3e0b03",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-l%C3%BCftung-klimaanlagen-m-w-d-at-rocken%C2%AE-4500916362"
+   },
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Berater:in Abacus Finanz- und HR-Lösungen (m/w/d)",
+   "company": "Rocken®",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/berater-in-abacus-finanz-und-hr-l%C3%B6sungen-m-w-d-at-rocken%C2%AE-4500917288",
+   "posted": "2026-12-13",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "d0b44cb41c31efc0",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/berater-in-abacus-finanz-und-hr-l%C3%B6sungen-m-w-d-at-rocken%C2%AE-4500917288"
+   },
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Bachelorand Fahrzeugprüfwesen (m/w/d) - Jobbird.com",
+   "company": "Jobster",
+   "location": "Singen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/bachelorand-fahrzeugpr%C3%BCfwesen-m-w-d-jobbird-com-at-jobster-4500907458",
+   "posted": "2026-12-13",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "da53f45850e6ec97",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/bachelorand-fahrzeugpr%C3%BCfwesen-m-w-d-jobbird-com-at-jobster-4500907458"
+   },
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Assistant(e) administratif(ve) en tutelle professionnelle (60 %)",
+   "company": "Jobup",
+   "location": "8400 Winterthur",
+   "country": "CH",
+   "url": "https://www.jobup.ch/fr/emplois/detail/5828f0d1-25b2-4a1b-97e2-a1b90d0ee2b0/",
+   "posted": "2026-12-12",
+   "salary": null,
+   "via": null,
+   "description": "## Vos tâches ##\n *  Tenue des comptabilités des clientes et clients (y compris les paiements et le budget)\n *  <em>Évaluation</em> et revendication des droits aux assurances sociales et privées\n *  Gestion des dossiers électroniques\n *  Rédaction de la correspondance\n *  Prise en charge des tâches générales",
+   "extra": {
+    "canton": "ZH",
+    "query": "Evaluation",
+    "workload": "60-60 %",
+    "permanent": true,
+    "jobroom_id": "5c156b80-d626-4c57-883a-5b55114c6445"
+   },
+   "id": "3efabbd57d2f16e6",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://www.jobup.ch/fr/emplois/detail/5828f0d1-25b2-4a1b-97e2-a1b90d0ee2b0/"
+   },
+   "first_seen": "2026-12-13"
+  },
+  {
+   "title": "Anlagenführer (d/w/m) Lebensmittelproduktion",
+   "company": "Unilever Schweiz",
+   "location": "8240 Thayngen",
+   "country": "CH",
+   "url": "https://unilever.wd3.myworkdayjobs.com/de-DE/Unilever_Experienced_Professionals/job/Thayngen-Schweiz/XMLNAME---Anlagenfhrer--d-w-m--Lebensmittelproduktion-_R-1193199-1?locationCountry=187134fccb084a0ea9b4b95f23890dbe",
+   "posted": "2026-12-12",
+   "salary": null,
+   "via": null,
+   "description": "*&nbsp;\n&nbsp;\nUnilever is an organisation committed to equity, inclusion and <em>diversity</em> to drive our business results and create a better future, every day, for our diverse employees, global consumers, partners, and communities.",
+   "extra": {
+    "canton": "SH",
+    "query": "Diversity",
+    "workload": "100-100 %",
+    "permanent": true,
+    "jobroom_id": "2d29c671-5e4e-4e40-81aa-3ea36927597c"
+   },
+   "id": "50d61cda5b193993",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://unilever.wd3.myworkdayjobs.com/de-DE/Unilever_Experienced_Professionals/job/Thayngen-Schweiz/XMLNAME---Anlagenfhrer--d-w-m--Lebensmittelproduktion-_R-1193199-1?locationCountry=187134fccb084a0ea9b4b95f23890dbe"
+   },
+   "first_seen": "2026-12-13"
+  },
   {
    "title": "(zukünftiger) Kampfsport Trainer für Kinder und Erwachsene - Vollzeit (m/w/d)",
    "company": "Sportschule DEFCON",
@@ -36,7 +401,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/zuk%C3%BCnftiger-kampfsport-trainer-f%C3%BCr-kinder-und-erwachsene-vollzeit-m-w-d-at-sportschule-defcon-4501718102"
    },
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "carried_over": true
   },
   {
    "title": "Sozialarbeiter/Sozialpädagoge (m/w/d) für das Kinderschutzteam",
@@ -60,7 +426,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/sozialarbeiter-sozialp%C3%A4dagoge-m-w-d-f%C3%BCr-das-kinderschutzteam-at-landratsamt-bodenseekreis-4501539878"
    },
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "carried_over": true
   },
   {
    "title": "Fachkraft für Pflanzenbauberatung und Agrarkontrollen (w/m/d)",
@@ -84,7 +451,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/fachkraft-f%C3%BCr-pflanzenbauberatung-und-agrarkontrollen-w-m-d-at-landratsamt-konstanz-4499524055"
    },
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "carried_over": true
   },
   {
    "title": "Product Manager (m/w/d)",
@@ -108,7 +476,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/product-manager-m-w-d-at-sds-swiss-dental-solutions-ag-4492823529"
    },
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "carried_over": true
   },
   {
    "title": "Kursleiter/in Deutsch als Fremd- und Zweitsprache (DaF/DaZ) Lernedeutsch.ch",
@@ -132,7 +501,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/kursleiter-in-deutsch-als-fremd-und-zweitsprache-daf-daz-%0Alernedeutsch-ch-at-lernwerkstatt-olten-4501513680"
    },
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "carried_over": true
   },
   {
    "title": "Supervisor Microbiology - Environmental Monitoring & Hygiene",
@@ -156,7 +526,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/supervisor-microbiology-environmental-monitoring-hygiene-at-ophtapharm-a-sentiss-company-4499174614"
    },
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "carried_over": true
   },
   {
    "title": "Mitarbeiter*innen Begleitetes Wohnen im Stundenlohn Kanton St. Gallen",
@@ -180,7 +551,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/mitarbeiter-innen-begleitetes-wohnen-im-stundenlohn-kanton-st-gallen-at-equal-jobs-4501597618"
    },
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "carried_over": true
   },
   {
    "title": "Business Process Consultant (all genders)",
@@ -204,7 +576,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/business-process-consultant-all-genders-at-valantic-4438414448"
    },
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "carried_over": true
   },
   {
    "title": "Administrative Assistentin / Assistenten (m/w/d)",
@@ -228,7 +601,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/administrative-assistentin-assistenten-m-w-d-at-universit%C3%A4t-st-gallen-hsg-4501511043"
    },
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "carried_over": true
   },
   {
    "title": "Fachberatung Ausstellung Sanitär und Platten (w/m/d) 100%",
@@ -252,7 +626,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/fachberatung-ausstellung-sanit%C3%A4r-und-platten-w-m-d-100%25-at-bms-building-materials-suisse-4501501834"
    },
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "carried_over": true
   },
   {
    "title": "Master Thesis: RAG App (d/f/m)",
@@ -276,7 +651,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/master-thesis-rag-app-d-f-m-at-airbus-defence-and-space-4499515521"
    },
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "carried_over": true
   },
   {
    "title": "EHS Process Safety Manager",
@@ -300,7 +676,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/ehs-process-safety-manager-at-johnson-johnson-innovative-medicine-4492973051"
    },
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "carried_over": true
   },
   {
    "title": "Sachbearbeiter:in GIS (80%)",
@@ -324,7 +701,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-gis-80%25-at-equal-jobs-4501700470"
    },
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "carried_over": true
   },
   {
    "title": "AI Trainer (Gen.AI, Claude, Cowork/Code, AI Tools, external)",
@@ -348,7 +726,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/ai-trainer-gen-ai-claude-cowork-code-ai-tools-external-at-dreamleap-4501729086"
    },
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "carried_over": true
   },
   {
    "title": "Senior Projektmanager OEM",
@@ -372,7 +751,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/senior-projektmanager-oem-at-v-zug-4500170255"
    },
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "carried_over": true
   },
   {
    "title": "Sachbearbeiter:in Rechnungswesen/Finanzen und Personal (80 %, befristet)",
@@ -396,7 +776,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-rechnungswesen-finanzen-und-personal-80-%25-befristet-at-equal-jobs-4501590775"
    },
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "carried_over": true
   },
   {
    "title": "Sachbearbeiter/in Front Desk Notariat (m/w/d)",
@@ -420,7 +801,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-front-desk-notariat-m-w-d-at-kanton-st-gallen-4500183413"
    },
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "carried_over": true
   },
   {
    "title": "Schadenmitarbeiter (w/m/d) Generalagentur Rapperswil-Glarus",
@@ -444,7 +826,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/schadenmitarbeiter-w-m-d-generalagentur-rapperswil-glarus-at-die-mobiliar-4499177859"
    },
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "carried_over": true
   },
   {
    "title": "Mitarbeiter:in Service Contact Center",
@@ -468,7 +851,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-service-contact-center-at-v-zug-4500157921"
    },
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "carried_over": true
   },
   {
    "title": "Sozialarbeiterin / Sozialarbeiter 50 - 60%",
@@ -492,7 +876,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/sozialarbeiterin-sozialarbeiter-50-60%25-at-equal-jobs-4501704079"
    },
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "carried_over": true
   }
  ]
 }
