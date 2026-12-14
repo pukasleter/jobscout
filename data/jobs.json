@@ -1,19 +1,456 @@
 {
- "generated_at": "2026-12-13T14:35:10+00:00",
+ "generated_at": "2026-12-14T15:49:14+00:00",
  "stats": {
   "raw_per_source": {
-   "arbeitsagentur": 217,
+   "arbeitsagentur": 215,
    "google_jobs": "deaktiviert",
-   "linkedin": 218,
-   "jobroom": 24
+   "linkedin": 250,
+   "jobroom": 23
   },
-  "excluded": 346,
-  "unique": 97,
-  "new": 15,
-  "carried_over": 20
+  "excluded": 367,
+  "unique": 105,
+  "new": 18,
+  "carried_over": 35
  },
  "errors": {},
  "jobs": [
+  {
+   "title": "Sprachfachkraft (m/w/d) im Kinderhaus Paradies",
+   "company": "Stadtverwaltung Konstanz",
+   "location": "Konstanz",
+   "country": "DE",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004155323-S",
+   "posted": null,
+   "salary": null,
+   "via": null,
+   "description": "Die Stadt Konstanz setzt mit der Weiterführung des Landesprogramms „Sprach-Kitas“ auf eine nachhaltige Stärkung und Weiterentwicklung der sprachlichen Bildung in ihren Kindertageseinrichtungen.\nFür das Kinderhaus Paradies suchen wir eine engagierte Sprachfachkraft, die diesen Entwicklungsprozess aktiv mitgestaltet. Gemeinsam mit der Einrichtungsleitung bilden Sie ein Tandem, das die sprachliche Bildungsarbeit in der Kita weiterentwickelt. Sie geben fachliche Impulse, stärken das Team und verankern sprachliche Bildung nachhaltig im Kita-Alltag.\nDIE STADT KONSTANZ SUCHT ZUM nächstmöglichen Zeitpunkt:\n**Sprachfachkraft (m/w/d) im Kinderhaus Paradies**\n### Mit den Aufgabenschwerpunkten:\n- Beratung, Begleitung, fachliche Qualifizierung und Unterstützung des pädagogischen Teams\n- Koordination des Qualifizierungs- und Unterstützungsbedarfs für die vier Handlungsfelder des Landesprogrammes \"Sprach-Kita\"\n### Das bieten wir:\n- Eine bis 31.08.2027 befristete Teilzeitstelle mit 50 % (19,50 Std./Woche)\n- Vergütung bis Entgeltgruppe S 8b TVöD-SuE (1.789 € - 2.595 € plus SuE-Zulage)\n- Vorbehaltliche anschließende Übernahme in ein unbefristetes Arbeitsverhältnis (mit Vergütung bis Entgeltgruppe S 8a TVöD-SuE)\n- Umfassende Unterstützung durch qualifizierte   Sprachfachberatung sowie pädagogische Fachberatung\n- Fort- und Weiterbildungsmöglichkeiten\n- Betriebliche Altersvorsorge\n- **Betriebliche Gesundheitsförderung:**\nIhre Gesundheit liegt uns am Herzen. Daher bieten wir verschiedene Gesundheitsförderungsprogramme an – inklusive Firmenfitness mit Epassi (ehemals Hansefit)\n- **Mobilitätszuschuss:**\nJobticket-Zuschuss zum ÖPNV\n### Das bringen Sie mit:\n- Eine abgeschlossene Ausbildung als staatlich anerkannte/r Erzieher/in oder eine vergleichbare pädagogische Qualifikation\n- Grundsätzlich Zusatzqualifikationen in den Bereichen sprachliche Bildungsarbeit, frühkindliche Bildung und Förderung von Kindern sowie Erwachsenenbildung\n- Beratungskompetenz und die Fähigkeit, pädagogische Teams fachlich zu begleiten und zu motivieren\n- Selbstständige, strukturierte und reflektierte Arbeitsweise\n- Interesse an konzeptioneller Arbeit und der Weiterentwicklung pädagogischer Qualität\n- Eine wertschätzende, ressourcenorientierte und inklusive pädagogische Grundhaltung\n- Die Vorlage eines erweiterten polizeilichen Führungszeugnisses\n- Den Nachweis eines Masernimpfschutzes ab Jahrgang 1971\n**KONTAKT:**\nVivien Kopp\nSozial- und Jugendamt - Tagesbetreuung für Kinder\n07531 900- 4290\n**BEWERBUNG & WEITERE INFOS:**\nBewerben Sie sich bis zum **10.01.2027** unter Angabe der **Kennzahl 400-2027**.\nDie Stadtverwaltung Konstanz als Unterzeichnerin der Charta der Vielfalt fördert Gleichstellung und Diversität. Daher laden wir alle qualifizierten Personen ein, sich um die ausgeschriebene Position zu bewerben, unabhängig von Geschlecht, ethnischer und sozialer Herkunft, Religion / Weltanschauung, Behinderung, Alter sowie sexueller Identität.\nWeitere Infos zum Arbeitgeber Stadt Konstanz finden Sie unter [konstanz.de/karriere](https://www.konstanz.de/karriere/).\nDas Stellenangebot mit der Möglichkeit zur direkten Online-Bewerbung finden Sie unter [Sprachfachkraft (m/w/d) im Kinderhaus Paradies | Bewerbungsportal](https://konstanz.bewerbung.dvvbw.de/2781-sprachfachkraft-m-w-d-im-kinderhaus-paradies/de/job.html)",
+   "extra": {
+    "refnr": "10001-1004155323-S",
+    "query": "Gleichstellung",
+    "befristung": null,
+    "arbeitszeit": null
+   },
+   "id": "5028ddf853a08137",
+   "sources": [
+    "arbeitsagentur"
+   ],
+   "links": {
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004155323-S"
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "title": "Pflegerische Stationsleitung – Allgemeine Psychiatrie und Psyc...",
+   "company": "ZfP Südwürttemberg",
+   "location": "88214 Ravensburg, Württemberg",
+   "country": "DE",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19200-8rrw61o8k3-S",
+   "posted": null,
+   "salary": null,
+   "via": null,
+   "description": "Gute Arbeit. Faire Bezahlung. Tolle Benefits. Verlässlichkeit. Und viel Potenzial zur Weiterentwicklung. Das zeichnet das ZfP Südwürttemberg als Arbeitgeber in Psychiatrie und Psychosomatik aus.\nWir möchten Sie in unserem Team willkommen heißen, und zwar als\n# Pflegerische Stationsleitung – Allgemeine Psychiatrie und Psychotherapie (w/m/d)\n### Station 2091 - Ravensburg-Bodensee\nKennziffer: W134/26\nDiese Stelle ist unbefristet in Voll- oder Teilzeit (75 - 100 %) zum nächstmöglichen Zeitpunkt zu besetzen.\n### Das erwartet Sie\n**Eine verantwortungsvolle Führungsaufgabe mit Gestaltungsspielraum:** Auf unserer fakultativ offen geführten Stationen 2091 mit 21 Betten versorgen wir erwachsene Patient:innen ab 18 Jahren mit Erkrankungen aus dem gesamten psychiatrischen Spektrum.\nWir begleiten Menschen in unterschiedlichen psychischen Krisen und Lebenssituationen. Dabei verbinden wir professionelle psychiatrische Pflege mit einer individuellen, bedürfnisorientierten und lebensweltnahen Versorgung.\nAls pflegerische Stationsleitung übernehmen Sie eine zentrale Rolle bei der Gestaltung und Weiterentwicklung unserer pflegerischen Arbeit. Gemeinsam mit Ihrem Team und den Kolleg:innen des multiprofessionellen Behandlungsteams schaffen Sie Rahmenbedingungen für eine hochwertige, patient:innenorientierte Versorgung und eine wertschätzende Zusammenarbeit.\n**Wir wollen die psychiatrische Pflege aktiv weiterentwickeln – gemeinsam mit Ihnen!**\nDie psychiatrische Versorgung befindet sich im Wandel. Wir möchten neue Wege gehen, Ideen aufgreifen und gewohnte Strukturen hinterfragen. Dafür suchen wir eine engagierte Führungspersönlichkeit, die Freude daran hat, Mitarbeitende zu begleiten, Potenziale zu fördern und gemeinsam mit dem Team die Versorgung von morgen zu gestalten.\n### Ihre Aufgaben\nWir freuen uns auf eine kompetente und engagierte Leitungspersönlichkeit, die Freude daran hat, anzupacken, das Pflegeteam wertschätzend und professionell zu führen und die Station im Sinne des Behandlungsauftrages weiterzuentwickeln. Im Rahmen unserer dualen Führungsstruktur übernehmen Sie gemeinsam und gleichberechtigt mit der therapeutischen bzw. ärztlichen Leitung die Verantwortung für die Station. Dabei sichern Sie die Pflegequalität, gestalten die organisatorischen Abläufe und fördern die multiprofessionelle Zusammenarbeit. Darüber hinaus bringen Sie sich aktiv in die Weiterentwicklung der psychiatrischen Versorgung ein, insbesondere im Hinblick auf die Weiterentwicklung bestehender stationärer Angebote und den Ausbau ambulanter und teilstationärer Behandlungsformen.\n### Das bringen Sie mit\n- Eine abgeschlossene Ausbildung als Pflegefachfrau:mann, Gesundheits- und Krankenpfleger:in oder eine vergleichbare pflegerische Qualifikation\n- Wenn möglich Berufserfahrung in der psychiatrischen Pflege\n- Erste Führungserfahrung oder die Motivation, sich in eine verantwortungsvolle Leitungsaufgabe einzuarbeiten\n- Idealerweise eine abgeschlossene Weiterbildung zur Leitung einer Station bzw. Funktionseinheit oder ein vergleichbares Studium im Bereich Pflege- oder Gesundheitsmanagement; alternativ die Bereitschaft, eine entsprechende Qualifikation zu erwerben\n- Ein wertschätzendes und klares Führungsverständnis sowie Freude an der Arbeit mit und für Menschen\n- Organisationsgeschick, Entscheidungsfähigkeit und Verantwortungsbewusstsein\n- Freude an multiprofessioneller Zusammenarbeit und an der Gestaltung gemeinsamer Behandlungsprozesse\n- Offenheit für Veränderungen sowie die Bereitschaft, neue Ideen aufzugreifen und Entwicklungsprozesse aktiv voranzubringen\n### Das bieten wir Ihnen\n- Eine verantwortungsvolle und abwechslungsreiche Führungsposition mit Gestaltungsspielraum\n- Ein stabiles, kompetentes und motiviertes multiprofessionelles Team\n- Die Möglichkeit, die pflegerische Versorgung und die konzeptionelle Weiterentwicklung der Stationen aktiv mitzugestalten\n- Unterstützung durch das Leitungsteam des Hauses\n- Ein umfangreiches Aus-, Fort- und Weiterbildungsangebot in …",
+   "extra": {
+    "refnr": "19200-8rrw61o8k3-S",
+    "query": "Chancengleichheit",
+    "befristung": null,
+    "arbeitszeit": null
+   },
+   "id": "a158d4e3e5b1b849",
+   "sources": [
+    "arbeitsagentur"
+   ],
+   "links": {
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19200-8rrw61o8k3-S"
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "title": "Kfz-Meister (m/w/d)",
+   "company": "finally work GmbH",
+   "location": "78224 Singen (Hohentwiel)",
+   "country": "DE",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004151613-S",
+   "posted": null,
+   "salary": null,
+   "via": null,
+   "description": "**Du bist Experte auf deinem Gebiet und suchst nach einer neuen Herausforderung?**\nDann bist du bei finally work GmbH genau richtig! Wir bringen qualifizierte Fachkräfte direkt in feste Jobs bei namhaften Unternehmen. Du wirst direkt beim Kunden angestellt, nicht bei uns und nicht über Zeitarbeit. Für dich ist das kostenlos.\nFür einen unserer Kunden, eine bundesweit tätige Werkstattkette, suchen wir **ab sofort einen Kfz-Meister (m/w/d)** .\n**Das springt für dich raus**\n- **ab 3.500 brutto** im Monat plus Zulagen\n- **Wochen- und Quartalsprämien** zusätzlich zum Gehalt\n- **Unbefristet**, nur 3 Monate Probezeit, Teilzeit möglich\n- **Bis zu 75 % Mitarbeiterrabatt**, Dienstrad-Leasing und Mitarbeiterangebote\n- **Karriere:** Weiterbildung und Perspektive Werkstattleitung\n- **Gute Einarbeitung**, Arbeitskleidung inklusive Wäscheservice\n- **Wechselprämie 2.000€**\n**Dein Job**\nDu bist der Fachmann im Team: von Oldtimer bis E-Auto.\n- Du unterstützt Werkstattteams bei Diagnose, Wartung und Reparatur\n- Du bist Ansprechpartner für Monteure und Gesellen bei schwierigen Fällen\n- Du leitest Auszubildende an und gibst dein Wissen weiter\n- Du schraubst selbst mit und wechselst die Standorte in der Region\n- Arbeitszeit: 5-Tage-Woche (Mo–Sa), Früh- und Spätschicht\n**Das bringst du mit**\n- Abgeschlossene Meisterprüfung im Kfz-Techniker-Handwerk\n- Fundierte Kenntnisse in Fahrzeugdiagnose und moderner Kfz-Technik\n- Teamgeist und Freude am Kontakt mit Kollegen und Kunden\n- Führerschein Klasse B\n- Egal ob frisch von der Meisterschule, mit Berufserfahrung oder zurück aus der Selbstständigkeit: Du bist willkommen!\nDu hast Fragen? [Mehr Infos erfahren sie hier](https://www.finallywork.com/kfz-branche)[.](https://www.finallywork.com/kfz-branche)\n**So begleiten wir dich**\n1. **Bewerbung:** Schick uns kurz deinen Lebenslauf an [recruiting@finallywork.com](https://mailto:recruiting@finallywork.com) / WhatsApp +498952070705, mehr brauchen wir nicht.\n2. **Rückmeldung:** Wir melden uns innerhalb von 24 Stunden und besprechen deine Wünsche.\n3. **Vorstellung:** Wir bereiten dich auf das Gespräch vor und stellen dich dem Kunden vor.\n4. **Vertrag:** Wir unterstützen dich bei Fragen zum Angebot und zum Vertrag.\n5. **Start:** Wir bleiben auch nach der Zusage dein Ansprechpartner, bis du deinen ersten Arbeitstag hast.",
+   "extra": {
+    "refnr": "10001-1004151613-S",
+    "query": "Recruiting Teilzeit",
+    "befristung": null,
+    "arbeitszeit": null
+   },
+   "id": "5fc4015b3d780d6a",
+   "sources": [
+    "arbeitsagentur"
+   ],
+   "links": {
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004151613-S"
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "title": "HR Generalist (m/w/d)",
+   "company": "ACONEXT",
+   "location": "Überlingen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/hr-generalist-m-w-d-at-aconext-4500977581",
+   "posted": "2026-12-14",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "cac8c8b7535cc39f",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/hr-generalist-m-w-d-at-aconext-4500977581"
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "title": "Mitarbeiter/in Administration",
+   "company": "Kanton Thurgau",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-administration-at-kanton-thurgau-4500984276",
+   "posted": "2026-12-14",
+   "salary": null,
+   "via": null,
+   "description": "Das Amt für Umwelt sucht per 1. Februar 2027 oder nach Vereinbarung eine/ einen Mitarbeiter/in Administration 80% Das Amt für Umwelt setzt sich mit seinen Mitarbeitenden für gesunde Lebensgrundlagen und eine nachhaltige Entwicklung im Kanton Thurgau ein. Wir arbeiten fachübergreifend, lösungsorientiert und mit einer ausgeprägten Du-Kultur, in der wir uns auf Augenhöhe begegnen. Die Abteilung Administration und Finanzen ist die zentrale Drehscheibe unseres Amts. Ob jung oder jung geblieben, du arbeitest mit Freude und einer Prise Humor im Team. Dabei übernimmst du die aktive Mitverantwortung zur optimalen Erledigung unserer administrativen und organisatorischen Abläufe. Du bist gegenüber digitalen Entwicklungen aufgeschlossen und bringst dich mit deinem Fachwissen für ein dienstleistungsorientiertes Handeln und ein hohes Qualitätsbewusstsein ein. Deine Aufgaben Administrative Tätigkeiten für unser Abteilungen Verantwortung der Lehrlingsausbildung (KV EFZ) Mitwirkung bei Veranstaltungen / Tagungen Qualitätssicherung Korrespondenz Telefonischer Kundenkontakt Dein Profil Abschluss als Kaufmann/-frau EFZ Berufsbildnerausweis (Kaufmann/-frau EFZ, BiVo 2023) Kenntnisse in Abacus von Vorteil Hohe Dienstleistungsbereitschaft Stilsicheres Deutsch (mündlich sowie schriftlich) Sehr gute EDV-Anwenderkenntnisse (M365 u.a.) Unser Angebot Ein aufgestelltes, kollegiales Team freut sich auf dich und steht dir mit einer strukturierten Einarbeitung zur Seite. Wir bieten dir zudem attraktive Anstellungsbedingungen gemäss den Richtlinien der Kantonalen Verwaltung Thurgau sowie vielfältige Möglichkeiten zur fachlichen und persönlichen Weiterentwicklung. Haben wir Dein Interesse geweckt? Dann freuen wir uns auf Deine vollständige Online-Bewerbung. Dein Kontakt Olaf Bürklin, Leiter Administration und Finanzen, Amt für Umwelt, olaf.buerklin@tg.ch, 058 345 51 57 Show more Show less Seniority level Not Applicable Employment type Full-time Industries Government Administration Referrals increase your chances of interviewing at Kanton Thurgau by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "1aeed6d29aac9182",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-administration-at-kanton-thurgau-4500984276"
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "title": "Sachbearbeiter/-in Sekretariat Weiterbildung & Kommunikation",
+   "company": "Kanton Thurgau",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-sekretariat-weiterbildung-kommunikation-at-kanton-thurgau-4500966846",
+   "posted": "2026-12-14",
+   "salary": null,
+   "via": null,
+   "description": "Die Weiterbildung des BZWW (Bildungszentrum für Wirtschaft Weinfelden) ist der grösste Anbieter für Erwachsenenbildung im Kanton Thurgau. Zur Verstärkung unseres Teams suchen wir per 1. Januar 2027 oder nach Vereinbarung eine/n Sachbearbeiter/-in Sekretariat Weiterbildung & Kommunikation 70% Ihre Aufgaben Betreuung und Administration von ausgewählten Lehrgängen und Kursen Beratung und Verkauf von Weiterbildungsangeboten Mitarbeit bei der Betreuung und Weiterentwicklung unserer Website Planung, Erstellung und Publikation von Content für Social Media, Website und weitere Kommunikationskanäle Erstellung und Bearbeitung von Text-, Bild- und Videoinhalten Mitarbeit bei digitalen Marketing- und Kommunikationsmassnahmen Ihr Profil Abgeschlossene Ausbildung als Mediamatiker/-in EFZ, Kauf-frau/Kaufmann EFZ oder vergleichbare Ausbildung Freude an Social Media, Content Creation und digitaler Kommunikation Flair für die Gestaltung und Pflege von Webinhalten Gutes Gespür für zielgruppengerechte Texte und visuelle Inhalte Sehr gute Kenntnisse in Microsoft 365 Idealerweise Erfahrung mit CMS, Canva, Adobe-Anwendungen oder vergleichbaren Tools Kommunikative und dienstleistungsorientierte Persönlichkeit Selbstständige, zuverlässige und exakte Arbeitsweise Organisationstalent, vernetztes Denken und Offenheit für Neues Unser Angebot Anspruchsvolles, vielseitiges und interessantes Aufgabengebiet Tolles Team Modernes und angenehmes Arbeitsumfeld Attraktive Anstellungsbedingungen mit zeitgemässen Sozialleistungen und Vergünstigungen. Haben wir Ihr Interesse geweckt? Dann freuen wir uns auf Ihre vollständige Online-Bewerbung. Ihr Kontakt Judith Riehmann, Leitung Weiterbildung BZWW Tel. 058 345 75 75 | weiterkommen.ch Show more Show less Seniority level Not Applicable Employment type Part-time Industries Government Administration Referrals increase your chances of interviewing at Kanton Thurgau by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "525a66b1cee60aa7",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-sekretariat-weiterbildung-kommunikation-at-kanton-thurgau-4500966846"
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "title": "Young Insurance Professional (w/m/d) 2027 - Generalagentur Thurgau",
+   "company": "Helvetia Schweiz",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/young-insurance-professional-w-m-d-2027-generalagentur-thurgau-at-helvetia-schweiz-4486115292",
+   "posted": "2026-12-14",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "216e8abb11355bbc",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/young-insurance-professional-w-m-d-2027-generalagentur-thurgau-at-helvetia-schweiz-4486115292"
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "title": "Projektleitung 50–60 %, befristet bis 31. August 2027",
+   "company": "Kanton Schaffhausen",
+   "location": "Schaffhausen, Schaffhausen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleitung-50%E2%80%9360-%25-befristet-bis-31-august-2027-at-kanton-schaffhausen-4501235594",
+   "posted": "2026-12-14",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "446bdf2c75b41325",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleitung-50%E2%80%9360-%25-befristet-bis-31-august-2027-at-kanton-schaffhausen-4501235594"
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "title": "Studentische:r Mitarbeiter:in für das Media Lab (m/w/d)",
+   "company": "Universität St.Gallen (HSG)",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/studentische-r-mitarbeiter-in-f%C3%BCr-das-media-lab-m-w-d-at-universit%C3%A4t-st-gallen-hsg-4496724654",
+   "posted": "2026-12-14",
+   "salary": null,
+   "via": null,
+   "description": "Ihre Aufgaben Sie übernehmen nach Bedarf die organisatorische Betreuung und Pflege des Studios, einschliesslich Zugang, Ordnung und Kontrolle der Räumlichkeiten. Sie übernehmen nach Bedarf die Einführung in den Self-Service-Bereich für Podcast- und Lernvideo-Aufnahmen und erklären die wichtigsten Funktionen und Abläufe Sie übernehmen nach Bedarf jeweils am Montag die Ausleihe und Rücknahme von Media Lab Equipment. Sie helfen mit, das bestehende Materialportfolio zu sichern, zu strukturieren und zugänglich zu machen. Sie unterstützen uns bei der Inventarisierung und systematischen Erfassung des Materials im Media Lab. Ihr Profil Selbständige, zuverlässige, strukturierte und sorgfältige Arbeitsweise Gutes technisches Verständnis und Interesse an digitalen Medien Serviceorientierung und Freude am Umgang mit unterschiedlichen Menschen Fähigkeit, technische Abläufe verständlich zu erklären und die Nutzung von Geräten und Anwendungen zu unterstützen Offenheit für neue Technologien und Tools Gute Team- und Kooperationsfähigkeit Die Stelle ist im Prorektorat Studium und Lehre der Universität St.Gallen verortet. Wir unterstützen gezielt Dozierende und Studienprogramme, treiben innovative Lehr- und Lernlösungen voran und gestalten aktiv Lehrinnovationsprojekte mit. Wir stehen als zentrale Unterstützungsstelle bei Fragen zu Curricula- und Studienprogrammentwicklung, zu didaktischen Themen und zur technischen Lehr-Lern-Infrastruktur zur Verfügung. Das Media Lab steht allen Dozierenden zur Verfügung. Wir kümmern uns um den Betrieb im Self-Service und die Infrastruktur. Werden Sie Teil unseres spannenden Netzwerks! Wir freuen uns auf Ihre Online-Bewerbung gerne unter Angabe der Stellen-ID Inspirierendes Arbeitsumfeld An der HSG als führende Wirtschaftsuniversität Europas agieren wir in einem unternehmerisch denkenden Umfeld und Sie treffen auf hochqualifizierte, ambitionierte Expert*innen regional und international. Beispielsweise profitieren Sie von einer modernen IT-Infrastruktur und in unserer Bibliothek via HSGswisscovery von einem schweizweiten Zugang zum wissenschaftlichen Informationsbestand. Weiterbildung Wir unterstützen interne und externe Weiterbildungsmöglichkeiten. Unser internes Weiterbildungsprogramm bietet Ihnen praxisnahe, engagierte und didaktisch ausgereifte Wissensvermittlung in Form von Seminaren, E-Learnings, Coachings und kollegialer Beratung. Aufgabenspezifische externe Weiterbildungen unterstützen wir finanziell und zeitlich. Netzwerk Wir fördern unsere Kultur der bereichsübergreifenden Zusammenarbeit und schaffen Raum für das Knüpfen wertvoller Beziehungen – auch zu externen Partner*innen. Regelmässiger Austausch und interne Veranstaltungen helfen diese Beziehung zu festigen und langanhaltend zu gestalten. Familie & Beruf Wir stellen unseren Mitarbeitenden flexible Arbeitszeitmodelle mit variabler Wochenstundenanzahl zur Verfügung. Als familienfreundliche Arbeitgeberin bieten wir Teilzeitanstellungen an, 16 Wochen Mutterschaftsurlaub und eine subventionierte Kinderkrippe sowie Betreuungsangebote in den Ferien. Chancengleichheit Die Universität ermöglicht allen Beschäftigten und Studierenden die gleichen Chancen. Das betrifft das Studium, die Arbeit genauso wie die akademische Karriere, die Besetzung universitärer Leitungsfunktionen oder die Vereinbarkeit von Studium, Beruf und privatem Engagement. Hierfür engagieren wir uns mit diversen Massnahmen in den Bereichen Lehre, Forschung, Verwaltung und Rektorat. Fit und Gesund Wir unterstützen Sie, fit und gesund zu bleiben. Neben unserem vielseitigen, grösstenteils kostenfreien Unisportangebot und Aktionswochen zum betrieblichen Gesundheitsmanagement bieten wir Ihnen Früchte am Arbeitsplatz. In unserer Mensa finden Sie eine breite Auswahl an frisch zubereiteten Gerichten – von vegetarischen Speisen bis hin zu Fischgerichten – zu vergünstigten Preisen. Weitere Informationen zum Arbeiten an der HSG finden Sie hier. Die HSG «Ein Ort, der Wissen schafft» - Als eine der …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "def4fada4d673193",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/studentische-r-mitarbeiter-in-f%C3%BCr-das-media-lab-m-w-d-at-universit%C3%A4t-st-gallen-hsg-4496724654"
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "title": "Jurist:in (Legal Counsel) Personalrecht im Rechtsdienst (m/w/d)",
+   "company": "Universität St.Gallen (HSG)",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/jurist-in-legal-counsel-personalrecht-im-rechtsdienst-m-w-d-at-universit%C3%A4t-st-gallen-hsg-4501952671",
+   "posted": "2026-12-14",
+   "salary": null,
+   "via": null,
+   "description": "Ihre Aufgaben Diese Neu Eingerichtete Position Umfasst Die Folgenden Aufgaben Sie beraten und begleiten je nach Fragestellung und Kontext selbständig, im Team und in Zusammenarbeit mit externen Fachpersonen das Ressort Personal und weitere interne Organisationseinheiten in sämtlichen personalrechtlichen Belangen. Sie wirken bei der Erarbeitung interner Handreichungen, Musterdokumente und Erlasse im Bereich Personalrecht mit. Sie wirken bei der Gestaltung von spezifischen Verträgen, Beschlüssen und Entscheiden im Bereich Personalrecht zusammen mit verschiedenen internen Ansprechpartnern mit und tragen zur Entwicklung praxistauglicher, klarer Lösungen bei. Sie tragen zur (prospektiven) Einhaltung rechtlicher Vorschriften im Zusammenhang mit dem Personalrecht durch die Universität St.Gallen bei. Ihr Profil Abgeschlossenes juristisches Studium (Lizenziat / Master) einer schweizerischen Universität Mehrjährige (mindestens 3 Jahre) juristische Berufserfahrung im Bereich öffentliches Personalrecht, etwa in einer Inhouse Rolle, in der öffentlichen Verwaltung, in einer öffentlich-rechtlichen Körperschaft/Anstalt oder in einer beratenden Tätigkeit (z.B. in einer Anwaltskanzlei), idealerweise im Kanton St.Gallen Strukturierte, präzise und zuverlässige Arbeitsweise Überzeugende, lösungsorientierte Kommunikation auf unterschiedlichen Hierarchieebenen Sehr gute Deutschkenntnisse sowie gute Englischkenntnisse Der Rechtsdienst ist Teil des Generalsekretariats und unterstützt das Rektorat sowie die Verwaltung und weitere Bereiche der Universität St.Gallen in juristischen Fragestellungen. Für die künftig vermehrt universitätsinterne Rechtsberatung im Bereich Personalrecht suchen wir jemanden mit spezifischem Wissen und Erfahrung. Wir freuen uns auf Ihre Online-Bewerbung gerne unter Angabe der Stellen-ID Inspirierendes Arbeitsumfeld An der HSG als führende Wirtschaftsuniversität Europas agieren wir in einem unternehmerisch denkenden Umfeld und Sie treffen auf hochqualifizierte, ambitionierte Expert*innen regional und international. Beispielsweise profitieren Sie von einer modernen IT-Infrastruktur und in unserer Bibliothek via HSGswisscovery von einem schweizweiten Zugang zum wissenschaftlichen Informationsbestand. Weiterbildung Wir unterstützen interne und externe Weiterbildungsmöglichkeiten. Unser internes Weiterbildungsprogramm bietet Ihnen praxisnahe, engagierte und didaktisch ausgereifte Wissensvermittlung in Form von Seminaren, E-Learnings, Coachings und kollegialer Beratung. Aufgabenspezifische externe Weiterbildungen unterstützen wir finanziell und zeitlich. Netzwerk Wir fördern unsere Kultur der bereichsübergreifenden Zusammenarbeit und schaffen Raum für das Knüpfen wertvoller Beziehungen – auch zu externen Partner*innen. Regelmässiger Austausch und interne Veranstaltungen helfen diese Beziehung zu festigen und langanhaltend zu gestalten. Familie & Beruf Wir stellen unseren Mitarbeitenden flexible Arbeitszeitmodelle mit variabler Wochenstundenanzahl zur Verfügung. Als familienfreundliche Arbeitgeberin bieten wir Teilzeitanstellungen an, 16 Wochen Mutterschaftsurlaub und eine subventionierte Kinderkrippe sowie Betreuungsangebote in den Ferien. Chancengleichheit Die Universität ermöglicht allen Beschäftigten und Studierenden die gleichen Chancen. Das betrifft das Studium, die Arbeit genauso wie die akademische Karriere, die Besetzung universitärer Leitungsfunktionen oder die Vereinbarkeit von Studium, Beruf und privatem Engagement. Hierfür engagieren wir uns mit diversen Massnahmen in den Bereichen Lehre, Forschung, Verwaltung und Rektorat. Fit und Gesund Wir unterstützen Sie, fit und gesund zu bleiben. Neben unserem vielseitigen, grösstenteils kostenfreien Unisportangebot und Aktionswochen zum betrieblichen Gesundheitsmanagement bieten wir Ihnen Früchte am Arbeitsplatz. In unserer Mensa finden Sie eine breite Auswahl an frisch zubereiteten Gerichten – von vegetarischen Speisen bis hin zu Fischgerichten – zu vergünstigten Preisen. …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "4368e78d6623919f",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/jurist-in-legal-counsel-personalrecht-im-rechtsdienst-m-w-d-at-universit%C3%A4t-st-gallen-hsg-4501952671"
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "title": "Sachbearbeiter Leistungen Taggeld & Kapital (w/m/d), 80%, Winterthur / hybrid",
+   "company": "Sanitas Krankenversicherung",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-leistungen-taggeld-kapital-w-m-d-80%25-winterthur-hybrid-at-sanitas-krankenversicherung-4499918960",
+   "posted": "2026-12-14",
+   "salary": null,
+   "via": null,
+   "description": "Sachbearbeiter Leistungen Taggeld & Kapital (w/m/d), 80%, Winterthur / hybrid Einfach Bewerben Bei Sanitas sind wir alle per Du. Diese Du-Kultur möchten wir daher gerne auch in deinem weiteren Bewerbungsprozess pflegen. Bei deiner Bewerbung lädst du nur CV und Zeugnisse hoch. Statt eines Motivationsschreibens freuen wir uns auf deine Antworten auf unsere Fragen im online Bewerbungs-Tool. Eintrittsdatum ist nach Vereinbarung. Diese Stelle möchten wir ohne Unterstützung von externen Personaldienstleistern besetzen. Was du bewegst: Mit Leidenschaft und Teamgeist treiben wir bei Sanitas Innovationen voran, die die Zukunft der Krankenversicherung aktiv und nachhaltig gestalten. Damit wir unseren Kundinnen und Kunden heute und morgen in Sachen Gesundheit genau den Rückhalt geben, den sie brauchen. Bei Sanitas stehst du täglich im Austausch mit unseren Kundinnen und Kunden. Du beantwortest ihre Fragen freundlich und kompetent, erklärst auch komplexe Sachverhalte verständlich und sorgst so für ein positives Kundenerlebnis. Du prüfst und berechnest Ansprüche auf Einzeltaggeld sowie Kapitalleistungen bei Invalidität oder Tod infolge eines Unfalls. Du klärst Leistungsansprüche mit versicherten Personen, Leistungserbringern und anderen Versicherungen ab. Du veranlasst medizinische Abklärungen und leitest die nächsten Schritte vorausschauend ein. Du betreust deine zugeteilten Leistungsfälle selbstständig und bist für die betroffenen Personen eine verlässliche Ansprechperson. Weshalb dir das gelingt: Du hast eine Berufsausbildung abgeschlossen. Erfahrung in der Leistungsabwicklung einer Versicherung, insbesondere im Bereich Einzeltaggeld sowie Kapitalleistungen, ist von Vorteil – wichtig sind uns deine Lernbereitschaft und deine Motivation, dich in Einzeltaggeld und Kapitalleistungen einzuarbeiten. Du arbeitest selbstständig und sorgfältig, denkst mit und übernimmst Verantwortung für eine hohe Qualität deiner Arbeit. Du hast Interesse daran, dich mit unterschiedlichen Krankheitsbildern und komplexen Unfallfällen auseinanderzusetzen. Du bleibst auch bei anspruchsvollen Fällen belastbar und gehst auf die Anliegen der versicherten Personen ein. Du kommunizierst mündlich und schriftlich sicher, klar und empathisch auf Deutsch und Französisch. Weitere Sprachkenntnisse sind ein Plus. Worauf du zählen kannst: Mit rund 900'000 Kundinnen und Kunden gehört Sanitas zu den grössten Krankenversicherungen der Schweiz. In unserem modernen und flexiblen Arbeitsumfeld entwickelst du deine Fähigkeiten weiter. Zu unseren fortschrittlichen Arbeitsbedingungen zählen unter anderem: Flexibles Jahresarbeitszeitmodell mit mindestens 5 Wochen Ferien Modernen Büros an urbanen Standorten Grosszügige Regelung für das Arbeiten im Home Office Beteiligung am Krankenversicherungspaket Beiträge an die Pensionskasse deutlich über dem gesetzlichen Minimum Zukunftsweisende Fragestellungen und ein breites Angebot an Aus- und Weiterbildungen Hast du Fragen? Unser HR Team ist für dich da. https://www.sanitas.com/de/index/ueber-sanitas/arbeiten-bei-sanitas/offene-stellen/kontakt.html Show more Show less Seniority level Associate Employment type Part-time Industries Insurance Referrals increase your chances of interviewing at Sanitas Krankenversicherung by 2x See who you know",
+   "extra": {
+    "seniority": "Associate",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "a55f0149c73a92df",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-leistungen-taggeld-kapital-w-m-d-80%25-winterthur-hybrid-at-sanitas-krankenversicherung-4499918960"
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "title": "Sachbearbeiter:in HR Services 100%",
+   "company": "Equal.Jobs",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-hr-services-100%25-at-equal-jobs-4501938310",
+   "posted": "2026-12-14",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "ac5da41f384b4167",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-hr-services-100%25-at-equal-jobs-4501938310"
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "title": "Protokollführerin / Protokollführer - Administrative Mitarbeiterin / Administrativer Mitarbeiter, 40 %",
+   "company": "Kanton Schaffhausen",
+   "location": "Schaffhausen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/protokollf%C3%BChrerin-protokollf%C3%BChrer-administrative-mitarbeiterin-administrativer-mitarbeiter-40-%25-at-kanton-schaffhausen-4501230921",
+   "posted": "2026-12-14",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "fb118a84db0a8c3b",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/protokollf%C3%BChrerin-protokollf%C3%BChrer-administrative-mitarbeiterin-administrativer-mitarbeiter-40-%25-at-kanton-schaffhausen-4501230921"
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "title": "Geschäftsstellenleiter",
+   "company": "HanseMerkur Gebietsdirektion Baden-Württemberg",
+   "location": "Singen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/gesch%C3%A4ftsstellenleiter-at-hansemerkur-gebietsdirektion-baden-w%C3%BCrttemberg-4499933798",
+   "posted": "2026-12-14",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "ec08f935e217fc75",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/gesch%C3%A4ftsstellenleiter-at-hansemerkur-gebietsdirektion-baden-w%C3%BCrttemberg-4499933798"
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "title": "Bezirksleiter (m/w/d) – Foodservice / Gastronomie für Gießen + Offenbach + Hanau + Dillenburg + Marburg + Frankfurt",
+   "company": "Hügli Nahrungsmittel GmbH",
+   "location": "Radolfzell, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/bezirksleiter-m-w-d-%E2%80%93-foodservice-gastronomie-f%C3%BCr-gie%C3%9Fen-%2B-offenbach-%2B-hanau-%2B-dillenburg-%2B-marburg-%2B-frankfurt-at-h%C3%BCgli-nahrungsmittel-gmbh-4468802697",
+   "posted": "2026-12-13",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "b6fe311590a17f71",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/bezirksleiter-m-w-d-%E2%80%93-foodservice-gastronomie-f%C3%BCr-gie%C3%9Fen-%2B-offenbach-%2B-hanau-%2B-dillenburg-%2B-marburg-%2B-frankfurt-at-h%C3%BCgli-nahrungsmittel-gmbh-4468802697"
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "title": "Spezialist(in) Servicecenter Spezialprozesse, 80 – 100 %",
+   "company": "Equal.Jobs",
+   "location": "Weinfelden, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/spezialist-in-servicecenter-spezialprozesse-80-%E2%80%93-100-%25-at-equal-jobs-4501938311",
+   "posted": "2026-12-14",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "cf63b0aae1decb81",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/spezialist-in-servicecenter-spezialprozesse-80-%E2%80%93-100-%25-at-equal-jobs-4501938311"
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "title": "PLM / CAD Berater Creo Parametric oder Windchill | bis 95.000 € (mwd)",
+   "company": "Vesterling AG",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/plm-cad-berater-creo-parametric-oder-windchill-bis-95-000-%E2%82%AC-mwd-at-vesterling-ag-4373591512",
+   "posted": "2026-12-14",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "d9cd1b282d7e2ae7",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/plm-cad-berater-creo-parametric-oder-windchill-bis-95-000-%E2%82%AC-mwd-at-vesterling-ag-4373591512"
+   },
+   "first_seen": "2026-12-14"
+  },
+  {
+   "title": "Project Manager - Inclusive Apprenticeships 80 - 100 %",
+   "company": "Jobup",
+   "location": "9000 St. Gallen",
+   "country": "CH",
+   "url": "https://www.jobup.ch/en/jobs/detail/805e605a-2615-4328-915d-44ef13bba8cc/",
+   "posted": "2026-12-13",
+   "salary": null,
+   "via": null,
+   "description": "We live <em>diversity</em> and equal opportunities and welcome applications from all suitable candidates regardless of age, gender, disability, religion, belief, ethnic origin, or sexual identity.",
+   "extra": {
+    "canton": "SG",
+    "query": "Diversity",
+    "workload": "80-100 %",
+    "permanent": true,
+    "jobroom_id": "07f9a8e8-728f-4258-b6ad-ebe373819f9a"
+   },
+   "id": "e89d8d4d833a43e0",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://www.jobup.ch/en/jobs/detail/805e605a-2615-4328-915d-44ef13bba8cc/"
+   },
+   "first_seen": "2026-12-14"
+  },
   {
    "title": "Privatlehrer/Nanny (m/w/d) für gehobenen Privathaushalt",
    "company": "OPMG GmbH",
@@ -37,7 +474,8 @@
    "links": {
     "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/21115-BB-637120-7878-8879-S"
    },
-   "first_seen": "2026-12-13"
+   "first_seen": "2026-12-13",
+   "carried_over": true
   },
   {
    "title": "Teilzeit Social Media Manager:in (10h - 15h / Woche)",
@@ -61,7 +499,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/teilzeit-social-media-manager-in-10h-15h-woche-at-flowbild-4499576174"
    },
-   "first_seen": "2026-12-13"
+   "first_seen": "2026-12-13",
+   "carried_over": true
   },
   {
    "title": "Junior Founder's Associate Internship (20-30%)",
@@ -85,7 +524,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/junior-founder-s-associate-internship-20-30%25-at-speakersmate-4501719709"
    },
-   "first_seen": "2026-12-13"
+   "first_seen": "2026-12-13",
+   "carried_over": true
   },
   {
    "title": "Mitarbeiterin Fakturierung und Patientenadministration m/w, 40-60% - temporär",
@@ -109,7 +549,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/mitarbeiterin-fakturierung-und-patientenadministration-m-w-40-60%25-tempor%C3%A4r-at-gi-group-4498687983"
    },
-   "first_seen": "2026-12-13"
+   "first_seen": "2026-12-13",
+   "carried_over": true
   },
   {
    "title": "Leitung (w/m/d) inklusive Tagespflege in Teilzeit",
@@ -133,7 +574,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/leitung-w-m-d-inklusive-tagespflege-in-teilzeit-at-caritasverband-hochrhein-4501756502"
    },
-   "first_seen": "2026-12-13"
+   "first_seen": "2026-12-13",
+   "carried_over": true
   },
   {
    "title": "Store Supervisor (m/w/d) - Radolfzell",
@@ -157,7 +599,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/store-supervisor-m-w-d-radolfzell-at-skechers-4432810196"
    },
-   "first_seen": "2026-12-13"
+   "first_seen": "2026-12-13",
+   "carried_over": true
   },
   {
    "title": "Applikationsbetreuer:in ERP & Schnittstellen (m/w/d)",
@@ -181,7 +624,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/applikationsbetreuer-in-erp-schnittstellen-m-w-d-at-rocken%C2%AE-4500911616"
    },
-   "first_seen": "2026-12-13"
+   "first_seen": "2026-12-13",
+   "carried_over": true
   },
   {
    "title": "Technical Project Leader / NPI Project Leader (m/w/d)",
@@ -205,7 +649,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/technical-project-leader-npi-project-leader-m-w-d-at-brooks-automation-4491902627"
    },
-   "first_seen": "2026-12-13"
+   "first_seen": "2026-12-13",
+   "carried_over": true
   },
   {
    "title": "Leiter:in Bereich Soziale Dienste (100 %)",
@@ -229,7 +674,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/leiter-in-bereich-soziale-dienste-100-%25-at-equal-jobs-4501766499"
    },
-   "first_seen": "2026-12-13"
+   "first_seen": "2026-12-13",
+   "carried_over": true
   },
   {
    "title": "Treuhänder/Treuhänderin",
@@ -253,7 +699,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/treuh%C3%A4nder-treuh%C3%A4nderin-at-wieser-treuhand-gruppe-4495830633"
    },
-   "first_seen": "2026-12-13"
+   "first_seen": "2026-12-13",
+   "carried_over": true
   },
   {
    "title": "Projektleiter Lüftung / Klimaanlagen (m/w/d)",
@@ -277,7 +724,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-l%C3%BCftung-klimaanlagen-m-w-d-at-rocken%C2%AE-4500916362"
    },
-   "first_seen": "2026-12-13"
+   "first_seen": "2026-12-13",
+   "carried_over": true
   },
   {
    "title": "Berater:in Abacus Finanz- und HR-Lösungen (m/w/d)",
@@ -301,7 +749,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/berater-in-abacus-finanz-und-hr-l%C3%B6sungen-m-w-d-at-rocken%C2%AE-4500917288"
    },
-   "first_seen": "2026-12-13"
+   "first_seen": "2026-12-13",
+   "carried_over": true
   },
   {
    "title": "Bachelorand Fahrzeugprüfwesen (m/w/d) - Jobbird.com",
@@ -325,7 +774,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/bachelorand-fahrzeugpr%C3%BCfwesen-m-w-d-jobbird-com-at-jobster-4500907458"
    },
-   "first_seen": "2026-12-13"
+   "first_seen": "2026-12-13",
+   "carried_over": true
   },
   {
    "title": "Assistant(e) administratif(ve) en tutelle professionnelle (60 %)",
@@ -351,7 +801,8 @@
    "links": {
     "jobroom": "https://www.jobup.ch/fr/emplois/detail/5828f0d1-25b2-4a1b-97e2-a1b90d0ee2b0/"
    },
-   "first_seen": "2026-12-13"
+   "first_seen": "2026-12-13",
+   "carried_over": true
   },
   {
    "title": "Anlagenführer (d/w/m) Lebensmittelproduktion",
@@ -377,7 +828,8 @@
    "links": {
     "jobroom": "https://unilever.wd3.myworkdayjobs.com/de-DE/Unilever_Experienced_Professionals/job/Thayngen-Schweiz/XMLNAME---Anlagenfhrer--d-w-m--Lebensmittelproduktion-_R-1193199-1?locationCountry=187134fccb084a0ea9b4b95f23890dbe"
    },
-   "first_seen": "2026-12-13"
+   "first_seen": "2026-12-13",
+   "carried_over": true
   },
   {
    "title": "(zukünftiger) Kampfsport Trainer für Kinder und Erwachsene - Vollzeit (m/w/d)",
