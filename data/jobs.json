@@ -1,245 +1,121 @@
 {
- "generated_at": "2026-12-15T20:27:29+00:00",
+ "generated_at": "2026-12-16T12:34:06+00:00",
  "stats": {
   "raw_per_source": {
-   "arbeitsagentur": 219,
+   "arbeitsagentur": 217,
    "google_jobs": "deaktiviert",
-   "linkedin": 250,
-   "jobroom": 25
+   "linkedin": 224,
+   "jobroom": 27
   },
-  "excluded": 356,
-  "unique": 118,
-  "new": 37,
+  "excluded": 311,
+  "unique": 136,
+  "new": 21,
   "carried_over": 0
  },
  "errors": {},
  "jobs": [
   {
-   "title": "Lehrstuhlsekretär*in (w/m/d)",
-   "company": "Universität Konstanz",
-   "location": "78464 Konstanz",
-   "country": "DE",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19772-3v7ps47j3r-S",
-   "posted": null,
-   "salary": null,
-   "via": null,
-   "description": "# Lehrstuhlsekretär*in (w/m/d)\n### ### (Teilzeit 25 %, E 6 TV-L)\n**Kennziffer 2026/251. Die Stelle ist im Fachbereich Psychologie, am Lehrstuhl von Herrn Prof. Dr. Reips zum nächstmöglichen Zeitpunkt unbefristet zu besetzen.**\nDie Universität Konstanz ist eine dynamische und international erfolgreiche Forschungsuniversität mit etwa 10.000 Studierenden. Die Architektur der Campusuniversität fördert die interdisziplinäre Kooperation sowie die Gemeinschaft der Forschenden, Lehrenden und Studierenden. Die Universität Konstanz wird seit 2006 im Rahmen der Exzellenzstrategie gefördert.\nMit rund 3.500 Mitarbeitenden gehört die Universität Konstanz zu den größten Arbeitgebern der Region. In einer der schönsten Gegenden Deutschlands bieten wir flexible Arbeitszeitmodelle, vielfältige Weiterbildungs- und Gesundheitsangebote sowie attraktive Möglichkeiten zur Familienförderung.\n## Ihre Aufgaben\n- Allgemeine Sekretariats- und Verwaltungsaufgaben (Personalangelegenheiten, Bestellungen, Vorbereitung und Abrechnung von Dienstreisen und anderen Kosten)\n- Budgetverwaltung\n- Externe und interne Korrespondenz\n- Koordination und Unterstützung bei Planung und Durchführung von Summer Schools und Tagungen\n- Unterstützung bei Klausuren\n- Gästebetreuung\n## Ihr Profil\n- Abgeschlossene Ausbildung in einem Verwaltungsberuf oder vergleichbare Kenntnisse und Erfahrungen\n- Zuverlässigkeit, Sorgfalt und selbständige Arbeitsweise\n- Flexibilität und Belastbarkeit\n- Sicherer Umgang mit MS Office (Word, Excel, PowerPoint)\n- Sicherer Umgang mit oder Bereitschaft neue Technologien zu nutzen (z.B. Zoom und KI)\n- Kenntnisse der universitären Strukturen sind von Vorteil\n- Sichere Beherrschung der deutschen Sprache in Wort und Schrift\n- Organisationsgeschick\n- Gute Englischkenntnisse\n## Wir bieten Ihnen\n- Eine vielseitige und verantwortungsvolle Tätigkeit an einer jungen, familienfreundlichen forschungsstarken Universität\n- Fortbildungsangebote, Angebote der Personalentwicklung sowie der Gesundheits- und Familienförderung\n- Flexible Arbeitszeitgestaltung mit Home-Office Anteilen auf Wunsch\n- Gestaltungspielraum zum Einbringen eigener Ideen\n- Sehr gutes und freundliches Arbeitsklima\n- Großes und attraktives Angebot des Hochschulsports\n- Zuschuss zum JobTicket BW, Deutschlandticket\n- Betriebliche Altersvorsoge (VBL)\n- Eingruppierung nach den tariflichen Bestimmungen des TVL (Entgeltgruppe 6)\n[](https://www.uni-konstanz.de/personalabteilung/stellenangebote-1/die-universitaet-konstanz-als-arbeitgeberin/)\nInformationen erhalten Sie über Herr Prof. Dr. Ulf-Dietrich Reips, [ulf.reips@uni-konstanz.de].\nWir freuen uns auf Ihre Bewerbung mit den üblichen Unterlagen bis zum **15.01.2027** über unser[Online-Bewerbungsportal](https://stellen.uni-konstanz.de/de/jobposting/995611a5ae9c630df52b62773e4a7478daf83a950/apply).\nDie Universität Konstanz engagiert sich für Gleichstellung, Diversity sowie die Vereinbarkeit von Beruf und Familie. Menschen mit einer Schwerbehinderung werden bei entsprechender Eignung vorrangig eingestellt ([sbv@uni-konstanz.de], +49 7531 88-4016).",
-   "extra": {
-    "refnr": "19772-3v7ps47j3r-S",
-    "query": "Gleichstellung",
-    "befristung": null,
-    "arbeitszeit": null
-   },
-   "id": "52c4d177744772fb",
-   "sources": [
-    "arbeitsagentur"
-   ],
-   "links": {
-    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19772-3v7ps47j3r-S"
-   },
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "Sozialpädagogin (m/w/d) im KinderKulturZentrum",
-   "company": "Stadtverwaltung Konstanz",
-   "location": "Konstanz",
-   "country": "DE",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004155829-S",
-   "posted": null,
-   "salary": null,
-   "via": null,
-   "description": "Das KinderKulturZentrum (KiKuZ) der Stadt Konstanz ist eine Freizeit- und Kultureinrichtung für Schulkinder im Alter bis 14 Jahre.\nZiel der Einrichtung ist es, Kindern Möglichkeiten und Räume zu bieten, um eigene Fähigkeiten und Kompetenzen zu entdecken und weiterzuentwickeln. Neben freizeitpädagogischen, kreativen und kulturellen Angeboten stellt die kindgerechte Auseinandersetzung mit Inhalten aus den Bereichen Literatur, Umwelterziehung, Erlebnis- und Medienpädagogik einen weiteren Schwerpunkt dar.\nEine weitere Herausforderung der pädagogischen Arbeit im KiKuZ ist es, den Bedarf an Aktivitäten in den Ferien zu koordinieren und zu gestalten.\nSie möchten unser bestehendes Team verstärken? Dann bewerben Sie sich gerne hier und jetzt!\nDIE STADT KONSTANZ SUCHT ZUM 01.03.2027:\nSozialpädagogin (m/w/d) im KinderKulturZentrum\n### Mit den Aufgabenschwerpunkten:\n- Planung, Organisation und Durchführung von offenen Angeboten, Kursen,  Ferienprogrammen und Veranstaltungen\n- Unterstützung bei der Verselbständigung und Partizipation von Schulkindern\n- Schulkooperationen, Projektarbeit, Netzwerkarbeit im Stadtteil\n- Organisation und administrative Aufgaben in der Verwaltung der Einrichtung\n### Das bieten wir:\n- Eine unbefristete Teilzeitstelle mit 80 % (31,20 Std./Woche)\n- Eine Vergütung bis Entgeltgruppe S 12 TVöD-SuE (3.174 € - 4.363 €) plus SuE-Zulage\n- Betriebliche Altersvorsorge\n- Jahressonderzahlung und Leistungsentgelt\n- Ein umfangreiches Tätigkeitsfeld mit vielen Gestaltungs- und Entwicklungsmöglichkeiten\n- Eine verantwortungsvolle und abwechslungsreiche Tätigkeit in einem sehr engagierten Team\n- Fachliche Weiterbildungsmöglichkeiten\n- **Betriebliche Gesundheitsförderung:**\nIhre Gesundheit liegt uns am Herzen. Daher bieten wir verschiedene Gesundheitsförderungsprogramme an – inklusive Firmenfitness mit Epassi (ehemals Hansefit)\n- **Mobilitätszuschuss:**\nJobticket-Zuschuss zum ÖPNV\n### Das bringen Sie mit:\n- Ein abgeschlossenes pädagogisches Studium oder eine vergleichbare Qualifikation\n- Kenntnisse im Bereich der Offenen Kinder- und Jugendarbeit, pädagogische Arbeitsansätze und Methoden\n- Selbständiges Arbeiten und die Fähigkeit zu konzeptionellem Denken\n- Verlässliche und vertrauensvolle Zusammenarbeit im Team\n- Bereitschaft zu flexiblen Arbeitszeiten, vereinzelt auch am Abend und an Wochenenden\n- Die Vorlage eines erweiterten polizeilichen Führungszeugnisses\n- Den Nachweis eines Masernimpfschutzes ab Jahrgang 1971\n**KONTAKT:**\nIrene Jun\nSozial- und Jugendamt\n07531 3697494\n**BEWERBUNG & WEITERE INFOS:**\nBewerben Sie sich bis zum **10.01.2027** unter Angabe der **Kennzahl 401-2027**.\nDie Stadtverwaltung Konstanz als Unterzeichnerin der Charta der Vielfalt fördert Gleichstellung und Diversität. Daher laden wir alle qualifizierten Personen ein, sich um die ausgeschriebene Position zu bewerben, unabhängig von Geschlecht, ethnischer und sozialer Herkunft, Religion / Weltanschauung, Behinderung, Alter sowie sexueller Identität.\nWeitere Infos zum Arbeitgeber Stadt Konstanz finden Sie unter [konstanz.de/karriere](https://www.konstanz.de/karriere/).\nDas Stellenangebot mit der Möglichkeit zur direkten Online-Bewerbung finden Sie unter [Sozialpädagogin (m/w/d) im KinderKulturZentrum | Bewerbungsportal](https://konstanz.bewerbung.dvvbw.de/2782-sozialpaedagogin-m-w-d-im-kinderkulturzentrum/de/job.html)",
-   "extra": {
-    "refnr": "10001-1004155829-S",
-    "query": "Gleichstellung",
-    "befristung": null,
-    "arbeitszeit": null
-   },
-   "id": "fb0a2f2e66cffb33",
-   "sources": [
-    "arbeitsagentur"
-   ],
-   "links": {
-    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004155829-S"
-   },
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "Finanzbuchhalter (m/w/d) in Ravensburg",
-   "company": "Johanniter-Unfall-Hilfe e.V. Landesverband Baden-Württemberg",
-   "location": "88214 Ravensburg, Württemberg",
-   "country": "DE",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14271-1565500-2-S",
-   "posted": null,
-   "salary": null,
-   "via": null,
-   "description": "Finanzbuchhalter (m/w/d) in Ravensburg\nKeine Frage, Sie möchten aktiv gestalten und wirklich was bewegen. Bei uns geht das, denn wir bieten Ihnen eine von echtem Zusammenhalt geprägte Arbeitskultur. Und jede Menge Freiraum, um Ihre Vorstellungen zu verwirklichen. Wir suchen Menschen, die sich leidenschaftlich für gute Ideen stark machen und ihrem Team dabei Orientierung und Sicherheit vermitteln. Zahlen und Ziele bestimmen die Richtung, aber eine ausgeprägte Sozialkompetenz und die Lust an klarer Kommunikation haben für uns einen mindestens genauso hohen Stellenwert.\nEinsatzort: Ravensburg\nArt der Anstellung: Vollzeit\nStundenumfang: 39\nBefristung: unbefristet\nStellen-ID: J000032365\nDas bieten wir Ihnen\n- 30 Urlaubstage bei einer 5-Tage-Woche\n- Fort- und Weiterbildungen\n- attraktive Vergütung\n- Vermögenswirksame Leistungen\n- persönliche Zulage für jedes Kind bei Vorlage der Kindergeldberechtigung\n- Fahrrad-Leasing\n- betriebliche Altersvorsorge\n- Möglichkeit der Entgeltumwandlung\n- Rabatte in regionalen Sportstudios\n- regelmäßige Mitarbeitendengespräche\n- Mitarbeitendenvorteilsprogramm\n- flexible Arbeitszeiten und Arbeitszeitkonten\n- Auslandsrückholdienst\n- 13. Monatsgehalt\n- Mitarbeitendenfeste\n- Vergütungserhöhung aufgrund von Betriebszugehörigkeit\n- strukturierte Einarbeitung\n- Vergünstigung im öffentlichen Nahverkehr\n- Vertrauensvolle Ansprechpersonen\n- zusätzlicher freier Tag an Heiligabend und Silvester\n- Zuschuss für Bildschirm-Arbeitsbrille\nDas erwartet Sie\n- Sie kontieren und buchen sämtliche Geschäftsvorfälle im Bereich Debitoren-, Kreditoren-, Anlagen- und Sachkontenbuchhaltung auf Mandantenebene\n- Sie erstellen und führen den Zahlungsverkehr durch\n- Sie wirken aktiv bei Abstimmarbeiten mit\n- Sie verantworten Monats- und Jahresabschlüsse auf Mandantenebene\n- Sie stellen die inhaltliche Vollständigkeit und Richtigkeit nach den Grundsätzen der ordnungsgemäßen Buchführung in Ihrem Verantwortungsbereich sicher\n- Sie setzen das Qualitätsmanagement um\n- flache Hierarchien\n- ein tolles, aufgeschlossenes Team, das sich über Verstärkung freut\nDas zeichnet Sie aus\n- Sie haben eine abgeschlossene kaufmännische Ausbildung und verfügen über relevante Berufserfahrung im Bereich der Finanzbuchhaltung, idealerweise mit einer Weiterbildung als “Geprüfter Bilanzbuchhalter (m/w/d)\" oder eine vergleichbare Qualifikation (z.B. Steuerfachangestellter (m/w/d)\n- Sie überzeugen durch eine eigenverantwortliche und zuverlässige Arbeitsweise\n- Sie haben Freude an strukturiertem und gewissenhaftem Arbeiten\n- Sie sind engagiert, motiviert und teamfähig\n- Sie sind eine zuverlässige, freundliche und kommunikative Persönlichkeit\n- Erfahrungen mit SAP S/4HANA und/oder Diamant von Vorteil\n- Sie sind sehr versiert im Umgang mit MS-Office-Programmen insbesondere Excel\n- Bei Bedarf sind Sie bereit, sich in neue EDV-Systeme einzuarbeiten\nIhr Einsatzort\nDer Regionalverband Oberschwaben/Bodensee umfasst die Landkreise Biberach, Ravensburg, Sigmaringen, Bodenseekreis, Konstanz, Tuttlingen und den Schwarzwald-Baar-Kreis. Die Johanniter sind in der Region mit sechs Dienststellen, sechs Rettungswachen und 26 Kindertagesstätten vertreten. Rund 400 Ehrenamtliche, 700 Hauptamtliche, ca. 30.000 Fördermitglieder sind den Johannitern in Oberschwaben/Bodensee verbunden. An zahlreichen Schulen bilden wir Schulsanitäter aus und fort. Die Dienstleistungen im Regionalverband Oberschwaben/Bodensee umfassen den Menüservice, Hausnotruf, Pflegedienst und hauswirtschaftliche Hilfen, Fahrdienste, Rettungs- und Sanitätsdienst, Krankentransport, Hospizarbeit, Demenzgruppen, Flüchtlingssozialarbeit, Ausbildung in Erster Hilfe und Freiwilligendienste. Ehrenamtlich sind die Johanniter in verschiedenen ehrenamtlichen Projekten aktiv: der Sonnentreff in Leutkirch, das Jugendcafé in Weingarten, die Schnelleinsatz- und die Helfer-vor-Ort-Gruppen, der Katastrophenschutz sowie der Kriseninterventionsdienst. Die Regionalgeschäftsstelle hat ihren Sitz in Ravensburg.\nDas sollten Sie noch …",
-   "extra": {
-    "refnr": "14271-1565500-2-S",
-    "query": "Gleichstellung",
-    "befristung": null,
-    "arbeitszeit": null
-   },
-   "id": "f914a642110b2505",
-   "sources": [
-    "arbeitsagentur"
-   ],
-   "links": {
-    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14271-1565500-2-S"
-   },
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "Medizinische:r Fachangestellte:r (w/m/d) R135/26",
-   "company": "Zentrum für Psychiatrie Reichenau",
-   "location": "78479 Reichenau, Baden",
-   "country": "DE",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19200-vgapmnvcga-S",
-   "posted": null,
-   "salary": null,
-   "via": null,
-   "description": "## Verantwortung im ZfP Reichenau.\nWir sind ein akademisches Lehrkrankenhaus der Universität Konstanz und unterstützen Menschen mit psychischen Erkrankungen mit professionellen Angeboten in unseren Stationen, Tageskliniken, Ambulanzen, Werkstätten, Heimen und Wohngruppen.\n# Medizinische:r Fachangestellte:r (w/m/d) R135/26\n# Standort:\nReichenau\n# Kennziffer: R135/26\n### Ihre Aufgaben:\n- Organisation und Koordination des täglichen Klinikablaufs\n- Bearbeiten von Befunden und medizinscher Korrespondenz\n- Unterstützung des ärztlichen und therapeutischen Teams im Tagesablauf\n- Laborkontrollen\n- Interdisziplinäre Zusammenarbeit mit dem ärztlichen, psychologischen und pflegerischen Teams\n### Ihr Profil:\n- Abgeschlossene Ausbildung zur:zum medizinischen Fachangestellten (MFA) oder eine vergleichbare medizinische Ausbildung\n- Gute Kenntnisse in der medizinischen Dokumentation und im Umgang mit Patient:innendaten\n- Organisationsgeschick und eine strukturierte, selbstständige Arbeitsweise\n- Einfühlungsvermögen und Verständnis für Menschen mit psychischen Erkrankungen\n### Wir bieten Ihnen:\n- Unbefristeter Arbeitsvertrag\n- Teilzeit 50 - 70 %\n- Wochenarbeitszeit: 38,5 h/Woche\n- Urlaub: 30 Tage\n- Zusätzlich arbeitsfrei an Heiligabend und Silvester\n- Umfangreiches Angebot an internen und externen Weiterbildungsmöglichkeiten\n- Freiraum, Ihr Arbeitsgebiet zu gestalten und sich beruflich zu verwirklichen\n- EPassi (ehem. Hansefit), ZfP Job-Ticket, Jobrad, Lebensarbeitszeitmodell ZeitPlus und Vieles mehr\n- Eintritt zum nächstmöglichen Zeitpunkt\n- Bewerbungsfrist: 28.01.2027\n- Referenznummer: R135/26\n- voraussichtliche Eingruppierung unter Berücksichtigung der individuellen Erfahrungen und Qualifikationen in **E5 - E6 TV-L**\n### Fragen zur Stellenanzeige?\n**Tatjana Knaub, Oberärztin Psychiatrie &amp; Psychotherapie, tatjana.knaub@zfp-reichenau.de.**\nChancengleichheit ist fester Bestandteil unserer Personalpolitik. Schwerbehinderte Menschen werden bei entsprechender Eignung bevorzugt berücksichtigt.\nWir freuen uns auf Ihre Online Bewerbung über unser Bewerbungsportal bis spätestens **28.01.2027**.\n[Online bewerben](https://jobs.zfp-reichenau.de/de/jobposting/ab3a0f728864f975c5f25bd31ad37ff7e5391f6d0/apply?stripLinks=false)\n## Stelle teilen:\n[](https://www.linkedin.com/shareArticle?url=https://jobs.zfp-reichenau.de/jobposting/ab3a0f728864f975c5f25bd31ad37ff7e5391f6d) [](https://www.xing-share.com/app/user?op=share;sc_p=xing-share;url=https://jobs.zfp-reichenau.de/jobposting/ab3a0f728864f975c5f25bd31ad37ff7e5391f6d) [](https://www.facebook.com/sharer/sharer.php?u=https://jobs.zfp-reichenau.de/jobposting/ab3a0f728864f975c5f25bd31ad37ff7e5391f6d) [](mailto:?subject=Medizinische:r%20Fachangestellte:r%20(w/m/d)%20R135/26&body=https://jobs.zfp-reichenau.de/jobposting/ab3a0f728864f975c5f25bd31ad37ff7e5391f6d) [](whatsapp://send?text=https://jobs.zfp-reichenau.de/jobposting/ab3a0f728864f975c5f25bd31ad37ff7e5391f6d)\nWeitere Informationen unter [www.zfp-reichenau.de/karriere](https://www.zfp-reichenau.de/karriere)\nZfP Reichenau, Personalmanagement\nFeursteinstraße 55\n 78479 Reichenau\nEin Unternehmen der  -Gruppe Baden-Württemberg",
-   "extra": {
-    "refnr": "19200-vgapmnvcga-S",
-    "query": "Chancengleichheit",
-    "befristung": null,
-    "arbeitszeit": null
-   },
-   "id": "fe36ebb9f150c2d2",
-   "sources": [
-    "arbeitsagentur"
-   ],
-   "links": {
-    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19200-vgapmnvcga-S"
-   },
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "Lehrstuhlsekretär*in (w/m/d)",
-   "company": "University of Konstanz",
+   "title": "Content Creator (m/w/d) – Direkt an der Seite unseres CEOs",
+   "company": "Next Lotto",
    "location": "Constance, Baden-Württemberg, Germany",
    "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/lehrstuhlsekret%C3%A4r-in-w-m-d-at-university-of-konstanz-4502703262",
-   "posted": "2026-12-15",
+   "url": "https://de.linkedin.com/jobs/view/content-creator-m-w-d-%E2%80%93-direkt-an-der-seite-unseres-ceos-at-next-lotto-4492978025",
+   "posted": "2026-12-16",
    "salary": null,
    "via": null,
-   "description": "### (Teilzeit 25 %, E 6 TV-L) Kennziffer 2026/251. Die Stelle ist im Fachbereich Psychologie, am Lehrstuhl von Herrn Prof. Dr. Reips zum nächstmöglichen Zeitpunkt unbefristet zu besetzen. Die Universität Konstanz ist eine dynamische und international erfolgreiche Forschungsuniversität mit etwa 10.000 Studierenden. Die Architektur der Campusuniversität fördert die interdisziplinäre Kooperation sowie die Gemeinschaft der Forschenden, Lehrenden und Studierenden. Die Universität Konstanz wird seit 2006 im Rahmen der Exzellenzstrategie gefördert. Mit rund 3.500 Mitarbeitenden gehört die Universität Konstanz zu den größten Arbeitgebern der Region. In einer der schönsten Gegenden Deutschlands bieten wir flexible Arbeitszeitmodelle, vielfältige Weiterbildungs- und Gesundheitsangebote sowie attraktive Möglichkeiten zur Familienförderung. Ihre Aufgaben Allgemeine Sekretariats- und Verwaltungsaufgaben (Personalangelegenheiten, Bestellungen, Vorbereitung und Abrechnung von Dienstreisen und anderen Kosten) Budgetverwaltung Externe und interne Korrespondenz Koordination und Unterstützung bei Planung und Durchführung von Summer Schools und Tagungen Unterstützung bei Klausuren Gästebetreuung Ihr Profil Abgeschlossene Ausbildung in einem Verwaltungsberuf oder vergleichbare Kenntnisse und Erfahrungen Zuverlässigkeit, Sorgfalt und selbständige Arbeitsweise Flexibilität und Belastbarkeit Sicherer Umgang mit MS Office (Word, Excel, PowerPoint) Sicherer Umgang mit oder Bereitschaft neue Technologien zu nutzen (z.B. Zoom und KI) Kenntnisse der universitären Strukturen sind von Vorteil Sichere Beherrschung der deutschen Sprache in Wort und Schrift Organisationsgeschick Gute Englischkenntnisse Wir bieten Ihnen Eine vielseitige und verantwortungsvolle Tätigkeit an einer jungen, familienfreundlichen forschungsstarken Universität Fortbildungsangebote, Angebote der Personalentwicklung sowie der Gesundheits- und Familienförderung Flexible Arbeitszeitgestaltung mit Home-Office Anteilen auf Wunsch Gestaltungspielraum zum Einbringen eigener Ideen Sehr gutes und freundliches Arbeitsklima Großes und attraktives Angebot des Hochschulsports Zuschuss zum JobTicket BW, Deutschlandticket Betriebliche Altersvorsoge (VBL) Eingruppierung nach den tariflichen Bestimmungen des TVL (Entgeltgruppe 6) Informationen erhalten Sie über Herr Prof. Dr. Ulf-Dietrich Reips, ulf.reips@uni-konstanz.de Wir freuen uns auf Ihre Bewerbung mit den üblichen Unterlagen bis zum 15.01.2027 über unser Online-Bewerbungsportal Die Universität Konstanz engagiert sich für Gleichstellung, Diversity sowie die Vereinbarkeit von Beruf und Familie. Menschen mit einer Schwerbehinderung werden bei entsprechender Eignung vorrangig eingestellt ( sbv@uni-konstanz.de , +49 7531 88-4016). Show more Show less Seniority level Not Applicable Employment type Full-time Industries Internet Publishing Referrals increase your chances of interviewing at University of Konstanz by 2x See who you know",
+   "description": "Ein kleines Stück Papier mit Zahlen, die das Potenzial haben, ein Leben für immer zu verändern! Ok…ersetzten wir das Papier durch eine App und eine Person gegen 600.000+ Nutzer monatlich. This is our Business! 📍 Standort: Konstanz | Vollzeit | Hohe Reisebereitschaft 📌 Deine Mission Als Content Creator (m/w/d) machst du die Persönlichkeit, Entscheidungen und Geschichte hinter Next Lotto sichtbar: Als kreativer Kopf baust du die Personal Brand von Philipp (CEO) auf Instagram, TikTok und YouTube auf und entwickelst authentischen Content, der Menschen unterhält, inspiriert und zu Next Lotto führt. Du begleitest Philipp durch seinen Alltag – vom Büro bis zu internationalen Geschäftsreisen – und verwandelst unternehmerische Momente, Erfolge, Herausforderungen und Begegnungen in Videos, die Menschen gerne schauen und teilen. Du erkennst starke Geschichten, entwickelst eigene Formate, entscheidest, was gedreht wird, und bringst Ideen eigenständig von der ersten Idee bis zum veröffentlichten Video. Dein Ziel: Philipps Kanäle zu einem eigenständigen Wachstumskanal für Next Lotto zu machen – mit Reichweite, einer echten Community und Content, der nicht nach Werbung wirkt, sondern nach echtem Unternehmertum. Als Teil unseres Marketing-Teams arbeitest du eng mit den anderen Disziplinen zusammen und hast zugleich die kreative Freiheit, Philipps Personal Brand mitzugestalten. Kurz gesagt: Du bist die kreative Stimme hinter Philipps Social-Media-Auftritt und machst aus dem Alltag eines Unternehmers Content, den Menschen freiwillig folgen. 🎯 Deine Aufgaben Strategie & Ideen: Du entwickelst Formate und Content-Ideen für Instagram, TikTok und YouTube. Filmen & Schneiden: Du produzierst und veröffentlichst eigenständig Content – vom spontanen Reel bis zum geplanten Format. Storytelling: Du erkennst spannende Geschichten im Alltag und machst daraus Videos, die Menschen wirklich anschauen wollen. CEO-Begleitung: Du begleitest Philipp im Büro, auf Geschäftsreisen, bei Events und spannenden Terminen. Creative Direction: Du entscheidest, was gedreht wird, und gibst Philipp klare Anweisungen vor der Kamera. Wachstum: Du analysierst, was funktioniert, testest neue Ideen und entwickelst effiziente Workflows, um immer mehr Content zu produzieren. Zusammenarbeit: Du arbeitest mit unserem Marketing-Team und bei größeren Produktionen mit unserer YouTube-Agentur zusammen. 🚀 Deine Kompetenzen (Hard Skills) Must-have: Du liebst Instagram, TikTok und YouTube und verstehst, welcher Content dort funktioniert. Du hast ein Gespür für Storytelling, Trends und spannende Momente. Du kannst selbstständig filmen, schneiden und Content veröffentlichen. Du gehst vertraulich mit internen Informationen um und sprichst sehr gut Deutsch. Du arbeitest vor Ort in Konstanz. Wenn du noch nicht hier wohnst, bist du bereit, für den Job in die Region zu ziehen. Nice-to-have: Erfahrung mit CapCut, Kameraequipment, eigenen Social-Media-Kanälen oder längeren Videoformaten. 💡 Deine Soft Skills Du hast viele Ideen, arbeitest schnell und wartest nicht auf Anweisungen. Du traust dich, auch einem CEO zu widersprechen und ihm zu sagen, was er vor der Kamera machen soll. Du bist zeitlich flexibel und hast Lust auf viele Geschäftsreisen, auch spontan und gelegentlich am Wochenende. Du arbeitest zuverlässig und diskret und kannst vertrauliche Informationen sicher und professionell behandeln. 🏆 Deine Ziele in dieser Rolle (Impact) 🎯 Unsere Ambitionen Wir wollen keine Personal Brand, die gelegentlich ein Video veröffentlicht. Wir wollen richtig große Kanäle aufbauen. Wir starten mit täglichem Content und wollen langfristig auf zehn oder mehr veröffentlichte Content Pieces pro Tag über unsere Kanäle hinweg kommen. Dafür brauchen wir kreative Formate, hohe Geschwindigkeit und den Mut, ständig Neues auszuprobieren. Unser Ziel: eine wachsende Community, hohe Reichweite und Content, der Menschen langfristig auch für Next Lotto begeistert. Wie wir das erreichen, gestaltest du maßgeblich mit! 🤝 🎓 Dein …",
    "extra": {
     "seniority": "Not Applicable",
     "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
+    "applicants": "27 applicants"
    },
-   "id": "47752109e7125ebb",
+   "id": "63d39de69e1f72be",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/lehrstuhlsekret%C3%A4r-in-w-m-d-at-university-of-konstanz-4502703262"
+    "linkedin": "https://de.linkedin.com/jobs/view/content-creator-m-w-d-%E2%80%93-direkt-an-der-seite-unseres-ceos-at-next-lotto-4492978025"
    },
-   "first_seen": "2026-12-15"
+   "first_seen": "2026-12-16"
   },
   {
-   "title": "Junior HR & Recruiting Spezialist *",
-   "company": "Tri.Merge GmbH",
+   "title": "Augenoptikmeisterin",
+   "company": "HeyJobs",
    "location": "Friedrichshafen, Baden-Württemberg, Germany",
    "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/junior-hr-recruiting-spezialist-at-tri-merge-gmbh-4500384832",
-   "posted": "2026-12-15",
+   "url": "https://de.linkedin.com/jobs/view/augenoptikmeisterin-at-heyjobs-4502123025",
+   "posted": "2026-12-16",
    "salary": null,
    "via": null,
-   "description": "Bei uns zählt der Mensch, nicht das Geschlecht. Wir setzen auf Vielfalt, lehnen Diskriminierung ab und denken nicht in Kategorien. DEIN SCOPE Du machst Personalarbeit bei Tri.Merge schneller und einfacher, indem du Abläufe mit Personio, KI und weiteren Tools automatisierst. Recruiting: Du steuerst Bewerbungsprozesse eigenverantwortlich bis zur Entscheidung und automatisierst Terminierung, Kommunikation und Statusupdates. Employee Lifecycle: Du digitalisierst On- und Offboarding sowie die Personaladministration, damit Routinearbeit automatisch läuft. HR-Tech: Du administrierst Personio, entwickelst Workflows, Vorlagen und Rollenkonzepte weiter, bindest weitere Systeme an und baust automatisierte HR-Auswertungen auf. Automatisierung über HR hinaus: Du analysierst Abläufe in HR, Marketing und Verwaltung, entwickelst Automatisierungskonzepte und setzt sie gemeinsam mit den Fachbereichen um. KI im Arbeitsalltag: Du findest Use Cases, bewertest KI-Lösungen und bringst sie in die Praxis, etwa zur automatisierten Qualitätssicherung von Dokumenten mit Claude. Wissensmanagement: Du übernimmst die Verantwortung für unser internes Wissensportal und verknüpfst es mit dem Onboarding. Wenn du willst, wächst du über deinen Kern-Scope hinaus in diese Themen hinein: Employer Branding und Retention: Du gestaltest Projekte zu Mitarbeiterbindung, Personalentwicklung und unserer Positionierung als attraktiver Arbeitgeber mit. Tri.Merge Academy: Du übernimmst die Verantwortung für unsere interne Akademie und baust digital gestützte Lern- und Wissensprozesse auf. DEIN PROFIL Du willst Abläufe nicht nur verwalten, sondern sie automatisieren und spürbar einfacher machen. Du willst Verantwortung für Systeme und Prozesse übernehmen, mit denen viele Menschen im Unternehmen täglich arbeiten. Du willst Technik und Menschen zusammenbringen und dabei die richtigen Talente für Tri.Merge gewinnen. Das sind bereits gute Voraussetzungen. Zudem bringst du noch mit: Ein abgeschlossenes Studium, z. B. in Personal, Wirtschaft oder Wirtschaftsinformatik, oder eine vergleichbare Ausbildung Erste praktische Erfahrung in HR, Recruiting oder in Digitalisierungs- und Prozessprojekten, z. B. durch Praktika oder eine Werkstudierendentätigkeit Begeisterung für Automatisierung, HR-Software und KI-Tools sowie ein gutes Gespür dafür, wo sich Abläufe vereinfachen lassen Kommunikationsstärke, Empathie und eine strukturierte, eigenverantwortliche Arbeitsweise Sehr gute Deutsch- und gute Englischkenntnisse Nicht jeder Punkt passt schon? Bewirb dich trotzdem – deine Entwicklung gestaltest du selbst, wir unterstützen dich gern dabei. NICE TO HAVE Erfahrung in der Administration von Personio sowie mit Automatisierungstools Praktische Erfahrung mit generativer KI wie Claude, z. B. beim Prompting oder beim Aufbau von Assistenten Grundkenntnisse im Arbeitsrecht sowie Erfahrung im Active Sourcing und Employer Branding UNSER ANGEBOT AN DICH Eine Festanstellung in einem wachsenden Startup mit attraktivem Gehalt. Mitarbeit in einem motivierten Team mit hoher Affinität zu gemeinsamen Mittagspausen und neuen Technologien. Vielseitige und anspruchsvolle Aufgaben mit hohem Maß an Gestaltungsfreiheit, die dir den Freiraum bieten, eigene Ideen einzubringen und umzusetzen. Flexible Arbeitszeiten und die Möglichkeit zum mobilen Arbeiten sind für uns selbstverständlich. Weiterbildungsmöglichkeiten für deine persönliche und fachliche Entwicklung. Weitere Benefits wie Bistro im Gebäude und eine moderne Arbeitsumgebung (z.B. elektrisch höhenverstellbarer Schreibtisch, ergonomischer Schreibtischstuhl). BEWIRB DICH JETZT! Untenstehenden Link anklicken, Kontaktdaten eingeben und Lebenslauf hochladen. Wir freuen uns auf dich! Über uns In unserem engagierten Team bekommst du den Gestaltungsspielraum, den du brauchst, um deine Projekte optimal voran zu bringen. Die Zusammenarbeit im Team spielt bei uns eine große Rolle, genau wie der offene und transparente Umgang. Zudem stehen wir für hohe Qualität und …",
+   "description": "",
    "extra": {
-    "seniority": "Entry level",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
    },
-   "id": "bc89a8527962fddc",
+   "id": "29046754e6434696",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/junior-hr-recruiting-spezialist-at-tri-merge-gmbh-4500384832"
+    "linkedin": "https://de.linkedin.com/jobs/view/augenoptikmeisterin-at-heyjobs-4502123025"
    },
-   "first_seen": "2026-12-15"
+   "first_seen": "2026-12-16"
   },
   {
-   "title": "HR Business Partner (m/f/d) 80 - 100%",
-   "company": "Fresh Food & Beverage Group",
-   "location": "Bischofszell District, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/hr-business-partner-m-f-d-80-100%25-at-fresh-food-beverage-group-4501831090",
-   "posted": "2026-12-15",
+   "title": "Kaufmännische Assistenz / Teamassistenz (m/w/x) in Teilzeit - 20h/Woche",
+   "company": "SII Germany",
+   "location": "Immenstaad am Bodensee, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/kaufm%C3%A4nnische-assistenz-teamassistenz-m-w-x-in-teilzeit-20h-woche-at-sii-germany-4494178541",
+   "posted": "2026-12-16",
    "salary": null,
    "via": null,
-   "description": "Dein Herz schlägt für Human Resources. Mit Empathie, einem feinen Gespür für Menschen und durchgängigem Stakeholder Management verbindest du Unternehmensziele mit den Bedürfnissen der Mitarbeitenden und schaffst so nachhaltige Lösungen mit Mehrwert. Was du bewegst Strategische und operative Beratung von Führungskräften in einem zugeteilten Bereich in allen Personalthemen (Onboarding, Betreuung, Entwicklung, Erhaltung, Entlöhnung, Offboarding). Vorbereitung und Führen von Personalgesprächen (Konflikt-, Disziplinar- und Kündigungsgespräche oder Gesundheitsgespräche). Abwicklung von arbeitsrechtlichen Fällen (Compliance) in Abstimmung mit internen und externen Partnern. Begleitung und Moderation von Prozessen im Bereich Performance Management und Talent Development. Begleitung und Betreuung von Langzeitkranken in enger Zusammenarbeit mit Versicherern zur Wiedereingliederung. Mitarbeit in HR-Projekten und Unterstützung von Initiativen im Bereich Change Management, Organisations- und Kulturentwicklung. Was du mitbringst Bildung: Abgeschlossene Grund- oder Weiterbildung Fachrichtung: Human Resources Berufserfahrung: 5 Jahre als HR Business Partner Offene und empathische Persönlichkeit mit Freude am Umgang mit unterschiedlichen Menschen. Erfahrung in der Organisationsentwicklung und im Change Management, Coaching-Kompetenzen von Vorteil. Hohe Einsatzbereitschaft, Eigeninitiative, Belastbarkeit und Durchsetzungsstärke. Integrität, Authentizität und Verantwortungsbewusstsein. Sehr gute IT-Kenntnisse (Microsoft 365, SAP SuccessFactors). Reisebereitschaft zu den Standorten Volketswil, Zürich und Aproz. Deutsch (C1) Französisch (ADVANTAGEOUS) Was wir dir bieten Mobil-flexibles Arbeitsmodell: Gleitende Arbeitszeiten mit Möglichkeit zum Homeoffice. Berufliche Vorsorge: Umfassend abgesichert in der Migros-Pensionskasse – mit erstklassigen und attraktiven Leistungen. Cumulus-Punkte: 3-fache Punkte auf Lebensmittel, 6-fache Punkte auf alle anderen Produkte. Migros Bank: Höhere Zinssätze auf Personalanlagekonti bei der Migros Bank. Mitarbeiterangebote: Mitarbeiterpunkte Cumulus, Vergünstigte Mobileabos, Höhere Zinssätze Migros Bank, Beiträge Klubschule/Fitness und mehr. Klubschule Migros: Rückerstattung von 70% der Kosten pro Kurs (max. CHF 1'000 pro Kurs). Aus- und Weiterbildung: Wir bilden Mitarbeitende aktiv im Rahmen interner Programme aus und unterstützen bei Bedarf externe Weiterbildungen mit Zeit- und Geldleistungen. Es werden nur Online-Bewerbungen über das Bewerbungsportal berücksichtigt. Rekrutierungsprozess Vorselektion der Bewerbungen (FFB-Group) Gespräch mit HR & Fachabteilung (FFB-Group) Fachgespräch mit Case-Präsentation Angebot & Vertragsausstellung Kontakt Frau Pia Sigrist Keine passenden Stellen? Gib ein Suchabo auf, um passende Stellenangebote bequem per E-Mail zu erhalten. Job-Abo erstellen Show more Show less Seniority level Associate Employment type Part-time Industries Retail Referrals increase your chances of interviewing at Fresh Food & Beverage Group by 2x See who you know",
+   "description": "",
    "extra": {
-    "seniority": "Associate",
-    "employment_type": "Part-time",
-    "applicants": "Be among the first 25 applicants"
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
    },
-   "id": "2a27202257c689e5",
+   "id": "5fb79b99d1c8b59c",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/hr-business-partner-m-f-d-80-100%25-at-fresh-food-beverage-group-4501831090"
+    "linkedin": "https://de.linkedin.com/jobs/view/kaufm%C3%A4nnische-assistenz-teamassistenz-m-w-x-in-teilzeit-20h-woche-at-sii-germany-4494178541"
    },
-   "first_seen": "2026-12-15"
+   "first_seen": "2026-12-16"
   },
   {
-   "title": "Sachbearbeiter/in Kontrollschilderverwaltung",
-   "company": "Kanton Thurgau",
-   "location": "Frauenfeld, Thurgau, Switzerland",
+   "title": "Fachperson HR Support & Payroll",
+   "company": "Fust",
+   "location": "Oberbüren, St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-kontrollschilderverwaltung-at-kanton-thurgau-4501468437",
-   "posted": "2026-12-15",
+   "url": "https://ch.linkedin.com/jobs/view/fachperson-hr-support-payroll-at-fust-4501899865",
+   "posted": "2026-12-16",
    "salary": null,
    "via": null,
-   "description": "Das Strassenverkehrsamt prüft Personen sowie Fahrzeuge und lässt diese zum Strassenverkehr zu. Zur Ergänzung unseres Teams im Schilderlager in Frauenfeld suchen wir per 1. März 2027 oder nach Vereinbarung eine engagierte Persönlichkeit als Sachbearbeiter/in Kontrollschilderverwaltung 40% (Jahresarbeitszeit) Ihre Aufgaben Schaltergeschäfte Telefonischer und schriftlicher Kundenkontakt Bewirtschaftung des Schilderlagers Ihr Profil Sie haben eine Ausbildung als Detailhandelsangestellte (EFZ) und die Handelsschule oder eine ähnliche Aus- / Weiterbildung abgeschlossen. Sie verfügen über eine stilsichere schriftliche und mündliche Ausdrucksweise, gute EDV-Kenntnisse und haben ein Flair für Zahlen. Sie sind bereit, sich in ein umfangreiches Aufgabengebiet einzuarbeiten. Sie sind flexibel in der Arbeitszeitgestaltung (Stellvertretung 100 % bei Ferienabwesenheit). Sie handeln proaktiv und eigenverantwortlich, und haben eine strukturierte, speditive Arbeitsweise. Unser Angebot Sie arbeiten in einem Arbeitsklima geprägt von Wertschätzung und gegenseitiger Unterstützung. Eine spannende und verantwortungsvolle Tätigkeit und eine moderne IT-Infrastruktur. Ihre Entwicklungsmöglichkeiten im Fachbereich werden unterstützt. Es erwarten Sie attraktive Anstellungsbedingungen der Kantonalen Verwaltung inklusive diverser Fringe Benefits. Haben Sie noch Fragen? Monica Simonetta, Leiterin HR/Berufsbildung, 058 345 37 71 oder Bettina Eberle, Abteilungsleiterin Zulassung, 058 345 36 05, beantworten Ihnen diese gerne. Klingt gut? Bewerben Sie sich noch heute und reichen Sie Ihre vollständigen Bewerbungsunterlagen ein. Den Link finden Sie auch unter: www.strassenverkehrsamt.tg.ch Wir freuen uns auf Sie! Show more Show less Seniority level Not Applicable Employment type Part-time Industries Government Administration Referrals increase your chances of interviewing at Kanton Thurgau by 2x See who you know",
+   "description": "",
    "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Part-time",
-    "applicants": "Be among the first 25 applicants"
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
    },
-   "id": "ee2430277cfb4f7d",
+   "id": "c6e03f627e40dea4",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-kontrollschilderverwaltung-at-kanton-thurgau-4501468437"
+    "linkedin": "https://ch.linkedin.com/jobs/view/fachperson-hr-support-payroll-at-fust-4501899865"
    },
-   "first_seen": "2026-12-15"
+   "first_seen": "2026-12-16"
   },
   {
-   "title": "Office-Manager",
-   "company": "kpm3",
-   "location": "Diessenhofen, Thurgau, Switzerland",
+   "title": "Ladenleitung (w/m/d)",
+   "company": "Volg Konsumwaren AG",
+   "location": "Niederhelfenschwil, St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/office-manager-at-kpm3-4502626825",
-   "posted": "2026-12-15",
-   "salary": null,
-   "via": null,
-   "description": "Du hältst gerne die Fäden zusammen? Office-Manager / in 40–60 % Diessenhofen | Auch für Wiedereinsteiger/innen Wir bei kpm3 lieben die Herausforderung, aus aussergewöhnlichen Ideen gebaute Realität werden zu lassen. Wir planen, koordinieren und realisieren anspruchsvolle Architektur-, Messe- und Ausstellungsprojekte – national und international. Dabei verbinden wir Kreativität, technisches Know-how und Freude am gemeinsamen Schaffen. Für unser Team in Diessenhofen suchen wir ein Organisationstalent, das mitdenkt, mitgestaltet und uns im abwechslungsreichen Projektalltag den Rücken freihält. Wer wir sind und was uns begeistert, erfährst du auf www.kpm3.com. Deine Aufgaben Unterstützung der Geschäftsleitung und des Projektteams Büroorganisation und Administration Korrespondenz und Terminkoordination Unterstützung im Angebots- und Rechnungswesen Das bringst du mit Kaufmännische Erfahrung und Organisationstalent Deutsch als Muttersprache oder auf muttersprachlichem Niveau Gute Englischkenntnisse in Wort und Schrift Sicherer Umgang mit den gängigen Office-Anwendungen Selbstständigkeit, Zuverlässigkeit und Eigeninitiative Freude an der Zusammenarbeit im Team Das bieten wir dir Vielseitige Aufgaben in einem kreativen, internationalen Umfeld Flexible Arbeitszeiten Ein persönliches Miteinander auf Augenhöhe Kurze Entscheidungswege und Raum für eigene Ideen Wiedereinstieg? Herzlich willkommen! Du möchtest nach einer Familienpause oder beruflichen Auszeit wieder durchstarten? Für uns zählen deine Fähigkeiten, deine Persönlichkeit und deine Motivation – nicht ein lückenloser Lebenslauf. Neugierig? Dann lernen wir uns kennen! Wir freuen uns auf deine Bewerbung. kpm3 Schweiz | Diessenhofen integrate connect build Show more Show less Seniority level Mid-Senior level Employment type Part-time Industries Construction Referrals increase your chances of interviewing at kpm3 by 2x See who you know",
-   "extra": {
-    "seniority": "Mid-Senior level",
-    "employment_type": "Part-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "c95ed48ea0196d4f",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/office-manager-at-kpm3-4502626825"
-   },
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "Backoffice Manager*in 60 – 80 %",
-   "company": "Baumschlager Hutter Partners",
-   "location": "St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/backoffice-manager-in-60%E2%80%85%E2%80%93%E2%80%8580-%25-at-baumschlager-hutter-partners-4500743253",
+   "url": "https://ch.linkedin.com/jobs/view/ladenleitung-w-m-d-at-volg-konsumwaren-ag-4501478614",
    "posted": "2026-12-15",
    "salary": null,
    "via": null,
@@ -249,213 +125,21 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "cba86039a2a17bdd",
+   "id": "747043803e8019d9",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/backoffice-manager-in-60%E2%80%85%E2%80%93%E2%80%8580-%25-at-baumschlager-hutter-partners-4500743253"
+    "linkedin": "https://ch.linkedin.com/jobs/view/ladenleitung-w-m-d-at-volg-konsumwaren-ag-4501478614"
    },
-   "first_seen": "2026-12-15"
+   "first_seen": "2026-12-16"
   },
   {
-   "title": "Sachbearbeitung Administration (m/w/d)",
-   "company": "Kanton St.Gallen",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/sachbearbeitung-administration-m-w-d-at-kanton-st-gallen-4501461862",
-   "posted": "2026-12-15",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "0c90bd580367498c",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeitung-administration-m-w-d-at-kanton-st-gallen-4501461862"
-   },
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "Junior Spezialist HR & Payroll (m/w/d)",
+   "title": "Fachspezialist/in Finanzen & Administration (m/w/d)",
    "company": "Rocken®",
-   "location": "Gossau, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/junior-spezialist-hr-payroll-m-w-d-at-rocken%C2%AE-4501831049",
-   "posted": "2026-12-15",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "e87cbbe15f9791d6",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/junior-spezialist-hr-payroll-m-w-d-at-rocken%C2%AE-4501831049"
-   },
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "Fachspezialist:in Kommunikation und Organisation (m/w/d)",
-   "company": "Universität St.Gallen (HSG)",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/fachspezialist-in-kommunikation-und-organisation-m-w-d-at-universit%C3%A4t-st-gallen-hsg-4502644933",
-   "posted": "2026-12-15",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "4906ea5e73fa49b4",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/fachspezialist-in-kommunikation-und-organisation-m-w-d-at-universit%C3%A4t-st-gallen-hsg-4502644933"
-   },
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "Koordination Student Housing (m/w/d)",
-   "company": "Universität St.Gallen (HSG)",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/koordination-student-housing-m-w-d-at-universit%C3%A4t-st-gallen-hsg-4497044361",
-   "posted": "2026-12-15",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "c4620ca33e346d79",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/koordination-student-housing-m-w-d-at-universit%C3%A4t-st-gallen-hsg-4497044361"
-   },
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "Berater Abacus - HR/Lohn/Zeiterfassung 80–100 %",
-   "company": "Abraxas Informatik AG",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/berater-abacus-hr-lohn-zeiterfassung-80%E2%80%93100-%25-at-abraxas-informatik-ag-4493677435",
-   "posted": "2026-12-15",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "9c32c93c375145be",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/berater-abacus-hr-lohn-zeiterfassung-80%E2%80%93100-%25-at-abraxas-informatik-ag-4493677435"
-   },
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "GL-Assistenz und HR",
-   "company": "Technopark Winterthur AG",
    "location": "Winterthur, Zurich, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/gl-assistenz-und-hr-at-technopark-winterthur-ag-4501430081",
-   "posted": "2026-12-15",
-   "salary": null,
-   "via": null,
-   "description": "Der Technopark Winterthur bietet Startups einen attraktiven Geschäftssitz mit flexiblen Konditionen, vielseitigen Dienstleistungen und einem inspirierenden Umfeld. Er bietet auf 10′000 m2 ca. 70 Mietfirmen Gelegenheiten zur Vernetzung, fördert den Erfahrungsaustausch und stärkt die Zusammenarbeit zwischen Startups, bestehenden Unternehmen und der Wissenschaft. Zusätzlich ist der Technopark eine Eventlocation, deren Räume an Business-Eventkund:innen vermietet werden. Ab sofort oder nach Vereinbarung suchen wir eine engagierte Persönlichkeit als Assistenz der Geschäftsleitung & HR (50%) Deine Aufgaben Assistenz der Geschäftsleitung Unterstützung des Geschäftsführers bei strategischen und operativen Aufgaben sowie Stellvertretung bei ausgewählten Themen Koordination von Prozessoptimierungen und Digitalisierungsprojekten im administrativen Bereich Planung, Koordination und Vorbereitung von Meetings Protokollführung bei Verwaltungsratssitzungen und Generalversammlung Vertrags- und Dokumentenmanagement Bearbeitung der Korrespondenz per E-Mail, Brief und Telefon HR Rekrutierung neuer Mitarbeitender Vertrauensvolle Ansprechperson für Mitarbeitende bei HR-Fragen Erstellung von Arbeitsverträgen, Bestätigungen und Arbeitszeugnissen Verwaltung von Eintritten, Austritten und Mutationen inkl. Organisation von Zugängen und Arbeitsmitteln Das bringst du mit Fundierte Kenntnisse und Erfahrung im administrativen Bereich Abgeschlossene kaufmännische Lehre EFZ oder vergleichbare Ausbildung Sehr gute Deutschkenntnisse, Englischkenntnisse von Vorteil Begeisterung für Prozessoptimierungen und Digitalisierung Bereitschaft zu zeitlicher Flexibilität, insbesondere im Zusammenhang mit Sitzungen und Veranstaltungen Aufgeschlossene, freundliche und belastbare Persönlichkeit Hohe Eigenmotivation und Fähigkeit, eigenständig zu arbeiten Vernetztes Denken und ausgeprägtes Organisationsflair Berufserfahrung im HR-Bereich und/oder als GL-Assistenz von Vorteil Wir bieten Vielseitige Aufgaben in einem dynamischen Innovationsumfeld Offene, unkomplizierte Unternehmenskultur Zusammenarbeit in einem hilfsbereiten und motivierten Team Arbeitsort in unmittelbarer Nähe zum Hauptbahnhof Winterthur Education: Lehrabschluss / Fähigkeitszeugnis. Languages: Deutsch (native), Englisch (fluent) Please click on the application link to apply for this position. Show more Show less Seniority level Mid-Senior level Employment type Part-time Industries Retail Referrals increase your chances of interviewing at Technopark Winterthur AG by 2x See who you know",
-   "extra": {
-    "seniority": "Mid-Senior level",
-    "employment_type": "Part-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "4e6fe52d7954e4c9",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/gl-assistenz-und-hr-at-technopark-winterthur-ag-4501430081"
-   },
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "Verfahrensassistentin/Verfahrensassistent",
-   "company": "Direktion der Justiz und des Innern Kanton Zürich",
-   "location": "Winterthur, Zurich, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/verfahrensassistentin-verfahrensassistent-at-direktion-der-justiz-und-des-innern-kanton-z%C3%BCrich-4501814442",
-   "posted": "2026-12-15",
-   "salary": null,
-   "via": null,
-   "description": "Winterthur | 90% | per 1. März 2027 oder nach Vereinbarung Die Staatsanwaltschaft Winterthur/Unterland in Winterthur führt Strafuntersuchungen gegen Erwachsene in den Bezirken Andelfingen, Bülach, Dielsdorf und Winterthur. Per 1. März 2027 oder nach Vereinbarung suchen wir zur Ergänzung unseres Teams Ihre Unterstützung als Verfahrensassistentin / Verfahrensassistent (90%). Das sind Ihre Aufgaben Als Assistentin / Assistent von zwei untersuchungsführenden Staatsanwältinnen im Jobsharing führen Sie selbständig das Sekretariat und übernehmen damit eine organisatorisch und administrativ wichtige Funktion in den Verfahren. Zu Ihren Kernaufgaben gehören insbesondere die Organisation und Protokollierung von Einvernahmen, die sorgfältige Führung der Strafakten sowie die Ausfertigung von Entscheiden. Sie bereiten Erledigungen und Verfügungen vor und unterstützen Ihre vorgesetzten Personen proaktiv in weiteren administrativen Belangen. Sie stehen regelmässig in direktem Austausch mit Behörden, Verfahrensparteien und Schnittstellenpartnern. Darüber hinaus leisten Sie unter der Woche sowie ca. an 3 bis 4 Wochenenden periodisch Pikettdienst. Das bringen Sie mit Sie verfügen über eine abgeschlossene kaufmännische Ausbildung oder eine gleichwertige Qualifikation. Berufserfahrung aus dem Umfeld von Polizei, Anwaltskanzlei, Gericht oder Staatsanwaltschaft sind von Vorteil, aber auch Quereinsteiger/innen mit entsprechender Lernbereitschaft sind bei uns willkommen. Sie sind ein flexibles und zuverlässiges Organisationstalent mit Macherqualitäten und hoher Einsatzbereitschaft. Sie denken mit und halten Ihren vorgesetzten Personen den Rücken frei. Sie sind verlässlich, engagiert und schätzen die Zusammenarbeit im Team. Ein hoher Qualitätsanspruch sowie ein integrer und diskreter Umgang mit sensiblen Informationen sind für Sie selbstverständlich. Sie drücken sich mündlich wie auch schriftlich stilsicher aus und verstehen es, mit Verfahrensbeteiligten und Schnittstellenpartnern professionell und respektvoll zu kommunizieren. Sie bewegen sich sicher in der digitalen Arbeitswelt, sind offen für technologische Neuerungen und nutzen diese aktiv, um Ihre Arbeit effizient zu gestalten. Ihr Kontakt Liebe Personaldienstleister! Leider können wir keine Dossiers berücksichtigen, die mit Honorarforderungen verbunden sind. Es werden ausschliesslich Direktbewerbungen beantwortet und im Auswahlverfahren berücksichtigt. Über uns Die Zürcher Staatsanwaltschaft (STA.ZH) ist zuständig für die Verfolgung von Straftaten erwachsener Personen im Kanton Zürich. Sie beschäftigt rund 500 Mitarbeitende in neun Amtsstellen sowie der Oberstaatsanwaltschaft. Die Staatsanwaltschaft Winterthur / Unterland führt Strafuntersuchungen gegen Erwachsene in den Bezirken Andelfingen, Bülach, Dielsdorf und Winterthur. Mitten im Leben: Die Direktion der Justiz und des Innern des Kantons Zürich umfasst ein vielseitiges Aufgabenfeld. Es reicht von Strafverfolgung, Justizvollzug und Opferhilfe über Gemeinden und Statistik bis hin zu Kulturförderung, Gleichstellung und Integration. Damit trägt die Direktion in wichtigen Bereichen zum Funktionieren des Kantons bei. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Government Administration Referrals increase your chances of interviewing at Direktion der Justiz und des Innern Kanton Zürich by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "77151e7868b0f866",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/verfahrensassistentin-verfahrensassistent-at-direktion-der-justiz-und-des-innern-kanton-z%C3%BCrich-4501814442"
-   },
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "Einrichtungsleitung Gemeindeintegriertes Wohnen (m/w/d)",
-   "company": "Stiftung Liebenau",
-   "location": "Uhldingen-Mühlhofen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/einrichtungsleitung-gemeindeintegriertes-wohnen-m-w-d-at-stiftung-liebenau-4502698237",
-   "posted": "2026-12-15",
-   "salary": null,
-   "via": null,
-   "description": "Unser Angebot an dich Monatliche Brutto-Grundvergütung laut AVR bei entsprechender Qualifikation und je nach Berufserfahrung zwischen 4.263,29 € - 6.963,31 € (Vollzeit) zzgl. Zulagen, Jahressonderzahlung, betrieblicher Altersvorsorge und weiteren attraktiven Sozialleistungen Qualifizierte Fort- und Weiterbildungsangebote, auch in unserer hauseigenen Akademie Vielfältige Angebote im betrieblichen Gesundheitsmanagement, wie das JobRad und Online-Sportangebote Teamtage und Teamevents wie Sommerfeste und Weihnachtsfeiern Verantwortungsvolle Tätigkeit in einem zukunftsorientierten Sozialunternehmen Deine Aufgaben Fach- und Führungsverantwortung für Gemeindeintegrierte Wohnen in Uhldingen Wirtschaftliche Verantwortung für den laufenden Betrieb Kooperative Zusammenarbeit mit der Bereichsleitung Konzeptionelle Weiterentwicklung der Angebote Fachlich versierte Zusammenarbeit mit Angehörigen, rechtlichen Betreuern und Behörden Vernetztes Arbeiten im Sozialraum Dein Profil Abgeschlossenes Studium der Sozial- oder Gesundheitswirtschaft, Management im Sozial- und Gesundheitswesen oder eine vergleichbare Qualifikation Mehrjährige Berufserfahrung in der Arbeit mit Menschen mit Behinderung; Leitungserfahrung ist hilfreich Selbstständiges, strukturiertes und fachlich fundiertes Handeln Hohes Engagement und Zuverlässigkeit Kommunikationsstärke sowie sicheres und verbindliches Auftreten Organisationsgeschick und die Fähigkeit, Veränderungsprozesse aktiv zu gestalten und zu begleiten Identifikation mit dem Auftrag der Liebenau Teilhabe Show more Show less Seniority level Not Applicable Employment type Part-time Industries Civic and Social Organizations Referrals increase your chances of interviewing at Stiftung Liebenau by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Part-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "e61906bf818bade1",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/einrichtungsleitung-gemeindeintegriertes-wohnen-m-w-d-at-stiftung-liebenau-4502698237"
-   },
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "Bankkaufmann/-frau / Anlageberater (m/w/d)",
-   "company": "Sparda-Bank Baden-Württemberg",
-   "location": "Constance, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/bankkaufmann-frau-anlageberater-m-w-d-at-sparda-bank-baden-w%C3%BCrttemberg-4502647064",
+   "url": "https://ch.linkedin.com/jobs/view/fachspezialist-in-finanzen-administration-m-w-d-at-rocken%C2%AE-4501489017",
    "posted": "2026-12-15",
    "salary": null,
    "via": null,
@@ -465,142 +149,70 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "2928aedd7ff4e8b4",
+   "id": "cdbd7f8e1297368a",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/bankkaufmann-frau-anlageberater-m-w-d-at-sparda-bank-baden-w%C3%BCrttemberg-4502647064"
+    "linkedin": "https://ch.linkedin.com/jobs/view/fachspezialist-in-finanzen-administration-m-w-d-at-rocken%C2%AE-4501489017"
    },
-   "first_seen": "2026-12-15"
+   "first_seen": "2026-12-16"
   },
   {
-   "title": "HR-Manager:in mit CHRO-Deputy",
-   "company": "Humentum AG",
-   "location": "Frauenfeld, Thurgau, Switzerland",
+   "title": "Senior Payroll Specialist (m/w/d)",
+   "company": "Rocken®",
+   "location": "Winterthur, Zurich, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/hr-manager-in-mit-chro-deputy-at-humentum-ag-4500749154",
+   "url": "https://ch.linkedin.com/jobs/view/senior-payroll-specialist-m-w-d-at-rocken%C2%AE-4501826293",
    "posted": "2026-12-15",
    "salary": null,
    "via": null,
-   "description": "Humentum AG ist Ihr Rekrutierungsspezialist für IT, Engineering, HR & Finance. Mit unserer langjährigen Erfahrung rund um die Rekrutierung von Fachspezialisten und Führungskräften haben wir uns ein weitreichendes Netzwerk zu den renommiertesten Schweizer Arbeitgebern erarbeitet. Für weiterführende Informationen zu unseren Dienstleistungen besuchen Sie bitte www.humentum.ch. International HR-Manager (m/w/d) – Deputy CHRO Job-ID 68561 Internationale HR-Themen gestalten und die Personalentwicklung der Division vorantreiben Für eine international tätige Unternehmensgruppe im Bahnsektor suchen wir eine erfahrene HR-Persönlichkeit, die Freude daran hat, komplexe HR-Themen auf internationaler Ebene zu koordinieren, divisionsweite Standards weiterzuentwickeln und gleichzeitig die strategische Personalentwicklung der Division aktiv mitzugestalten. In dieser vielseitigen Funktion unterstützen Sie die Schweizer Führungskraft, die für die Organisationen in Deutschland, den Niederlanden, Dänemark und Österreich verantwortlich ist (ca. 600 Mitarbeitende). Während die operativen HR-Aufgaben in den jeweiligen Ländern durch lokale HR-Teams wahrgenommen werden, übernehmen Sie die Koordination und Weiterentwicklung übergeordneter HR-Themen. In der Division verantworten Sie zudem ausgewählte strategische HR-Initiativen und übernehmen die Stellvertretung der CHRO der Division. Ihre Aufgaben 1. Internationales HR-Management und Koordination Sie unterstützen die verantwortliche Führungskraft bei komplexen und länderspezifischen und -übergreifenden HR-Fragestellungen und agieren als kompetente Ansprechperson für anspruchsvolle Sonderfälle. Sie koordinieren Themen wie Performance Management, Nachfolgeplanung und die Besetzung von Schlüsselpositionen. Sie entwickeln gemeinsam mit den relevanten Stakeholdern HR-Vorgaben, Standards und Prozesse weiter und koordinieren deren Umsetzung in den verschiedenen Ländern. Sie arbeiten eng mit den lokalen HR-Teams zusammen, fördern den internationalen Austausch und unterstützen eine konsistente HR-Praxis über Ländergrenzen hinweg. Sie begleiten übergreifende HR-Projekte und stellen sicher, dass relevante Themen strukturiert vorangetrieben und umgesetzt werden. 2. Strategische HR-Themen und Personalentwicklung Sie konzipieren und entwickeln Massnahmen zur Förderung und Weiterentwicklung der Mitarbeitenden und Führungskräfte. Sie verantworten die Weiterentwicklung des Trainee-Programms und weiterer Talentmanagement-Initiativen. Sie konzipieren und koordinieren Leadership-Programme, Führungskurse und weitere Entwicklungsangebote. Sie identifizieren Entwicklungsbedürfnisse und leiten daraus geeignete Massnahmen für die Organisation ab. Sie treiben ausgewählte strategische HR-Projekte voran und leisten damit einen wichtigen Beitrag zur Weiterentwicklung der HR-Arbeit innerhalb der Division. 3. Stellvertretung der CHRO Sie unterstützen die CHRO bei übergeordneten Fragestellungen und strategischen Initiativen. Sie übernehmen im Rahmen Ihrer Stellvertretungsfunktion zusätzliche Verantwortung und vertreten die CHRO bei Bedarf. Ihr Profil Sie verfügen über eine höhere Ausbildung im Bereich Human Resources, Betriebswirtschaft oder eine vergleichbare Qualifikation. Sie bringen Erfahrung in einer anspruchsvollen HR-Funktion innerhalb eines internationalen Konzerns oder einer vergleichbaren Unternehmensstruktur mit. Sie sind mit Matrixorganisationen, länderübergreifender Zusammenarbeit und der Koordination dezentral organisierter HR-Teams vertraut. Sie verfügen über Erfahrung in der Entwicklung und Umsetzung von HR-Standards, Performance-Management-Prozessen, Talentmanagement oder strategischen Personalentwicklungsmassnahmen. Sie verstehen die Anliegen des Business und bewegen sich sicher im Austausch mit Führungskräften auf unterschiedlichen Hierarchiestufen. Sie denken konzeptionell und strategisch, arbeiten gleichzeitig pragmatisch und setzen Themen eigenständig und strukturiert um. Sie überzeugen durch …",
+   "description": "Lohn - CHF108'000 - 115'000 Ein führendes Unternehmen seiner Branche ist im Detailhandel tätig. Wir bringen Talente und führende Arbeitgeber in diesem Bereich zusammen. Wenn du mehr über das Unternehmen und die Stelle erfahren möchtest, dann bewirb dich jetzt auf die Stelle. Rolle Als Senior Payroll Specialist übernimmst du eine zentrale Fachrolle innerhalb einer grossen und komplexen HR-Organisation. Du verantwortest anspruchsvolle Payroll- und Sozialversicherungsthemen, stellst eine korrekte Lohnverarbeitung sicher und fungierst als kompetente Ansprechperson für Mitarbeitende, Führungskräfte und interne HR-Stellen. Deine Perspektiven Flexible Arbeitszeiten und zeitgemässe Arbeitsmodelle Attraktive Pensionskassen- und Sozialleistungen Umfangreiche Mitarbeitendenvergünstigungen Grosszügige Aus- und Weiterbildungsmöglichkeiten Langfristige Entwicklungsperspektiven innerhalb einer grossen Unternehmensgruppe Professionelles HR-Umfeld mit modernen und digitalisierten Payroll-Prozessen Verantwortung Verantwortung für die korrekte und termingerechte monatliche Lohnverarbeitung Bearbeitung komplexer Payroll-, Sozialversicherungs- und Quellensteuerfälle Durchführung und Kontrolle der Payroll-Jahresendarbeiten Erstellung von Lohnausweisen, Deklarationen und Payroll-Auswertungen Beratung von Mitarbeitenden und Führungskräften bei anspruchsvollen Lohnfragen Abstimmung der Payroll mit Finanzbuchhaltung und weiteren internen Fachstellen Zusammenarbeit mit Versicherungen, Behörden und Vorsorgeeinrichtungen Mitarbeit bei der Optimierung, Digitalisierung und Automatisierung von Payroll-Prozessen Qualifikationen Kaufmännische Grundausbildung mit Weiterbildung im Payroll-, HR- oder Sozialversicherungsbereich Mehrjährige fundierte Berufserfahrung in der Schweizer Lohnbuchhaltung Sehr gute Kenntnisse der Schweizer Sozialversicherungen und Quellensteuer Erfahrung mit komplexen Payroll-Strukturen und grösseren Mitarbeitendenbeständen Gute Kenntnisse in Payroll-/HR-Systemen sowie Excel Erfahrung mit Jahresendarbeiten, Deklarationen und Payroll-Reporting Sehr genaue, diskrete und eigenverantwortliche Arbeitsweise Ausgeprägte Dienstleistungsorientierung und Freude an einer fachlichen Expertenfunktion Benefits Teilweise Krankenversicherung Attraktive Leistungen bei Krankheit oder Unfall Flexible Arbeitszeitgestaltung Gute Verkehrsanbindung und Erreichbarkeit Attraktive Mitarbeiterrabatte Komfortables Büro mit moderner Infrastruktur Offene Unternehmenskultur Familienfreundliche Anstellungsbedingungen, Kinderbetreuung Interessante und abwechslungsreiche Tätigkeiten/Projekte Eingespieltes und dynamisches Team ROCKEN Jobs https://rocken.jobs Profil Erstellen https://rocken.jobs/application/profil-erstellen/ new Show more Show less Seniority level Associate Employment type Full-time Industries Internet Publishing Referrals increase your chances of interviewing at Rocken® by 2x See who you know",
    "extra": {
     "seniority": "Associate",
     "employment_type": "Full-time",
     "applicants": "Be among the first 25 applicants"
    },
-   "id": "6e93a011802ffbb9",
+   "id": "e3562961ae65bb58",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/hr-manager-in-mit-chro-deputy-at-humentum-ag-4500749154"
+    "linkedin": "https://ch.linkedin.com/jobs/view/senior-payroll-specialist-m-w-d-at-rocken%C2%AE-4501826293"
    },
-   "first_seen": "2026-12-15"
+   "first_seen": "2026-12-16"
   },
   {
-   "title": "Medizinische Leitung Medical Center (a) 80-100%",
-   "company": "Medbase Gruppe",
-   "location": "Frauenfeld, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/medizinische-leitung-medical-center-a-80-100%25-at-medbase-gruppe-4502656674",
-   "posted": "2026-12-15",
-   "salary": null,
-   "via": null,
-   "description": "Herzlich willkommen bei Medbase Frauenfeld Unser vielseitiges Medical Center mit eigenem Ultraschall und Röntgen liegt zentral in der thurgauischen Kantonshauptstadt und ist gut an den öffentlichen Verkehr angebunden. Rund 20 Mitarbeitende aus den Disziplinen Allgemeine Innere Medizin, Gynäkologie oder Dermatologie, Physiotherapie oder Manualmedizin arbeiten interprofessionell eng zusammen. Nach Rücksprache führen wir gerne auch Hausbesuche durch. Unsere flexiblen Arbeitsmodelle und Stellvertretungslösungen ermöglichen eine gute Work-Life-Balance . Das können Sie bewegen Als medizinische/r Leiter/in im Medical Center übernehmen Sie Verantwortung für die hausärztliche Versorgung und fördern die Teamarbeit am Standort. Medbase unterstützt Sie dabei, das medizinische Angebot aktiv zu gestalten und Ihre Patientinnen und Patienten bestmöglich zu versorgen. Eigenverantwortliche Betreuung allgemeinmedizinischer Patientinnen und Patienten in der hausärztlichen Grundversorgung Förderung der Teammedizin und partnerschaftliche Zusammenarbeit mit Fachkolleginnen und Fachkollegen Weiterentwicklung des medizinischen Angebots am Standort in Abstimmung mit der Medbase-Regionenleitung Fachliche und betriebswirtschaftliche Leitung des medizinischen Bereichs Zusammenarbeit mit dem/der Praxiskoordinator/in zur Optimierung der Praxisprozesse Personelle Verantwortung und strategische Standortentwicklung Was Sie mitbringen Abgeschlossenes Medizinstudium mit Weiterbildung zum/zur Facharzt/Fachärztin für Allgemeine Innere Medizin Mehrjährige Erfahrung im hausärztlichen Praxisalltag Führungserfahrung oder die Bereitschaft, eine leitende Rolle zu übernehmen Teamorientierte Arbeitsweise und Kommunikationsstärke Empathie und Engagement im Umgang mit Patientinnen und Patienten, Kolleginnen und Kollegen Offenheit für berufliche Weiterentwicklung Bereit für die Zukunft? Jetzt bewerben. #WeAreMedbase Die Medbase Gruppe ist eines der führenden Unternehmen in der ambulanten Gesundheitsversorgung. Das bedeutet Dienstleistungen von der Gesundheitsförderung über Medikamentenversorgung und Akutbehandlung bis zur Rehabilitation. Gesundheitsfachpersonen verschiedener Disziplinen arbeiten Hand in Hand, um den Menschen in der ganzen Schweiz eine integrierte und erstklassige medizinische Rundumbetreuung zu bieten. Mit Logistik-Dienstleistungen und digitalen Lösungen unterstützen wir Ärztinnen und Ärzte, damit auch sie sich voll und ganz auf Patientinnen und Patienten konzentrieren können. Zur Medbase Gruppe gehören die Marken Medbase Apotheken, Zur Rose, zahnarztzentrum.ch, WePractice und Bluecare. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Health and Human Services Referrals increase your chances of interviewing at Medbase Gruppe by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "9cc2474d107e9442",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/medizinische-leitung-medical-center-a-80-100%25-at-medbase-gruppe-4502656674"
-   },
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "Steuerberater (m/w/d) in Hilzingen, auf Wunsch mit Partnerperspektive, gesucht - mindestens 90.000€",
-   "company": "TaxTalente",
-   "location": "Hilzingen, Baden-Württemberg, Germany",
+   "title": "Projectmanager (m/w/d) Cost Out Procurment",
+   "company": "Rolls-Royce",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
    "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/steuerberater-m-w-d-in-hilzingen-auf-wunsch-mit-partnerperspektive-gesucht-mindestens-90-000%E2%82%AC-at-taxtalente-4500377483",
-   "posted": "2026-12-15",
+   "url": "https://de.linkedin.com/jobs/view/projectmanager-m-w-d-cost-out-procurment-at-rolls-royce-4502126104",
+   "posted": "2026-12-16",
    "salary": null,
    "via": null,
-   "description": "TaxTalente ist die Nr. 1 Job-Matching Plattform für Jobsuchende in der Steuerberatung. Sie suchen eine positive berufliche Veränderung? Sie möchten den nächsten Schritt in Ihrer Karriere gehen und streben möglicherweise sogar eine Partnerschaft in einer zukunftsorientierten Kanzlei an? Sie möchten endlich wieder in einem positiven Arbeitsumfeld arbeiten, in dem Sie finanziell und persönlich wertgeschätzt werden? Sie suchen nach Tätigkeiten, die Sie auch wirklich weiterbringen? Sofern Sie sich in mindestens einem der genannten Punkte wiederfinden, sollten Sie sich bei uns melden. Wir haben die attraktivsten Arbeitgeber der Steuerberatungsbranche in unserem Netzwerk und bringen zusammen, was zusammengehört. Grenzenlose Entwicklungschancen mit Partnermöglichkeiten, vielschichtige Tätigkeitsbereiche, Gehälter wie in der Industrie und vieles mehr – melden Sie sich bei uns und wir unterstützen Sie auf Ihrem weiteren Karriereweg! Derzeit suchen wir nach einem Steuerberater (m/w/d) für eine unserer Partner-Kanzleien in Hilzingen Bei Rückfragen kannst du dich gerne jederzeit (auch nach deinem Feierabend) direkt telefonisch an Herrn Becker-Koch über folgende Nummer wenden: 015901431130 Aufgaben Wir bringen zusammen, was zusammengehört. Dabei spielt das passende Tätigkeitsprofil natürlich eine entscheidende Rolle. Bei unserer Partnerkanzlei können Sie sich Ihren Aufgabenbereich auf Basis Ihrer persönlichen Stärken und Schwächen selbst zusammenstellen. Erstellung und Review von Jahresabschlüssen Erstellung von Steuererklärungen für Personen- und Kapitalgesellschaften Steuerliche Sonderberatungsprojekte auf Basis individueller Qualifikationen B. in den Bereichen der Erbschaftsteuer oder des Umwandlungssteuerrechts Begleitung von Betriebsprüfungen Teamleitung und Personalverantwortung (optional) Weitere individuell wählbare Tätigkeitsbereiche , die Ihnen Freude bringen Qualifikation Am Ende sollte es für beide Seiten passen. Deshalb wäre es gut, wenn Sie sich in den folgenden Punkten wiederfinden. Kommunikative Art und Freude am Austausch mit Mandanten Sorgfältige , effiziente und gewissenhafte Arbeitsweise Offen für eine digitale Arbeitsweise Führungsverständnis und Verantwortungsbewusstsein gegenüber Mitarbeitern (optional) Ein erfolgreich abgeschlossenes Steuerberaterexamen Leidenschaft für steuerliche Themen Benefits Sie haben genug von 0815 Benefits, von denen Sie nicht wirklich profitieren? Dann sollten Sie einen Blick auf die nachfolgenden Benefits werfen. Außerordentliche Vergütung von 90.000 € bis 130.000 € / Jahr, auf Wunsch auch Partnerperspektive Flexible Gestaltung der Arbeitszeiten sowie die Option auf Home-Office Nettolohnoptimierung mit monatlichen 50,00€ Sachbezugsgutscheinen Umfangreiche Unterstützung bei Weiterbildungsmaßnahmen wie z.B. Fachberater Qualifikationen Modernste Ausstattung mit digitalen Prozessen Starker Teamzusammenhalt und regelmäßige Teamevents Schnell, unkompliziert und effizient Ihren Traumjob finden – ein Versprechen an Sie, dass wir aufgrund unseres selektiven, breit gefächerten und deutschlandweiten Kanzleinetzwerks halten werden. lhre Vorteile mit uns auf einen Blick: Sie führen keine unsinnigen Bewerbungsgespräche mehr, bei denen Sie während des Bewerbungsprozesses merken, dass es (bspw. wegen des Gehalts) sowieso nicht passt - wir klären vor Ihrem Bewerbungsgespräch all Ihre mit uns besprochenen Kriterien mit der Kanzlei ab. Wir führen Ihre Gehaltsverhandlungen und kennen die Gehaltsstrukturen der Branche dabei bestens. 100% Anonymität – solange Sie uns nicht das „Go“ geben und einem Kennenlernen mit Ihrem neuen potentiellen Arbeitgeber zustimmen, erfährt niemand von Ihrem Namen oder Ihren bisherigen Arbeitgebern – Ihre Ihnen wichtigen Kriterien können wir auch zunächst anonym mit unseren Partnerkanzleien klären. Attraktive Kanzleien – die Kanzleien in unserem breit gefächerten Kanzleinetzwerk sind selektiv ausgewählt und heben sich klar von “normalen” Kanzleien ab (z.B. hinsichtlich der …",
+   "description": "",
    "extra": {
-    "seniority": "Associate",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
    },
-   "id": "4ef1986a36725d05",
+   "id": "42b7cdd997ab0b7d",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/steuerberater-m-w-d-in-hilzingen-auf-wunsch-mit-partnerperspektive-gesucht-mindestens-90-000%E2%82%AC-at-taxtalente-4500377483"
+    "linkedin": "https://de.linkedin.com/jobs/view/projectmanager-m-w-d-cost-out-procurment-at-rolls-royce-4502126104"
    },
-   "first_seen": "2026-12-15"
+   "first_seen": "2026-12-16"
   },
   {
-   "title": "Docent tekenen",
-   "company": "Docentenmarktplaats.nl",
-   "location": "Horn, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/docent-tekenen-at-docentenmarktplaats-nl-4501416693",
-   "posted": "2026-12-15",
-   "salary": null,
-   "via": null,
-   "description": "Omschrijving organisatie \"SOML is een werkgever waar goed werkgeverschap met hoofdletters wordt geschreven. We bieden een prettige leeromgeving voor onze leerlingen, en een ontwikkelingsgerichte omgeving voor onze mensen staat voorop. We zijn er trots op dat we in de arbeidsmarkt een goede naam hebben opgebouwd. We zijn een aantrekkelijke werkgever voor toekomstige medewerkers. Stagiaires van de lerarenopleidingen krijgen intensieve begeleiding en startende leraren worden goed gecoacht. We zijn een betrouwbare en toegankelijke werkgever die afspraken nakomt. We zijn ook een scholenorganisatie die veel investeert in persoonlijke ontwikkeling en de duurzame inzetbaarheid van onze medewerkers. We kijken niet alleen naar wat nu nodig en gewenst is, maar we anticiperen ook op wat komt. We halen talenten binnen en zetten hoog in op loopbaanbegeleiding & begeleiding in ontwikkeling binnen SOML.\" Functieomschrijving Wij nodigen u alleen uit te solliciteren als u voldoet aan het gevraagde functieprofiel. Andere sollicitaties zullen niet in behandeling worden genomen. Wat ga je doen? Je gaat lesgeven in het vak tekenen en wellicht ckv aan de leerlingen van het vmbo-t, havo en vwo. Wij vinden het daarbij belangrijk dat elke leerling gezien en gehoord wordt. Als docent ondersteun je de leerlingen door de juiste vragen te stellen en het onderwijs te bieden dat bij hen past. De vacature heeft betrekking op een zwangerschapsverlof. Wie zoeken wij? Wij zoeken een docent die een bevoegdheid heeft voor het vak tekenen of hiervoor studeert. Je Bent Daarnaast Ontwikkelingsgericht: je wilt je continu blijven ontwikkelen op het gebied van kennis en vaardigheden. Pedagogische en coachende vaardigheden staan hierbij centraal. Een teamspeler: je werkt graag samen en reflecteert op jouw functioneren in relatie tot en in verbinding met het team waarin je werkt. Open-minded: je staat open voor veranderingen, hebt innovatieve ideeën en wilt het standpunt van een ander altijd begrijpen. Wie zijn wij? Sint Ursula verzorgt een breed aanbod van voortgezet onderwijs in de regio gelegen tussen Roermond en Weert en telt ongeveer 1500 leerlingen en 175 medewerkers. De school kent twee locaties, in Horn en Heythuysen. Op Sint Ursula maken we werk van activerend en actueel onderwijs. We willen het onderwijs persoonlijker maken voor elke leerling. Hierbij zetten we de iPad als didactisch hulpmiddel in. Sint Ursula maakt deel uit van Stichting Onderwijs Midden-Limburg. Met zo’n 900 personeelsleden biedt SOML onderwijs aan ruim 7000 leerlingen. Alle SOML-scholen zijn toegankelijk voor iedereen. Door de variëteit aan scholen creëert SOML voor alle ouders, leerlingen en (toekomstige) collega’s een maximale keuzevrijheid. Zo kunnen leerlingen altijd rekenen op onderwijs dat bij hen past, en kunnen medewerkers rekenen op een onderwijsomgeving die goed aansluit bij hun talenten en wensen. Daarbij zorgen wij er natuurlijk voor dat jij je, net als alle SOML-collega’s, optimaal kunt blijven ontwikkelen: leren in ontmoeting. Wat wij bieden... Wij bieden jou een prettige werkomgeving en uitstekende secundaire arbeidsvoorwaarden. Het salaris is conform CAO VO. Meer informatie Voor meer informatie over deze functie is Tim van Pruissen (adjunct-directeur) het aanspreekpunt. Interesse? Solliciteer via deze pagina met een motivatiebrief en cv. Download deze vacature Show more Show less Seniority level Not Applicable Employment type Full-time Industries Education Administration Programs Referrals increase your chances of interviewing at Docentenmarktplaats.nl by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "f9e161bce7168ec6",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/docent-tekenen-at-docentenmarktplaats-nl-4501416693"
-   },
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "Fachspezialist Controlling (m/w/d)",
+   "title": "Projektmanager Automatisierung (m/w/d)",
    "company": "Rocken®",
    "location": "Frauenfeld, Thurgau, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/fachspezialist-controlling-m-w-d-at-rocken%C2%AE-4501821479",
-   "posted": "2026-12-15",
-   "salary": null,
-   "via": null,
-   "description": "Lohn - CHF110'000 - 125'000 Unser Partnerunternehmen ist in der Industrie- und Fahrbahntechnikbranche tätig. Wir vermitteln gezielt Fachkräfte in diesem Tätigkeitsfeld und öffnen dir die passenden Türen. Wenn du mehr über das Unternehmen und die Stelle erfahren möchtest, dann bewirb dich jetzt auf die Stelle. Rolle Als Fachspezialist/in Controlling übernimmst du eine zentrale Rolle in der finanziellen Steuerung eines technisch geprägten Industrieunternehmens. Du verantwortest Budgetierung, Kosten- und Rentabilitätsanalysen sowie aussagekräftige Reportings und unterstützt Management und Fachbereiche mit fundierten Entscheidungsgrundlagen. Deine Perspektiven Flexible Arbeitszeiten und zeitgemässe Anstellungsbedingungen Vielseitige Controlling-Funktion mit hoher Eigenverantwortung Spannendes internationales Industrieumfeld Direkte Zusammenarbeit mit Management und operativen Fachbereichen Hoher Gestaltungsspielraum bei Reporting- und Controllingprozessen Gute fachliche und persönliche Entwicklungsmöglichkeiten Verantwortung Erstellung und Koordination von Budgets, Forecasts und Finanzplanungen Durchführung von Kosten-, Margen- und Abweichungsanalysen Erstellung von Rentabilitäts- und Wirtschaftlichkeitsrechnungen Weiterentwicklung der Kostenrechnung und relevanter Controlling-Kennzahlen Erstellung und Optimierung von Management-Reportings Analyse der Geschäftsentwicklung und Aufbereitung von Entscheidungsgrundlagen Weiterentwicklung von Reports und Dashboards in Power BI Mitarbeit bei der Optimierung und Automatisierung von Controllingprozessen Qualifikationen Studium oder höhere Weiterbildung in Finance, Controlling oder Betriebswirtschaft Mehrjährige Berufserfahrung im Controlling, idealerweise in einem Industrieunternehmen Fundierte Kenntnisse in Budgetierung und Forecasting Sehr gute Kenntnisse in Kostenrechnung und Rentabilitätsanalysen Erfahrung in Management Reporting und KPI-Analyse Gute bis sehr gute SAP-Kenntnisse Gute Kenntnisse in Power BI sowie hohe Daten- und IT-Affinität Analytische, strukturierte und eigenverantwortliche Arbeitsweise Benefits Teilweise Krankenversicherung Zahlreiche Mitarbeiterevents Beteiligung oder Übernahme Parkplatz: Gratisparkplatz Kostenlose Früchte und Getränke Überdurchschnittliche Ferien- und Freitage: 5-6 Wochen Attraktive Weiterbildungs- und Entwicklungsmöglichkeiten: freie Arbeitstage und Kosten, sowie firmeninterne Auslandsaufenthalte möglich ROCKEN Jobs https://rocken.jobs Profil Erstellen https://rocken.jobs/application/profil-erstellen/ new Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Internet Publishing Referrals increase your chances of interviewing at Rocken® by 2x See who you know",
-   "extra": {
-    "seniority": "Mid-Senior level",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "f19792dd6cb7a0cd",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/fachspezialist-controlling-m-w-d-at-rocken%C2%AE-4501821479"
-   },
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "Restaurantleiter/in (w/m/d) 100%",
-   "company": "Kloster Fischingen",
-   "location": "Frauenfeld, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/restaurantleiter-in-w-m-d-100%25-at-kloster-fischingen-4502641908",
-   "posted": "2026-12-15",
+   "url": "https://ch.linkedin.com/jobs/view/projektmanager-automatisierung-m-w-d-at-rocken%C2%AE-4501866247",
+   "posted": "2026-12-16",
    "salary": null,
    "via": null,
    "description": "",
@@ -609,69 +221,69 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "b54333757d03d728",
+   "id": "ec1a2b3bd2add972",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/restaurantleiter-in-w-m-d-100%25-at-kloster-fischingen-4502641908"
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektmanager-automatisierung-m-w-d-at-rocken%C2%AE-4501866247"
    },
-   "first_seen": "2026-12-15"
+   "first_seen": "2026-12-16"
   },
   {
    "title": "Pflegeexperte/Pflegeexpertin, 60% - 80%",
-   "company": "Faire une carrière empreinte d'humanité",
+   "company": "Mach Karriere als Mensch_Faire une carrière empreinte d'humanité_Fai una carriera piena di umanità",
    "location": "Frauenfeld, Thurgau, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/pflegeexperte-pflegeexpertin-60%25-80%25-at-faire-une-carri%C3%A8re-empreinte-d-humanit%C3%A9-4502298504",
-   "posted": "2026-12-15",
+   "url": "https://ch.linkedin.com/jobs/view/pflegeexperte-pflegeexpertin-60%25-80%25-at-mach-karriere-als-mensch-faire-une-carri%C3%A8re-empreinte-d-humanit%C3%A9-fai-una-carriera-piena-di-umanit%C3%A0-4502126146",
+   "posted": "2026-12-16",
    "salary": null,
    "via": null,
-   "description": "Die Spitex Region Frauenfeld ist eine zukunftsorientierte, kontinuierlich wachsende Nonprofit-Organisation mit rund 120 Mitarbeitenden und respektvoller DU Kultur. Mit Leistungsauftrag der öffentlichen Hand erbringen wir ambulante Pflege und Betreuung für Menschen aller Altersstufen. Du brennst für Pflegequalität, denkst evidenzbasiert und willst wirklich etwas bewegen? Dann bist du bei uns genau richtig. Wir suchen dich per sofort oder nach Vereinbarung. Pflegeexperte/Pflegeexpertin, 60% - 80% Gestalten statt verwalten Bei uns gestaltest du Pflege aktiv mit – fachlich fundiert, praxisnah und gemeinsam mit engagierten Teams! Dein Wirkungsfeld Du entwickelst und implementierst Massnahmen zur Weiterentwicklung der Pflegequalität, Pflegestandards und Hygienerichtlinien Du unterstützt unsere Pflegeteams bei klinischen Entscheidungen und in komplexen Pflegesituationen Du übersetzt Erkenntnisse aus der Pflegeforschung in den Pflegealltag Du förderst eine lebendige Veränderungs- und Lernkultur hin zu evidenzbasierter, personenzentrierter Pflege Du implementierst evidenzbasierte Richtlinien und begleitest deren Umsetzung Du planst und führst Fortbildungen, Schulungen und Fallbesprechungen durch Du arbeitest aktiv an Projekten mit – von der Idee bis zur Umsetzung Was bringst du mit Abschluss auf Masterniveau in Pflege Interesse an Pflegeentwicklung, Qualität und evidenzbasierter Praxis Erste Erfahrung als Pflegeexpertin / Pflegeexperte ist ein Plus – aber kein Muss Freude daran, Wissen zu teilen, Menschen mitzunehmen und Veränderungen zu gestalten Das bieten wir dir Eine abwechslungsreiche, sinnstiftende Aufgabe mit viel Gestaltungsspielraum Raum für Eigeninitiative, neue Ideen und fachliche Weiterentwicklung Ein motiviertes, interdisziplinäres Team mit gelebter DU-Kultur und gegenseitiger Wertschätzung Ein Umfeld, in dem deine Expertise zählt und Wirkung zeigt Attraktive Anstellungsbedingungen und gelebte Work-Life-Balance Klingt nach dir? Dann freuen wir uns darauf, dich kennenzulernen und gemeinsam Pflege weiterzudenken. Für Fragen steht Dir Cristina Keller, Leiterin Kerndienste (c.keller@spitex-frauenfeld.ch) gern zur Verfügung. Deine Bewerbung richte bitte an bewerbungen@spitex-frauenfeld.ch. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Higher Education Referrals increase your chances of interviewing at Faire une carrière empreinte d'humanité by 2x See who you know",
+   "description": "",
    "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
    },
-   "id": "a7e904f2b9da850f",
+   "id": "099dbb50a851c809",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/pflegeexperte-pflegeexpertin-60%25-80%25-at-faire-une-carri%C3%A8re-empreinte-d-humanit%C3%A9-4502298504"
+    "linkedin": "https://ch.linkedin.com/jobs/view/pflegeexperte-pflegeexpertin-60%25-80%25-at-mach-karriere-als-mensch-faire-une-carri%C3%A8re-empreinte-d-humanit%C3%A9-fai-una-carriera-piena-di-umanit%C3%A0-4502126146"
    },
-   "first_seen": "2026-12-15"
+   "first_seen": "2026-12-16"
   },
   {
-   "title": "Serviceberater K&L (m/w/d) 80-100%",
-   "company": "AMAG Group",
-   "location": "Frauenfeld, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/serviceberater-k-l-m-w-d-80-100%25-at-amag-group-4502644657",
-   "posted": "2026-12-15",
-   "salary": null,
-   "via": null,
-   "description": "Wir bewegen und begeistern Menschen. Einfach. Nachhaltig. Voraus. Mit über 90 Standorten schweizweit steht die AMAG Retail in direktem Endkundenkontakt und umfasst alle AMAG Garagenbetriebe, Carosserie Center und Occassions Center. Du willst dort arbeiten, wo Service echt gelebt wird – engagiert, clever und mit Herz? Dann bist du bei der AMAG Frauenfeld genau richtig. Als Serviceberater Karosserie und Lack (m/w/d) 80-100% begeisterst du unsere Kundinnen und Kunden mit Leidenschaft, Fachwissen und Persönlichkeit und machst jedes Erlebnis zu etwas Besonderem. Wie wir dich begeistern ZIF: Zusätzliche individuelle Freitage – Kaufe dir zusätzliche Urlaubstage und gönne dir eine wohlverdiente längere Auszeit Sichere Zukunft: Profitiere von attraktiven Pensionskassenleistungen Life long learning: Wir beteiligen uns an deiner Weiterbildung – booste deine Karriere! Spezialkonditionen bei Fahrzeugkauf und Service: Für dich und deine Familie – weil wir wissen, wie wichtig Mobilität ist Reisen mit Vergünstigungen: Weltweit günstiger unterwegs mit Europcar Was du bei uns bewegen kannst Kundenbeziehungsmanager/-in: Du betreust unsere Kundinnen und Kunden von der Terminkoordination bis zur Fahrzeugübergabe und pflegst einen aktiven Kundenkontakt Verkaufsbrücke: Du arbeitest eng mit dem Verkaufsteam zusammen und bildest die Schnittstelle zwischen Werkstatt und Kundinnen und Kunden Offerten-Profi: Du erstellst Offerten gemäss Auftrag, kontrollierst Fahrzeuge auf Sauberkeit sowie Vollständigkeit und kümmerst dich um eine professionelle Auftragsabwicklung Mobilitäts-Meister/-in: Du sorgst für eine angenehme Atmosphäre und überzeugst mit deinem Fachwissen und deiner Leidenschaft für ganzheitliche Mobilität Das bringst du mit Fachausbildung und kaufmännische Expertise: Du verfügst über eine abgeschlossene Ausbildung im Bereich Karosserie und Lack und besitzt gute kaufmännische Kenntnisse Erfahrungs-Experte/-in: Du bringst idealerweise bereits Kundendiensterfahrung mit Service-Profi: Du bist kontaktfreudig, gehst gerne auf Menschen zu und beeindruckst mit deiner Beratungskompetenz und Überzeugungsstärke Mindset-Master: Du bist widerstandsfähig, gehst positiv mit Belastungen um und behältst immer einen positiven Mindset. Deine kundenorientierte Art sowie dein Fachwissen und die Begeisterung für die Automobilbranche machen die perfekte Mischung aus IT- Kenner/-in: Du hast eine Affinität für digitale Prozesse, die virtuelle Kundenkommunikation und die Anwendung von KI-Tools Fahrprofi: Gültiger Führerausweis Kat. B Denkst du, dass wir zusammenpassen könnten? Dann freuen wir uns auf deine Online-Bewerbung. Übrigens: Ein Motivationsschreiben brauchen wir nicht. Hast du Fragen zur Stelle oder zum Bewerbungsprozess? Dann kontaktiere mich doch einfach per WhatsApp Kurznachricht. Informationen zum Datenschutz findest du in unseren Datenschutzbestimmungen. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Motor Vehicle Manufacturing Referrals increase your chances of interviewing at AMAG Group by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "fdd02f781cb887ad",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/serviceberater-k-l-m-w-d-80-100%25-at-amag-group-4502644657"
-   },
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "Digital Product Manager (m/w/d)",
+   "title": "Leiter Inbetriebnahme Schienenfahrzeuge (m/w/d)",
    "company": "Rocken®",
-   "location": "Arbon, Thurgau, Switzerland",
+   "location": "Frauenfeld, Thurgau, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/digital-product-manager-m-w-d-at-rocken%C2%AE-4501487046",
+   "url": "https://ch.linkedin.com/jobs/view/leiter-inbetriebnahme-schienenfahrzeuge-m-w-d-at-rocken%C2%AE-4501879806",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "11bcb2e2d2f04b45",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/leiter-inbetriebnahme-schienenfahrzeuge-m-w-d-at-rocken%C2%AE-4501879806"
+   },
+   "first_seen": "2026-12-16"
+  },
+  {
+   "title": "Leiter:in Inbetriebsetzung (m/w/d)",
+   "company": "Rocken®",
+   "location": "Weinfelden, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/leiter-in-inbetriebsetzung-m-w-d-at-rocken%C2%AE-4501472788",
    "posted": "2026-12-15",
    "salary": null,
    "via": null,
@@ -681,22 +293,70 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "db3a6c4f0e65590f",
+   "id": "716ca3fbc6768c4f",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/digital-product-manager-m-w-d-at-rocken%C2%AE-4501487046"
+    "linkedin": "https://ch.linkedin.com/jobs/view/leiter-in-inbetriebsetzung-m-w-d-at-rocken%C2%AE-4501472788"
    },
-   "first_seen": "2026-12-15"
+   "first_seen": "2026-12-16"
   },
   {
-   "title": "Leitung Finanzen, Controlling & HR (m/w/d) Mitglied der Geschäftsleitung",
-   "company": "Nellen & Partner AG Zürich und St. Gallen",
+   "title": "Projektleiter:in Fachkoordination 80-100%",
+   "company": "Amstein+Walthert",
+   "location": "Winkeln, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-in-fachkoordination-80-100%25-at-amstein%2Bwalthert-4502675226",
+   "posted": "2026-12-15",
+   "salary": null,
+   "via": null,
+   "description": "Offene Stellen Ab sofort Projektleiter:in Fachkoordination 80-100% Amstein + Walthert ist ein Ingenieurunternehmen mit rund 1100 Mitarbeiter:innen. Wir bearbeiten als Ingenieur:innen, Planer:innen und Consultants sämtliche Aspekte der Technik von Hoch- und Tiefbauten und dies über den ganzen Lebenszyklus. Unsere Lösungen sind innovativ, elegant und nachhaltig. Das sind deine Aufgaben Räumliche Koordination und Führung des Plan- und Datenaustauschs während der gesamten Planungs- und Bauphase Koordination aller Gewerke der Gebäudetechnik unter Rücksichtnahme auf die Bedürfnisse der Architektur, Statik und Baulogistik Unterstützung Fachbauleitung von mittleren bis grossen Bauten Enge Zusammenarbeit mit dem Gesamtplanungsteams sowie externen Kontaktpersonen Erstellung und Kontrolle der phasengerechten Koordinationsunterlagen Definition und Führung des organisatorisches und terminlichen Vorgehens Das bringst du mit Höhere Fachausbildung HF/FH von Vorteil Bei Lehrabschluss als Gebäudetechnikplaner:in oder dergleichen ist eine ausgewiesene Berufserfahrung in der Fachkoordination von mittleren und grösseren Bauten wünschenswert aber nicht Voraussetzung Ausgeprägtes räumliches Verständnis Teamfähigkeit und soziale Kompetenz Begeisterungsfähigkeit und Freude an anspruchsvoller Arbeit Gute Kenntnisse moderner Arbeitsmittel (MS-Office und CAD, idealerweise Nova und Revit) Deutschkenntnisse in Wort und Schrift Das bieten wir Anstellungsbedingungen und Vergütung Anstellungsbedingungen und Vergütung Flexible Arbeitszeiten 25 Ferientage, ab 55 Jahren 30 Tage Unbezahlter Urlaub bis zu 6 Monate Treueprämien für Dienstjubiläen im Fünfjahresrythmus (nach 10 DJ) Vorsorge und Sozialleistungen Vorsorge und Sozialleistungen Eigene Personalvorsorgestiftung (ausgeschlossen A+W Luzern) Vollumfängliche Prämienübernahme für die BU/NBU-Versicherung durch AG Karriere Karriere Schweizweite Karrieremöglichkeiten Mitarbeiter- und Entwicklungsgespräche Weiterbildung Weiterbildung Internes Weiterbildungs-Programm (A+W University) Finanzierungsmodelle für externe Weiterbildungen Fringe Benefits Fringe Benefits Diverse Vergünstigungen und Angebote in verschiedenen Bereichen Halbtax Abonnement Arbeitsumfeld Arbeitsumfeld Verschiedene Mitarbeiteranlässe Moderne Büroräumlichkeiten Zeitgemässe EDV-Ausstattung Adresse Amstein + Walthert St. Gallen AG Fürstenlandstrasse 41 9000 St. Gallen Auskünfte erteilt dir gerne Sibylle Knauer HR Specialist A+W Holding Nadir Mandioni Geschäftsführer | Partner A+W St.Gallen A+W als Arbeitgeberin Show more Show less Seniority level Not Applicable Employment type Full-time Industries Construction Referrals increase your chances of interviewing at Amstein+Walthert by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "4bb75e7ecaa7a1c7",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-in-fachkoordination-80-100%25-at-amstein%2Bwalthert-4502675226"
+   },
+   "first_seen": "2026-12-16"
+  },
+  {
+   "title": "Projektleiter:in Gebäudeautomation 80-100%",
+   "company": "Amstein+Walthert",
+   "location": "Winkeln, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-in-geb%C3%A4udeautomation-80-100%25-at-amstein%2Bwalthert-4503023093",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "Offene Stellen Ab sofort Projektleiter:in Gebäudeautomation 80-100% Amstein + Walthert ist ein Ingenieurunternehmen mit rund 1100 Mitarbeiter:innen. Wir bearbeiten als Ingenieur:innen, Planer:innen und Consultants sämtliche Aspekte der Technik von Hoch- und Tiefbauten und dies über den ganzen Lebenszyklus. Unsere Lösungen sind innovativ, elegant und nachhaltig. Das sind deine Aufgaben Führen, Koordinieren und Erarbeiten von Gebäudeautomationsprojekten von der strategischen Planung bis hin zur Realisierung (SIA-Phasen 2-5) Fachperson und direkte/r Ansprechpartner:in für Kund:innen Erstellen von Konzepten Beurteilen von Lösungsvarianten Unterstützung in der Akquisition Bindeglied zwischen den Gewerken während der Realisierung der Projekte Sicherstellen der Umsetzung der Gesamtkonzepte Das bringst du mit Abgeschlossene automations-, elektro- oder gebäudetechnische Grundausbildung Weiterbildung HF/FH von Vorteil Erfahrung in der Gebäudeautomation, Automation Erfahrung in der Planung oder Projektleitung sowie Abwicklung von Projekten Mehrere Jahre Erfahrung in einer ähnlichen Funktion Selbständig sowie auch teamfähig Lösungsorientiert und interdisziplinäres Denken Sehr gute organisatorische und kommunikative Fähigkeiten Sehr gute Deutschkenntnisse in Wort und Schrift Das bieten wir Anstellungsbedingungen und Vergütung Anstellungsbedingungen und Vergütung Flexible Arbeitszeiten 25 Ferientage, ab 55 Jahren 30 Tage Unbezahlter Urlaub bis zu 6 Monate Treueprämien für Dienstjubiläen im Fünfjahresrythmus (nach 10 DJ) Vorsorge und Sozialleistungen Vorsorge und Sozialleistungen Eigene Personalvorsorgestiftung (ausgeschlossen A+W Luzern) Vollumfängliche Prämienübernahme für die BU/NBU-Versicherung durch AG Karriere Karriere Schweizweite Karrieremöglichkeiten Mitarbeiter- und Entwicklungsgespräche Weiterbildung Weiterbildung Internes Weiterbildungs-Programm (A+W University) Finanzierungsmodelle für externe Weiterbildungen Fringe Benefits Fringe Benefits Diverse Vergünstigungen und Angebote in verschiedenen Bereichen Halbtax Abonnement Arbeitsumfeld Arbeitsumfeld Verschiedene Mitarbeiteranlässe Moderne Büroräumlichkeiten Zeitgemässe EDV-Ausstattung Adresse Amstein + Walthert St. Gallen AG Fürstenlandstrasse 41 9000 St. Gallen Auskünfte erteilt dir gerne Sibylle Knauer HR Specialist A+W Holding Hanspeter Keller Bereichsleiter Elektro | Gebäudeautomation A+W St.Gallen A+W als Arbeitgeberin Show more Show less Seniority level Not Applicable Employment type Full-time Industries Construction Referrals increase your chances of interviewing at Amstein+Walthert by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "af964f10a52818c1",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-in-geb%C3%A4udeautomation-80-100%25-at-amstein%2Bwalthert-4503023093"
+   },
+   "first_seen": "2026-12-16"
+  },
+  {
+   "title": "Projektleiter:in Brandmeldeanlagen",
+   "company": "Equans Switzerland",
    "location": "St Gallen, St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/leitung-finanzen-controlling-hr-m-w-d-mitglied-der-gesch%C3%A4ftsleitung-at-nellen-partner-ag-z%C3%BCrich-und-st-gallen-4500397314",
-   "posted": "2026-12-15",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-in-brandmeldeanlagen-at-equans-switzerland-4502730502",
+   "posted": "2026-12-16",
    "salary": null,
    "via": null,
    "description": "",
@@ -705,22 +365,22 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "e405b0b8630ce8b0",
+   "id": "77da45012851c74e",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/leitung-finanzen-controlling-hr-m-w-d-mitglied-der-gesch%C3%A4ftsleitung-at-nellen-partner-ag-z%C3%BCrich-und-st-gallen-4500397314"
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-in-brandmeldeanlagen-at-equans-switzerland-4502730502"
    },
-   "first_seen": "2026-12-15"
+   "first_seen": "2026-12-16"
   },
   {
-   "title": "Segment Manager TMS (m/w/d)",
-   "company": "Trelleborg Sealing Solutions",
-   "location": "Stein am Rhein, Schaffhausen, Switzerland",
+   "title": "Projektleiter Heizung",
+   "company": "Quantuvia AG",
+   "location": "St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/segment-manager-tms-m-w-d-at-trelleborg-sealing-solutions-4501482156",
-   "posted": "2026-12-15",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-heizung-at-quantuvia-ag-4503055242",
+   "posted": "2026-12-16",
    "salary": null,
    "via": null,
    "description": "",
@@ -729,141 +389,21 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "607614b3dcf788f9",
+   "id": "8a1cdf75968bf8f3",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/segment-manager-tms-m-w-d-at-trelleborg-sealing-solutions-4501482156"
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-heizung-at-quantuvia-ag-4503055242"
    },
-   "first_seen": "2026-12-15"
+   "first_seen": "2026-12-16"
   },
   {
-   "title": "Buchhalter (m/w/d) in Teilzeit",
-   "company": "Liebherr Aerospace and Transportation",
-   "location": "Friedrichshafen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/buchhalter-m-w-d-in-teilzeit-at-liebherr-aerospace-and-transportation-4501816345",
-   "posted": "2026-12-15",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "67721edfdebbb49b",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/buchhalter-m-w-d-in-teilzeit-at-liebherr-aerospace-and-transportation-4501816345"
-   },
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "Sachbearbeiter/in Buchhaltung (m/w/d)",
-   "company": "Rocken®",
-   "location": "Frauenfeld, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-buchhaltung-m-w-d-at-rocken%C2%AE-4501808952",
-   "posted": "2026-12-15",
-   "salary": null,
-   "via": null,
-   "description": "Lohn - CHF70'000 - 85'000 Rolle Als Sachbearbeiter/in Buchhaltung übernimmst du vielseitige Aufgaben im operativen Finanz- und Rechnungswesen und sorgst für eine korrekte sowie termingerechte Verarbeitung der laufenden Geschäftsfälle. Dabei arbeitest du eng mit dem Finance-Team und verschiedenen internen Schnittstellen zusammen und unterstützt bei Abstimmungen, Zahlungsverkehr und Abschlussarbeiten. Deine Vorteile Flexible Arbeitszeiten und zeitgemässe Anstellungsbedingungen Vielseitiges Aufgabengebiet mit hoher Eigenverantwortung Kollegiales und unkompliziertes Arbeitsumfeld Unterstützung bei fachlichen Aus- und Weiterbildungen Moderne Arbeitsmittel und strukturierte Finanzprozesse Langfristige Entwicklungsmöglichkeiten innerhalb des Finanzbereichs Verantwortung Mitarbeit in der Debitoren-, Kreditoren- und Hauptbuchhaltung Prüfung, Kontierung und Verbuchung laufender Geschäftsfälle Durchführung von Konto-, Bank- und Bilanzabstimmungen Vorbereitung und Durchführung des Zahlungsverkehrs Bearbeitung von Mahnungen und offenen Posten Unterstützung bei Monats-, Quartals- und Jahresabschlüssen Mitarbeit bei MWST-Abrechnungen und finanziellen Auswertungen Unterstützung bei der Optimierung interner Buchhaltungsprozesse Qualifikationen Kaufmännische Grundausbildung Erste bis mehrjährige Berufserfahrung im Finanz- und Rechnungswesen Weiterbildung im Rechnungswesen von Vorteil Gute Kenntnisse in Debitoren- und Kreditorenbuchhaltung Sicherer Umgang mit Excel sowie Erfahrung mit ERP- oder Buchhaltungssystemen Gute Kenntnisse der Schweizer Buchhaltungsgrundlagen Strukturierte, genaue und selbstständige Arbeitsweise Zuverlässige und teamorientierte Persönlichkeit Benefits Flexible Arbeitszeitgestaltung Komfortables Büro mit moderner Infrastruktur Attraktive Mitarbeiterrabatte Attraktive Weiterbildungs- und Entwicklungsmöglichkeiten Gute Verkehrsanbindung und Erreichbarkeit ROCKEN Jobs https://rocken.jobs Profil Erstellen https://rocken.jobs/application/profil-erstellen/ new Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Government Administration Referrals increase your chances of interviewing at Rocken® by 2x See who you know",
-   "extra": {
-    "seniority": "Mid-Senior level",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "c1717752d5d87b3e",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-buchhaltung-m-w-d-at-rocken%C2%AE-4501808952"
-   },
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "Koordinator VII/1 v Sektorju za splošne zadeve v Oddelku za finance in evropska sredstva",
-   "company": "Vlada Republike Slovenije",
-   "location": "Münsterlingen, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/koordinator-vii-1-v-sektorju-za-splo%C5%A1ne-zadeve-v-oddelku-za-finance-in-evropska-sredstva-at-vlada-republike-slovenije-4501479458",
-   "posted": "2026-12-15",
-   "salary": null,
-   "via": null,
-   "description": "Opis delovnega mesta Izbrani kandidat bo delo opravljal v prostorih Urada Vlade Republike Slovenije za oskrbo in integracijo migrantov, Cesta v Gorice 15, 1000 Ljubljana oziroma v njegovih drugih uradnih prostorih. Izhodiščni plačni razred delovnega mesta je 17. plačni razred oz. 2.030,25 EUR bruto, pri čemer kandidat pridobi pravico do izplačila osnovne plače v vrednosti tega plačnega razreda postopno, na način iz 3. točke prvega odstavka 101. člena Zakona o skupnih temeljih sistema plač v javnem sektorju (Uradni list RS, št. 95/24 in 12/26 – ZPPJUFT). Zahteve za prijavo Kandidati, ki se bodo prijavili na prosto delovno mesto, morajo izpolnjevati naslednje pogoje: – Najmanj 16102 višješolsko izobraževanje (prejšnje)/višješolska izobrazba (prejšnja) ali 16201 specialistično izobraževanje po višješolski izobrazbi(prejšnje)/specializacija po višješolski izobrazbi (prejšnja) ali 16202 visokošolsko strokovno izobraževanje (prejšnje)/visokošolska strokovna izobrazba (prejšnja) ali 16203 visokošolsko strokovno izobraževanje (prva bolonjska stopnja)/visokošolska strokovna izobrazba (prva bolonjska stopnja) ali 16204 visokošolsko univerzitetno izobraževanje (prva bolonjska stopnja)/visokošolska univerzitetna izobrazba (prva bolonjska stopnja), – 8 mesecev delovnih izkušenj. Glede na naravo nalog delovnega mesta se zaradi izvajanja nalog v uradnem jeziku Republike Slovenije z uporabo vsako dnevne pisne in ustne komunikacije z notranjimi in zunanjimi uporabniki od kandidata pričakuje znanje slovenskega jezika na ravni, ki omogoča samostojno in kakovostno opravljanje delovnih nalog. Delovne naloge Naloge Delovnega Mesta Koordinator VII/1 So – sodelovanje z zunanjimi sodelavci, skrbništvo nad pogodbami, – oblikovanje in vodenje baz podatkov, poročil, arhiviranje, – koordiniranje izvajanja zahtevnejših nalog, – izvajanje finančno - materialnega poslovanja, – finančno - računovodske naloge (knjiženje poslovnih dogodkov v prog. aplikacijo na podlagi pravilno likvidiranih dokumentov; pravilna izdelava odredb in FEPov; priprava podatkov za izdelavo mesečnih in letnih likvidnostnih načrtov), – izdelovanje zahtevnejših poročil, – dajanje pojasnil, – administrativna podpora , – druge naloge po navodilu nadrejenega. Postopek prijave Kandidati vložijo prijavo v pisni obliki, ki jo pošljejo v zaprti ovojnici z označbo: »Za javno objavo (DM 190) koordinator VII/1 v Sektorju za splošne zadeve št. 100-128/2026« na naslov: Urad Vlade Republike Slovenije za oskrbo in integracijo migrantov, Cesta v Gorice 15, 1000 Ljubljana, in sicer v 8 dneh po objavi na spletnem portalu državne uprave GOV.SI (https:/www.gov.si/zbirke/delovna-mesta/) ter na spletni strani Zavoda Republike Slovenije za zaposlovanje. Če je prijava poslana po pošti, se šteje, da je pravočasna, če je oddana na pošto priporočeno, in sicer najkasneje zadnji dan roka za prijavo. Za pisno obliko prijave se šteje tudi elektronska oblika, poslana na elektronski naslov: gp.uoim@gov.si, pri čemer veljavnost prijave ni pogojena z elektronskim podpisom. Prijava mora biti poslana na priloženem obrazcu, vlogi pa je potrebno priložiti izjavo o izpolnjevanju pogojev. Kontaktna oseba za dodatne informacije Tina Kadenšek Informacije glede izvedbe postopka 01 777 54 76 tina.kadensek@gov.si Maruša Marija Kozjak Informacije o delovnem področju 01 777 54 65 marusa.kozjak@gov.si Besedilo in prijavni obrazec Koordinator VII 1 (DM 190) v Oddelku za finance in evropska sredstva v SSZ objava (pdf, 149 KB) Koordinator VII 1 (DM 190) v Oddelku za finance in evropska sredstva v SSZ vloga (docx, 40 KB) Show more Show less Seniority level Not Applicable Employment type Full-time Industries Government Administration Referrals increase your chances of interviewing at Vlada Republike Slovenije by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "d06088e73e53b158",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/koordinator-vii-1-v-sektorju-za-splo%C5%A1ne-zadeve-v-oddelku-za-finance-in-evropska-sredstva-at-vlada-republike-slovenije-4501479458"
-   },
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "Spezialist:in Finanzen",
-   "company": "Gassner Personalberatung Est.",
-   "location": "Buchs (SG), St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/spezialist-in-finanzen-at-gassner-personalberatung-est-4492463130",
-   "posted": "2026-12-15",
-   "salary": null,
-   "via": null,
-   "description": "Vielseitige Finanzfunktion mit Eigenverantwortung und Gestaltungsspielraum Unsere Auftraggeberin ist ein etabliertes, regional verwurzeltes Unternehmen im Raum Buchs SG. Ein überschaubares, eingespieltes Team, kurze Entscheidungswege und eine langfristig ausgerichtete Unternehmensführung prägen das Arbeitsumfeld. Für die selbstständige Betreuung des Finanz- und Rechnungswesens suchen wir eine erfahrene und engagierte Persönlichkeit als Spezialist Finanz- und Rechnungswesen (m/w/d) 80% Ihre Aufgabenschwerpunkte: Selbstständige Führung der Finanzbuchhaltung inklusive Kreditoren, Debitoren und Zahlungsverkehr Verantwortung für die Lohnbuchhaltung sowie die Erstellung des Jahresabschlusses Mitarbeit bei Budgetierung, Controlling, Reporting sowie Kosten- und Investitionsrechnungen Bearbeitung von Mehrwertsteuerthemen und weiteren finanziellen Meldungen Vorbereitung und Begleitung der jährlichen Revision Unterstützung und Beratung der Geschäftsleitung in betriebswirtschaftlichen und finanziellen Fragestellungen Sie verfügen über eine kaufmännische Grundausbildung sowie eine fundierte Weiterbildung im Finanz- und Rechnungswesen , idealerweise mit eidg. Fachausweis. Mehrjährige Berufserfahrung, eine selbstständige und präzise Arbeitsweise sowie Freude an einem vielseitigen Verantwortungsbereich zeichnen Sie aus. Es erwartet Sie eine langfristige Perspektive mit viel Eigenverantwortung, attraktiven Anstellungsbedingungen und kurzen Entscheidungswegen. Sie arbeiten eng mit der Geschäftsleitung zusammen und können Ihre Erfahrung aktiv einbringen. Interessiert? Frau Angela Thoma freut sich auf Ihre Kontaktaufnahme und gibt Ihnen gerne weitere Auskünfte. Show more Show less Seniority level Associate Employment type Part-time Industries Financial Services, Administrative and Support Services, and Office Administration Referrals increase your chances of interviewing at Gassner Personalberatung Est. by 2x See who you know",
-   "extra": {
-    "seniority": "Associate",
-    "employment_type": "Part-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "ad0381958946b2fd",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/spezialist-in-finanzen-at-gassner-personalberatung-est-4492463130"
-   },
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "Finanzbuchhalter/in (m/w/d)",
-   "company": "Rocken®",
-   "location": "Rheineck, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/finanzbuchhalter-in-m-w-d-at-rocken%C2%AE-4501812761",
-   "posted": "2026-12-15",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "6e6f1ddd825841e8",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/finanzbuchhalter-in-m-w-d-at-rocken%C2%AE-4501812761"
-   },
-   "first_seen": "2026-12-15"
-  },
-  {
-   "title": "Accountant (m/w/d)",
+   "title": "Leitung Spezialtiefbau (m/w/d)",
    "company": "Rocken®",
    "location": "St Gallen, St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/accountant-m-w-d-at-rocken%C2%AE-4501827294",
+   "url": "https://ch.linkedin.com/jobs/view/leitung-spezialtiefbau-m-w-d-at-rocken%C2%AE-4501811801",
    "posted": "2026-12-15",
    "salary": null,
    "via": null,
@@ -873,21 +413,45 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "d342530f55d322ab",
+   "id": "16c1eb705b17425f",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/accountant-m-w-d-at-rocken%C2%AE-4501827294"
+    "linkedin": "https://ch.linkedin.com/jobs/view/leitung-spezialtiefbau-m-w-d-at-rocken%C2%AE-4501811801"
    },
-   "first_seen": "2026-12-15"
+   "first_seen": "2026-12-16"
   },
   {
-   "title": "Mitarbeiter/in Finanzen in Winterthur (m/w/d)",
-   "company": "Rocken®",
+   "title": "Projektleiter Solar (w/m/d)",
+   "company": "CKW",
    "location": "Winterthur, Zurich, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-finanzen-in-winterthur-m-w-d-at-rocken%C2%AE-4501489038",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-solar-w-m-d-at-ckw-4503075983",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "35d996adf17e9477",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-solar-w-m-d-at-ckw-4503075983"
+   },
+   "first_seen": "2026-12-16"
+  },
+  {
+   "title": "Technischer Redakteur (m/w/d)",
+   "company": "Indra Group",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/technischer-redakteur-m-w-d-at-indra-group-4500730532",
    "posted": "2026-12-15",
    "salary": null,
    "via": null,
@@ -897,14 +461,64 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "f71506c3aab5a7e5",
+   "id": "7c1168a735600f14",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-finanzen-in-winterthur-m-w-d-at-rocken%C2%AE-4501489038"
+    "linkedin": "https://de.linkedin.com/jobs/view/technischer-redakteur-m-w-d-at-indra-group-4500730532"
    },
-   "first_seen": "2026-12-15"
+   "first_seen": "2026-12-16"
+  },
+  {
+   "title": "Wirtschaftsjuristen (m/w/d)",
+   "company": "Daub Patent & Law",
+   "location": "Überlingen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/wirtschaftsjuristen-m-w-d-at-daub-patent-law-4501154875",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "56c9285890491ef7",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/wirtschaftsjuristen-m-w-d-at-daub-patent-law-4501154875"
+   },
+   "first_seen": "2026-12-16"
+  },
+  {
+   "title": "Projektleitung 50-60 %, befristet bis 31. August 2027",
+   "company": "Schaffhauser Polizei",
+   "location": "8200 Schaffhausen",
+   "country": "CH",
+   "url": "https://recruitingapp-2876.umantis.com/Vacancies/1922/Description/1",
+   "posted": "2026-12-15",
+   "salary": null,
+   "via": null,
+   "description": "Die <em>Fachstelle</em> hat den Auftrag, die Istanbul-Konvention im Kanton umzusetzen und die <em>Gleichstellung</em> der Geschlechter sicherzustellen.",
+   "extra": {
+    "canton": "SH",
+    "query": "Fachstelle Gleichstellung",
+    "workload": "50-60 %",
+    "permanent": false,
+    "jobroom_id": "ff2f390e-3c65-4400-ae70-e3b7b557ee1e"
+   },
+   "id": "f550e8d182d3efee",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://recruitingapp-2876.umantis.com/Vacancies/1922/Description/1"
+   },
+   "first_seen": "2026-12-16"
   }
  ]
 }
