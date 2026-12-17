@@ -1,0 +1,885 @@
+{
+ "generated_at": "2026-12-17T07:26:21+00:00",
+ "stats": {
+  "raw_per_source": {
+   "arbeitsagentur": 218,
+   "google_jobs": "deaktiviert",
+   "linkedin": 250,
+   "jobroom": 27
+  },
+  "excluded": 340,
+  "unique": 134,
+  "new": 36,
+  "carried_over": 0
+ },
+ "errors": {},
+ "jobs": [
+  {
+   "title": "BETRIEBSLEITUNG (M/W/D) FÜR DIE TECHNISCHEN BETRIEBE KONSTANZ",
+   "company": "Stadtverwaltung Konstanz",
+   "location": "Konstanz",
+   "country": "DE",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004170114-S",
+   "posted": null,
+   "salary": null,
+   "via": null,
+   "description": "Die Technischen Betriebe Konstanz (TBK) sind seit 1997 ein Eigenbetrieb der Stadt Konstanz. Die betrieblichen Aufgaben werden von 6 Betriebszweigen unter eigener Fachleitung erfüllt. Das Aufgabenspektrum der TBK umfasst die Bereiche Friedhofsbetrieb, Grünpflege / Gärtnerei, Schreinerei, Stadtreinigung, Straßenunterhaltung, Verwaltung und Warenwirtschaft. Mit rund 130 Beschäftigen und aktuell 6 Auszubildenden erfüllt der Eigenbetrieb wichtige Aufgaben im Stadtgebiet Konstanz.\nAls Leitung der Technischen Betriebe Konstanz liegt die betriebswirtschaftliche Gesamtverantwortung bei Ihnen. Der Spagat zwischen Bürgerzufriedenheit, Wirtschaftlichkeit und Umweltanspruch der Stadt (Klimaschutzstrategie) gehört zu den herausfordernden Aufgaben der Leitungsstelle. Im regelmäßigen Austausch mit dem Dezernenten und den Fachleitungen entwickeln Sie zukunftsfähige Konzepte und situationsgerechte Problemlösungsstrategien.\nGestalten Sie aktiv die Zukunft einer nachhaltigen Stadt mit. Es erwarten Sie ein moderner Betrieb und ein kollegiales, motiviertes Team. Wir freuen uns auf Sie!\nDIE TBK SUCHEN ZUM 01.01.2028:\n**BETRIEBSLEITUNG (M/W/D) FÜR DIE TECHNISCHEN BETRIEBE KONSTANZ**\n### Mit den Aufgabenschwerpunkten:\n- Gesamtverantwortung für einen Eigenbetrieb mit sechs Betriebszweigen und ca. 130 Beschäftigten\n- Nachhaltige, strategische Weiterentwicklung von Stadtgrün, Friedhof und Stadtreinigung\n- Wirtschaftliche Steuerung des Betriebs inklusive der Erstellung des Wirtschaftsplans, der Jahresabschlüsse und des Berichtswesens\n- Entwicklung zukunftsorientierter Konzepte in enger Zusammenarbeit mit dem Gemeinderat und den Ausschüssen\n### DAS BIETEN WIR:\n- Einen Fünfjahresvertrag (Verlängerung möglich) mit leistungs- und verantwortungsgerechter Vergütung\n- Eine verantwortungsvolle Führungsposition mit großem Gestaltungsspielraum\n- Betriebliche Altersvorsorge\n- **Betriebliche Gesundheitsförderung:**\nIhre Gesundheit liegt uns am Herzen. Daher bieten wir verschiedene Gesundheitsförderungsprogramme an – inklusive Firmenfitness mit Epassi (ehemals Hansefit)\n- **Mobilitätszuschuss:**\nJobticket-Zuschuss zum ÖPNV\n- Unterstützung bei der Suche nach Kinderbetreuungsmöglichkeiten\n### DAS BRINGEN SIE MIT:\n- Erfolgreicher Abschluss eines Universitäts- oder Hochschulstudiums im Bereich Betriebswirtschaftslehre, Wirtschaftsingenieurwesen, Verwaltungswissenschaften oder Bauingenieurwesen / Landschaftsarchitektur\n- Langjährige Erfahrung in der Leitung mittelständischer Betriebe oder kommunaler Einrichtungen mit ausgeprägter Management- und Führungserfahrung\n- Vertiefte Kenntnisse in der Steuerung von Eigenbetrieben und in der Projektsteuerung sind wünschenswert\n- Fähigkeit, strategische Vorgaben zur Entwicklung und Fortschreibung von Konzepten zu erarbeiten und zu vermitteln\n- Entscheidungsfreude, Durchsetzungsvermögen, Integrität und Vorbildfunktion\n**KONTAKT:**\nBei Fragen zum Aufgabengebiet:\nAnja Conze\nPersonal- und Organisationsamt\n07531 900 2268\n**BEWERBUNG & WEITERE INFOS:**\nBewerben Sie sich bis zum **31.01.2027** unter Angabe der **Kennzahl 102-2026**.\nDie Stadtverwaltung Konstanz als Unterzeichnerin der Charta der Vielfalt fördert Gleichstellung und Diversität. Daher laden wir alle qualifizierten Personen ein, sich um die ausgeschriebene Position zu bewerben, unabhängig von Geschlecht, ethnischer und sozialer Herkunft, Religion / Weltanschauung, Behinderung, Alter sowie sexueller Identität.\nDie Vorstellungsgespräche sind für den 01.03.2027 sowie für den 16.03.2027 im Technischen Betriebsausschuss und für den 18.03.2027 im Gemeinderat vorgesehen.\nWeitere Infos zum Arbeitgeber Stadt Konstanz finden Sie unter [konstanz.de/karriere](https://www.konstanz.de/karriere/).\nDas Stellenangebot mit der Möglichkeit zur direkten Online-Bewerbung finden Sie unter [Betriebsleitung (m/w/d) für die Technischen Betriebe Konstanz | Bewerbungsportal](https://konstanz.bewerbung.dvvbw.de/2793-betriebsleitung-m-w-d-fuer-die-technischen-betriebe-konstanz/de/job.html).",
+   "extra": {
+    "refnr": "10001-1004170114-S",
+    "query": "Gleichstellung",
+    "befristung": null,
+    "arbeitszeit": null
+   },
+   "id": "36cc90d2f6295e4c",
+   "sources": [
+    "arbeitsagentur"
+   ],
+   "links": {
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004170114-S"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "BETRIEBSLEITUNG (M/W/D) FÜR DIE ENTSORGUNGSBETRIEBE KONSTANZ",
+   "company": "Stadtverwaltung Konstanz",
+   "location": "Konstanz",
+   "country": "DE",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004170075-S",
+   "posted": null,
+   "salary": null,
+   "via": null,
+   "description": "Die Entsorgungsbetriebe Konstanz (EBK) sind ein leistungsfähiger kommunaler Eigenbetrieb mit eigenem Wirtschaftsplan und dem Gemeinderat als oberstem Gremium. Die EBK sind für die Abwasserableitung, die Abwasserreinigung und die Abfallsammlung in Konstanz verantwortlich. Mit rund 130 Mitarbeitenden gewährleisten sie einen hohen Betriebsstandard: Sie pflegen ein ca. 300 km langes Kanalnetz und betreiben die größte Kläranlage am Bodensee.\nMit einem leistungsstarken Fuhrpark, vier Wertstoffhöfen und zwei Umladestationen bieten sie ein umfassendes abfallwirtschaftliches Leistungsangebot an. Die EBK übernehmen damit wichtige Umweltschutzaufgaben, stehen für Zuverlässigkeit und Bürgernähe.\nAls Leitung der Entsorgungsbetriebe gestalten Sie aktiv die Zukunft einer nachhaltigen Stadt mit. Es erwarten Sie ein moderner Betrieb und ein kollegiales, motiviertes Team. Wir freuen uns auf Sie!\nDIE EBK SUCHEN ZUM 01.11.2027:\n**BETRIEBSLEITUNG (M/W/D) FÜR DIE ENTSORGUNGSBETRIEBE KONSTANZ**\n### Mit den Aufgabenschwerpunkten:\n- Gesamtverantwortliche technische, wirtschaftliche, organisatorische und personelle Leitung\n- Strategische Weiterentwicklung und Sicherstellung eines rechtssicheren, wirtschaftlichen und umweltgerechten Betriebs\n- Vorausschauende Gewährleistung der langfristigen Betriebs- und Entsorgungssicherheit\n- Förderung einer nachhaltigkeitsorientierten Unternehmenskultur\n- Vertrauensvolle Zusammenarbeit mit dem Gemeinderat\n### DAS BIETEN WIR:\n- Einen Fünfjahresvertrag (Verlängerung möglich) mit leistungs- und verantwortungsgerechter Vergütung\n- Eine verantwortungsvolle Führungsposition mit großem Gestaltungsspielraum\n- Eine anspruchsvolle Tätigkeit mit hoher gesellschaftlicher Relevanz für Umwelt, Klima und Daseinsvorsorge\n- Betriebliche Altersversorgung\n- **Betriebliche Gesundheitsförderung:**\nIhre Gesundheit liegt uns am Herzen. Daher bieten wir verschiedene Gesundheitsförderungsprogramme an – inklusive Firmenfitness mit Epassi (ehemals Hansefit)\n- **Mobilitätszuschuss:**\nJobticket-Zuschuss zum ÖPNV\n- Unterstützung bei der Suche nach Kinderbetreuungsmöglichkeiten\n### DAS BRINGEN SIE MIT:\n- Erfolgreich abgeschlossenes ingenieurwissenschaftliches Hochschulstudium, vorzugsweise in den Bereichen Bauingenieurwesen, Umwelttechnik, Verfahrenstechnik oder Kreislaufwirtschaft; alternativ eine vergleichbare Qualifikation verbunden mit langjähriger einschlägiger Berufserfahrung in verantwortlicher Position der Abwasser- und/oder Abfallwirtschaft\n- Langjährige Leitungserfahrung, vorzugsweise in einer Organisationseinheit mit mehr als 10 Mitarbeitenden, sowie ausgeprägte Management- und Führungserfahrung\n- Idealerweise fundierte technische Fachkenntnisse der Abwasserentsorgung und/oder Abfallwirtschaft\n- Ausgeprägtes Verständnis für betriebswirtschaftliche Zusammenhänge, vorzugsweise ergänzt um Kenntnisse des kommunalen Gebührenrechts\n- Fähigkeit, ökologische Ziele mit wirtschaftlichen und betrieblichen Anforderungen in Einklang zu bringen\n**KONTAKT:**\nBei Fragen zum Aufgabengebiet:\nAnja Conze\nPersonal- und Organisationsamt\n07531 900 2268\n**BEWERBUNG & WEITERE INFOS:**\nBewerben Sie sich bis zum **31.01.2027** unter Angabe der **Kennzahl 103-2026**.\nDie Stadtverwaltung Konstanz als Unterzeichnerin der Charta der Vielfalt fördert Gleichstellung und Diversität. Daher laden wir alle qualifizierten Personen ein, sich um die ausgeschriebene Position zu bewerben, unabhängig von Geschlecht, ethnischer und sozialer Herkunft, Religion / Weltanschauung, Behinderung, Alter sowie sexueller Identität.\nDie Vorstellungsgespräche sind für den 01.03.2027 sowie für den 16.03.2027 im Technischen Betriebsausschuss und für den 18.03.2027 im Gemeinderat vorgesehen.\nWeitere Infos zum Arbeitgeber Stadt Konstanz finden Sie unter [konstanz.de/karriere](https://www.konstanz.de/karriere/).\nDas Stellenangebot mit der Möglichkeit zur direkten Online-Bewerbung finden Sie unter [Betriebsleitung (m/w/d) für die Entsorgungsbetriebe Konstanz | …",
+   "extra": {
+    "refnr": "10001-1004170075-S",
+    "query": "Gleichstellung",
+    "befristung": null,
+    "arbeitszeit": null
+   },
+   "id": "cfa6c773e7d59def",
+   "sources": [
+    "arbeitsagentur"
+   ],
+   "links": {
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004170075-S"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Stellvertretende Praxis- und Verwaltungsleitung (m/w/d)",
+   "company": "Schmieder GmbH Unternehmensberatung",
+   "location": "88045 Friedrichshafen",
+   "country": "DE",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14418-49417-1808320-0-S",
+   "posted": null,
+   "salary": null,
+   "via": null,
+   "description": "Stellvertretende Praxis- und Verwaltungsleitung (m/w/d)\nSchmieder bringt seit über 40 Jahren die richtigen Menschen in die richtigen Firmen. Nur eine Bewerbung reicht, um von unserem großen Netzwerk zu profitieren. Wir begleiten Sie 100 % kostenfrei auf dem Weg zu Ihrem Traumjob in der Region Bodensee-Oberschwaben.\nFür unseren Kunden, ein modernes medizinisches Dienstleistungszentrum im Raum Friedrichshafen, suchen wir eine engagierte Persönlichkeit als stellvertretende  Praxis- und Verwaltungsleitung (m/w/d). Die Position bietet ein abwechslungsreiches Arbeitsumfeld in direkter Festanstellung, die in Vollzeit (40 Wochenstunden) ausgeübt werden kann. Ref. 49417\nAufgaben\n- Unterstützung der Administrationsleitung bei der Steuerung der administrativen Abläufe und der organisatorischen Weiterentwicklung des Bereichs\n- Verantwortung für die Strukturierung, Koordination und Optimierung der Verwaltungsprozesse\n- Übernahme der Projektsteuerung für bereichsübergreifende Aufgaben sowie Koordination von administrativen Sonderthemen\n- Enge Zusammenarbeit mit der Geschäftsführung bei organisatorischen und unternehmerischen Fragestellungen\n- Mitwirkung an Personalplanung und Personalentwicklung im Verwaltungsbereich sowie Unterstützung interner Organisationsprozesse\n- Sicherstellung effizienter Arbeitsabläufe und Durchführung kontinuierlicher Prozessoptimierungen\n- Funktion als zentrale Ansprechperson für interne Bereiche und externe Partner sowie aktive Unterstützung von Digitalisierungs- und Veränderungsprojekten\n- Vertretung der Administrationsleitung bei Abwesenheit und Sicherstellung des laufenden Betriebs in der Verwaltung\nAnforderungen\n- Erfolgreich abgeschlossene Berufsausbildung im Gesundheitswesen, bspw. als medizinische Fachangestellte (m/w/d) oder Kauffrau (m/w/d) im Gesundheitswesen. Alternativ ein abgeschlossenes Studium im Gesundheitsmanagement.\n- Berufserfahrung in organisatorischen, administrativen oder koordinierenden Aufgaben einer Praxis oder einer anderen medizinischen Einrichtung\n- Ausgeprägte Fähigkeit zur strukturierten, selbstständigen und lösungsorientierten Arbeitsweise mit Überblick auch bei höherem Arbeitsaufkommen\n- Hohe organisatorische Kompetenz, sichere Kommunikation und souveränes, freundliches Auftreten im Umgang mit internen und externen Ansprechpartnern\n- Freude an der aktiven Mitgestaltung von Prozessen sowie an der Unterstützung der Verwaltungsleitung im Tagesgeschäft und bei organisatorischen Themen\n- Ausgeprägtes Verantwortungsbewusstsein, Zuverlässigkeit und Diskretion im Umgang mit sensiblen Daten und vertraulichen Informationen\nBenefits\n- Attraktive Vergütung mit zusätzlichen Benefits wie betrieblichen Gesundheits oder Freizeitangeboten\n- Modernes Arbeitszeitmodell mit Gleit und Kernzeiten für eine flexible Gestaltung des Arbeitstages\n- Abwechslungsreiche Aufgaben in einem wertschätzenden, gut organisierten Team mit klaren Strukturen\n- Professionelle und faire Führungskultur mit hoher Orientierung an den Bedürfnissen der Mitarbeitenden\n- Regelmäßige gemeinsame Aktivitäten und Betriebsfeiern zur Stärkung des Teamzusammenhalts\n- Rücksichtsvolle Planung von Urlaub und Freizeit unter Berücksichtigung individueller Wünsche\nHaben wir Ihr Interesse geweckt? Bitte bewerben Sie sich ausschließlich, schnell und diskret über unser Bewerbungsportal: www.jobs.schmieder-personal.de/49417\nNoch Fragen? Frau Kemm freut sich auf Ihren Anruf unter 07502 9449 241.",
+   "extra": {
+    "refnr": "14418-49417-1808320-0-S",
+    "query": "Personalentwicklung",
+    "befristung": null,
+    "arbeitszeit": null
+   },
+   "id": "933ef8ca3cb6c6be",
+   "sources": [
+    "arbeitsagentur"
+   ],
+   "links": {
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14418-49417-1808320-0-S"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Junior Business Manager",
+   "company": "agap2 Switzerland",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/junior-business-manager-at-agap2-switzerland-4501195791",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "04e1d510c45de3c3",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/junior-business-manager-at-agap2-switzerland-4501195791"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Studioleiter (m/w/d) im Fitness- & Gesundheitsbereich",
+   "company": "Exclusive-medizinisches Fitnesstraining",
+   "location": "Gottmadingen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/studioleiter-m-w-d-im-fitness-gesundheitsbereich-at-exclusive-medizinisches-fitnesstraining-4501614408",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "c16989ff24e31df4",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/studioleiter-m-w-d-im-fitness-gesundheitsbereich-at-exclusive-medizinisches-fitnesstraining-4501614408"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Business Development Manager (m/f/d)",
+   "company": "RCT Solutions GmbH",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/business-development-manager-m-f-d-at-rct-solutions-gmbh-4501167856",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "2efbff5fdf4b8851",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/business-development-manager-m-f-d-at-rct-solutions-gmbh-4501167856"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Sachbearbeiter Personal (m/w/d) 100 %",
+   "company": "Max Planck Institute of Animal Behavior",
+   "location": "Radolfzell, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/sachbearbeiter-personal-m-w-d-100-%25-at-max-planck-institute-of-animal-behavior-4503210725",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "a296cd31363ce678",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/sachbearbeiter-personal-m-w-d-100-%25-at-max-planck-institute-of-animal-behavior-4503210725"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Fachgeschäftsleitung (m/w/d)",
+   "company": "BACKHAUS MAHL GmbH & Co. KG.",
+   "location": "Singen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/fachgesch%C3%A4ftsleitung-m-w-d-at-backhaus-mahl-gmbh-co-kg-4503253348",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "969bc049ca43fd17",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/fachgesch%C3%A4ftsleitung-m-w-d-at-backhaus-mahl-gmbh-co-kg-4503253348"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Akademische*r Mitarbeiter*in (w/m/d)",
+   "company": "BECK Stellenmarkt",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/akademische-r-mitarbeiter-in-w-m-d-at-beck-stellenmarkt-4503093313",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "3e7440974e5cd2cf",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/akademische-r-mitarbeiter-in-w-m-d-at-beck-stellenmarkt-4503093313"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "HR Specialist",
+   "company": "Spital Thurgau AG",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/hr-specialist-at-spital-thurgau-ag-4503243797",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "1bdc8fd3ed816e7c",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/hr-specialist-at-spital-thurgau-ag-4503243797"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Fachkraft - Finanz & Rechnungswesen - 80-100% (m/w/d)",
+   "company": "Rocken®",
+   "location": "Märstetten, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/fachkraft-finanz-rechnungswesen-80-100%25-m-w-d-at-rocken%C2%AE-4502129332",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "b000d3cc0fae4fe4",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/fachkraft-finanz-rechnungswesen-80-100%25-m-w-d-at-rocken%C2%AE-4502129332"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Plattenleger:in, Steinmetz:in, Natursteinverleger:in",
+   "company": "Marazzi Natursteine AG",
+   "location": "Kreuzlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/plattenleger-in-steinmetz-in-natursteinverleger-in-at-marazzi-natursteine-ag-4503444675",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "946ebe9290496f00",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/plattenleger-in-steinmetz-in-natursteinverleger-in-at-marazzi-natursteine-ag-4503444675"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Lehrperson für allgemeinbildenden Unterricht und Sportunterricht 70-100%",
+   "company": "Polybau",
+   "location": "Uzwil, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/lehrperson-f%C3%BCr-allgemeinbildenden-unterricht-und-sportunterricht-70-100%25-at-polybau-4503054294",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "eb71eab90a60807d",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/lehrperson-f%C3%BCr-allgemeinbildenden-unterricht-und-sportunterricht-70-100%25-at-polybau-4503054294"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Leitung Private Kunden St. Gallen (alle) 80 - 100%",
+   "company": "Migros Bank",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/leitung-private-kunden-st-gallen-alle-80-100%25-at-migros-bank-4502129357",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "9bc1ea9f9df39607",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/leitung-private-kunden-st-gallen-alle-80-100%25-at-migros-bank-4502129357"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Bankberater:in",
+   "company": "PETRAG HR AG",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/bankberater-in-at-petrag-hr-ag-4503092879",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "ab376688d0bc5dea",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/bankberater-in-at-petrag-hr-ag-4503092879"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Mitarbeiter für die Verwaltung",
+   "company": "Victor's Group",
+   "location": "Radolfzell, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/mitarbeiter-f%C3%BCr-die-verwaltung-at-victor-s-group-4503208751",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "We care for PEOPLE. We care for LIFE. What do YOU care for? Bewerben Sie sich jetzt in Teilzeit (12 - 16Std./Woche) in unserer Pro Seniore Residenz Radolfzell als Mitarbeiter für die Verwaltung IHRE AUFGABEN: Kundenanfragen kompetent und zügig bearbeiten Rechnungen korrekt und zeitnah erstellen das Mahnwesen überwachen und bearbeiten Verantwortung für die Kasse übernehmen und Kontoauszüge kontrollieren eng mit unserer Finanzbuchhaltung zusammenarbeiten IHR PROFIL: eine erfolgreich abgeschlossene kaufmännische Ausbildung gute Buchhaltungskenntnisse eine selbstständige und genaue Arbeitsweise Zahlenaffinität, Organisationsvermögen und Flexibilität Sicherheit im Umgang mit MS-Office IHRE BENEFITS: Vergünstigungen in allen Victor’s Residenz-Hotels Zuschuss zur betrieblichen Altersvorsorge Vorzugskonditionen bei namhaften Versicherern exklusive Rabatte in mehr als 600 Shops von Mode bis Technik E-Bike-Leasing für Ihre Gesundheit all das und viel mehr! BEWERBEN SIE SICH JETZT! IN DER GRUPPE STARK: Wir sind Teil der Victor’s Group – einer familiengeführten Unternehmensgruppe, die seit rund 50 Jahren wächst und sich mit Freude neuen Herausforderungen stellt. Mehr als 14.000 Mitarbeiter, davon circa 3.000 Auszubildende, arbeiten unter dem Dach der Victor’s Group. Zu ihr gehören unter anderem mehr als 140 Pflege- und Wohneinrichtungen, zwei staatlich anerkannte Pflegeschulen, 13 gehobene Hotels, ein Reisebüro und eine Ferienvillenanlage in Portugal. Diese Stellenanzeige richtet sich an m/w/d. Pro Seniore Residenz Radolfzell Untertorstraße 24/26 78315 Radolfzell Telefon +49 7732 9820 www.pro-seniore.de Show more Show less Seniority level Not Applicable Employment type Part-time Industries Internet Publishing Referrals increase your chances of interviewing at Victor's Group by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "1ed33cc9527d00f2",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/mitarbeiter-f%C3%BCr-die-verwaltung-at-victor-s-group-4503208751"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Mitarbeiter Finanzen",
+   "company": "Stiftungen MAC Museum Art & Cars",
+   "location": "Singen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/mitarbeiter-finanzen-4503235162",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "ff1c29a0fc5b6822",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/mitarbeiter-finanzen-4503235162"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Mitarbeiter:in Finanzbuchhaltung 80-100% (befristet bis September 2027)",
+   "company": "KELLER Pressure",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-finanzbuchhaltung-80-100%25-befristet-bis-september-2027-at-keller-pressure-4503203385",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "89e2d0df307e4a3e",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-finanzbuchhaltung-80-100%25-befristet-bis-september-2027-at-keller-pressure-4503203385"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Sachbearbeiter Finanz- und Rechnungswesen (m/w/d)",
+   "company": "Rocken®",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-finanz-und-rechnungswesen-m-w-d-at-rocken%C2%AE-4502121739",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "0378a8d28512abf7",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-finanz-und-rechnungswesen-m-w-d-at-rocken%C2%AE-4502121739"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Liegenschaftsbuchhalter (m/w/d)",
+   "company": "Rocken®",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/liegenschaftsbuchhalter-m-w-d-at-rocken%C2%AE-4502164947",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "Lohn - CHF75'000 - 100'000 Ein junges Schweizer Unternehmen aus der Immobilienbranche verbindet persönliche Kundenbetreuung mit modernen Dienstleistungsansätzen. Hier hast du die Möglichkeit, bestehende Strukturen mitzugestalten und deine Ideen in die Unternehmensentwicklung einzubringen. Rolle Als Liegenschaftsbuchhalter bei unserem ROCKEN Partner betreust du die Buchhaltungen von Mietliegenschaften und Stockwerkeigentum. Du erstellst Abschlüsse und Abrechnungen und stellst den Informationsfluss zwischen Bewirtschaftung und Rechnungswesen sicher. In einem jungen Unternehmen bringst du dich aktiv ein und gestaltest die Zusammenarbeit im Tagesgeschäft mit. Verantwortung Du führst und koordinierst die Buchhaltungen von Mietliegenschaften und Stockwerkeigentümergemeinschaften. Zwischen- und Jahresabschlüsse nach OR sowie Heiz- und Nebenkostenabrechnungen erstellst du selbstständig. Die Kreditorenbuchhaltung und den Zahlungsverkehr wickelst du ab und betreust das Inkasso sowie das Mahnwesen. Als Schnittstelle zur Bewirtschaftung klärst du buchhalterische Fragen und stimmst die notwendigen Informationen ab. Qualifikationen Du bringst mehrjährige Erfahrung in der Immobilienbuchhaltung und Kenntnisse in Abacus mit. Digitale Anwendungen liegen dir, und du arbeitest genau, effizient und mit Blick für das Wesentliche. Du übernimmst Eigenverantwortung und packst in einem jungen Unternehmensumfeld gerne mit an. Im persönlichen Austausch trittst du sicher und kompetent auf und kommunizierst einwandfrei auf Deutsch. Benefits Interessante und abwechslungsreiche Tätigkeiten/Projekte Attraktive Weiterbildungs- und Entwicklungsmöglichkeiten Eingespieltes und dynamisches Team Offene Unternehmenskultur Markt- und leistungsgerechte Löhne Flexible Arbeitszeitgestaltung ROCKEN Jobs https://rocken.jobs Profil Erstellen https://rocken.jobs/application/profil-erstellen/ new Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Internet Publishing Referrals increase your chances of interviewing at Rocken® by 2x See who you know",
+   "extra": {
+    "seniority": "Mid-Senior level",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "c680caa7aaef3611",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/liegenschaftsbuchhalter-m-w-d-at-rocken%C2%AE-4502164947"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "HR- und Payroll-Allrounder:in 60% (temporär, Option auf Festanstellung), exklusiv",
+   "company": "Go4HR® - dein Job, dein HR🚀",
+   "location": "Wil, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/hr-und-payroll-allrounder-in-60%25-tempor%C3%A4r-option-auf-festanstellung-exklusiv-at-go4hr%C2%AE-dein-job-dein-hr%F0%9F%9A%80-4501180679",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "Drei Tage Payroll und HR. Und vielleicht der Anfang von mehr. Du machst Lohnläufe mit ruhiger Hand und findest dich schnell in neuen Teams zurecht? Dann lerne deinen nächsten Arbeitgeber zuerst im Alltag kennen. Wenn es für beide Seiten passt, kann daraus eine Festanstellung werden, muss aber nicht. Go4HR, der Spezialist für HR Fach- und Führungskräfte, begleitet dich dabei. Eintritt per sofort oder nach Vereinbarung. Das sind deine Tätigkeiten Du führst die monatlichen Lohnläufe selbstständig durch, von der Übernahme der Zeitdaten bis zum Abschluss Du rechnest Sozialversicherungen korrekt ab, auch bei Mitarbeitenden mit einer IV-Rente Du koordinierst Taggelder und prüfst Spezialfälle bei AHV, ALV und BVG Du pflegst Absenzen und behältst offene Fälle im Auge Du wickelst Ein- und Austritte ab und erstellst Bescheinigungen und Korrespondenz Du stimmst dich eng mit deinen HR Kollegen ab Das erwarten wir von dir Du hast mehrere Jahre Erfahrung in selbständigen Abwicklung der Lohnbuchhaltung und HR-Administration Du bringst eine solide Ausbildung mit Weiterbildung im Payroll oder Sozialversicherungen mit Im Schweizer Sozialversicherungsrecht bist du sattelfest Du kennst SwissSalary bestens, das ist (d)ein Trumpf Du arbeitest genau, selbstständig und diskret Du bist an drei Tagen pro Woche gerne vor Ort Auf diese Firmenkultur und Benefits darfst du dich freuen Eine echte Option auf Festanstellung, falls du möchtest 60% Pensum und damit Zeit für anderes, was dir wichtig ist Eine sorgfältige Einarbeitung mit gemeinsamem Monatsabschluss Aufgewecktes Team und wertschätzendes Umfeld Toller Verdienst für dich und gute Referenz für deinen CV Ideal wenn du im Zwischenverdienst arbeitest oder eine Interim HR Karriere planst Über deinen neuen Arbeitgeber Als wichtige Verstärkung im HR-Team stösst du zu einer Institution mit sozialem Engagement. Das Umfeld ist menschlich und vielfältig, und deine Arbeit sorgt dafür, dass alle pünktlich und korrekt zu ihrem Lohn kommen ;-) Lust auf einen Einsatz mit Perspektive? Dann melde dich mit deinem CV bei Go4HR. Wir freuen uns auf dich! Show more Show less Seniority level Associate Employment type Part-time Industries Staffing and Recruiting Referrals increase your chances of interviewing at Go4HR® - dein Job, dein HR🚀 by 2x See who you know",
+   "extra": {
+    "seniority": "Associate",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "68ee9ddf42b9c59c",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/hr-und-payroll-allrounder-in-60%25-tempor%C3%A4r-option-auf-festanstellung-exklusiv-at-go4hr%C2%AE-dein-job-dein-hr%F0%9F%9A%80-4501180679"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Junior Corporate Services Support Assistant",
+   "company": "WinGD Ltd.",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/junior-corporate-services-support-assistant-at-wingd-ltd-4503241576",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "62bad45ca03651a2",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/junior-corporate-services-support-assistant-at-wingd-ltd-4503241576"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Junior Project Manager Customer Projects (m/w/d)",
+   "company": "Rolls-Royce",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/junior-project-manager-customer-projects-m-w-d-at-rolls-royce-4502170001",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "Job Description Aufgaben – Das erwartet Sie bei uns: Unterstützung der Senior Project Manager bei der Führung von umfangreichen, komplexen Kundenprojekten mit hohen Umsatzzielen über den kompletten Life Cycle von Auftragsannahme bis Kundenabnahme Nachhalten der Projektleitungsfunktion in fortgeschrittenen Kundenprojekten Führung von kleineren bis mittleren Kundenprojekten über den kompletten Life Cycle von Auftragsannahme bis Kundenabnahme Anwendung des Deming Cycle in Bezug auf Termine, Kosten und Leistungserbringung Festlegung der Projektstrukturen und Entwurf des Strukturplans Festlegung und Vereinbarung von Arbeitspaketen, z.B. Definition des Lieferumfanges, Abgrenzung der Lieferungen, Festlegung der Zielkosten und Zieltermine, Definition und Festlegung von Bedingungen Erstellung und Abstimmung des Terminplans und Festlegung vertraglicher Eckpunkte Überprüfung von Zwischenergebnissen im Projektablauf anhand von Meilensteinen Erwirkung von Korrekturmaßnahmen und Abstimmung dieser mit der regionalen Vertriebsorganisation, Kunden, Vertragspartnern, Lieferanten und internen Fachstellen Anschließend Anpassung des Projektstands und -ablaufs Sicherstellung des Projektcontrollings zur Erreichung wirtschaftlicher Vorgaben Führung von Vertragspartnern in Bezug auf Schnittstellen, Termine und Leistungen Führen eines (ggfs. internationalen) Projektteams Mitwirkung bei der Entwicklung der Projektlandschaft inkl. Prozesse und verwendete PM-Tools Erfüllung von teamübergreifenden Aufgaben in Bezug auf IT und Software Qualifikationen – Was Wir Uns Wünschen Erfolgreich abgeschlossenes Studium im Bereich Maschinenbau oder Elektrotechnik oder vergleichbarer Studiengänge Mindestens vier Jahre einschlägige Berufserfahrung in einem ähnlichen industriellen Umfeld Erfahrung im Projektmanagement Nachgewiesene Kompetenz in der Führung und Steuerung interdisziplinärer Teams Freude am Prozessdenken und der Prozessentwicklung IT-Kenntnisse und Begeisterung für Software-Tools Bereitschaft zum Umgang mit Behörden und zur Arbeit unter strikten regulatorischen Rahmenbedingungen Erfahrung in der Zusammenarbeit mit internationalen Partnern bzw. im internationalen Umfeld Verhandlungssichere Deutsch- und Englischkenntnisse; weitere Fremdsprachen sind von Vorteil Ausgeprägtes bereichsübergreifendes, vernetztes Denken sowie Durchsetzungsstärke Selbstständige, strukturierte und zielorientierte Arbeitsweise verbunden mit hoher Organisationskompetenz Bereitschaft zu nationalen und internationalen Dienstreisen Warum Rolls-Royce Power Systems – Das Bieten Wir Ihnen Gesunde und faire Arbeitsbedingungen durch Tarifbindung (Metall- und Elektroindustrie) Betriebseigene Krankenkasse BKK MTU für unsere Mitarbeitenden und Familienangehörigen Umfangreiches betriebliches Gesundheitsmanagement inklusive Firmenfitnessprogramm (EGYM Wellpass) Attraktive betriebliche Altersvorsorge – Mit uns für das Alter sparen! Berufsunfähigkeitsversicherung – Absicherung für alle Fälle! Mobilitätsunterstützung im Alltag – JobTicket und Jobrad Corporate Benefits Programm – Attraktive Mitarbeiterrabatte auf zahlreiche starke Marken Wir sind ein Arbeitgeber, der sich für Chancengleichheit einsetzt. Wir setzen uns für die Entwicklung einer vielfältigen Belegschaft und eines integrativen Arbeitsumfelds ein. Wir glauben, dass Menschen mit unterschiedlichen Hintergründen und Kulturen uns unterschiedliche Perspektiven geben. Und je mehr Perspektiven wir haben, desto erfolgreicher werden wir sein. Durch den Aufbau einer Kultur des Respekts und der Wertschätzung geben wir jedem, der hier arbeitet, die Möglichkeit, sein volles Potenzial auszuschöpfen. Ihr Ansprechpartner Mirnes Jusic careers@ps.rolls-royce.com Hinweis: Bitte bewerben Sie sich ausschließlich online über unser Karriereportal. Bewerbungen auf anderen Kanälen (insb. auch E-Mail) können nicht berücksichtigt werden. Type of Contract Permanent Show more Show less Seniority level Not Applicable Employment type Full-time Industries Industrial …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "0032b6c7ca5dbe4a",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/junior-project-manager-customer-projects-m-w-d-at-rolls-royce-4502170001"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Junior Project Manager Customer Projects (m/w/d)",
+   "company": "Rolls-Royce Power Systems",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/junior-project-manager-customer-projects-m-w-d-at-rolls-royce-power-systems-4503200001",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "Stellenbeschreibung Aufgaben – Das erwartet Sie bei uns: Unterstützung der Senior Project Manager bei der Führung von umfangreichen, komplexen Kundenprojekten mit hohen Umsatzzielen über den kompletten Life Cycle von Auftragsannahme bis Kundenabnahme Nachhalten der Projektleitungsfunktion in fortgeschrittenen Kundenprojekten Führung von kleineren bis mittleren Kundenprojekten über den kompletten Life Cycle von Auftragsannahme bis Kundenabnahme Anwendung des Deming Cycle in Bezug auf Termine, Kosten und Leistungserbringung Festlegung der Projektstrukturen und Entwurf des Strukturplans Festlegung und Vereinbarung von Arbeitspaketen, z.B. Definition des Lieferumfanges, Abgrenzung der Lieferungen, Festlegung der Zielkosten und Zieltermine, Definition und Festlegung von Bedingungen Erstellung und Abstimmung des Terminplans und Festlegung vertraglicher Eckpunkte Überprüfung von Zwischenergebnissen im Projektablauf anhand von Meilensteinen Erwirkung von Korrekturmaßnahmen und Abstimmung dieser mit der regionalen Vertriebsorganisation, Kunden, Vertragspartnern, Lieferanten und internen Fachstellen Anschließend Anpassung des Projektstands und -ablaufs Sicherstellung des Projektcontrollings zur Erreichung wirtschaftlicher Vorgaben Führung von Vertragspartnern in Bezug auf Schnittstellen, Termine und Leistungen Führen eines (ggfs. internationalen) Projektteams Mitwirkung bei der Entwicklung der Projektlandschaft inkl. Prozesse und verwendete PM-Tools Erfüllung von teamübergreifenden Aufgaben in Bezug auf IT und Software Qualifikationen – Was wir uns wünschen: Erfolgreich abgeschlossenes Studium im Bereich Maschinenbau oder Elektrotechnik oder vergleichbarer Studiengänge Mindestens vier Jahre einschlägige Berufserfahrung in einem ähnlichen industriellen Umfeld Erfahrung im Projektmanagement Nachgewiesene Kompetenz in der Führung und Steuerung interdisziplinärer Teams Freude am Prozessdenken und der Prozessentwicklung IT-Kenntnisse und Begeisterung für Software-Tools Bereitschaft zum Umgang mit Behörden und zur Arbeit unter strikten regulatorischen Rahmenbedingungen Erfahrung in der Zusammenarbeit mit internationalen Partnern bzw. im internationalen Umfeld Verhandlungssichere Deutsch- und Englischkenntnisse; weitere Fremdsprachen sind von Vorteil Ausgeprägtes bereichsübergreifendes, vernetztes Denken sowie Durchsetzungsstärke Selbstständige, strukturierte und zielorientierte Arbeitsweise verbunden mit hoher Organisationskompetenz Bereitschaft zu nationalen und internationalen Dienstreisen Warum Rolls-Royce Power Systems – Das bieten wir Ihnen: Gesunde und faire Arbeitsbedingungen durch Tarifbindung (Metall- und Elektroindustrie) Betriebseigene Krankenkasse BKK MTU für unsere Mitarbeitenden und Familienangehörigen Umfangreiches betriebliches Gesundheitsmanagement inklusive Firmenfitnessprogramm (EGYM Wellpass) Attraktive betriebliche Altersvorsorge – Mit uns für das Alter sparen! Berufsunfähigkeitsversicherung – Absicherung für alle Fälle! Mobilitätsunterstützung im Alltag – JobTicket und Jobrad Corporate Benefits Programm – Attraktive Mitarbeiterrabatte auf zahlreiche starke Marken Wir sind ein Arbeitgeber, der sich für Chancengleichheit einsetzt. Wir setzen uns für die Entwicklung einer vielfältigen Belegschaft und eines integrativen Arbeitsumfelds ein. Wir glauben, dass Menschen mit unterschiedlichen Hintergründen und Kulturen uns unterschiedliche Perspektiven geben. Und je mehr Perspektiven wir haben, desto erfolgreicher werden wir sein. Durch den Aufbau einer Kultur des Respekts und der Wertschätzung geben wir jedem, der hier arbeitet, die Möglichkeit, sein volles Potenzial auszuschöpfen. Ihr Ansprechpartner Mirnes Jusic careers@ps.rolls-royce.com Hinweis: Bitte bewerben Sie sich ausschließlich online über unser Karriereportal. Bewerbungen auf anderen Kanälen (insb. auch E-Mail) können nicht berücksichtigt werden. Vertragsart Permanent Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Machinery …",
+   "extra": {
+    "seniority": "Mid-Senior level",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "c1998a6cf78ca8c4",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/junior-project-manager-customer-projects-m-w-d-at-rolls-royce-power-systems-4503200001"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Launch Manager Operations (m/w/d)",
+   "company": "Rolls-Royce",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/launch-manager-operations-m-w-d-at-rolls-royce-4502317974",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "2e1a1a54c64439be",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/launch-manager-operations-m-w-d-at-rolls-royce-4502317974"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Launch Manager Operations (m/w/d)",
+   "company": "Rolls-Royce Power Systems",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/launch-manager-operations-m-w-d-at-rolls-royce-power-systems-4503298912",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "Stellenbeschreibung Aufgaben – Das erwartet Sie bei uns: Steuerung von komplexen oder strategisch kritischen Anlaufprojekte end-to-end, Gesamtverantwortung für Zielerreichung und Eskalationen sowie bereichsübergreifende Entscheidungen auf Managementebene Gesamtplanung und Steuerung komplexer Anläufe parallel unter Berücksichtigung von Kapazitäten, Investitionen und globalen Lieferkettenabhängigkeiten Ganzheitliches Tracking des gesamten Projektes, kritischer Bauteile, Lieferanten und Montageprozesse bis hin zum Versand Früherkennung, Management und Eskalation kritischer Risiken entlang der gesamten Wertschöpfungskette (Lieferanten, Fertigungsreife, Qualität, Ressourcen) bis auf Managementebene Initiierung und Durchsetzung notwendiger Maßnahmen im Projekt, vor allem bei Termin- oder Qualitätsrisiken Managementgerechtes Reporting und KPI-basierte Steuerung Vorbereitung und sicheres Auftreten in Lenkungskreisen und Entscheidungsworkshops Führung standortübergreifender, interdisziplinärer Teams Sicherstellung einer nachhaltigen Übergabe an die Serienorganisation inklusive Lessons Learned und Prozessstabilität Festlegung realistischer Zusagen und verbindlicher Prioritäten Qualifikationen – Was wir uns wünschen: Studium im Bereich Maschinenbau, Wirtschaftsingenieurwesen oder technische BWL Ausgeprägtes systemisches Verständnis von Industrialisierung und Supply-Chain-Management Tiefes technisches und prozessuales Verständnis (inkl. Motoren-/Produktkenntnisse) Souveränes Auftreten in anspruchsvollen Entscheidungssituationen sowie im internationalen Umfeld, auf allen Hierachieebenen und gegenüber Kunden Fließende Englischkenntnisse und Routine in globaler Zusammenarbeit Projekterfahrung in den verschiedenen Bereichen (NPI, Kundenprojekte) Projekt- & Ressourcenplanung Risiko-, Eskalations- & Entscheidungsmanagement SAP-Kenntnisse (Auftragsverfolgung, Stücklisten, Fehlteilauswertung, Dispo) Stakeholder- & Schnittstellenmanagement und gute Kommunikationsfäigkeit Ownership, Durchsetzungsstärke & gutes Kundenmanagement Warum Rolls-Royce Power Systems – Das bieten wir Ihnen: Gesunde und faire Arbeitsbedingungen durch Tarifbindung (Metall- und Elektroindustrie) Betriebseigene Krankenkasse BKK MTU für unsere Mitarbeitenden und Familienangehörigen Umfangreiches betriebliches Gesundheitsmanagement inklusive Firmenfitnessprogramm (EGYM Wellpass) Attraktive betriebliche Altersvorsorge – Mit uns für das Alter sparen! Berufsunfähigkeitsversicherung – Absicherung für alle Fälle! Mobilitätsunterstützung im Alltag – JobTicket und Jobrad Corporate Benefits Programm – Attraktive Mitarbeiterrabatte auf zahlreiche starke Marken Wir sind ein Arbeitgeber, der sich für Chancengleichheit einsetzt. Wir setzen uns für die Entwicklung einer vielfältigen Belegschaft und eines integrativen Arbeitsumfelds ein. Wir glauben, dass Menschen mit unterschiedlichen Hintergründen und Kulturen uns unterschiedliche Perspektiven geben. Und je mehr Perspektiven wir haben, desto erfolgreicher werden wir sein. Durch den Aufbau einer Kultur des Respekts und der Wertschätzung geben wir jedem, der hier arbeitet, die Möglichkeit, sein volles Potenzial auszuschöpfen. Ihr Ansprechpartner Nora Voros careers@ps.rolls-royce.com Hinweis: Bitte bewerben Sie sich ausschließlich online über unser Karriereportal. Bewerbungen auf anderen Kanälen (insb. auch E-Mail) können nicht berücksichtigt werden. Vertragsart Permanent Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Machinery Manufacturing Referrals increase your chances of interviewing at Rolls-Royce Power Systems by 2x See who you know",
+   "extra": {
+    "seniority": "Mid-Senior level",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "8a48336098af863b",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/launch-manager-operations-m-w-d-at-rolls-royce-power-systems-4503298912"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Senior Project Manager (m/w/d) Corporate Strategy – Stationary/Data Center",
+   "company": "Rolls-Royce",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/senior-project-manager-m-w-d-corporate-strategy-%E2%80%93-stationary-data-center-at-rolls-royce-4501417782",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "9d7c186010636b3d",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/senior-project-manager-m-w-d-corporate-strategy-%E2%80%93-stationary-data-center-at-rolls-royce-4501417782"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Projectmanager (m/w/d) Cost Out Procurment",
+   "company": "Rolls-Royce Power Systems",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/projectmanager-m-w-d-cost-out-procurment-at-rolls-royce-power-systems-4503094231",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "9a17152fb232e58c",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/projectmanager-m-w-d-cost-out-procurment-at-rolls-royce-power-systems-4503094231"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Projektleiter",
+   "company": "SWISS FUTURE FARM",
+   "location": "Aadorf, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-at-swiss-future-farm-4503443416",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "Bei Interesse über Chat oder Mail melden. Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Farming Referrals increase your chances of interviewing at SWISS FUTURE FARM by 2x See who you know",
+   "extra": {
+    "seniority": "Mid-Senior level",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "9b66ba99cfd1842a",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-at-swiss-future-farm-4503443416"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Senior Projektleiter/in Immobilienmanagement",
+   "company": "thurmed Immobilien AG",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/senior-projektleiter-in-immobilienmanagement-at-thurmed-immobilien-ag-4503233902",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "14e25f21b5f0a194",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/senior-projektleiter-in-immobilienmanagement-at-thurmed-immobilien-ag-4503233902"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Projektleiter HLK für Lüftungsanlagen (m/w/d)",
+   "company": "Rocken®",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-hlk-fu%CC%88r-lu%CC%88ftungsanlagen-m-w-d-at-rocken%C2%AE-4502123619",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "0ffcf9a852f713b2",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-hlk-fu%CC%88r-lu%CC%88ftungsanlagen-m-w-d-at-rocken%C2%AE-4502123619"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Projektleiter Infrastrukturbau (m/w/d)",
+   "company": "Rocken®",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-infrastrukturbau-m-w-d-at-rocken%C2%AE-4502175547",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "702277a656cfed90",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-infrastrukturbau-m-w-d-at-rocken%C2%AE-4502175547"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Sachbearbeiter Vertrags- und Vergütungswesen (m/w/d)",
+   "company": "Landratsamt Bodenseekreis",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/sachbearbeiter-vertrags-und-verg%C3%BCtungswesen-m-w-d-at-landratsamt-bodenseekreis-4503298132",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "04108415828c0c86",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/sachbearbeiter-vertrags-und-verg%C3%BCtungswesen-m-w-d-at-landratsamt-bodenseekreis-4503298132"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Sustainability Manager (m/w/d)",
+   "company": "Rolls-Royce",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/sustainability-manager-m-w-d-at-rolls-royce-4501425439",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "623e016d071765f3",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/sustainability-manager-m-w-d-at-rolls-royce-4501425439"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Fachverantwortliche / Fachverantwortlicher Pflege 80-100 %",
+   "company": "Psychiatrie St.Gallen",
+   "location": "Wil, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/fachverantwortliche-fachverantwortlicher-pflege-80-100-%25-at-psychiatrie-st-gallen-4503052711",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "e61dc82853f1301b",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/fachverantwortliche-fachverantwortlicher-pflege-80-100-%25-at-psychiatrie-st-gallen-4503052711"
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Kriminalistični inšpektor specialist SKP (šifra DM 72497) v Policijski upravi Maribor, Sektorju kriminalistične policije, Oddelku za gospodarsko kriminaliteto, Skupini za finančno kriminaliteto.",
+   "company": "Vlada Republike Slovenije",
+   "location": "Münsterlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/kriminalisti%C4%8Dni-in%C5%A1pektor-specialist-skp-%C5%A1ifra-dm-72497-v-policijski-upravi-maribor-sektorju-kriminalisti%C4%8Dne-policije-oddelku-za-gospodarsko-kriminaliteto-skupini-za-finan%C4%8Dno-kriminaliteto-at-vlada-republike-slovenije-4502128271",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "735af5b3e47b1e74",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/kriminalisti%C4%8Dni-in%C5%A1pektor-specialist-skp-%C5%A1ifra-dm-72497-v-policijski-upravi-maribor-sektorju-kriminalisti%C4%8Dne-policije-oddelku-za-gospodarsko-kriminaliteto-skupini-za-finan%C4%8Dno-kriminaliteto-at-vlada-republike-slovenije-4502128271"
+   },
+   "first_seen": "2026-12-17"
+  }
+ ]
+}
