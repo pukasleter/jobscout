@@ -1,0 +1,1467 @@
+{
+ "generated_at": "2026-12-18T06:46:02+00:00",
+ "stats": {
+  "raw_per_source": {
+   "arbeitsagentur": 214,
+   "google_jobs": "deaktiviert",
+   "linkedin": 250,
+   "jobroom": 26
+  },
+  "excluded": 323,
+  "unique": 150,
+  "new": 60,
+  "carried_over": 0
+ },
+ "errors": {},
+ "jobs": [
+  {
+   "title": "von Mitarbeiter (m/w/d) Lohn- und Gehaltsabrechnung",
+   "company": "Schmieder GmbH Unternehmensberatung",
+   "location": "88212 Ravensburg, Württemberg",
+   "country": "DE",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14418-49422-1808360-0-S",
+   "posted": null,
+   "salary": null,
+   "via": null,
+   "description": "Schmieder bringt seit über 40 Jahren die richtigen Menschen in die richtigen Firmen. Nur eine Bewerbung reicht, um von unserem großen Netzwerk zu profitieren. Wir begleiten Sie 100 % kostenfrei auf dem Weg zu Ihrem Traumjob in der Region Bodensee-Oberschwaben.\nIm Rahmen einer direkten Festanstellung suchen wir für unseren Kunden im Raum Ravensburg einen Mitarbeiter (m/w/d) im Bereich der Lohn- und Gehaltsabrechnung in Voll- oder Teilzeit ab 20 Stunden pro Woche. Ref. 49422\nAufgaben\n- Erstellung und Kontrolle der laufenden Lohn- und Gehaltsabrechnungen für unterschiedliche Mandanten mit verschiedenen Branchenprofilen\n- Pflege der abrechnungsrelevanten Personalstammdaten inklusive Eintritt, Austritt und Änderungen im Beschäftigungsverhältnis\n- Bearbeitung von Meldungen an Sozialversicherungsträger und Finanzverwaltung sowie Überwachung von Fristen und Terminen\n- Erstellung von Auswertungen und Reports zur Lohnbuchhaltung für Mandanten und interne Verwendung in der Kanzlei\n- Kommunikation mit Mandanten zu lohnrelevanten Fragestellungen sowie Einholung und Klärung fehlender Informationen\n- Unterstützung bei der Vorbereitung und Begleitung von Lohnsteuer und Sozialversicherungsprüfungen der Mandanten\n- Anwendung der aktuellen gesetzlichen Regelungen im Lohnsteuer und Sozialversicherungsrecht im Rahmen der laufenden Abrechnung\nAnforderungen\n- Erfolgreich abgeschlossene kaufmännische Ausbildung, beispielsweise als Steuerfachangestellter (m/w/d), Industriekaufmann (m/w/d), Bürokaufmann (m/w/d)\n- Erste Erfahrungen in der Entgeltabrechnung, im Personalwesen, als Lohnbuchhalter (m/w/d) oder als Personalsachbearbeiter (m/w/d) von Vorteil\n- Für Quereinsteiger mit Bereitschaft zur intensiven Einarbeitung in der Lohnabrechnung geeignet\n- Souveräner Umgang mit gängigen Office Anwendungen sowie Offenheit gegenüber spezialisierter Lohnabrechnungssoftware und digitalen Prozessen\n- Ausgeprägtes Zahlenverständnis, strukturierte Arbeitsweise und Freude an präziser, verlässlicher Abrechnungstätigkeit\n- Hohe Lernbereitschaft und Motivation, sich in Lohnsteuerrecht und Sozialversicherungsrecht einzuarbeiten und neues Fachwissen anzuwenden\nBenefits\n- Angebot langfristig angelegter Arbeitsverhältnisse mit attraktiver Vergütung in einem von Respekt und Vertrauen geprägten Betriebsklima\n- Förderung der persönlichen und beruflichen Entwicklung durch Unterstützung bei Fachabschlüssen sowie berufsbegleitenden Qualifizierungen\n- Möglichkeit individueller Arbeitszeitmodelle mit Optionen wie Teilzeit oder anteiligem Arbeiten im Home Office zur besseren Vereinbarkeit von Beruf und Privatleben\n- Bereitstellung einer betrieblichen Altersversorgung zur finanziellen Absicherung im Ruhestand als ergänzende Säule zur gesetzlichen Rente\n- Start in ein kollegiales Team mit gelebter wertschätzender Zusammenarbeit und gegenseitiger Unterstützung im Arbeitsalltag\n- Kontinuierliche Fort und Weiterbildung mit Fokus auf lebenslanges Lernen und fachliche Weiterentwicklung im Bereich Entgeltabrechnung\n- Option auf ein Dienstrad als steuerfreies Gehaltsextra sowie mögliche Fahrtkostenzuschüsse bei längeren Anfahrtswegen mit dem Auto\n- Angebote zur Gesundheitsförderung wie gemeinsame Aktivitäten von Bewegung bis Sportereignissen zur Stärkung des Teamzusammenhalts\n- Regelmäßige Firmenevents von Sommerfest über Weihnachtsfeier bis zu gemeinsamen Aktivitäten nach Feierabend zur Pflege eines positiven Miteinanders\nHaben wir Ihr Interesse geweckt? Dann bewerben Sie sich schnell, diskret und ausschließlich über unser Bewerbungsportal unter www.jobs.schmieder-personal.de/49422\nBei weiteren Fragen freut sich Frau Dilger auf ein persönliches Gespräch unter 07502 9449-242.",
+   "extra": {
+    "refnr": "14418-49422-1808360-0-S",
+    "query": "Lohnbuchhaltung Teilzeit",
+    "befristung": null,
+    "arbeitszeit": null
+   },
+   "id": "1c19e7b04fb5c9ee",
+   "sources": [
+    "arbeitsagentur"
+   ],
+   "links": {
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14418-49422-1808360-0-S"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Financial Accountant (m/w/d)",
+   "company": "KUMAVISION DMS GmbH",
+   "location": "Markdorf, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/financial-accountant-m-w-d-at-kumavision-dms-gmbh-4502050280",
+   "posted": "2026-12-18",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "0d664b1f8ad425ba",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/financial-accountant-m-w-d-at-kumavision-dms-gmbh-4502050280"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "HR-Sachbearbeiter:in (40%) mit Bereitschaft zur Unterstützung in Buchhaltung & Geschäftsassistenz",
+   "company": "Eurofins",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/hr-sachbearbeiter-in-40%25-mit-bereitschaft-zur-unterst%C3%BCtzung-in-buchhaltung-gesch%C3%A4ftsassistenz-at-eurofins-4503484107",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "998c7675f793186a",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/hr-sachbearbeiter-in-40%25-mit-bereitschaft-zur-unterst%C3%BCtzung-in-buchhaltung-gesch%C3%A4ftsassistenz-at-eurofins-4503484107"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Sachbearbeiter Buchhaltung (m/w/d)",
+   "company": "Rocken®",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-buchhaltung-m-w-d-at-rocken%C2%AE-4502474144",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "0b5b64ddb5ee5e03",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-buchhaltung-m-w-d-at-rocken%C2%AE-4502474144"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Spezialist:in Auftragsabwicklung 60 % m/f/d (auch Quereinsteiger:innen willkommen)",
+   "company": "ABB",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/spezialist-in-auftragsabwicklung-60-%25-m-f-d-auch-quereinsteiger-innen-willkommen-at-abb-4502447128",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "Bei ABB unterstützen wir Industrien dabei, effizienter und sauberer zu arbeiten – und jede einzelne Person trägt hier dazu bei. Wir bieten allen Mitarbeitenden die Möglichkeit, Verantwortung zu übernehmen und die eigene Entwicklung aktiv voranzutreiben. Gemeinsam entstehen Lösungen, auf die alle stolz sein können. Wir suchen engagierte Talente, um gemeinsam die Welt voranzutreiben. Diese Position Berichtet An Customer Care Leader AT, CH, PL, CZ, SK __ In dieser Funktion unterstützen Sie Kundinnen und Kunden bei Fragen zu Bestellungen und Zahlungen. Dabei tragen Sie dazu bei, die festgelegten Ziele für Servicequalität, betriebliche Effizienz und Kundenzufriedenheit zu erreichen. Zudem behalten Sie den Fortschritt im Blick und setzen bei Bedarf Verbesserungsmassnahmen um, um die vereinbarten Ziele zu unterstützen. Das Arbeitsmodell Für Diese Funktion Ist Es handelt sich um eine Teilzeitstelle mit einem Pensum von 60 %. Die Arbeitszeiten sind von Montag bis Freitag, hauptsächlich am Vormittag. Ein ganzer Arbeitstag pro Woche ist ebenfalls vorgesehen. Diese Funktion ist Teil der B&R Industrie-Automation AG in Frauenfeld. Zu Ihren Hauptaufgaben Gehören Auftrags- und Angebotsmanagement Sie bearbeiten Kundenaufträge sowie Retouren- und Reparaturaufträge in SAP, erstellen Angebote und bearbeiten Rechnungen. So stellen Sie eine korrekte und fristgerechte Lieferung der Produkte sicher. Terminplanung und Koordination Sie überwachen Liefertermine und Zeitpläne, koordinieren Transportlogistik und erforderliche Formalitäten und fungieren als Schnittstelle zu unserem Produktionsstandort in Österreich. Kommunikation mit Kundinnen und Kunden sowie weiteren Ansprechpersonen Sie sind die erste Anlaufstelle für Fragen und Bestellungen von Kundinnen und Kunden. Sie kümmern sich um die Bearbeitung ihrer Anliegen per Telefon und E-Mail auf Deutsch, Englisch und Französisch. Administration von Kundenschulungen Sie organisieren und koordinieren Kundenschulungen in Frauenfeld und Biel. Dazu gehören die Korrespondenz mit Kundinnen und Kunden, die Auftragsbearbeitung und damit verbundene administrative Aufgaben. Das Bringen Sie Mit Eine kaufmännische Ausbildung oder ein technisches Studium mit zusätzlicher kaufmännischer Weiterbildung. Auch Bewerbende aus anderen Berufsfeldern sind willkommen. Erfahrung mit SAP R/3 (Module SD und MM) sowie Microsoft Office 365. Sicherheit in der Kommunikation auf Deutsch und Englisch; Französischkenntnisse sind von Vorteil. Eine freundliche, aufgeschlossene und serviceorientierte Persönlichkeit, Freude an der Unterstützung von Kundinnen und Kunden und die Bereitschaft, Neues zu lernen. Eine Arbeitsberechtigung für die Schweiz. Das Bieten Wir Attraktive Ferienansprüche, Elternurlaub und weitere bezahlte Abwesenheiten. Möglichkeiten, Ihre Fähigkeiten weiterzuentwickeln, Ihre Fachkenntnisse auszubauen und Ihre berufliche Laufbahn voranzubringen. Die Möglichkeit, zu innovativen Technologien und Projekten beizutragen. Ein unterstützendes und inklusives Team, in dem Zusammenarbeit, gegenseitiger Respekt und Wissensaustausch geschätzt werden. Mehr Über Uns Die Division Machine Automation (B&R) bietet intelligente, offene und adaptive Lösungen, die den Wandel hin zu einer produktiveren und nachhaltigeren Zukunft vorantreiben. Seit mehr als 45 Jahren unterstützen wir Maschinenbauunternehmen und Endkundinnen und Endkunden in allen Branchen dabei, innovative Automatisierungslösungen umzusetzen, die Effizienz, Flexibilität und Leistungsfähigkeit ihrer Maschinen und Anwendungen verbessern. Unser umfassendes Portfolio reicht von Track-Technologie und Motion Control über Bildverarbeitungssysteme, Robotik und Software bis hin zu Dienstleistungen. Gemeinsam mit unseren Kundinnen und Kunden entwickeln wir integrierte Lösungen, die ihnen in einer sich rasch wandelnden Industrielandschaft einen klaren Wettbewerbsvorteil verschaffen. Dieser Rekrutierungsprozess wird von Ceren Özen, Teamleiterin Talent Acquisition Schweiz, geleitet. Die …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "1707bb2eef591eb9",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/spezialist-in-auftragsabwicklung-60-%25-m-f-d-auch-quereinsteiger-innen-willkommen-at-abb-4502447128"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Assistent:in Departementsleitung 50 %",
+   "company": "Equal.Jobs",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/assistent-in-departementsleitung-50-%25-at-equal-jobs-4503456194",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "b9c460fc0ee531a4",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/assistent-in-departementsleitung-50-%25-at-equal-jobs-4503456194"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Sachbearbeiter Finanzen (w/m/d) Teilzeit",
+   "company": "Helvetia Schweiz",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-finanzen-w-m-d-teilzeit-at-helvetia-schweiz-4503496126",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "8bcd757ad1002470",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-finanzen-w-m-d-teilzeit-at-helvetia-schweiz-4503496126"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Sachbearbeiter/in Finanzen (m/w/d)",
+   "company": "Rocken®",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-finanzen-m-w-d-at-rocken%C2%AE-4502475114",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "7169f42080db8ec1",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-finanzen-m-w-d-at-rocken%C2%AE-4502475114"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Sachbearbeiter:in Rechnungswesen (m/w/d)",
+   "company": "Rocken®",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-rechnungswesen-m-w-d-at-rocken%C2%AE-4502460590",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "52a4c8746519a752",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-rechnungswesen-m-w-d-at-rocken%C2%AE-4502460590"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Payroll Experte (a)",
+   "company": "OBT AG",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/payroll-experte-a-at-obt-ag-4489739480",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "1eabd5cf7e201f86",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/payroll-experte-a-at-obt-ag-4489739480"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Projektassistenz Gesamtleister",
+   "company": "Rhomberg Bau Gruppe",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektassistenz-gesamtleister-at-rhomberg-bau-gruppe-4501672413",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "1e7dc02b3230bcfc",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektassistenz-gesamtleister-at-rhomberg-bau-gruppe-4501672413"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Technische/r Sachbearbeiter/in",
+   "company": "TERRA Gartenbau AG",
+   "location": "Gossau, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/technische-r-sachbearbeiter-in-at-terra-gartenbau-ag-4503938897",
+   "posted": "2026-12-18",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "a4d9d89ecfc7b3d3",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/technische-r-sachbearbeiter-in-at-terra-gartenbau-ag-4503938897"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Leiter Payroll (m/w/d)",
+   "company": "Rocken®",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/leiter-payroll-m-w-d-at-rocken%C2%AE-4502454750",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "8bab2bbc9f390334",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/leiter-payroll-m-w-d-at-rocken%C2%AE-4502454750"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Solution Manager - Simulation Solutions (w/m/d)",
+   "company": "HENSOLDT",
+   "location": "Immenstaad, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/solution-manager-simulation-solutions-w-m-d-at-hensoldt-4503904689",
+   "posted": "2026-12-18",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "ad12b7a59e9f8d6e",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/solution-manager-simulation-solutions-w-m-d-at-hensoldt-4503904689"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Projektleiter Gebäude - Infrastruktur, HLKS",
+   "company": "VAT GROUP",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-geb%C3%A4ude-infrastruktur-hlks-at-vat-group-4476748489",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "Über VAT Group Bei der VAT verändern wir die Welt mit Vakuumlösungen. Als weltweit führende Anbieterin von Hochleistungs-Vakuumventilen treiben wir seit über 60 Jahren Innovationen voran. Mit über 3.200 Mitarbeitenden weltweit agieren wir von unserem Hauptsitz in Haag (Schweiz) aus und betreiben Produktionsstandorte in der Schweiz, Malaysia und Rumänien sowie Vertriebs - und Servicezentren rund um den Globus. Unsere Leidenschaft für Integrität, Teamarbeit, Kundenorientierung und Innovation leitet uns – immer gemeinsam als #oneVAT. Bei uns wirst du Teil eines engagierten, internationalen Teams, in dem deine Stimme zählt, deine Ideen etwas bewegen und du dich beruflich weiterentwickeln kannst. Zweck der Rolle Der Project Manager Facility verantwortet die Planung, Steuerung und Umsetzung von Neubau-, Umbau- und Infrastrukturprojekten am Standort Haag. Durch die Koordination interner und externer Projektbeteiligter sowie die Sicherstellung von Termin-, Kosten- und Qualitätszielen trägt die Position zur nachhaltigen Weiterentwicklung der Betriebsinfrastruktur bei. Verantwortlichkeiten Betreuen und koordinieren von Neubau- und Umbauprojekten am Standort. Entwickeln, planen und steuern von Infrastrukturprojekten inklusive Bauleitung, Kostenplanung und Controlling. Konzipieren und weiterentwickeln von HLKS-Projekten in Zusammenarbeit mit internen Stakeholdern. Erstellen von Konzeptentwürfen sowie Koordinieren der Planung mit externen Fachplanern. Begleiten von Baugenehmigungsverfahren in Zusammenarbeit mit externen Planungsbüros. Planen und koordinieren von Bauterminen unter Berücksichtigung betrieblicher Anforderungen und Projektziele. Steuern und koordinieren der Gewerke Bau, HLKS, Elektro, MSR, Reinraumtechnik und Brandschutz. Durchführen von Ausschreibungen und Mitwirken bei Vergabeprozessen gemeinsam mit dem zentralen Einkauf. Überwachen der Bauausführung hinsichtlich Termine, Kosten und Qualität. Organisieren von Abnahmen, Bearbeiten von Mängeln und Sicherstellen der erfolgreichen Übergabe an die Nutzer. Übernehmen von Pikettdiensten für technische Alarme und Notfälle im Team. Qualifikationen Abgeschlossene technische Ausbildung, beispielsweise als Installateur EFZ, HLKS-Planer, im Maschinenbau oder in einer vergleichbaren Fachrichtung. Weiterbildung im Bereich Gebäudetechnik oder einer verwandten Disziplin. Gute Deutsch- und Englischkenntnisse in Wort und Schrift. Bereitschaft zur kontinuierlichen fachlichen Weiterbildung. Mehrjährige Berufserfahrung in der Gebäude-, Bau- oder Infrastrukturtechnik. Erfahrung in der Planung, Steuerung und Umsetzung technischer Projekte. Ausgeprägte analytische und konzeptionelle Fähigkeiten sowie Freude an der Entwicklung neuer Lösungen. Durchsetzungsvermögen, Verhandlungsgeschick sowie eine strukturierte und zielorientierte Arbeitsweise. Hohe Flexibilität, Offenheit für neue Herausforderungen und ausgeprägte Dienstleistungsorientierung. Sehr gute Kommunikations- und Koordinationsfähigkeiten im Umgang mit unterschiedlichen Stakeholdern. Unser Engagement für Inklusion, Fairness und Chancengleichheit Wir glauben an sinnstiftende Karrieren, kontinuierliches Lernen und gleiche Chancen für alle - als Grundlage für Innovation und Erfolg. Wir begrüssen Bewerbungen von Menschen mit unterschiedlichsten Hintergründen und fördern ein inklusives und respektvolles Arbeitsumfeld. Bei Bedenken steht unser Compliance-Kanal auf unserer Website zur Verfügung. Alle Meldungen werden streng vertraulich und gemäss unserem Code of Conduct behandelt. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Semiconductor Manufacturing Referrals increase your chances of interviewing at VAT GROUP by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "a0b9331c4e73dd31",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-geb%C3%A4ude-infrastruktur-hlks-at-vat-group-4476748489"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Projektleiter/in Sanitär",
+   "company": "Steger AG",
+   "location": "Aadorf, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-in-sanit%C3%A4r-at-steger-ag-4503494884",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "Über uns Wir sind ein wachstumsorientiertes, dynamisches Unternehmen in der Heizungs-, Lüftungs- und Sanitärbranche. Unser Team arbeitet mit Leidenschaft und Know-how an nachhaltigen Lösungen für unsere Kunden. Zur Verstärkung suchen wir per sofort oder nach Vereinbarung eine engagierte Persönlichkeit als Projektleiter/in Sanitär Deine Aufgaben Umsetzen und Realisieren von Sanitärprojekten Führen und organisieren der zugewiesenen Projekte Mitarbeit im Planungs- und Umsetzungsprozess Sicherstellen der QM-Abläufe Das bringst du mit Abgeschlossene Ausbildung im Sanitärbereich selbständig und zuverlässig im Projektmanagement Kundenorientierte, verantwortungsbewusste und flexible Persönlichkeit Freude am selbstständigen Arbeiten und am Kontakt mit Menschen Darauf kannst du dich freuen Eine zukunftssichere und entwicklungsfähige Stelle mit viel Gestaltungsspielraum 4-Tage-Woche und attraktive Anstellungsbedingungen Leistungsorientierte Entlöhnung und faire Sozialleistungen Ein motiviertes Team und ein wertschätzendes, modernes Arbeitsumfeld Möglichkeit zur Weiterbildung und persönlicher Entwicklung Interessiert? Für telefonische Vorausauskünfte und als Adresse für Ihre Bewerbungsunterlagen ist Frau Gianna Berger Ihre Ansprechpartnerin. Steger AG Wiesentalstr. 34 8355 Aadorf Telefon 052 368 81 29 info@steger.ag www.steger.ag Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Construction Referrals increase your chances of interviewing at Steger AG by 2x See who you know",
+   "extra": {
+    "seniority": "Mid-Senior level",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "6331252300af58ee",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-in-sanit%C3%A4r-at-steger-ag-4503494884"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Business- & Prozessanalyst (m/w) 100%",
+   "company": "Debrunner Koenig AG",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/business-prozessanalyst-m-w-100%25-at-debrunner-koenig-ag-4502014579",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "Ihre Aufgaben Analyse von Geschäftsprozessen und Bewertung von KI-, Automatisierungs- und Digitalisierungspotenzialen Sparringspartner der Fachbereiche für Digitalisierung, KI und Automatisierung Technische Projektleitung von der Idee bis zum produktiven Einsatz Steuerung externer Lösungspartner sowie Koordination von Tests, Releases und Rollouts Begleitung der Einführung mit Schulungen sowie fachliche Verantwortung für die eingeführten Lösungen Ihre Qualitäten Abgeschlossenes Studium (FH/Uni/HF) in Wirtschaftsinformatik, Betriebswirtschaft oder vergleichbarer Fachrichtung Mehrjährige Erfahrung in Business Analyse, Prozessmanagement oder Digitalisierungsprojekten Praxis mit KI- und Automatisierungslösungen (z. B. Generative AI, Power Automate) sowie agilen Methoden (Scrum, Jira) Kommunikationsstarke, pragmatische Persönlichkeit mit dem Willen, Ideen in messbare Resultate zu verwandeln Sehr gute Deutsch- und gute Englischkenntnisse, Französisch von Vorteil Unser Angebot Schlüsselrolle beim Aufbau und der Mitgestaltung des neuen Teams Innovation & KI Spannende Aufgaben in einem Unternehmen mit Tradition und digitalem Spirit Attraktive Anstellungsbedingungen, berufliche Weiterentwicklung und eine werteorientierte Unternehmenskultur (Zusammenarbeit, Exzellenz, Verantwortung) Weitere Auskünfte über die Stelle Manuel Hutter Leiter E-Business-Plattform +41 58 235 01 90 Show more Show less Seniority level Not Applicable Employment type Full-time Industries Building Materials Referrals increase your chances of interviewing at Debrunner Koenig AG by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "f4dece7405de5651",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/business-prozessanalyst-m-w-100%25-at-debrunner-koenig-ag-4502014579"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Projektleiter Holzbau 100% (a)",
+   "company": "PMS SCHÖNENBERGER AG",
+   "location": "Mosnang, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-holzbau-100%25-a-at-pms-sch%C3%B6nenberger-ag-4471479914",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "Dein Handwerk. Deine Projekte. Deine Verantwortung. Die Wohlgensinger AG in Mosnang ist ein etabliertes Holzbau- und Schreinereiunternehmen mit rund 50 Mitarbeitenden. Das regional verankerte Unternehmen steht für qualitativ hochwertigen Holzbau, moderne Arbeitsweisen und eine familiäre Unternehmenskultur. In ihrem Auftrag suchen wir einen engagierten und selbständigen Projektleiter Holzbau 100% (a). Aufgaben In dieser vielseitigen Funktion betreust du mehrere Holzbauprojekte gleichzeitig und übernimmst dafür die ganzheitliche Verantwortung. Dabei arbeitest du eng mit den internen Teams und allen am Projekt beteiligten Ansprechpartnern zusammen. Selbständige Planung und Abwicklung der Holzbauprojekte vom Auftragseingang bis zur Abrechnung Erstellen von Werk- und Detailplänen sowie Arbeitsvorbereitung und projektbezogene Materialbestellungen Koordination mit Bauherren, Architekten, Handwerkern und internen Holzbauteams sowie Planung des benötigten Personaleinsatzes Ausmass und Aufnahmen vor Ort sowie Sicherstellung einer termin-, kosten- und qualitätsgerechten Projektabwicklung Anforderungen Du bist im Holzbau zuhause, verfügst über ein fundiertes Fachwissen und möchtest deine Erfahrung in einer verantwortungsvollen Projektleitungsfunktion einbringen. Dabei zählen neben deiner fachlichen Qualifikation insbesondere Selbständigkeit, Verlässlichkeit und echte Begeisterung für den Holzbau. Abgeschlossene Ausbildung als Zimmermann/Zimmerin EFZ mit Weiterbildung zum Holzbaupolier, Techniker HF oder einer vergleichbaren Qualifikation Erfahrung in der Abwicklung von Holzbauprojekten Technisches Verständnis, eine sorgfältige und lösungsorientierte Arbeitsweise sowie Sicherheit im Umgang mit digitalen Arbeitsmitteln Ehrliche, vertrauensvolle und teamorientierte Persönlichkeit mit Freude am Kontakt zu Kunden, Architekten und weiteren Projektbeteiligten Dich erwartet ein familiäres und bodenständiges Arbeitsumfeld, in dem Vertrauen, Teamgeist und gegenseitige Wertschätzung gelebt werden. Wenn du mit Leidenschaft im Holzbau tätig bist, gerne Verantwortung übernimmst und dich in einem starken Team einbringen möchtest, freuen wir uns auf deine Bewerbung und darauf, dich persönlich kennenzulernen. Kontakt Roman Hächler roman.haechler@pms-schoenenberger.com | Tel. +41 71 227 24 49 Referenz - 4022 Show more Show less Seniority level Associate Employment type Full-time Industries Construction Referrals increase your chances of interviewing at PMS SCHÖNENBERGER AG by 2x See who you know",
+   "extra": {
+    "seniority": "Associate",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "b245d2a88ff29e3e",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-holzbau-100%25-a-at-pms-sch%C3%B6nenberger-ag-4471479914"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Agenturleiter:in Multimedia Production (60-100%)",
+   "company": "SBW Haus des Lernens AG",
+   "location": "Winkeln, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/agenturleiter-in-multimedia-production-60-100%25-at-sbw-haus-des-lernens-ag-4503735074",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "SBW Haus des Lernens Stellenangebote Karriere Agenturleiter:in Multimedia Production (60-100%) 01.07.2027 Mediamatik Sport Bogenstrasse 7 9000 St. Gallen Online bewerben PDF Runterladen Die SBW Haus des Lernens AG ist ein international tätiger Bildungsanbieter. Am Standort SBW Mediamatik Sport St. Gallen profitieren junge Sporttalente von einem sportfördernden, flexiblen und persönlichen Bildungskonzept, das ihre individuellen Leidenschaften in den Mittelpunkt stellt. Der Standort nahm im August 2025 mit dem ersten Lehrgang seinen Betrieb auf und befindet sich derzeit im Aufbau. Eine Agentur, ein leeres Whiteboard und Lernende, die loslegen wollen. In der SBW Mediamatik Sport setzen Lernende echte Aufträge um, für Kunden und für die SBW Gruppe. Jetzt fehlen nur noch Sie. Die Stelle als Agenturleitung Multimedia Production ist vielseitig. Sie verantworten das Aushängeschild unseres Lehrgangs Mediamatik Sport und zeigen externen Unternehmen, was multimediale Sporttalente leisten. Was Sie bei uns machen Sie bauen die Agentur auf: Profil, Angebot, Preise und Abläufe Sie akquirieren neue Aufträge und betreuen Kunden Sie setzen interne Aufträge der SBW Gruppe und externe Kundenaufträge mit Lernenden und “Young Talents” um: Sie planen, coachen und sorgen dafür, dass die Qualität stimmt Sie stellen den Beruf und die SBW bei potenziellen Partnerbetrieben vor und zeigen, wo Mediamatiker:innen den Unterschied machen Sie betreuen das Partnernetzwerk der SBW Mediamatik Sport und Sie arbeiten eng mit Standortleitung, SBW Marketing und Partnerbetrieben zusammen Sie passen zu uns, wenn Sie … gern zwischen Rollen springen: vormittags beim Kunden, mittags Briefing mit Lernenden, nachmittags Feedback zum Rohschnitt Sie schon in Agentur, Marketing oder Content-Produktion gearbeitet haben, mit Kunden- und Projektverantwortung Sie das Multimedia Production Handwerk kennen und gute Arbeit sofort erkennen Sie eigenverantwortlich Strukturen bauen, die Selbstorganisation fördern. Sie Partner und andere Personen für sich gewinnen können. Sie Lust haben, Jugendliche an echten Aufträgen wachsen zu lassen Sie den Berufsbildnerkurs haben oder ihn machen wollen Was Sie erwartet Gestaltungsspielraum und Ihre eigene “Firma”, aber mit einer starken Gruppe im Rücken Lernende, die (meistens) Lust auf echte Projekte haben Das Netzwerk der SBW Gruppe, seit 1980 in der Bildung Ein Team mit kurzen Wegen, das Ideen ausprobiert Klingt nach Ihnen? Dann zeigen Sie uns, was Sie gemacht haben, gern mit Portfolio oder Link. Wir freuen uns über Ihre Bewerbung mit dem Formular unten an Kim Migliore, Co-Standortleitung. Fragen beantwortet Ihnen gern Kim Migliore, Telefon +41 71 544 20 80 «Wage, wovon du träumst»: Das gilt bei uns für die Lernenden und für das Team. Benefits Moderne Arbeitsformen Gestalte deinen Arbeitsplatz möglichst frei. Familiäres Arbeitsumfeld Trage auch du zum Zusammenhalt bei. Mitbestimmung Bringe deine mutigen Ideen ein. Personalentwicklung Verfolge deine persönlichen Träume. Innovatives Bildungsverständnis Brenne mit uns für die Bildung von morgen. Gesundheitsmanagement Öffne dich neuen gesunden Gewohnheiten. Gleich bewerben als Agenturleiter:in Multimedia Production Herr Frau Pflichtfeld Vorname * Pflichtfeld Nachname * Telefon Pflichtfeld E-Mail-Adresse * Adresse Pflichtfeld PLZ / Ort * Pflichtfeld Nachricht * Pflichtfeld CV (PDF, DOC, DOCX, ZIP)* Pflichtfeld Motivationsschreiben (pdf,doc,docx,zip)* Pflichtfeld Zeugnisse (PDF, DOC, DOCX, ZIP)* Pflichtfeld Sicherheitsfrage* Bitte rechnen Sie 9 plus 6. Do not fill in this field Show more Show less Seniority level Not Applicable Employment type Part-time Industries Education Administration Programs Referrals increase your chances of interviewing at SBW Haus des Lernens AG by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "254ebc79d2a3845d",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/agenturleiter-in-multimedia-production-60-100%25-at-sbw-haus-des-lernens-ag-4503735074"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "ERP Consultant (m/w/d)",
+   "company": "GUS Group",
+   "location": "St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/erp-consultant-m-w-d-at-gus-group-4503727238",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "0003789a1da43670",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/erp-consultant-m-w-d-at-gus-group-4503727238"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Infrastruktur Projektleiter (m/w/d)",
+   "company": "Rocken®",
+   "location": "Herisau, Appenzell Outer-Rhoden, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/infrastruktur-projektleiter-m-w-d-at-rocken%C2%AE-4502406808",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "520387f730871e26",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/infrastruktur-projektleiter-m-w-d-at-rocken%C2%AE-4502406808"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Bildungsverantwortliche Pflege (70-90%) (m/w/d)",
+   "company": "Rocken®",
+   "location": "Fischingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/bildungsverantwortliche-pflege-70-90%25-m-w-d-at-rocken%C2%AE-4502464410",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "Rehabilitation bedeutet Menschen in ihrem Alltag wieder Selbstständigkeit zurückgeben. Unser Rocken Partner ist ein Kompetenzzentrum für neurologische, orthopädische und geriatrische Rehabilitation mit stationären und ambulanten Angeboten. Die Klinik verbindet modernste Therapiekonzepte mit persönlicher Betreuung und schafft so optimale Voraussetzungen für nachhaltige Behandlungserfolge. Das interprofessionelle Team arbeitet eng zusammen – Ärzte, Therapeuten, Pflegefachpersonen und weitere Spezialistinnen entwickeln gemeinsam individuelle Therapiepläne. Der Fokus liegt auf ganzheitlicher Betreuung: von der Akutrehabilitation über ambulante Nachsorge bis zur langfristigen Wiedereingliederung. Kurze Entscheidungswege und ein wertschätzendes Miteinander prägen den Arbeitsalltag. Fachliche Weiterentwicklung wird aktiv gefördert. Bist du bereit, Menschen auf ihrem Weg zurück ins Leben zu begleiten? Unser Rocken Partner sucht engagierte Persönlichkeiten, die mit Herzblut und Fachkompetenz Rehabilitationserfolge mitgestalten möchten. Rolle In dieser Rolle als Bildungsverantwortliche Pflege übernehmen Sie die Verantwortung für die Ausbildung und Weiterbildung von Pflegefachpersonen. Sie verantworten die Konzeption und Umsetzung von Bildungsprogrammen und -massnahmen, um die Qualität der Pflege zu verbessern. Ihre Erfahrung und Ihr Fachwissen als Professional ermöglichen es Ihnen, komplexe Aufgaben zu meistern und Ihre Kolleginnen und Kollegen zu unterstützen. Sie arbeiten eng mit anderen Fachbereichen zusammen, um gemeinsame Ziele zu erreichen. Ihre Arbeit als Bildungsverantwortliche Pflege ist von grosser Bedeutung für die Gesundheitsversorgung und bietet Ihnen die Möglichkeit, Ihre Fähigkeiten und Kenntnisse einzubringen und weiterzuentwickeln. Verantwortung Sie gestalten proaktiv die Ausbildung von A-Z Als Bildungsverantwortliche Pflege organisieren Sie Qualifikations- und Standortgespräche im Rahmen der Pflegeausbildung Sie schaffen eine lernfördernde Umgebung, um eine hohe Ausbildungs- und Pflegequalität zu gewährleisten In dieser Rolle nutzen Sie finanzielle Unterstützung und zeitliche Ressourcen für die Ausbildung zur Ausbilderin oder zum Ausbilder mit SVEB Zertifikat Sie führen die Ausbildung unter Berücksichtigung von geregelten Arbeitszeiten und einer freien Gestaltung der Arbeitstage durch Als Fachexpertin tragen Sie zur Qualitätssicherung und Weiterentwicklung der Pflegeausbildung bei Qualifikationen Sie verfügen über eine abgeschlossene Ausbildung als Dipl. Pflegefachperson HF/FH Sie haben eine pädagogische Weiterbildung FA Ausbilder absolviert Sie haben einen abgeschlossenen Berufsbildnerkurs oder sind bereit diesen zu absolvieren Sie bringen mindestens zwei Jahre Berufserfahrung als Dipl. Pflegefachperson HF/FH mit Sie haben Freude an der Begleitung und Förderung von Lernenden und Studierenden Sie arbeiten selbständig, verantwortungsbewusst und teamorientiert Benefits Flexible Arbeitszeitgestaltung: Geregelte Arbeitszeiten von Montag bis Freitag sowie eine weitgehend freie Gestaltung der Arbeitstage Attraktive Weiterbildungs- und Entwicklungsmöglichkeiten: Finanzielle Unterstützung durch die Klinik sowie die Bereitstellung zeitlicher Ressourcen für die Ausbildung zur Ausbilderin/zum Ausbilder mit SVEB Zertifikat Familienfreundliche Anstellungsbedingungen, Kinderbetreuung: Vergünstigte Kinderbetreuung Beteiligung oder Übernahme Parkplatz: Kostenlos Parkieren ROCKEN Jobs https://rocken.jobs Profil Erstellen https://rocken.jobs/application/profil-erstellen/ new Show more Show less Seniority level Mid-Senior level Employment type Part-time Industries Internet Publishing Referrals increase your chances of interviewing at Rocken® by 2x See who you know",
+   "extra": {
+    "seniority": "Mid-Senior level",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "a513a336c5ffc511",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/bildungsverantwortliche-pflege-70-90%25-m-w-d-at-rocken%C2%AE-4502464410"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Načelnik upravne enote (710), Upravna enota Velenje",
+   "company": "Vlada Republike Slovenije",
+   "location": "Münsterlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/na%C4%8Delnik-upravne-enote-710-upravna-enota-velenje-at-vlada-republike-slovenije-4502498959",
+   "posted": "2026-12-18",
+   "salary": null,
+   "via": null,
+   "description": "Nudimo možnost strokovnega in osebnega razvoja z rednimi izobraževanji ter udeležbo na konferencah s področja dela, koriščenje počitniških kapacitet, kolektivno dodatno pokojninsko zavarovanje, imenovanje na razpisani položaj za obdobje 5 let z možnostjo ponovnega imenovanja, uvrstitev v 47. plačni razred delovnega mesta, kar znaša 4.927,96 eurov bruto (pri čemer se pravica do izplačila osnovne plače v vrednosti tega plačnega razreda pridobi postopno, na način iz 3. točke prvega odstavka 101. člena Zakona o skupnih temeljih sistema plač v javnem sektorju). Ključne naloge Kandidat Bo Na Navedenem Delovnem Mestu Opravljal Naslednje Naloge vodenje projektnih skupin za najzahtevnejše in ključne projekte, opravljanje drugih najzahtevnejših nalog, vodenje in odločanje v najzahtevnejših upravnih postopkih na drugi stopnji, vodenje upravne enote, načrtovanje, organiziranje, nadzorovanje dela v organu in usklajevanje dela med NOE, odločanje o zadevah z delovnega področja organa in opravljanje najzahtevnejših strokovnih nalog v organu, odločanje o pravicah in obveznostih iz delovnega razmerja javnih uslužbencev, oblikovanje sistemskih rešitev in najzahtevnejših gradiv z delovnega področja upravne enote, odločanje v najzahtevnejših upravnih postopkih na prvi stopnji in v upravnih postopkih na drugi stopnji. Pogoji za opravljanje dela Kandidati, ki se bodo prijavili na prosto delovno mesto, morajo izpolnjevati naslednje pogoje: najmanj izobrazbo, pridobljeno po študijskem programu druge stopnje, oziroma izobrazbo, ki ustreza ravni izobrazbe, pridobljene po študijskih programih druge stopnje, in je v skladu z zakonom, ki ureja slovensko ogrodje kvalifikacij, uvrščena na 8. raven slovenskega ogrodja kvalifikacij, 7 let delovnih izkušenj, Funkcionalna znanja upravnega vodenja in upravljanja kadrovskih virov, dovoljenje za dostop do tajnih podatkov stopnje Nacionalno/Državno - Zaupno v skladu z Zakonom o tajnih podatkih (Uradni list RS, št. 50/06 - uradno prečiščeno besedilo, 9/10, 60/11, 8/20 in 18/23 - ZDU-10), znanje uradnega jezika, državljanstvo Republike Slovenije, da oseba ni bila pravnomočno obsojena na nepogojno kazen več kot šest mesecev zapora zaradi naklepnega kaznivega dejanja, ki se preganja po uradni dolžnosti, da zoper osebo ni vložena pravnomočna obtožnica zaradi naklepnega kaznivega dejanja, ki se preganja po uradni dolžnosti. Več informacij o izpolnjevanju posameznega pogoja je na voljo v rubriki »Pojasnila« na dnu objave. V Elektronski Prijavi Mora Kandidat Navesti, Da Izpolnjuje pogoj glede predpisane izobrazbe, iz katere mora biti razvidna raven in smer izobrazbe, ter leto in ustanova, na kateri je bila izobrazba pridobljena; pogoj glede delovnih izkušenj, iz katerih je razvidno izpolnjevanje pogoja glede predpisanih delovnih izkušenj z opredelitvijo časa opravljanja dela in zahtevnosti dela glede na raven izobrazbe, ki se zahteva za opravljanje tega dela; vse ostale pogoje za razpisano delovno mesto. Postopek prijave in izbire Prijavo na posebni javni natečaj kandidat odda v elektronski obliki preko portala eUprava, in sicer z uporabo spletnega obrazca, do katerega dostopa s klikom na gumb »e-Prijava na delovno mesto«, ki se nahaja na desni strani. Če kandidat prijave ne odda preko portala eUprava, se šteje, da ta ni bila vložena. Vloga mora biti popolna, saj se kandidatov k dopolnitvi prijave ne poziva. Prijavo je treba oddati najkasneje do 4. 1. 2027. Kandidati, ki oddajo pravočasno in popolno prijavo ter na podlagi prijave izkazujejo izpolnjevanje natečajnih pogojev, se uvrstijo v izbirni postopek. Kandidati, ki se ne uvrstijo v izbirni postopek, o tem prejmejo sklep. Posebna natečajna komisija, ki jo imenuje minister, pristojen za javno upravo, pred začetkom izbirnega postopka določi merila za izbiro in metode preverjanja strokovne usposobljenosti kandidatov, pri čemer je med merili za izbiro določeno najmanj poznavanje pristojnosti in področje dela upravnih enot. V izbirnem postopku bo posebna natečajna komisija …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "7e7ceaffbf1b0e72",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/na%C4%8Delnik-upravne-enote-710-upravna-enota-velenje-at-vlada-republike-slovenije-4502498959"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Svetovalec (6018), Sektor za promocijo in informiranje",
+   "company": "Vlada Republike Slovenije",
+   "location": "Münsterlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/svetovalec-6018-sektor-za-promocijo-in-informiranje-at-vlada-republike-slovenije-4502499816",
+   "posted": "2026-12-18",
+   "salary": null,
+   "via": null,
+   "description": "Nudimo delo v strokovnem, razvojno naravnanem in sodelovalnem okolju, raznoliko in dinamično delo z možnostjo samostojnega in timskega dela, priložnosti za strokovni in osebni razvoj, individualno prilagojen program uvajanja, možnost dela na domu in fleksibilen delovni čas v skladu z veljavnimi predpisi, kolektivno dodatno pokojninsko zavarovanje, imenovanje v uradniški naziv svetovalec III, z možnostjo napredovanja v uradniški naziv svetovalec II in svetovalec I, uvrstitev v 17. izhodiščni plačni razred naziva, kar znaša 2.030,25 eurov bruto (pri čemer se pravica do izplačila osnovne plače v vrednosti tega plačnega razreda pridobi postopno, na način iz 3. točke prvega odstavka 101. člena Zakona o skupnih temeljih sistema plač v javnem sektorju), možnost nagrajevanja delovne uspešnosti, sodobne delovne pogoje in zagotovljeno parkirno mesto. Ključne naloge Kandidat Bo Na Navedenem Delovnem Mestu Opravljal Naslednje Naloge podpora in pomoč vodji sektorja, vodenje in odločanje v zahtevnih upravnih postopkih na I. stopnji, zbiranje, urejanje in priprava podatkov za oblikovanje zahtevnejših gradiv, pomoč pri pripravi zahtevnih analiz, razvojnih projektov, informacij, poročil, strokovnih mnenj in drugih gradiv, samostojno oblikovanje manj zahtevnih gradiv s področja intelektualne lastnine, sodelovanje pri promocijskih aktivnostih urada, pomoč pri predstavitvah in izvajanju predstavitev s področja intelektualne lastnine, posredovanje splošnih informacij s področja intelektualne lastnine strankam, sodelovanje in udeležba v odborih in delovnih skupinah (WIPO, EPO, EUIPO, EU ter pristojnih telesih na državni ravni), sodelovanje v izvajanju projektov WIPO, EPO, EUIPO, EU in drugimi, obdelovanje osebnih podatkov, s katerimi se srečuje pri opravljanju svojih nalog. Pogoji za opravljanje dela Kandidati, ki se bodo prijavili na prosto delovno mesto, morajo izpolnjevati naslednje pogoje: najmanj: 16201 Specialistično izobraževanje po višješolski izobrazbi (prejšnje)/specializacija po višješolski izobrazbi (prejšnja) 16202 Visokošolsko strokovno izobraževanje (prejšnje)/visokošolska strokovna izobrazba (prejšnja) 16203 Visokošolsko strokovno izobraževanje (prva bolonjska stopnja)/visokošolska strokovna izobrazba (prva bolonjska stopnja) 16204 Visokošolsko univerzitetno izobraževanje (prva bolonjska stopnja)/visokošolska univerzitetna izobrazba (prva bolonjska stopnja), 7 mesecev delovnih izkušenj, obvezno usposabljanje za imenovanje v naziv, osnovna raven znanja angleškega jezika, znanje uradnega jezika, strokovni izpit iz upravnega postopka druge stopnje; državljanstvo Republike Slovenije, ne smejo biti pravnomočno obsojeni na nepogojno kazen več kot šest mesecev zapora zaradi naklepnega kaznivega dejanja, ki se preganja po uradni dolžnosti; zoper njih ne sme biti vložena pravnomočna obtožnica zaradi naklepnega kaznivega dejanja, ki se preganja po uradni dolžnosti. Več informacij o izpolnjevanju posameznega pogoja je na voljo v rubriki »Pojasnila« na dnu objave. V Elektronski Prijavi Mora Kandidat Navesti, Da Izpolnjuje pogoj glede predpisane izobrazbe, iz katere mora biti razvidna raven in smer izobrazbe, ter leto in ustanova, na kateri je bila izobrazba pridobljena; pogoj glede delovnih izkušenj, iz katerih je razvidno izpolnjevanje pogoja glede predpisanih delovnih izkušenj z opredelitvijo časa opravljanja dela in zahtevnosti dela glede na raven izobrazbe, ki se zahteva za opravljanje tega dela; vse ostale pogoje za razpisano delovno mesto. Zaželena znanja, osebne sposobnosti in veščine ter prednostni kriteriji Zaželena Znanja, Osebne Sposobnosti In Veščine osnovna raven znanja francoskega jezika, osnovna raven znanja nemškega jezika, višja raven znanja angleškega jezika, znanje računalniških programov s področja dela, sposobnost organiziranja. Postopek prijave in izbire Prijavo na javni natečaj kandidat odda v elektronski obliki preko portala eUprava, in sicer z uporabo spletnega obrazca, do katerega dostopa s klikom na gumb »e-Prijava …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "7925b602a22629a1",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/svetovalec-6018-sektor-za-promocijo-in-informiranje-at-vlada-republike-slovenije-4502499816"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Projektleiter:in Gebäudeautomation 80-100%",
+   "company": "Equans Switzerland",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-in-geb%C3%A4udeautomation-80-100%25-at-equans-switzerland-4503449561",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "0bf37fff38c83f7a",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-in-geb%C3%A4udeautomation-80-100%25-at-equans-switzerland-4503449561"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Supervisor",
+   "company": "John Sisk & Son Ltd",
+   "location": "Schaffhausen, Schaffhausen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/supervisor-at-john-sisk-son-ltd-4476028925",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "861138bcaa2d84bc",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/supervisor-at-john-sisk-son-ltd-4476028925"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Global Supply Chain Program Manager Electronics (f/m/d) - 100%",
+   "company": "Kistler Group",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/global-supply-chain-program-manager-electronics-f-m-d-100%25-at-kistler-group-4503464670",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "d4fd2c3684b92380",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/global-supply-chain-program-manager-electronics-f-m-d-100%25-at-kistler-group-4503464670"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Sachbearbeitung Abgabenerhebung",
+   "company": "Zoll",
+   "location": "Singen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/sachbearbeitung-abgabenerhebung-at-zoll-4502469408",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "e9ec3dd3b7619065",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/sachbearbeitung-abgabenerhebung-at-zoll-4502469408"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Analytiker (m/w/d) im Partikellabor",
+   "company": "Eurofins",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/analytiker-m-w-d-im-partikellabor-at-eurofins-4503480311",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "Unternehmensbeschreibung Eurofins ist ein internationales Life-Science-Unternehmen, das Kunden aus verschiedenen Branchen ein einzigartiges Angebot an Analytik-Dienstleistungen anbietet, um das Leben und unsere Umwelt sicherer, gesünder und nachhaltiger zu machen. Von den Lebensmitteln, die Sie essen, über das Wasser, das Sie trinken, bis hin zu den Medikamenten, auf die Sie sich verlassen, arbeitet Eurofins mit den größten Unternehmen der Welt zusammen, um zu gewährleisten, dass die gelieferten Produkte sicher sind, ihre Inhaltsstoffe authentisch sind und die Kennzeichnung korrekt ist. Das Unternehmen ist ein weltweit führender Anbieter von Analytik für Lebensmittel, Umwelt, pharmazeutische und kosmetische Produkte sowie von agrarwissenschaftlichen Auftragsforschungs-Dienstleistungen (CRO). Zusätzlich ist Eurofins einer der unabhängigen Weltmarktführer für Test- und Labordienstleistungen in den Bereichen Genomik, Pharmakologie, Forensik, CDMO (Vertragsherstellung und –entwicklung), Materialwissenschaften und für die Unterstützung klinischer Studien. In nur 30 Jahren ist Eurofins von einem Labor in Nantes, Frankreich, auf ca. 65.000 Mitarbeitende in einem Netzwerk von mehr als über 1000 unabhängigen Unternehmen in 59 Ländern mit mehr als 950 Laboratorien gewachsen. Eurofins bietet ein Portfolio von mehr als 200.000 Analysemethoden zur Bewertung der Sicherheit, Identität, Zusammensetzung, Authentizität, Herkunft, Rückverfolgbarkeit und Reinheit von biologischen Substanzen und Produkten sowie innovative Dienstleistungen im Bereich der klinischen Diagnostik als einer der weltweit führenden, aufstrebenden Anbieter von spezialisierten klinischen Diagnosetests. Im Jahr 2025 erzielte Eurofins einen Gesamtumsatz von 7,296 Milliarden Euro und zählt in den letzten 20 Jahren zu einer der Aktien mit der besten Wertentwicklung in Europa. Für die Eurofins PHAST Development GmbH & Co. KG suchen wir für den Standort Konstanz einen Analytiker im Partikellabor (m/w/d). Stellenbeschreibung Bestimmung physikalischer Eigenschaften von Pulverproben und weiteren Pharmaprodukten Prüfung pharmazeutischer Produkte mittels moderner Analysenverfahren Bewertung von Analyseergebnissen Erstellung von Prüfberichten GMP-gerechte Dokumentation der durchgeführten Analysen Gegenprüfung von Rohdaten, Originaldaten und Prüfberichten Mitwirkung bei Methodenentwicklungen, Validierungen sowie Transfers Mitwirkung bei Kontinuierlichen Verbesserungsprozessen (KVPs) Qualifikationen Sie haben Berufserfahrung als Chemielaborant/in, Chemisch-technische/r-Assistent/in, Physikalisch-technische/r-Assistent/in o.ä. in der pharmazeutischen Industrie Vorzugsweise haben sie bereits Kenntnisse in der Durchführung einer der folgenden Methoden: Laserbeugungsmethoden Elektronenmikroskopie sonstige Methoden im Bereich der Partikelanalytik Sie haben schon im GMP Umfeld gearbeitet Sie sind flexibel, engagiert und zuverlässig Sie haben ausgezeichnete Kenntnisse der englischen Sprache in Wort und Schrift Zusätzliche Informationen Wir Bieten Ihnen Aktiven Gestaltungsspielraum und die Möglichkeit, Verantwortung zu übernehmen Ein kollegiales Miteinander in einem motivierten und freundlichen Team Flexible Arbeitszeiten und Arbeitszeitmodelle Unterstützung bei der Vermittlung von Kindergartenplätzen in einem kooperierenden Kindergarten in Betriebsnähe Übernahme der Kosten für das Deuschlandticket Abwechslungsreicher Arbeitsplatz Flache Hierarchien, kurze Entscheidungswege Individuelle fachliche und persönliche Weiterentwicklungsmöglichkeiten Vergünstigtes Essensangebot Firmenfeiern wie Sommerfest oder Weihnachtsfeier Weitere Vorteile (Corporate Benefit Programm, Gesundheitsmanagement, etc.) Eurofins unterstützt die Entwicklung unserer Mitarbeitenden! Haben Sie das Gefühl, dass Sie nicht zu 100% die Anforderungen in der Stellenanzeige erfüllen? Zögern Sie nicht sich dennoch zu bewerben! Die Unternehmen von Eurofins sind bestrebt, Ihre berufliche Entwicklung zu fördern. Wir begrüßen die …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "2657b7b74666e49f",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/analytiker-m-w-d-im-partikellabor-at-eurofins-4503480311"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Digital Marketing Manager (m/w/d)",
+   "company": "Bädergesellschaft Konstanz mbH",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/digital-marketing-manager-m-w-d-at-b%C3%A4dergesellschaft-konstanz-mbh-4503789103",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "342ea5e3329fde3e",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/digital-marketing-manager-m-w-d-at-b%C3%A4dergesellschaft-konstanz-mbh-4503789103"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Microsoft 365 & Workplace Specialist (m/w/d)",
+   "company": "Rocken®",
+   "location": "Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/microsoft-365-workplace-specialist-m-w-d-at-rocken%C2%AE-4502415510",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "Verantwortung Betreuung moderner IT-Arbeitsplätze und Unterstützung der Anwender bei technischen Problemen im täglichen Betrieb Verwaltung von Windows- und Apple-Geräten sowie Bereitstellung von Anwendungen und Updates über zentrale Managementplattformen Weiterentwicklung von Microsoft-365-Diensten, WLAN-Umgebungen und grundlegenden Sicherheitskonfigurationen Umsetzung kleinerer IT-Projekte, Einführung effizienterer Betriebsprozesse und eigenständige Betreuung zugewiesener Kundenumgebungen Qualifikationen Abgeschlossene Ausbildung in Informatik oder mindestens drei Jahre Berufserfahrung in einer vergleichbaren technischen Funktion Gute Kenntnisse in Microsoft 365 und Windows; Erfahrung mit Entra ID, Intune, Jamf School oder Jamf Pro von Vorteil Interesse an Softwarepaketierung, automatisierter Gerätebereitstellung, Netzwerktechnik und IT-Security Selbstständige und kommunikative Arbeitsweise, Freude an der Zusammenarbeit mit Kunden sowie Führerausweis Kategorie B ROCKEN Jobs https://rocken.jobs Profil Erstellen https://rocken.jobs/application/profil-erstellen/ new Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Internet Publishing Referrals increase your chances of interviewing at Rocken® by 2x See who you know",
+   "extra": {
+    "seniority": "Mid-Senior level",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "2053b1724523452e",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/microsoft-365-workplace-specialist-m-w-d-at-rocken%C2%AE-4502415510"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Višji svetovalec (112), Oddelek za javni red in tujce",
+   "company": "Vlada Republike Slovenije",
+   "location": "Münsterlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/vi%C5%A1ji-svetovalec-112-oddelek-za-javni-red-in-tujce-at-vlada-republike-slovenije-4502910323",
+   "posted": "2026-12-18",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "ee0dcaa8be4aca34",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/vi%C5%A1ji-svetovalec-112-oddelek-za-javni-red-in-tujce-at-vlada-republike-slovenije-4502910323"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Inšpektor (1337), Območna enota Koper - Postojna - Nova Gorica",
+   "company": "Vlada Republike Slovenije",
+   "location": "Münsterlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/in%C5%A1pektor-1337-obmo%C4%8Dna-enota-koper-postojna-nova-gorica-at-vlada-republike-slovenije-4502494952",
+   "posted": "2026-12-18",
+   "salary": null,
+   "via": null,
+   "description": "Nudimo varno in stabilno zaposlitev, možnost strokovnega in osebnega razvoja z rednimi izobraževanji ter udeležb na konferencah s področja dela, možnost opravljanja dela na domu in zagotavljanje pravice do odklopa, ki prispevata k lažjemu usklajevanju poklicnega in zasebnega življenja, možnost za različne oblike mobilnosti in karierni razvoj, koriščenje počitniških kapacitet, kolektivno dodatno pokojninsko zavarovanje, imenovanje v uradniški naziv inšpektor III zmožnostjo napredovanja v uradniški naziv inšpektor II in inšpektor I, uvrstitev v 25. izhodiščni plačni razred naziva, kar znaša 2.571,86 eurov bruto (pri čemer se pravica do izplačila osnovne plače v vrednosti tega plačnega razreda pridobi postopno, na načini z 3.točke prvega odstavka 101. člena Zakona o skupnih temeljih sistema plač v javnem sektorju).Ob upoštevanju zakonskih pogojev je možna tudi uvrstitev v višji plačni razred od izhodiščnega, kot tudi prenos in napredovanje v višje plačne razrede. Ključne naloge Kandidat Bo Na Navedenem Delovnem Mestu Opravljal Naslednje Naloge opravljanje neposrednega inšpekcijskega nadzorstva, vodenje postopkov po Zakonu o splošnem upravnem postopku in izrekanje ukrepov v skladu z Zakonom o inšpekcijskem nadzoru, Zakonom o inšpekciji dela in drugimi predpisi, izvajanje ukrepov v skladu z zakonom o prekrških, vlaganje kazenskih ovadb za kazniva dejanja, priprava podlag za izvedb o akcij nadzora, vodenje evidenc in samostojno oblikovanje zahtevnejših poročil in informacij o stanju na področju dejavnosti nadzora, sodelovanje v izobraževalnem procesu organa, nudenje strokovne pomoči ter drugo delo iz pristojnosti inšpekcije, opravljanje drugih nalog podobne zahtevnosti. Pogoji za opravljanje dela Kandidati, ki se bodo prijavili na prosto delovno mesto, morajo izpolnjevati naslednje pogoje: najmanj 16201 Specialistično izobraževanje po višješolski izobrazbi (prejšnje)/specializacija po višješolski izobrazbi (prejšnja) 16202 Visokošolsko strokovno izobraževanje (prejšnje)/visokošolska strokovna izobrazba (prejšnja) 16203 Visokošolsko strokovno izobraževanje (prva bolonjska stopnja)/visokošolska strokovna izobrazba (prva bolonjska stopnja) 16204 Visokošolsko univerzitetno izobraževanje (prva bolonjska stopnja)/visokošolska univerzitetna izobrazba (prva bolonjska stopnja), smer izobrazbe: Pravo (po Klasiusu P-16: 0421), 5 let delovnih izkušenj, obvezno usposabljanje za imenovanje v naziv, vozniški izpit B kategorije, strokovni izpit za inšpektorja, znanje uradnega jezika, državljanstvo Republike Slovenije, da oseba ni bila pravnomočno obsojena na nepogojno kazen več kot šest mesecev zapora zaradi naklepnega kaznivega dejanja, ki se preganja po uradni dolžnosti, da zoper osebo ni vložena pravnomočna obtožnica zaradi naklepnega kaznivega dejanja, ki se preganja po uradni dolžnosti. Več informacij o izpolnjevanju posameznega pogoja je na voljo v rubriki »Pojasnila« na dnu objave. V Elektronski Prijavi Mora Kandidat Navesti, Da Izpolnjuje pogoj glede predpisane izobrazbe, iz katere mora biti razvidna raven in smer izobrazbe, ter leto in ustanova, na kateri je bila izobrazba pridobljena; pogoj glede delovnih izkušenj, iz katerih je razvidno izpolnjevanje pogoja glede predpisanih delovnih izkušenj z opredelitvijo časa opravljanja dela in zahtevnosti dela glede na raven izobrazbe, ki se zahteva za opravljanje tega dela; vse ostale pogoje za razpisano delovno mesto. Postopek prijave in izbire Prijavo na javni natečaj kandidat odda v elektronski obliki preko portala eUprava, in sicer z uporabo spletnega obrazca, do katerega dostopa s klikom na gumb »e-Prijava na delovno mesto«, ki se nahaja na desni strani (na mobilnih napravah na dnu strani). Če kandidat prijave ne odda preko portala eUprava, se šteje, da ta ni bila vložena. Vloga mora biti popolna, saj se kandidatov k dopolnitvi prijave ne poziva. Prijavo je treba oddati najkasneje do 26. 12. 2026. Kandidati, ki oddajo pravočasno in popolno prijavo ter na podlagi prijave izkazujejo …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "e16ab36c787d0e87",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/in%C5%A1pektor-1337-obmo%C4%8Dna-enota-koper-postojna-nova-gorica-at-vlada-republike-slovenije-4502494952"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Grundbuchverwalter/in",
+   "company": "Kanton Thurgau",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/grundbuchverwalter-in-at-kanton-thurgau-4502071446",
+   "posted": "2026-12-18",
+   "salary": null,
+   "via": null,
+   "description": "Die Grundbuch- und Notariatsverwaltung des Kantons Thurgau erledigt für die Bevölkerung vielseitige Aufgaben in den Bereichen Familien-, Ehegüter-, Erb-, Gesellschafts-, Sachen- und Grundbuchrecht. Das Grundbuchamt und Notariat Arbon sucht per 1. Februar 2027 oder nach Vereinbarung einen / eine Grundbuchverwalter/in 60–100% Ihre Aufgaben Beratung der Kundinnen und Kunden Kontrolle von Verträgen und Urkunden Vorbereitung von komplexen Geschäften Öffentliche Beurkundung von Grundbuchgeschäften sowie Beglaubigungen Validierung des Grundbuchs Ihr Profil Fähigkeitsausweis als Grundbuchverwalter/in, ein vergleichbarer Ausweis oder kurz vor Abschluss der entsprechenden Ausbildung Berufserfahrung im Grundbuchwesen sowie entsprechende Weiterbildungen Hohe Einsatzbereitschaft und ausgeprägtes Verantwortungsbewusstsein Grosse Flexibilität, Zuverlässigkeit und Belastbarkeit Effiziente und exakte Arbeitsweise Ausgeprägte Kommunikationsfähigkeit sowie sicheres Auftreten Unser Angebot Anspruchsvolles und interessantes Aufgabengebiet Abwechslungsreiche und selbständige Tätigkeit Individuelle Weiterbildungs- und Entwicklungsmöglichkeiten Grosszügige Unterstützung auf dem Weg zur Fachausbildung als Notar/in Ein motiviertes Team und eine moderne Arbeitsumgebung Haben wir Ihr Interesse geweckt? Dann freuen wir uns auf Ihre vollständige Online-Bewerbung. Ihr Kontakt Ana Santos, Gesamtleiterin, T 058 345 33 77, ana.santos@tg.ch Show more Show less Seniority level Not Applicable Employment type Full-time Industries Government Administration Referrals increase your chances of interviewing at Kanton Thurgau by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "14b73ed3a96eb1a4",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/grundbuchverwalter-in-at-kanton-thurgau-4502071446"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "HR-Mitarbeiter",
+   "company": "zweifel metall ag",
+   "location": "Amriswil, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/hr-mitarbeiter-at-zweifel-metall-ag-4503439794",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "7308c9fba2dda5fd",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/hr-mitarbeiter-at-zweifel-metall-ag-4503439794"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "ICT System Administrator (m/w/d)",
+   "company": "Rocken®",
+   "location": "Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/ict-system-administrator-m-w-d-at-rocken%C2%AE-4502411262",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "24dd03df7f896023",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/ict-system-administrator-m-w-d-at-rocken%C2%AE-4502411262"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Mitarbeiter*in Nachtbetreuung 70-100%",
+   "company": "ORS Service AG",
+   "location": "Kreuzlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-nachtbetreuung-70-100%25-at-ors-service-ag-4503758519",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "8d24f90b3ac64ce9",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-nachtbetreuung-70-100%25-at-ors-service-ag-4503758519"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "EHS Spezialist (m/w/d)",
+   "company": "Georg Fischer",
+   "location": "Schaffhausen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/ehs-spezialist-m-w-d-at-georg-fischer-4502368016",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "f91257cf844fb074",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/ehs-spezialist-m-w-d-at-georg-fischer-4502368016"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "SIOP Manager (m/f/d)",
+   "company": "Brooks Automation",
+   "location": "Kreuzlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/siop-manager-m-f-d-at-brooks-automation-4502009289",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "Job Description We are Brooks. The Sales, Inventory and Operations Planning Manager is a critical member of the Operations team supporting Brooks Vacuum and Atmospheric Systems. Reporting to the Director of SIOP, the SIOP manager will have overall responsibility for demand management and SIOP processes for Brooks’ Systems manufacturing businesses. The SIOP manager will partner across Sales, Finance, Service, Product Management and Operations to develop and implement the optimal Sales and Operations processes, providing a twelve (12) month rolling forecast and overall production plan that meets the sales forecast and available capacity. This position requires a deep understanding of SIOP, MRP, master scheduling and capacity planning. In addition, the SIOP Manager will work closely with local supply chain teams to develop Planning BOMs, S&OP Metrics and Inventory Plans that drive to zero part shortages, enable on time shipments, reduce customer lead time and at the same time reduce E&O risk. What You will Do: Design and implementation of improved SIOP business processes and toolset. Facilitation of a consensus sales forecast. Collaboration with operations and planners to agree to master plan and backlog recovery actions. What You Will Bring: Bachelors or Advanced Degree in Supply Chain or related discipline. Minimum of 4 years of experience working in either a supply chain, demand planning, financial planning or inventory planning capacity. Advanced MS Excel skills, Tableau preferred. Desired Skills Experience in the semiconductor industry. Strong verbal and written communications skills. Result driven with the ability to work well independently and complete tasks with minimal supervision. Ability to multitask handling multiple priorities simultaneously What We Offer. A combined environment that values continuous learning & growth, problem solving, innovation, and teamwork to achieve mutual success. Employee Referral Program Mental Health & Wellness Benefits Continuing education opportunities Wenn Du aus technischen Gründen nicht in der Lage bist, eine Bewerbung auszufüllen oder auf eine Stellenausschreibung zu antworten, wende Dich bitte per E-Mail an talentattraction@brooks.com, um Unterstützung zu erhalten. Der Mensch zählt! Vielfalt macht uns stark und erfolgreich. Wir bieten allen Chancengleichheiten – unabhängig von Alter, Geschlecht, Nationalität, kultureller Herkunft, Behinderung, Religion, Weltanschauung oder sexueller Orientierung. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Semiconductor Manufacturing Referrals increase your chances of interviewing at Brooks Automation by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "0a53a5b19dd39425",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/siop-manager-m-f-d-at-brooks-automation-4502009289"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Assistenz der Geschäftsleitung (m/w/d) 70 - 100%",
+   "company": "Procamed AG",
+   "location": "Aadorf, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/assistenz-der-gesch%C3%A4ftsleitung-m-w-d-70-100%25-at-procamed-ag-4503772213",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "Du organisierst gerne, schreibst präzise und behältst den Überblick, wenn mehrere Themen gleichzeitig laufen? Bei der Procamed AG unterstützt du die Geschäftsleitung im Tagesgeschäft. Du sorgst dafür, dass Sitzungen gut vorbereitet sind und aus Beschlüssen klare nächste Schritte werden. Deine Aufgaben Du koordinierst die Termine und Geschäftsreisen der Geschäftsleitung. Du organisierst GL-Sitzungen, stimmst die Traktanden ab, stellst Unterlagen zusammen und führst Protokoll. Du hältst Zuständigkeiten und Fristen fest, verfolgst offene Massnahmen und meldest Verzögerungen. Du erstellst Präsentationen, Berichte und interne Mitteilungen und legst sie zur Freigabe vor. Du unterstützt interne Projekte, koordinierst Anfragen von Teamleitungen und externen Partnern und gehst sorgfältig mit vertraulichen Unterlagen um. Das bringst du mit Kaufmännische Grundausbildung mit Weiterbildung in der Direktionsassistenz oder vergleichbare Qualifikation. Mehrjährige Erfahrung in einer vergleichbaren Assistenzfunktion; Erfahrung in einem KMU ist von Vorteil. Sehr gute Kenntnisse in Microsoft 365 (Outlook, Word, Excel, PowerPoint und Teams). Stilsicheres Deutsch und fliessendes Englisch in Wort und Schrift; Französischkenntnisse sind von Vorteil. Du arbeitest selbstständig und strukturiert, setzt klare Prioritäten und gehst diskret mit vertraulichen Informationen um. Du wirkst mit beim konstruktiven Gedankenaustausch durch eigenständiges Mitdenken, kritisches Hinterfragen und das offene Einbringen eigener Meinungen und Ideen Dafür stehen wir Diese fünf Werte prägen, wie wir zusammenarbeiten – im Team, mit unseren Kunden und mit unseren Partnern. Verantwortung Verlässlichkeit Kompetenz Partnerschaft Innovation Das macht uns aus... Bei uns arbeitest du in einem Team, das sich gegenseitig unterstützt. Wir feiern Erfolge zusammen, packen bei Herausforderungen gemeinsam an und nehmen uns selbst nicht zu ernst. Klingt nach dir? Dann freuen wir uns auf deine Bewerbung mit Lebenslauf und relevanten Zeugnissen. Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Medical Device Referrals increase your chances of interviewing at Procamed AG by 2x See who you know",
+   "extra": {
+    "seniority": "Mid-Senior level",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "659a053341f46cfb",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/assistenz-der-gesch%C3%A4ftsleitung-m-w-d-70-100%25-at-procamed-ag-4503772213"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Order Handling Specialist 60 % (Career changers are welcome)",
+   "company": "ABB",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/order-handling-specialist-60-%25-career-changers-are-welcome-at-abb-4503721761",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "2207b5ec18821d84",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/order-handling-specialist-60-%25-career-changers-are-welcome-at-abb-4503721761"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Podsekretar (139), Sektor za investicije na sekundarni in terciarni ravni zdravstvenega varstva",
+   "company": "Vlada Republike Slovenije",
+   "location": "Münsterlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/podsekretar-139-sektor-za-investicije-na-sekundarni-in-terciarni-ravni-zdravstvenega-varstva-at-vlada-republike-slovenije-4502916071",
+   "posted": "2026-12-18",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "b65eb5737b9e62ce",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/podsekretar-139-sektor-za-investicije-na-sekundarni-in-terciarni-ravni-zdravstvenega-varstva-at-vlada-republike-slovenije-4502916071"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Višji svetovalec za pravne zadeve (8139), Urad Prevzgojni dom Radeče",
+   "company": "Vlada Republike Slovenije",
+   "location": "Münsterlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/vi%C5%A1ji-svetovalec-za-pravne-zadeve-8139-urad-prevzgojni-dom-rade%C4%8De-at-vlada-republike-slovenije-4502916072",
+   "posted": "2026-12-18",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "20eeb00b676063a7",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/vi%C5%A1ji-svetovalec-za-pravne-zadeve-8139-urad-prevzgojni-dom-rade%C4%8De-at-vlada-republike-slovenije-4502916072"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Sekretar (10332), Sektor za dolgotrajno oskrbo in deinstitucionalizacijo",
+   "company": "Vlada Republike Slovenije",
+   "location": "Münsterlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/sekretar-10332-sektor-za-dolgotrajno-oskrbo-in-deinstitucionalizacijo-at-vlada-republike-slovenije-4502908399",
+   "posted": "2026-12-18",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "c4d4b2e9b440c7e6",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/sekretar-10332-sektor-za-dolgotrajno-oskrbo-in-deinstitucionalizacijo-at-vlada-republike-slovenije-4502908399"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Inšpektor (1181), Območna enota Ljubljana",
+   "company": "Vlada Republike Slovenije",
+   "location": "Münsterlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/in%C5%A1pektor-1181-obmo%C4%8Dna-enota-ljubljana-at-vlada-republike-slovenije-4502912254",
+   "posted": "2026-12-18",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "8cf789024a433e37",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/in%C5%A1pektor-1181-obmo%C4%8Dna-enota-ljubljana-at-vlada-republike-slovenije-4502912254"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Referent (387), Mejna veterinarska postaja Koper",
+   "company": "Vlada Republike Slovenije",
+   "location": "Münsterlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/referent-387-mejna-veterinarska-postaja-koper-at-vlada-republike-slovenije-4502914160",
+   "posted": "2026-12-18",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "bfd38b8cf24a9982",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/referent-387-mejna-veterinarska-postaja-koper-at-vlada-republike-slovenije-4502914160"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Uradni veterinar (136), Oddelek za varno hrano, Območni urad Celje, Inšpekcija za varno hrano, veterinarstvo in varstvo rastlin",
+   "company": "Vlada Republike Slovenije",
+   "location": "Münsterlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/uradni-veterinar-136-oddelek-za-varno-hrano-obmo%C4%8Dni-urad-celje-in%C5%A1pekcija-za-varno-hrano-veterinarstvo-in-varstvo-rastlin-at-vlada-republike-slovenije-4502902646",
+   "posted": "2026-12-18",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "3223dc84ad4732ee",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/uradni-veterinar-136-oddelek-za-varno-hrano-obmo%C4%8Dni-urad-celje-in%C5%A1pekcija-za-varno-hrano-veterinarstvo-in-varstvo-rastlin-at-vlada-republike-slovenije-4502902646"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Svetovalec (114), Oddelek za javne listine",
+   "company": "Vlada Republike Slovenije",
+   "location": "Münsterlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/svetovalec-114-oddelek-za-javne-listine-at-vlada-republike-slovenije-4502907448",
+   "posted": "2026-12-18",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "91607eb64ba853d3",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/svetovalec-114-oddelek-za-javne-listine-at-vlada-republike-slovenije-4502907448"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Sekretar (505), Služba za pravne, kadrovske in splošne zadeve",
+   "company": "Vlada Republike Slovenije",
+   "location": "Münsterlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/sekretar-505-slu%C5%BEba-za-pravne-kadrovske-in-splo%C5%A1ne-zadeve-at-vlada-republike-slovenije-4502912259",
+   "posted": "2026-12-18",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "b9e1b8280b145f08",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/sekretar-505-slu%C5%BEba-za-pravne-kadrovske-in-splo%C5%A1ne-zadeve-at-vlada-republike-slovenije-4502912259"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Sekretar (4536), Sektor za evropske zadeve in mednarodno sodelovanje",
+   "company": "Vlada Republike Slovenije",
+   "location": "Münsterlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/sekretar-4536-sektor-za-evropske-zadeve-in-mednarodno-sodelovanje-at-vlada-republike-slovenije-4502904496",
+   "posted": "2026-12-18",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "2d7a673219368819",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/sekretar-4536-sektor-za-evropske-zadeve-in-mednarodno-sodelovanje-at-vlada-republike-slovenije-4502904496"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Fachspezialist Hypotheken und Vorsorge (w/m/d) Winterthur",
+   "company": "die Mobiliar",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/fachspezialist-hypotheken-und-vorsorge-w-m-d-winterthur-at-die-mobiliar-4501689297",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "d37d88073ccbd562",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/fachspezialist-hypotheken-und-vorsorge-w-m-d-winterthur-at-die-mobiliar-4501689297"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Produktionsleiter:in",
+   "company": "Dr. Maier + Partner Group",
+   "location": "Bodenseekreis, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/produktionsleiter-in-at-dr-maier-%2B-partner-group-4501654780",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "Produktionsmanager (w/m/d) Maschinen- und Anlagenbau | Südliches Baden-Württemberg | Vollzeit Produktion auf das nächste Leistungsniveau führen Unser Mandant ist ein erfolgreiches Industrieunternehmen mit hoher Engineering-Kompetenz und ausgeprägter Wertschöpfungstiefe. Im Zuge der strategischen Weiterentwicklung des Operations-Bereichs suchen wir eine umsetzungsstarke Führungspersönlichkeit, die die Produktion nachhaltig professionalisiert und aktiv mitgestaltet. Ihre Aufgaben: Fachliche und disziplinarische Führung sowie Weiterentwicklung von rund 90 Mitarbeitenden Sicherstellung einer qualitäts-, kosten- und termingerechten Produktion Verantwortung für Produktionssteuerung, Kapazitäts- und Personalplanung Verantwortung für Budget, Investitionen und operative Kennzahlen Optimierung von Fertigungsprozessen, Layouts und Materialflüssen Konsequente Weiterentwicklung von Lean Management, KVP und Digitalisierung Enge Zusammenarbeit mit den angrenzenden Fachbereichen Ihr Profil: Abgeschlossenes technisches Studium oder vergleichbare Qualifikation Mehrjährige Führungserfahrung in der industriellen Produktion, idealerweise in der Metallverarbeitung Fundierte Kenntnisse in der mechanischen Fertigung und/oder Montage Erfahrung in der kennzahlenbasierten Produktionssteuerung Sehr gute Kenntnisse moderner Produktions- und Lean-Management-Methoden Ihre Perspektive: Zentrale Schlüsselrolle bei der Neuausrichtung des Operations-Bereichs Hoher Gestaltungsspielraum hinsichtlich Prozessen, Performance und Führungskultur Verantwortungsvolle Führungsaufgabe in einem international etablierten Industrieunternehmen Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Staffing and Recruiting Referrals increase your chances of interviewing at Dr. Maier + Partner Group by 2x See who you know",
+   "extra": {
+    "seniority": "Mid-Senior level",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "979181bf9694d6f7",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/produktionsleiter-in-at-dr-maier-%2B-partner-group-4501654780"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Niederlassungsleiter Baustoffe (m/w/d)",
+   "company": "ZG Raiffeisen eG",
+   "location": "Überlingen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/niederlassungsleiter-baustoffe-m-w-d-at-zg-raiffeisen-eg-4462856101",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "a47704386deb88f4",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/niederlassungsleiter-baustoffe-m-w-d-at-zg-raiffeisen-eg-4462856101"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Quereinsteiger Augenoptik / Kundenberatung (w/m/d) in Vollzeit",
+   "company": "Fielmann Group",
+   "location": "Singen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/quereinsteiger-augenoptik-kundenberatung-w-m-d-in-vollzeit-at-fielmann-group-4493470509",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "5e9a95bf3220d0a1",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/quereinsteiger-augenoptik-kundenberatung-w-m-d-in-vollzeit-at-fielmann-group-4493470509"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Technischer Produktdesigner (m/w/d) Varianten- & Serienentwicklung",
+   "company": "Diehl Defence",
+   "location": "Überlingen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/technischer-produktdesigner-m-w-d-varianten-serienentwicklung-at-diehl-defence-4502123134",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "433430cc98aec920",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/technischer-produktdesigner-m-w-d-varianten-serienentwicklung-at-diehl-defence-4502123134"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Pharmazeutisch-technische Assistenz PTA (m/w/d) - Elternzeitvertretung",
+   "company": "Gesundheitsverbund Landkreis Konstanz",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/pharmazeutisch-technische-assistenz-pta-m-w-d-elternzeitvertretung-at-gesundheitsverbund-landkreis-konstanz-4501684960",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "4f7f168524e4d358",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/pharmazeutisch-technische-assistenz-pta-m-w-d-elternzeitvertretung-at-gesundheitsverbund-landkreis-konstanz-4501684960"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Enseignant pour la 4e classe à 96 %",
+   "company": "Jobup",
+   "location": "8570 Weinfelden",
+   "country": "CH",
+   "url": "https://www.jobup.ch/fr/emplois/detail/8710c954-e6d0-4fb3-897d-4124da5b7329/",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "*  Participer activement à l'<em>évaluation</em> et à la promotion de l'apprentissage.\n## Compétences ##\n *  Diplôme de professeur des écoles ou en cours d'obtention, avec habilitation en anglais.\n *  Capacité à travailler de manière autonome et en équipe.",
+   "extra": {
+    "canton": "TG",
+    "query": "Evaluation",
+    "workload": "100-100 %",
+    "permanent": true,
+    "jobroom_id": "a6a57309-1cd2-49f9-8cdf-88b29be46f47"
+   },
+   "id": "fa6ecc37b717188c",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://www.jobup.ch/fr/emplois/detail/8710c954-e6d0-4fb3-897d-4124da5b7329/"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Insurance &amp; Risk Manager",
+   "company": "Unilever Schweiz",
+   "location": "8200 Schaffhausen",
+   "country": "CH",
+   "url": "https://unilever.wd3.myworkdayjobs.com/de-DE/Unilever_Experienced_Professionals/job/Schaffhausen/Insurance---Risk-Manager_R-1191261-1?locationCountry=187134fccb084a0ea9b4b95f23890dbe",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "&nbsp;\nUnilever is an organisation committed to equity, inclusion and <em>diversity</em> to drive our business results and create a better future, every day, for our diverse employees, global consumers, partners, and communities.",
+   "extra": {
+    "canton": "SH",
+    "query": "Diversity",
+    "workload": "100-100 %",
+    "permanent": true,
+    "jobroom_id": "cc042ec2-8a22-4c08-91d3-51bc96b22c13"
+   },
+   "id": "5188595e39fcde58",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://unilever.wd3.myworkdayjobs.com/de-DE/Unilever_Experienced_Professionals/job/Schaffhausen/Insurance---Risk-Manager_R-1191261-1?locationCountry=187134fccb084a0ea9b4b95f23890dbe"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Routinierte:r <em>HR</em> Generalist:in 80%",
+   "company": "Go4HR AG",
+   "location": "9500 Wil SG",
+   "country": "CH",
+   "url": "https://www.job-room.ch/job-search/b5d3854b-7048-4908-8399-bed95cb12dcb",
+   "posted": "2026-12-17",
+   "salary": null,
+   "via": null,
+   "description": "Du darfst beruhigt Ferien buchen ;-)\nDu begleitest Krankheits- und Unfallfälle und klärst Anliegen mit Versicherungen und Behörden\nDas erwarten wir von dir\nFundierte Ausbildung im <em>HR</em> (z.B: <em>Fachfrau</em>/-mann) und bestenfalls ergänzende Weiterbildung im <em>HR</em>\nLohnverarbeitung, Sozialversicherungen und Personaladministration",
+   "extra": {
+    "canton": "SG",
+    "query": "HR Fachfrau",
+    "workload": "80-80 %",
+    "permanent": true,
+    "jobroom_id": "b5d3854b-7048-4908-8399-bed95cb12dcb"
+   },
+   "id": "ed4fd7e9886f6ea7",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://www.job-room.ch/job-search/b5d3854b-7048-4908-8399-bed95cb12dcb"
+   },
+   "first_seen": "2026-12-18"
+  },
+  {
+   "title": "Fachspezialist/in <em>HR</em> Operations 80-100% Stellendetails | HOCH Health Ostschweiz",
+   "company": "Kantonsspital St. Gallen",
+   "location": "9000 St. Gallen",
+   "country": "CH",
+   "url": "https://jobs.h-och.ch/job/Grabs-Fachspezialistin-HR-Operations-80-100/1466539133/",
+   "posted": "2026-12-16",
+   "salary": null,
+   "via": null,
+   "description": "Gallen\n## Was du für diese Stelle mitbringst ##\n *  Abgeschlossene kaufmännische Grundausbildung sowie die Weiterbildung <em>HR</em> <em>Fachfrau</em>/-mann mit eidg.",
+   "extra": {
+    "canton": "SG",
+    "query": "HR Fachfrau",
+    "workload": "80-100 %",
+    "permanent": true,
+    "jobroom_id": "eb6e1445-bacb-45a9-ae27-b60dd6c985ae"
+   },
+   "id": "f00baf14f58771bb",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://jobs.h-och.ch/job/Grabs-Fachspezialistin-HR-Operations-80-100/1466539133/"
+   },
+   "first_seen": "2026-12-18"
+  }
+ ]
+}
