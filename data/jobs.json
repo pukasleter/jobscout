@@ -1,19 +1,777 @@
 {
- "generated_at": "2026-12-19T06:24:44+00:00",
+ "generated_at": "2026-12-20T06:32:42+00:00",
  "stats": {
   "raw_per_source": {
    "arbeitsagentur": 218,
    "google_jobs": "deaktiviert",
-   "linkedin": 250,
+   "linkedin": 234,
    "jobroom": 26
   },
-  "excluded": 325,
-  "unique": 152,
-  "new": 53,
-  "carried_over": 0
+  "excluded": 343,
+  "unique": 119,
+  "new": 31,
+  "carried_over": 53
  },
  "errors": {},
  "jobs": [
+  {
+   "title": "Projektleiter/-in Research & Development (m/f/d)",
+   "company": "SFS Group",
+   "location": "Heerbrugg, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-in-research-development-m-f-d-at-sfs-group-4495311860",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "Technische Sauberkeit und innovative Oberflächentechnik machen den Unterschied bei Qualität, Performance und Prozesssicherheit. Im Bereich Technology gestaltest du die technologische Weiterentwicklung aktiv mit, realisierst Entwicklungs- und Investitionsprojekte und unterstützt die Segmente der SFS Group mit deiner Expertise weltweit. Your Tasks Eigenständige Leitung von Entwicklungs- und Optimierungsprojekten in der Technischen Sauberkeit und Oberflächentechnik Evaluation neuer Technologien, Anlagen und Maschinen sowie Leitung internationaler Investitionsprojekte bis zur Umsetzung vor Ort Durchführung von Machbarkeitsstudien und Entwicklung von Lösungen für anspruchsvolle technische Fragestellungen Umsetzung von Studien- und Entwicklungsprojekten mit Universitäten, Lieferanten und externen Technologiepartnern Anwendung internationaler Normen sowie Dokumentation und Transfer von Projekterkenntnissen innerhalb der SFS Group Beratung von Produktionsstandorten sowie internen und externen Kunden in der Technischen Sauberkeit und Oberflächentechnik Your profile Höhere technische Ausbildung oder gleichwertige Qualifikation durch fundierte Berufserfahrung Mehrjährige Berufserfahrung in der Technischen Sauberkeit / Oberflächentechnik oder eine vergleichbare fachliche Qualifikation Erfahrung in der eigenständigen Leitung internationaler Projekte Selbstständige, strukturierte und lösungsorientierte Arbeitsweise sowie schnelle Auffassungsgabe für komplexe technische Zusammenhänge Teamfähigkeit, Kommunikationsstärke und Durchsetzungsvermögen Sehr gute Deutsch- und Englischkenntnisse in Wort und Schrift Bereitschaft zu internationaler Reisetätigkeit von rund 20% bis 30% We offer Sechs Wochen Ferien & zusätzlicher Ferienkauf möglich Jährliche Erfolgsbeteiligung Eigene gesunde Pensionskasse mit individuellen Sparplänen Interne Weiterbildungskurse & Unterstützung von externen Weiterbildungen Raum für Eigenverantwortung und Initiative Weitere Benefits: https://join.sfs.com/ch/de/benefits/ Show more Show less Seniority level Not Applicable Employment type Full-time Industries Fabricated Metal Products Referrals increase your chances of interviewing at SFS Group by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "45 applicants"
+   },
+   "id": "c6e2f6f3646a94f4",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-in-research-development-m-f-d-at-sfs-group-4495311860"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Projektleiter Maschinenbau (m/w/d)",
+   "company": "Rocken®",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-maschinenbau-m-w-d-at-rocken%C2%AE-4503368540",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "Unser ROCKEN Partner ist ein international tätiges Schweizer Unternehmen im technischen und industriellen Umfeld. Das Unternehmen zeichnet sich durch innovative Technologien, hohe Qualitätsstandards und moderne Produktionsprozesse aus. Dabei stehen die kontinuierliche Weiterentwicklung und eine enge Zusammenarbeit zwischen den verschiedenen Fachbereichen im Mittelpunkt. Verantwortung Leitung und Koordination von Maschinenbau-Projekten von der Planung bis zur Fertigstellung Überwachung der Projektfortschritte und Sicherstellung der Einhaltung von Zeitplänen und Budgets Kommunikation mit internen Teams, Kunden und Lieferanten Identifizierung von Risiken und Entwicklung von Lösungsstrategien Sicherstellung der Qualität und Einhaltung von technischen Standards Qualifikationen Abgeschlossenes Studium im Bereich Maschinenbau oder vergleichbare Qualifikation Nachweisbare Erfahrung in der Projektleitung im Maschinenbau-Umfeld Gute Kenntnisse in der Planung und Organisation von Projekten Kommunikationsstark und teamorientiert Analytische und lösungsorientierte Denkweise Benefits Teilweise Krankenversicherung Attraktive Leistungen bei Krankheit oder Unfall Attraktive Weiterbildungs- und Entwicklungsmöglichkeiten Komfortables Büro mit moderner Infrastruktur: Eine optimale Infrastruktur Offene Unternehmenskultur ROCKEN Jobs https://rocken.jobs Profil Erstellen https://rocken.jobs/application/profil-erstellen/ new Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Construction Referrals increase your chances of interviewing at Rocken® by 2x See who you know",
+   "extra": {
+    "seniority": "Mid-Senior level",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "7618a83efca7380d",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-maschinenbau-m-w-d-at-rocken%C2%AE-4503368540"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Projektleiter:in Gebäudeautomation (m/w/d)",
+   "company": "Rocken®",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-in-geb%C3%A4udeautomation-m-w-d-at-rocken%C2%AE-4503362764",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "fc7675ca456d7f4e",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-in-geb%C3%A4udeautomation-m-w-d-at-rocken%C2%AE-4503362764"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Co-Leitung Betreuung Maurerschule (70 - 90%)",
+   "company": "Equal.Jobs",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/co-leitung-betreuung-maurerschule-70-90%25-at-equal-jobs-4503360341",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "d8c6214650aef069",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/co-leitung-betreuung-maurerschule-70-90%25-at-equal-jobs-4503360341"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Assistenzprofessur Tenure Track in Visueller Kommunikation 80–100 %",
+   "company": "Equal.Jobs",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/assistenzprofessur-tenure-track-in-visueller-kommunikation-80%E2%80%93100-%25-at-equal-jobs-4503363235",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "bffd96382c3c755f",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/assistenzprofessur-tenure-track-in-visueller-kommunikation-80%E2%80%93100-%25-at-equal-jobs-4503363235"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Branding and Marketing Lead 80–100 %",
+   "company": "Equal.Jobs",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/branding-and-marketing-lead-80%E2%80%93100-%25-at-equal-jobs-4503361355",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "71de518e854e1ed4",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/branding-and-marketing-lead-80%E2%80%93100-%25-at-equal-jobs-4503361355"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Baufinanzierungsberater (m/w/d) in Vollzeit",
+   "company": "Sparkasse Hegau-Bodensee",
+   "location": "Radolfzell, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/baufinanzierungsberater-m-w-d-in-vollzeit-at-sparkasse-hegau-bodensee-4496007234",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "57060819947495fe",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/baufinanzierungsberater-m-w-d-in-vollzeit-at-sparkasse-hegau-bodensee-4496007234"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Junior Consultant Analytics & AI, Qlik (80-100%) (w/m/d), DE, hybrid",
+   "company": "HICO Group AG",
+   "location": "Singen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/junior-consultant-analytics-ai-qlik-80-100%25-w-m-d-de-hybrid-at-hico-group-ag-4502595212",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "9cb3aac7c6a5b843",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/junior-consultant-analytics-ai-qlik-80-100%25-w-m-d-de-hybrid-at-hico-group-ag-4502595212"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Content-Ersteller",
+   "company": "Online Meisterschule GmbH",
+   "location": "Allensbach, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/content-ersteller-at-online-meisterschule-gmbh-4504357575",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "9734aa4bafa11ce3",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/content-ersteller-at-online-meisterschule-gmbh-4504357575"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Lehrer*innen für die Sekundaria (7.-10. Klasse) 70-100%",
+   "company": "DIE UNTERSEE – Freie Aktive Schule & Kindergarten Radolfzell",
+   "location": "Radolfzell, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/lehrer-innen-f%C3%BCr-die-sekundaria-7-10-klasse-70-100%25-at-die-untersee-%E2%80%93-freie-aktive-schule-kindergarten-radolfzell-4502596367",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "464bae1450ab9363",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/lehrer-innen-f%C3%BCr-die-sekundaria-7-10-klasse-70-100%25-at-die-untersee-%E2%80%93-freie-aktive-schule-kindergarten-radolfzell-4502596367"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Global Logistics Analyst",
+   "company": "VAT GROUP",
+   "location": "Sennwald, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/global-logistics-analyst-at-vat-group-4502577541",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "About VAT Group At VAT, we change the world with vacuum solutions. As the world’s leading supplier of high-performance vacuum valves, we have been driving innovation for more than 60 years. With over 3,200 employees worldwide, we operate from our headquarters in Haag, Switzerland, with manufacturing sites in Switzerland, Malaysia and Romania, as well as sales and service hubs around the world. We guided by our passions integrity, teamwork, customer centricity, and innovation – always working together as #oneVAT. Joining us means becoming part of a passionate, international team where your voice is heard, your ideas matter, and your career growth is supported. Responsibilities Analyse global logistics data, costs and operational performance to identify trends, risks and improvement opportunities. Develop and monitor logistics KPIs, reports and cost-saving initiatives across the global organisation. Conduct root-cause analyses and translate findings into practical process and service improvements. Optimise inbound, outbound and internal goods flows, including transportation routes and distribution processes. Monitor carrier performance, delivery reliability, logistics quality and customer service levels. Support logistics procurement activities, including transport capacity, warehouse space and external logistics services. Work closely with inventory planners to improve inventory visibility, cost control and materials management. Support strategic supply-chain projects, including production relocations and the development of distribution networks. Collaborate with Sales, Business Units, Engineering, warehouses and external logistics partners. Lead or support cross-functional continuous improvement projects and help implement global logistics best practices. Candidate Profile Bachelor’s degree in Logistics, Supply Chain, Business, Engineering or a related quantitative field. At least five years of experience in logistics, supply chain, analytics, consulting or finance. Experience in inventory, demand or supply planning, preferably within manufacturing.Strong analytical, problem-solving and project management skills. Advanced Microsoft Excel skills and experience with ERP systems, ideally Microsoft Dynamics 365. Strong communication and influencing skills, with the ability to convince stakeholders at all levels in an international and matrix-based environment. Structured, self-motivated and comfortable working in a fast-paced environment. Fluent German and English. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Motor Vehicle Manufacturing Referrals increase your chances of interviewing at VAT GROUP by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "5e0ff816448d7d50",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/global-logistics-analyst-at-vat-group-4502577541"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Mitarbeiter Qulitätskontrolle (m/w/d)",
+   "company": "Hügli Nährmittel AG",
+   "location": "Steinach, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/mitarbeiter-qulit%C3%A4tskontrolle-m-w-d-at-h%C3%BCgli-n%C3%A4hrmittel-ag-4495821847",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "Werde Teil der Bell Food Group und gestalte mit uns die Zukunft der Ernährung! 🚀 Als führendes Unternehmen der Lebensmittelbranche verbinden wir Tradition mit Innovation und schaffen hochwertige Produkte, die Millionen Menschen begeistern. Bringe deine Leidenschaft, Kreativität und dein Talent ein – spannende Karrierechancen warten auf dich! Für den Bereich Qualitätskontrolle (QS/QM) am Standort Steinach suchen wir eine engagierte und qualifizierte Persönlichkeit, die unsere Organisation im Bereich der Qualitätskontrolle unterstützt. Deine Aufgaben: Mitwirkung an der Koordination des Tagesgeschäfts in der Qualitätskontrolle Durchführung interner Betriebskontrollen sowie Überwachung der Umsetzung definierter Massnahmen Koordination von Umfeldanalysen sowie Unterstützung bei Risikobewertungen und sensorischen Prüfungen von Rohstoffen und Halbfabrikaten Optimierung und Pflege des Prüfplankonzepts Mitarbeit im Reklamationsmanagement inkl. Ursachenanalyse und Dokumentation Koordination und Überwachung von externen Dienstleistern Erstellung und Pflege von qualitätsrelevanten Dokumenten und Berichten Bearbeitung technischer Kundenanfragen Das bringst du mit: Studienabschluss in Lebensmitteltechnologie oder vergleichbare Qualifikation Erfahrung in der Lebensmittelbranche (Qualitätskontrolle) Ausgeprägte Kommunikations- und Organisationsfähigkeiten. Teamorientierte Arbeitsweise, gepaart mit hoher Eigeninitiative und Umsetzungsstärke Sicherer Umgang mit MS Office, praktische Kenntnisse in SAP QM von Vorteil Sprachen: Deutsch, Englisch Freude an einer vielfältigen Tätigkeit Das erwartet dich bei uns: Work-Life-Balance Bei uns profitierst du von einer 40-Stunden Woche und mind. 25 Ferientagen. Verpflegung Kulinarik wird bei uns gross geschrieben, frisch zubereitetes Essen in unserem Personalrestaurant macht es für unsere Mitarbeitenden erlebbar. Mobilität Profitiere von bequemer Anbindung an den ÖV, ausreichenden Parkmöglichkeiten sowie der Übernahme deiner Reisespesen für berufliche Fahrten – nachhaltig und sorgenfrei unterwegs! Berufliche Weiterentwicklungsmöglichkeiten Erweitere dein Wissen durch umfangreiche Weiterbildungsangebote, hochwertige Schulungen im Coop Bildungszentrum und vielfältige persönliche Entwicklungsmöglichkeiten wie Mentoring und Coaching. Gesundheit Dein Wohlbefinden ist uns wichtig: Profitiere von unseren gesundheitsunterstützenden Angeboten und exklusiven Mitarbeiterrabatten dank der Coop Mitarbeiterrabattkarte! Faire Löhne und Sozialleistungen Sichere deine Zukunft mit unserer überdurchschnittlichen Altersvorsorge, erhalte Jubiläumsprämien und attraktive Prämien für Mitarbeiterempfehlungen. Zudem erhältst du die Personalrabattkarte von Coop und wir übernehmen zwei Drittel deiner Pensionskassenbeiträge! Familienfreundlicher Arbeitgeber Arbeite in professioneller Arbeitskleidung und erlebe ein inklusives Arbeitsumfeld, in dem Vielfalt geschätzt und gefördert wird! Firmenevents Erlebe unvergessliche Momente bei unseren Firmenanlässen und stärke den Teamgeist beim Firmenlauf – gemeinsam feiern, bewegen und Kontakte knüpfen! Show more Show less Seniority level Not Applicable Employment type Full-time Industries Food and Beverage Manufacturing Referrals increase your chances of interviewing at Hügli Nährmittel AG by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "28 applicants"
+   },
+   "id": "e81aa1d6875ed6f8",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/mitarbeiter-qulit%C3%A4tskontrolle-m-w-d-at-h%C3%BCgli-n%C3%A4hrmittel-ag-4495821847"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Data Scientist (m/w/d)",
+   "company": "Körber Pharma",
+   "location": "Grabs, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/data-scientist-m-w-d-at-k%C3%B6rber-pharma-4471460242",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "32c729d6d0472971",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/data-scientist-m-w-d-at-k%C3%B6rber-pharma-4471460242"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Manager, Customer Success (German-speaking)",
+   "company": "Frontify",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/manager-customer-success-german-speaking-at-frontify-4470109325",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "7141b0cb6771fb42",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/manager-customer-success-german-speaking-at-frontify-4470109325"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "PGA Golf Professional",
+   "company": "ACM Golf Coaching",
+   "location": "Gams, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/pga-golf-professional-at-acm-golf-coaching-4504330828",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "cc876fa8925dd473",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/pga-golf-professional-at-acm-golf-coaching-4504330828"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Fachplaner:in Gebäudeautomation (m/w/d)",
+   "company": "Rocken®",
+   "location": "Grabs, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/fachplaner-in-geb%C3%A4udeautomation-m-w-d-at-rocken%C2%AE-4503360840",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "a1f7a597b8ad0a98",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/fachplaner-in-geb%C3%A4udeautomation-m-w-d-at-rocken%C2%AE-4503360840"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Fachexpert:in zentrales Controlling (80-100%)",
+   "company": "Equal.Jobs",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/fachexpert-in-zentrales-controlling-80-100%25-at-equal-jobs-4503366037",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "Zahlen und Analysen sind Ihre Leidenschaft und Sie arbeiten gerne bereichsübergreifend mit unterschiedlichen Controlling-Teams aus diversen Fachgebieten zusammen? Dann sind Sie im Finanzamt der Stadt Winterthur genau richtig. Gemeinsam gestalten wir die finanzielle Zukunft unserer Stadt. Sie werden Teil der neu geschaffenen Abteilung Zentrales Controlling und helfen mit, diese von Anfang an aufzubauen und weiterzuentwickeln. Mit Ihrer Arbeit schaffen Sie die Grundlage für fundierte Entscheide und stärken den Stadtrat in seiner finanziellen Führung. Wir freuen uns auf Sie! Ihre Aufgaben Sie wirken aktiv bei der Implementierung der neugeschaffenen Abteilung zentrales Controlling mit. Sie gestalten und optimieren Reporting- und Controllingprozesse. Sie erarbeiten fundierte Entscheidungsgrundlagen für den Stadtrat unter Berücksichtigung von Finanz- und Leistungsdaten sowie strategischen Zielen. Sie erstellen Analysen, entwickeln Kennzahlen und erarbeiten mögliche Entscheidungsszenarien in enger Zusammenarbeit mit den dezentralen Controllingeinheiten. Sie sind Sparringpartner für die dezentralen Controllingeinheiten und unterstützen und beraten bei Budgetierungs- und weiteren finanziellen Fragestellungen. Ihr Profil Weiterbildung in Finanzen, Controlling oder Betriebswirtschaft (z.B. Bachelor of Science in Betriebsökonomie, Bachelor of Science in Accounting und Controlling etc.). Sie bringen mehrjährige Berufserfahrung im Controlling eines mittelgrossen bis grossen Unternehmens mit. Erfahrung im öffentlichen Sektor ist ein Plus. Sie sind versiert im Umgang mit Excel und verfügen über Erfahrung mit ERP- und Reporting-Systemen (idealerweise Abacus). Sie denken analytisch, strukturiert und vernetzt, erfassen komplexe Zusammenhänge rasch und legen Wert auf eine hohe Qualität Ihrer Arbeit. Sie kommunizieren klar und wertschätzend, treten überzeugend auf und verbinden Durchsetzungsvermögen mit Teamgeist und einer ausgeprägten Dienstleistungsorientierung. Was bieten wir Jahresarbeitszeit, flexible Arbeitszeiten und Möglichkeit von Homeoffice Abwechslungsreiches und anspruchsvolles Arbeitsgebiet mit Verantwortung und Gestaltungsspielraum Eine offene Arbeitsatmosphäre mit gegenseitiger Unterstützung und einem wertschätzenden Umgang Zentrumsnaher Arbeitsort im Herzen von Winterthur Gleichstellung, Diversität und Inklusion Kontakt Ihre Fragen zur Stelle beantwortet Ihnen gerne Frau Meriel Thierer, Fachmitarbeiterin Projekte und Controlling, +41 52 267 52 16. Bitte beachten Sie, dass während Weihnachten und Neujahr keine Bewerbungen bearbeitet werden. Ab dem 4. Januar 2027 sind wir gerne wieder für Sie da und stehen Ihnen für Fragen zur Verfügung. Mehr erfahren? https://stadt.winterthur.ch/ Wir freuen uns auf Ihre Online-Bewerbung. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Technology, Information and Internet Referrals increase your chances of interviewing at Equal.Jobs by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "eefeb1bbae61d285",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/fachexpert-in-zentrales-controlling-80-100%25-at-equal-jobs-4503366037"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Researcher:in gesundheitsökonomische Forschung 80–100 %",
+   "company": "Equal.Jobs",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/researcher-in-gesundheits%C3%B6konomische-forschung-80%E2%80%93100-%25-at-equal-jobs-4503365149",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "Möchten Sie mit fundierter gesundheitsökonomischer Forschung einen relevanten Beitrag zu einem zukunftsfähigen Gesundheitswesen leisten? Am Winterthurer Institut für Gesundheitsökonomie der ZHAW gestalten Sie evidenzbasierte Lösungen für aktuelle Fragestellungen im Schweizer Gesundheitswesen. Dafür suchen wir Sie Leitung und Bearbeitung angewandter Forschungsprojekte zu gesundheitsökonomischen Fragestellungen (u.a. Methodikentwicklung, Datenanalyse) Verfassen von Forschungsberichten und wissenschaftlichen Artikeln Mitarbeit bei Projektofferten Unterricht in Lehre und Weiterbildung Diskussion und Sparring von im Team erarbeiteten Ideen und Resultaten Was Sie auszeichnet Abgeschlossenes Masterstudium in Volkswirtschaftslehre Ausgeprägtes Interesse an gesundheitsökonomischen Fragestellungen und deren praxisnaher Bearbeitung Berufserfahrung im Schweizer Gesundheitswesen und/oder in der angewandten Forschung im Schweizer Kontext Analytische, konzeptionelle und kreative Denkweise sowie eine selbstständige, verantwortungsbewusste Arbeitsweise Fundierte Kenntnisse in der Anwendung statistischer Methoden und im Umgang mit gängigen Statistikprogrammen Stilsichere mündliche und schriftliche Kommunikationsfähigkeiten in Deutsch und Englisch Da arbeiten Sie Die ZHAW Zürcher Hochschule für Angewandte Wissenschaften ist mit über 14'000 Studierenden und über 11'000 Weiterbildungsteilnehmenden sowie mit rund 3'700 Mitarbeitenden eine der grössten Mehrsparten-Fachhochschulen der Schweiz. Departement School of Management and Law Die ZHAW School of Management and Law (SML) ist mit rund 9500 Studierenden eine der grössten Business Schools der Schweiz. Sie ist als einzige Fachhochschule des Landes in renommierten Rankings der Wirtschaftszeitung «Financial Times» vertreten und AACSB, EQUIS sowie AMBA akkreditiert – Labels für hohe Qualitätsstandards in Lehre, Forschung und Weiterbildung. Die international anerkannten Bachelor- und Masterstudiengänge, kooperativen PhD-Programme sowie die zahlreichen Weiterbildungsangebote sind wissenschaftlich fundiert, interdisziplinär und praxisorientiert. Die SML unterhält zahlreiche Kooperationen mit über 190 ausgesuchten Partnerhochschulen weltweit. Wir setzen uns für diverse Teams ein, um Gleichstellung und Vielfalt zu fördern. Wir bieten Ihnen ein flexibles Arbeitsumfeld, das sich mit Ihrer persönlichen Lebenssituation vereinbaren lässt. Warum an der ZHAW arbeiten? Wir bieten Raum zum Gestalten und Bewegen, wir leben Respekt und fördern Vielfalt. Was macht die Arbeit an der ZHAW besonders? Arbeitswelt Benefits Karriere und Entwicklung Bewerbungsprozess Onboarding International Welcome Centre Noch Fragen? Dann melden Sie sich bei uns! Fragen zum Bewerbungsprozess? Xenia Binner Recruiting Manager xenia.binner@zhaw.ch Fragen zur ausgeschriebenen Vakanz? Dr. Andreas Kohler Co-Leiter Gesundheitsökonomische Forschung +41 58 934 61 40 andreas.kohler@zhaw.ch Show more Show less Seniority level Not Applicable Employment type Full-time Industries Technology, Information and Internet Referrals increase your chances of interviewing at Equal.Jobs by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "7d349e5f6c691871",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/researcher-in-gesundheits%C3%B6konomische-forschung-80%E2%80%93100-%25-at-equal-jobs-4503365149"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Business Applications & Automation Specialist (100%)",
+   "company": "IWC Schaffhausen",
+   "location": "Schaffhausen, Schaffhausen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/business-applications-automation-specialist-100%25-at-iwc-schaffhausen-4495321751",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "7a6ec7352cf75e59",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/business-applications-automation-specialist-100%25-at-iwc-schaffhausen-4495321751"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Geselle / Vorarbeiter Handwerk (m/w/d) Voll- oder Teilzeit - Steinbeck Immobilien-Service GmbH",
+   "company": "Steinbeck Immobilien-Service GmbH",
+   "location": "Stockach, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/geselle-vorarbeiter-handwerk-m-w-d-voll-oder-teilzeit-steinbeck-immobilien-service-gmbh-at-steinbeck-immobilien-service-gmbh-4504361266",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "Unternehmensbeschreibung Die Steinbeck Immobilien-Service GmbH ist ein Dienstleistungsunternehmen im Bereich Immobilienbetreuung und Handwerksleistungen. Im Fokus stehen die fachgerechte Instandhaltung, Pflege und Modernisierung von Gebäuden und Außenanlagen. Das Unternehmen legt Wert auf zuverlässige Ausführung, hohe Servicequalität und eine partnerschaftliche Zusammenarbeit mit Kundschaft und Mitarbeitenden. Teamorientiertes Arbeiten, Praxisnähe und langfristige Beschäftigungsperspektiven prägen den Arbeitsalltag. Rollenbeschreibung Als Geselle / Vorarbeiter Handwerk (m/w/d) übernehmen Sie die fachliche Ausführung und Koordination von handwerklichen Arbeiten an Gebäuden und Außenanlagen. Zu Ihren täglichen Aufgaben gehören die Organisation und Kontrolle von Arbeitsabläufen, die Anleitung kleiner Teams, die Durchführung von Reparatur- und Wartungsarbeiten sowie Holz- und Ausbautätigkeiten. Sie bedienen und nutzen bei Bedarf größere Geräte und Maschinen und sorgen für eine sichere und ordentliche Baustellenorganisation. Die Stelle kann in Voll- oder Teilzeit ausgeübt werden, ist als Präsenzarbeit vor Ort ausgelegt und befindet sich in Stockach. Qualifikationen Ausgeprägte Führungs- und Organisationsfähigkeiten, inklusive Anleitung von Mitarbeitenden und Koordination kleiner Teams (Supervisory Skills). Sicherer Umgang mit größeren Geräten und Maschinen unter Einhaltung aller Sicherheitsvorschriften (Heavy Equipment). Gute kommunikative Fähigkeiten für die Abstimmung im Team und mit Kundschaft sowie eine klare, respektvolle Ausdrucksweise (Communication). Solide handwerkliche Praxis, insbesondere im Bereich Holzbau, Aus- und Umbau sowie allgemeine Bauarbeiten (Carpentry). Erfahrung in Wartung, Reparatur und Instandhaltung von Gebäuden, technischen Anlagen und Außenbereichen (Maintenance). Abgeschlossene Berufsausbildung in einem handwerklichen Beruf (z. B. Schreiner:in, Maler:in, Installateur:in oder vergleichbar), handwerkliches Geschick, Verantwortungsbewusstsein, Zuverlässigkeit und körperliche Belastbarkeit. Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Real Estate Agents and Brokers Referrals increase your chances of interviewing at Steinbeck Immobilien-Service GmbH by 2x See who you know",
+   "extra": {
+    "seniority": "Mid-Senior level",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "55f6d8116323d0b2",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/geselle-vorarbeiter-handwerk-m-w-d-voll-oder-teilzeit-steinbeck-immobilien-service-gmbh-at-steinbeck-immobilien-service-gmbh-4504361266"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Quereinsteiger gesucht: Werde UX/UI Designer mit KI (m/w/d)",
+   "company": "Bildung für Morgen",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/quereinsteiger-gesucht-werde-ux-ui-designer-mit-ki-m-w-d-at-bildung-f%C3%BCr-morgen-4504396004",
+   "posted": "2026-12-20",
+   "salary": null,
+   "via": null,
+   "description": "Bildung für Morgen Training Lernen wie im Job. Praxis fürs Leben. Bei Bildung für Morgen entwickeln Teilnehmende Berufskompetenzen für zukunftsfähige Karrieren. Als AZAV-zertifizierter Bildungsträger mit über 15 Jahren Erfahrung in unterschiedlichen Branchen sind wir auf angewandtes Lernen spezialisiert. Ein praxisorientiertes Lernsystem, spezialisierte Standorte, regelmäßige Arbeitsproben und persönliche Begleitung verfolgen ein klares Ziel: nachhaltige Future Skills, mit denen Teilnehmende den Wandel des Arbeitsmarkts mitgestalten. Lernen mit System. Bildung mit Ergebnis. Das ist Bildung für Morgen. Unsere Fachbereiche Für Weiterbildungen Und Umschulungen Softwareentwicklung und IT-Sicherheit Daten und KI Marketing und Design Personalwesen und Vertrieb Systemadministration und Finanzen Fahrzeugtechnik und Elektromobilität Logistik und Automatisierungstechnik Was erwartet dich? Du möchtest kreative Ideen in digitale Produkte verwandeln und lernen, wie moderne Apps und Websites entstehen? In unserer Weiterbildung UX/UI & Produktdesign mit KI lernst du, nutzerfreundliche digitale Erlebnisse zu gestalten und moderne KI-Tools professionell in deinen Designprozess zu integrieren. Von Nutzerforschung über Informationsarchitektur bis hin zu Wireframes und interaktiven Prototypen erwirbst du die Fähigkeiten, die Unternehmen heute für die Entwicklung digitaler Produkte suchen. Dabei arbeitest du mit Figma, dem Branchenstandard für modernes Produktdesign, und entwickelst ein professionelles Portfolio für deinen Berufseinstieg. Deine Themen Im Kurs UX & Nutzerforschung: Lerne, die Bedürfnisse von Nutzer zu verstehen und in überzeugende digitale Konzepte zu übersetzen. Du arbeitest mit Design Thinking, analysierst Nutzerverhalten und entwickelst intuitive Nutzererlebnisse. UI Design & Designsysteme: Gestalte moderne Benutzeroberflächen für Websites und digitale Anwendungen. Du lernst die Grundlagen von visueller Gestaltung, Designsystemen, Barrierefreiheit und nutzerzentrierter Kommunikation. Figma & KI-gestütztes Produktdesign: Arbeite mit dem Branchenstandard Figma und nutze moderne KI-Tools für Nutzerforschung, Ideengenerierung, Wireframing und UX-Writing. So lernst du, Designprozesse effizienter und professioneller umzusetzen. Prototyping & Portfolio-Aufbau: Erstelle interaktive Prototypen und entwickle eine vollständige UX/UI-Case Study für dein Portfolio. Dadurch kannst du deine Fähigkeiten in Bewerbungen direkt sichtbar machen. Deine Perspektive nach der Weiterbildung UX/UI Designer UI Designer UX Designer Product Designer Digital Designer Nach Abschluss des Lehrgangs kannst du digitale Produkte nutzerzentriert konzipieren, gestalten und präsentieren. Du verfügst über praktische Erfahrung im UX/UI Design, arbeitest professionell mit Figma und KI-gestützten Designprozessen und besitzt ein aussagekräftiges Portfolio. Damit bist du optimal vorbereitet für Positionen als UX Designer, UI Designer, Product Designer, Web Designer oder UX Researcher. Dein Profil Du bist bei der Agentur für Arbeit oder dem Jobcenter gemeldet Du willst beruflich neu durchstarten – z. B. nach Kündigung, Elternzeit oder Pause Du hast Interesse an digitalen Themen – Vorkenntnisse sind nicht nötig! Du bringst gute Deutschkenntnisse (mind. B1) und Lernbereitschaft mit Was bieten wir? Deine Vorteile Auf Einen Blick ✅ 100 % kostenfrei mit Bildungsgutschein ✅ Online lernen – flexibel von überall ✅ Laptop inklusive ✅ Praxisprojekte für dein Portfolio ✅ Branchenanerkannte IHK-Zertifikate möglich ✅ Karriere-Coaching & Unterstützung bei der Jobsuche Show more Show less Seniority level Entry level Employment type Full-time Industries Advertising Services Referrals increase your chances of interviewing at Bildung für Morgen by 2x See who you know",
+   "extra": {
+    "seniority": "Entry level",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "0fcaad9fbc29cba9",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/quereinsteiger-gesucht-werde-ux-ui-designer-mit-ki-m-w-d-at-bildung-f%C3%BCr-morgen-4504396004"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Geomatiker:in (m/w/d)",
+   "company": "Rocken®",
+   "location": "Münchwilen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/geomatiker-in-m-w-d-at-rocken%C2%AE-4504325524",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "Dein neuer Arbeitgeber ist im Ingenieur- und Bauwesen tätig. Wir vermitteln gezielt Fachkräfte in diesem Tätigkeitsfeld und öffnen dir die passenden Türen. Wenn du mehr über das Unternehmen und die Stelle erfahren möchtest, dann bewirb dich jetzt auf die Stelle. Verantwortung Eigenständige Durchführung von Vermessungsaufträgen im Bau- und Ingenieurbereich Aufbereitung von Vermessungs- und Geodaten zur Unterstützung digitaler Maschinensteuerungen bei Bauvorhaben Erfassung und Analyse von Gelände- und Höheninformationen sowie Berechnung von Aushub- und Aufschüttungsvolumen Erstellung dreidimensionaler Datengrundlagen mithilfe von Drohnentechnik und Laserscanning Ausführung von Vermessungsarbeiten an Werkleitungen sowie Mitarbeit bei Projekten rund um Infrastruktur und Umwelt Qualifikationen Abgeschlossene Berufslehre als Geomatiker:in EFZ Selbstständige, sorgfältige und verantwortungsbewusste Arbeitsweise sowie Freude an abwechslungsreichen Tätigkeiten im Innen- und Aussendienst Gute Anwenderkenntnisse in Vermessungstechnik und den entsprechenden Softwarelösungen Kenntnisse in Autodesk Map 3D sowie Erfahrung mit Trimble-Geräten, Laserscanning und Punktwolken sind von Vorteil Engagierte und teamorientierte Persönlichkeit mit Interesse an technischen Neuerungen und digitalen Arbeitsprozessen Führerausweis der Kategorie B Benefits Offene Unternehmenskultur Attraktive Weiterbildungs- und Entwicklungsmöglichkeiten Flache Hierarchien ROCKEN Jobs https://rocken.jobs Profil Erstellen https://rocken.jobs/application/profil-erstellen/ new Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Internet Publishing Referrals increase your chances of interviewing at Rocken® by 2x See who you know",
+   "extra": {
+    "seniority": "Mid-Senior level",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "5a0c8af1c6128444",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/geomatiker-in-m-w-d-at-rocken%C2%AE-4504325524"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Wir suchen DICH zur Verstärkung unseres jungen, engagierten Teams",
+   "company": "Physioswiss",
+   "location": "Uznach, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/wir-suchen-dich-zur-verst%C3%A4rkung-unseres-jungen-engagierten-teams-at-physioswiss-4503378711",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "2ca167e8c84cc87d",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/wir-suchen-dich-zur-verst%C3%A4rkung-unseres-jungen-engagierten-teams-at-physioswiss-4503378711"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Leiter Produktionsplanung und AVOR (m/w/d)",
+   "company": "Rocken®",
+   "location": "Flawil, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/leiter-produktionsplanung-und-avor-m-w-d-at-rocken%C2%AE-4503377061",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "71198af8ee51ea36",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/leiter-produktionsplanung-und-avor-m-w-d-at-rocken%C2%AE-4503377061"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Kranführer (m/w) Kat. B - Copy",
+   "company": "work24.com ag",
+   "location": "9200 Gossau",
+   "country": "CH",
+   "url": "https://www.work24.com/jobs/kranfuehrer-mw-kat-b-copy-vacancies-7127-c.html",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "Die Arbeitgeberin engagiert sich für faire Arbeitsbedingungen, kontinuierliche Verbesserung und <em>Chancengleichheit</em> für alle Mitarbeitenden.\n## Wir bieten ##\n *  Langfristige Einsatzmöglichkeiten mit Aussicht auf Festanstellung\n *  Attraktive Lohn- und Sozialleistungen\n *  Weiterbildungsmöglichkeiten",
+   "extra": {
+    "canton": "SG",
+    "query": "Chancengleichheit",
+    "workload": "100-100 %",
+    "permanent": true,
+    "jobroom_id": "9a5f5399-d92e-43b6-889c-490d7e4d01ab"
+   },
+   "id": "c0fa175995cd6ee3",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://www.work24.com/jobs/kranfuehrer-mw-kat-b-copy-vacancies-7127-c.html"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Kassierer*in 40-50% (m/w/d)",
+   "company": "Manor AG",
+   "location": "9532 Rickenbach b. Wil",
+   "country": "CH",
+   "url": "https://live.solique.ch/manor/job/details/4119549/",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "Bei der Gewinnung sowie Weiterentwicklung von Mitarbeiter\\*innen setzen wir uns dementsprechend für <em>Chancengleichheit</em>, Inklusion und die Förderung von Vielfalt ein.**\n**Interessiert?**\nDann freuen wir uns auf deine aussagekräftige Online-Bewerbung.",
+   "extra": {
+    "canton": "TG",
+    "query": "Chancengleichheit",
+    "workload": "40-50 %",
+    "permanent": true,
+    "jobroom_id": "63385def-7139-4958-b4ff-e953b575bdf3"
+   },
+   "id": "54630d906f1b58ad",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://live.solique.ch/manor/job/details/4119549/"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Baumaschinenführer (m/w) Belagsmaschinen",
+   "company": "work24.com ag",
+   "location": "9008 St. Gallen",
+   "country": "CH",
+   "url": "https://www.work24.com/jobs/baumaschinenfuehrer-mw-belagsmaschinen-vacancies-7271-a.html",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "*  Führendes Bauunternehmen der Region\n *  Spezialisiert auf Tief-, Strassen- und Erdbau\n *  Moderne Ausrüstung und klare Strukturen\n *  Sicherer Arbeitsplatz mit langfristiger Perspektive\n *  Teamgeist, Wertschätzung und Innovationsfreude\n *  Engagement für Diversität und <em>Chancengleichheit</em>\n## Wir bieten",
+   "extra": {
+    "canton": "SG",
+    "query": "Chancengleichheit",
+    "workload": "100-100 %",
+    "permanent": true,
+    "jobroom_id": "6b068064-4021-4cca-a5f6-5af6da7ab009"
+   },
+   "id": "ab0ca0e6a9777d01",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://www.work24.com/jobs/baumaschinenfuehrer-mw-belagsmaschinen-vacancies-7271-a.html"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "SCHOTT | Project Buyer (m/f/d)*",
+   "company": "SCHOTT AG",
+   "location": "9000 St. Gallen",
+   "country": "CH",
+   "url": "https://join.schott.com/job/St_-Gallen-Project-Buyer-%28mfd%29-SG/1467779333/",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "At SCHOTT, you can expect a unique corporate culture where we emphasize equity, <em>diversity</em>, and inclusion. We know: motivated and committed employees are the precondition for the success of our company.",
+   "extra": {
+    "canton": "SG",
+    "query": "Diversity",
+    "workload": "100-100 %",
+    "permanent": false,
+    "jobroom_id": "386a1257-08c4-4233-9c4a-bd5279efe0ae"
+   },
+   "id": "dd04816119abdc83",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://join.schott.com/job/St_-Gallen-Project-Buyer-%28mfd%29-SG/1467779333/"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "SCHOTT | Global Category Manager (m/f/d)*",
+   "company": "SCHOTT AG",
+   "location": "9000 St. Gallen",
+   "country": "CH",
+   "url": "https://join.schott.com/job/St_-Gallen-Global-Category-Manager-%28mfd%29-SG/1467771333/",
+   "posted": "2026-12-19",
+   "salary": null,
+   "via": null,
+   "description": "At SCHOTT, you can expect a unique corporate culture where we emphasize equity, <em>diversity</em>, and inclusion. We know: motivated and committed employees are the precondition for the success of our company.",
+   "extra": {
+    "canton": "SG",
+    "query": "Diversity",
+    "workload": "100-100 %",
+    "permanent": true,
+    "jobroom_id": "4c13c234-ad47-4882-8009-ea7007643fe5"
+   },
+   "id": "713499f430b02790",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://join.schott.com/job/St_-Gallen-Global-Category-Manager-%28mfd%29-SG/1467771333/"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "Stationssekretär/in 60% Stellendetails | HOCH Health Ostschweiz",
+   "company": "Kantonsspital St. Gallen",
+   "location": "9000 St. Gallen",
+   "country": "CH",
+   "url": "https://jobs.h-och.ch/job/Uznach-Stationssekret%C3%A4rin-60/1467577233/",
+   "posted": "2026-12-18",
+   "salary": null,
+   "via": null,
+   "description": "administrative und organisatorische Aufgaben des Pflegebereichs der Station\n *  Zuständig für einen effizienten Informationsfluss im eigenen Verantwortungsbereich\n *  Unterstützen des Pflegepersonals bei anfallenden Pflegeaufgaben\n## Was du für diese Stelle mitbringst ##\n *  Abgeschlossene Ausbildung als <em>Fachfrau</em>",
+   "extra": {
+    "canton": "SG",
+    "query": "HR Fachfrau",
+    "workload": "60-60 %",
+    "permanent": true,
+    "jobroom_id": "a862a98b-05bd-4f9e-8dc0-2afb34f878a5"
+   },
+   "id": "0f3c9125732be9a5",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://jobs.h-och.ch/job/Uznach-Stationssekret%C3%A4rin-60/1467577233/"
+   },
+   "first_seen": "2026-12-20"
+  },
+  {
+   "title": "<em>Fachfrau</em>/-mann Hauswirtschaft m.b.A. 100% Stellendetails | HOCH Health Ostschweiz",
+   "company": "Kantonsspital St. Gallen",
+   "location": "9000 St. Gallen",
+   "country": "CH",
+   "url": "https://jobs.h-och.ch/job/Grabs-Fachfrau-mann-Hauswirtschaft-m_b_A_-100/1467680533/",
+   "posted": "2026-12-18",
+   "salary": null,
+   "via": null,
+   "description": "*  Mehr zu dieser spannenden Stelle erfährst du von Livia Sieber, Gruppenleiterin Hauswirtschaft, Telefon&nbsp;\\+41 81 772 57 09\n *  Bei Fragen zum Bewerbungsprozess wendest du dich bitte an Anna Grenz, <em>HR</em> Business Partner, Telefon \\+41 71 494 24 55\n## Über uns ##\nGesundheitsversorgung ist unser",
+   "extra": {
+    "canton": "SG",
+    "query": "HR Fachfrau",
+    "workload": "100-100 %",
+    "permanent": false,
+    "jobroom_id": "c208b240-6e6f-4b86-a1cf-ebe4cce3c1bf"
+   },
+   "id": "4e770dd67ae1b436",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://jobs.h-och.ch/job/Grabs-Fachfrau-mann-Hauswirtschaft-m_b_A_-100/1467680533/"
+   },
+   "first_seen": "2026-12-20"
+  },
   {
    "title": "Sachgebietsleitung (m/w/d) Kindertagespflege und Kita",
    "company": "Stadtverwaltung Konstanz",
@@ -37,7 +795,8 @@
    "links": {
     "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004181680-S"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Zwei Pädagogische Fachkräfte (m/w/d) für die Kindertagesstätte Seegaddel in Vollzeit | befristet auf",
@@ -62,7 +821,8 @@
    "links": {
     "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004181458-S"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Project Procurement/Subcontract Manager (m/f/d) Space Instruments for e.g. NGGM or LISA missions",
@@ -87,7 +847,8 @@
    "links": {
     "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209090732-S"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Space Project Administrator (m/f/d) LISA Laser System",
@@ -112,7 +873,8 @@
    "links": {
     "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209090443-S"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Leiter/in Steueramt (60%)mit Option Veranlagungen (70-80%)",
@@ -136,7 +898,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/leiter-in-steueramt-60%25-mit-option-veranlagungen-70-80%25-at-kanton-thurgau-4502906955"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "HR-Fachperson (a) 80–100%",
@@ -160,7 +923,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/hr-fachperson-a-80%E2%80%93100%25-at-pms-sch%C3%B6nenberger-ag-4498118924"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Payroll Specialist (m/f/d) 80-100%",
@@ -184,7 +948,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/payroll-specialist-m-f-d-80-100%25-at-paymira-4502516941"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Projektleiter (m/w/d) in der Produktentwicklung Sensorsysteme",
@@ -208,7 +973,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/projektleiter-m-w-d-in-der-produktentwicklung-sensorsysteme-at-diehl-defence-4502904964"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Client Implementation Specialist (German & English Speaking) - (m/f/d)",
@@ -232,7 +998,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/client-implementation-specialist-german-english-speaking-m-f-d-at-crisis24-4503988306"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Technischer Projektleiter (m/w/d) Produktentwicklung",
@@ -256,7 +1023,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/technischer-projektleiter-m-w-d-produktentwicklung-at-rolls-royce-power-systems-4504156134"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Technischer Projektleiter (m/w/d) Produktentwicklung",
@@ -280,7 +1048,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/technischer-projektleiter-m-w-d-produktentwicklung-at-rolls-royce-4502950954"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Treuhänder:in als Mandatsleiter:in 50-100%",
@@ -304,7 +1073,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/treuh%C3%A4nder-in-als-mandatsleiter-in-50-100%25-at-sch%C3%B6pfer-ag-4502092875"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Bauführer Brückenbau / Betonbau 100% (m/w/d) (St. Gallen, St. Gallen, CH, 9000)",
@@ -328,7 +1098,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/bauf%C3%BChrer-br%C3%BCckenbau-betonbau-100%25-m-w-d-st-gallen-st-gallen-ch-9000-at-implenia-4502961338"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Gesamtleitung Stiftung Kronbühl 100 %",
@@ -352,7 +1123,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/gesamtleitung-stiftung-kronb%C3%BChl-100-%25-at-pms-sch%C3%B6nenberger-ag-4503949800"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Senior Team Coach / Scrum Master",
@@ -376,7 +1148,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/senior-team-coach-scrum-master-at-b%C3%BChler-group-4502993040"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Global Injection Molding Expert",
@@ -400,7 +1173,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/global-injection-molding-expert-at-medmix-4494650257"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Projektmitarbeiterin / Projektmitarbeiter",
@@ -424,7 +1198,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/projektmitarbeiterin-projektmitarbeiter-at-kantonsspital-winterthur-4502963321"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Referent / Kreditsachbearbeiter Intensivbetreuung und Problemkreditbearbeitung (m|w|d)",
@@ -448,7 +1223,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/referent-kreditsachbearbeiter-intensivbetreuung-und-problemkreditbearbeitung-m-w-d-at-internationales-bankhaus-bodensee-ag-4502584297"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Anwalt für Arbeitsrecht",
@@ -472,7 +1248,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/anwalt-f%C3%BCr-arbeitsrecht-1331811161"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Content Creator (m/w/d) –> An der Seite unseres CEOs",
@@ -496,7 +1273,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/content-creator-m-w-d-%E2%80%93-an-der-seite-unseres-ceos-at-next-lotto-4503982625"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Dipl. Expertin / Experte Intensivpflege NDS HF mit Zusatzfunktion in der Fachverantwortung",
@@ -520,7 +1298,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/dipl-expertin-experte-intensivpflege-nds-hf-mit-zusatzfunktion-in-der-fachverantwortung-at-kantonsspital-frauenfeld-4459182711"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Fachperson Rechnungswesen (m/w/d)",
@@ -544,7 +1323,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/fachperson-rechnungswesen-m-w-d-at-rocken%C2%AE-4502980454"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Geomatiker/-in und GIS- & LIDS-Fachspezialist/-in",
@@ -568,7 +1348,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/geomatiker-in-und-gis-lids-fachspezialist-in-at-esolva-ag-4504114536"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Fachspezialist/in Webmigration und Content Management (befristet auf 6 Monate)",
@@ -592,7 +1373,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/fachspezialist-in-webmigration-und-content-management-befristet-auf-6-monate-at-kanton-thurgau-4502921505"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Sachbearbeiter/in Administration, befristet",
@@ -616,7 +1398,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-administration-befristet-at-kanton-thurgau-4502917527"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Višji svetovalec v Sektorju za okolje in prostor",
@@ -640,7 +1423,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/vi%C5%A1ji-svetovalec-v-sektorju-za-okolje-in-prostor-at-vlada-republike-slovenije-4502924877"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Applikations-Manager/-in administrative Fachapplikationen",
@@ -664,7 +1448,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/applikations-manager-in-administrative-fachapplikationen-at-spital-thurgau-ag-4503246751"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Global Product Manager Aftermarket & Service (m/f/d)",
@@ -688,7 +1473,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/global-product-manager-aftermarket-service-m-f-d-at-circor-international-inc-4503969675"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Betriebsleitung (m/w/d) für die Technischen Betriebe Konstanz",
@@ -712,7 +1498,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/betriebsleitung-m-w-d-f%C3%BCr-die-technischen-betriebe-konstanz-at-stadt-konstanz-4502579442"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Texter*in mit Fokus GEO 80 – 100%, befristet auf 1 Jahr, ab sofort oder nach Vereinbarung",
@@ -736,7 +1523,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/texter-in-mit-fokus-geo-80-%E2%80%93-100%25-befristet-auf-1-jahr-ab-sofort-oder-nach-vereinbarung-at-st-galler-kantonalbank-ag-4502943785"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Fachverantwortliche / Fachverantwortlicher Pflege",
@@ -760,7 +1548,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/fachverantwortliche-fachverantwortlicher-pflege-at-psychiatrie-st-gallen-4503064897"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Greffier/-ère Cour IV de langue principale italienne",
@@ -784,7 +1573,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/greffier-%C3%A8re-cour-iv-de-langue-principale-italienne-at-bundesverwaltungsgericht-%E2%80%93-federal-administrative-court-4499374850"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Digital Workplace Adminstrator & Support (m/w/d)",
@@ -808,7 +1598,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/digital-workplace-adminstrator-support-m-w-d-at-rocken%C2%AE-4502943058"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Customer Success Manager (German-speaking)",
@@ -832,7 +1623,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/customer-success-manager-german-speaking-at-frontify-4502567711"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Complaint Officer / Spezialist:in Beschwerdemanagement",
@@ -856,7 +1648,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/complaint-officer-spezialist-in-beschwerdemanagement-at-b%C3%BChler-group-4486593053"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Shipping Specialist",
@@ -880,7 +1673,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/shipping-specialist-at-b%C3%BChler-group-4502976733"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Leiter/-in Schätzung (Gebäudeschätzung und Immobilienbewertung)",
@@ -904,7 +1698,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/leiter-in-sch%C3%A4tzung-geb%C3%A4udesch%C3%A4tzung-und-immobilienbewertung-at-kanton-st-gallen-4495031902"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Supply Chain Manager (all gender)",
@@ -928,7 +1723,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/supply-chain-manager-all-gender-at-alpla-group-4503974903"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Global Process Planner (60%)",
@@ -952,7 +1748,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/global-process-planner-60%25-at-medmix-4494645400"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Global Category Manager (m/f/d)*",
@@ -976,7 +1773,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/global-category-manager-m-f-d-at-schott-pharma-4502939256"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Demichef de Partie Gardemanger (m/w/d)",
@@ -1000,7 +1798,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/demichef-de-partie-gardemanger-m-w-d-at-steigenberger-hotels-and-resorts-4453230205"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Product Specialist Medical Nutrition",
@@ -1024,7 +1823,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/product-specialist-medical-nutrition-at-ivf-hartmann-ag-4502944192"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Treuhänder:in mit eidg. Fachausweis 80-100%",
@@ -1048,7 +1848,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/treuh%C3%A4nder-in-mit-eidg-fachausweis-80-100%25-at-sch%C3%B6pfer-ag-4502505547"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Jobcoach Berufliche Integration 80-100% (m/w/d)",
@@ -1072,7 +1873,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/jobcoach-berufliche-integration-80-100%25-m-w-d-at-altra-4492406442"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Bezirksleiter (m/w/d) - Food Service",
@@ -1096,7 +1898,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/bezirksleiter-m-w-d-food-service-at-h%C3%BCgli-nahrungsmittel-gmbh-4479786922"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Bankettleiter (m/w/d)",
@@ -1120,7 +1923,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/bankettleiter-m-w-d-at-steigenberger-hotels-and-resorts-4466193647"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Mitarbeiter Verpackung Reinraum / Sonstige Hygienebereiche (all gender)",
@@ -1144,7 +1948,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/mitarbeiter-verpackung-reinraum-sonstige-hygienebereiche-all-gender-at-alpla-group-4498565973"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "INDUSTRIELACKIERER (M/W/D) 100%",
@@ -1168,7 +1973,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/industrielackierer-m-w-d-100%25-at-general-dynamics-european-land-systems-4477098553"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Produktionsmitarbeiter Misch- und Abfüllanlagen (m/w/d)",
@@ -1192,7 +1998,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/produktionsmitarbeiter-misch-und-abf%C3%BCllanlagen-m-w-d-at-givaudan-4503990267"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Quality Operations Specialist m/w/d",
@@ -1218,7 +2025,8 @@
    "links": {
     "jobroom": "https://www.rauch.cc/ch/karriere/detail/10011-b39119ef-f94d-11f1-9126-b220e3826943"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "Schulsozialarbeiter/in",
@@ -1244,7 +2052,8 @@
    "links": {
     "jobroom": "https://www.sozialinfo.ch/arbeitsmarkt/stellenportal/schulsozialarbeiter-in-TyTYLJZZ/"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "SCHOTT | Customer Quality Expert 80-100% (m/f/d)*",
@@ -1270,7 +2079,8 @@
    "links": {
     "jobroom": "https://join.schott.com/job/St_-Gallen-Customer-Quality-Expert-80-100-%28mfd%29-SG/1467202333/"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   },
   {
    "title": "<em>HR</em> Business Partner*in",
@@ -1296,7 +2106,8 @@
    "links": {
     "jobroom": "https://jobs.migros.ch/de/unsere-unternehmen/job/micarna-gruppe/hr-business-partnerin/c715e9db-dd7c-4aaa-9ac3-b9f90439a32a"
    },
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-19",
+   "carried_over": true
   }
  ]
 }
