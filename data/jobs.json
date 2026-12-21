@@ -1,19 +1,548 @@
 {
- "generated_at": "2026-12-20T06:32:42+00:00",
+ "generated_at": "2026-12-21T07:24:17+00:00",
  "stats": {
   "raw_per_source": {
-   "arbeitsagentur": 218,
    "google_jobs": "deaktiviert",
-   "linkedin": 234,
-   "jobroom": 26
+   "linkedin": 192,
+   "jobroom": 22
   },
-  "excluded": 343,
-  "unique": 119,
-  "new": 31,
-  "carried_over": 53
+  "excluded": 172,
+  "unique": 42,
+  "new": 22,
+  "carried_over": 84
  },
- "errors": {},
+ "errors": {
+  "arbeitsagentur": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+ },
  "jobs": [
+  {
+   "title": "Rechtsanwalt / Rechtsanwältin (m/w/d)",
+   "company": "Kanzlei für Arbeitsrecht - Zuber & Merz",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/rechtsanwalt-rechtsanw%C3%A4ltin-m-w-d-at-kanzlei-f%C3%BCr-arbeitsrecht-zuber-merz-4504513224",
+   "posted": "2026-12-20",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "34619e42a7a4e55d",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/rechtsanwalt-rechtsanw%C3%A4ltin-m-w-d-at-kanzlei-f%C3%BCr-arbeitsrecht-zuber-merz-4504513224"
+   },
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Steuerberater (m/w/d) in Sipplingen, auf Wunsch mit Partnerperspektive, gesucht - mindestens 90.000€",
+   "company": "TaxTalente",
+   "location": "Sipplingen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/steuerberater-m-w-d-in-sipplingen-auf-wunsch-mit-partnerperspektive-gesucht-mindestens-90-000%E2%82%AC-at-taxtalente-4502860121",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "86208d17af80c81d",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/steuerberater-m-w-d-in-sipplingen-auf-wunsch-mit-partnerperspektive-gesucht-mindestens-90-000%E2%82%AC-at-taxtalente-4502860121"
+   },
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "GMP Project Coordinator - Pharma",
+   "company": "Eurofins",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/gmp-project-coordinator-pharma-at-eurofins-4504522032",
+   "posted": "2026-12-20",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "4f20de0ee42f2ff7",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/gmp-project-coordinator-pharma-at-eurofins-4504522032"
+   },
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Projektleiter Entwicklung Inverter - Lieferantensteuerung (m/w/d)",
+   "company": "ZF Group",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/projektleiter-entwicklung-inverter-lieferantensteuerung-m-w-d-at-zf-group-4502846172",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "Stellenbeschreibung: Wir verstärken unser Team in der R&D im Produktbereich E-Mobilität am Standort Friedrichshafen. Was Sie erwarten können als Projektleiter Entwicklung Inverter - Lieferantensteuerung (m/w/d): Technische Projektleitung und Komponentenverantwortung für den Inverter im Kundenprojekt von A-Muster bis D-Muster Fachliche Führung und Steuerung interdisziplinärer, internationaler Projektteams einschließlich Ressourcenplanung, Aufgabenkoordination und Priorisierung Eigenverantwortliche Planung, Steuerung und Überwachung des Entwicklungsbudgets einschließlich Kostencontrolling und Sicherstellung der Budgetziele Zentrale technische Schnittstelle zwischen Kunden, Lieferanten sowie internen Entwicklungs- und Fertigungsbereichen Erstellung und Pflege des Komponentenlastenhefts sowie Verantwortung für die Systemarchitektur und die zugehörigen Systemanforderungen Steuerung des Entwicklungsfortschritts hinsichtlich Qualität, Kosten und Terminen einschließlich Reviews, Statusverfolgung und Eskalationsmanagement nach ASPICE ACQ.4 Verantwortung für das Änderungs- und Variantenmanagement sowie die technische Bewertung und Umsetzung wirtschaftlicher Lösungsansätze (Design-to-Cost, VA/VE) Fachliche Begleitung der Industrialisierungs-, Beschaffungs- und Qualitätsprozesse in Zusammenarbeit mit internen und externen Partnern Vertretung der Komponente in Management- und Kundenterminen sowie fachliche Beratung, Schulung und Einarbeitung von Mitarbeitenden Ihr Profil als Projektleiter Entwicklung Inverter - Lieferantensteuerung (m/w/d): Abgeschlossenes Studium der Elektrotechnik, Elektronik, Mechatronik oder vergleichbar Erfahrung in technischer Projektleitung oder Komponentenverantwortung im Automotive-Umfeld Eigenverantwortliches Arbeiten, organisatorische Fähigkeiten sowie persönliches Engagement und Teamfähigkeit Schnelle Auffassungsgabe sowie strukturierte und selbständige Arbeitsweise Verhandlungssichere Deutsch- und Englischkenntnisse Flexibilität und Belastbarkeit Warum sollten Sie sich für ZF in Friedrichshafen entscheiden? Tarifvertrag 30 Tage Urlaub JobRad, flexible Arbeitszeiten / hybrides Arbeiten (nach Rücksprache mit dem Vorgesetzten) Corporate Benefits ZF@Learning Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Motor Vehicle Manufacturing Referrals increase your chances of interviewing at ZF Group by 2x See who you know",
+   "extra": {
+    "seniority": "Mid-Senior level",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "f7528f1b6e400279",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/projektleiter-entwicklung-inverter-lieferantensteuerung-m-w-d-at-zf-group-4502846172"
+   },
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Svetovalec (šifra DM 91) v Sektorju za upravne notranje zadeve in promet do 8. 6. 2028",
+   "company": "Vlada Republike Slovenije",
+   "location": "Münsterlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/svetovalec-%C5%A1ifra-dm-91-v-sektorju-za-upravne-notranje-zadeve-in-promet-do-8-6-2028-at-vlada-republike-slovenije-4503640016",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "Opis delovnega mesta Z izbranim kandidatom bo sklenjeno delovno razmerje za določen čas do 8. 6. 2028, s polnim delovnim časom in trimesečnim poskusnim delom ter brez imenovanja v uradniški naziv; pravice in obveznosti pa se mu bodo določile glede na uradniški naziv »Svetovalec III« (s 17. izhodiščnim plačnim razredom). Delo bo opravljal v prostorih Upravne enote Pesnica, Pesnica pri Mariboru 43a, 2211 Pesnica pri Mariboru. Zahteve za prijavo Kandidati, Ki Se Bodo Prijavili Na Prosto Delovno Mesto, Morajo Poleg Splošnih Pogojev, Ki Jih Določajo Predpisi s Področja Delovnega Prava, Izpolnjevati Tudi Naslednje Pogoje najmanj visokošolsko strokovno izobraževanje (prejšnje)/visokošolska strokovna izobrazba (prejšnja) ali najmanj visokošolsko strokovno izobraževanje (prva bolonjska stopnja)/visokošolska strokovna izobrazba (prva bolonjska stopnja) ali najmanj visokošolsko univerzitetno izobraževanje (prva bolonjska stopnja)/visokošolska univerzitetna izobrazba (prva bolonjska stopnja), najmanj sedem (7) mesecev delovnih izkušenj, opravljen strokovni izpit iz upravnega postopka druge stopnje, znanje uradnega (slovenskega) jezika. Kandidati pa morajo prav tako izpolnjevati pogoje iz 95. člena Zakona o javnih uslužbencih /ZJU-1/: državljanstvo Republike Slovenije, ne smejo biti pravnomočno obsojeni zaradi naklepnega kaznivega dejanja, ki se preganja po uradni dolžnosti in ne smejo biti obsojeni na nepogojno kazen zapora v trajanju več kot šest mesecev, zoper njih ne sme biti vložena pravnomočna obtožnica zaradi naklepnega kaznivega dejanja, ki se preganja po uradni dolžnosti. Željeno je, da ima kandidat opravljen vozniški izpit B kategorije. Delovne naloge zbiranje, urejanje in priprava podatkov za oblikovanje zahtevnejših gradiv, samostojno oblikovanje manj zahtevnih gradiv s predlogi ukrepov, vodenje in odločanje v zahtevnih upravnih postopkih na prvi stopnji, pomoč pri pripravi osnutkov predpisov in drugih zahtevnejših gradiv, opravljanje drugih upravnih nalog podobne zahtevnosti. Postopek prijave Kandidat Vloži Prijavo v Pisni Obliki Skupaj z Izjavami Na Priloženem Prijavnem Obrazcu Za Delovno Mesto Svetovalec (s Šifro 91) v Sektorju Za Upravne Notranje Zadeve In Promet, Tako Da Jo Pošlje na elektronski naslov: ue.pesnica@gov.si, z navedbo »Svetovalec (šifra 91) v SUNZP«, pri čemer veljavnost prijave ni pogojena z elektronskim podpisom, Kontaktna oseba za dodatne informacije Petra Golob 02 654 23 50 petra.golob@gov.si Besedilo in prijavni obrazec Besedilo objave DM 91 Svetovalec SUNZP do 8 6 28 (pdf, 163 KB) Obrazec za prijavo DM 91 Svetovalec v SUNZP (docx, 58 KB) Show more Show less Seniority level Not Applicable Employment type Full-time Industries Government Administration Referrals increase your chances of interviewing at Vlada Republike Slovenije by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "3aa1d421322eb0d9",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/svetovalec-%C5%A1ifra-dm-91-v-sektorju-za-upravne-notranje-zadeve-in-promet-do-8-6-2028-at-vlada-republike-slovenije-4503640016"
+   },
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Svetovalec (DM 65) v Sektorju za upravne notranje zadeve in promet",
+   "company": "Vlada Republike Slovenije",
+   "location": "Münsterlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/svetovalec-dm-65-v-sektorju-za-upravne-notranje-zadeve-in-promet-at-vlada-republike-slovenije-4503620881",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "4c13923bd78cd32a",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/svetovalec-dm-65-v-sektorju-za-upravne-notranje-zadeve-in-promet-at-vlada-republike-slovenije-4503620881"
+   },
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Project Manager Packaging Workflows (m/w/d)",
+   "company": "Amagoo",
+   "location": "Arbon, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/project-manager-packaging-workflows-m-w-d-at-amagoo-4504571149",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "8f5e40776f957792",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/project-manager-packaging-workflows-m-w-d-at-amagoo-4504571149"
+   },
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Fachperson Finanzen & Payroll (m/w/d)",
+   "company": "Rocken®",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/fachperson-finanzen-payroll-m-w-d-at-rocken%C2%AE-4503638198",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "b4caeb09bec41a71",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/fachperson-finanzen-payroll-m-w-d-at-rocken%C2%AE-4503638198"
+   },
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Customer Service Specialist (m/w/d)",
+   "company": "MF Group AG",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/customer-service-specialist-m-w-d-at-mf-group-ag-4473269813",
+   "posted": "2026-12-20",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "427a44e36a0bc3da",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/customer-service-specialist-m-w-d-at-mf-group-ag-4473269813"
+   },
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Field Product Manager",
+   "company": "Aura Reality",
+   "location": "St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/field-product-manager-at-aura-reality-4502837320",
+   "posted": "2026-12-20",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "417106442b4440f0",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/field-product-manager-at-aura-reality-4502837320"
+   },
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Fachperson Payroll (m/w/d)",
+   "company": "Rocken®",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/fachperson-payroll-m-w-d-at-rocken%C2%AE-4503637177",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "9896f2cd9fd96e67",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/fachperson-payroll-m-w-d-at-rocken%C2%AE-4503637177"
+   },
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Business Development Manager New Business Embedded Solutions (m/w/d)",
+   "company": "elfab AG",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/business-development-manager-new-business-embedded-solutions-m-w-d-at-elfab-ag-4503655290",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "Die Grossenbacher Systeme AG ist ein international tätiges Unternehmen mit Hauptsitz in St. Gallen. Zur Ergänzung unseres Teams suchen wir an unserem Hauptsitz eine/n Business Development Manager New Business Embedded Solutions (m/w/d) Sie möchten neue Kunden gewinnen, neue Geschäftsmöglichkeiten erschliessen und daraus technisch anspruchsvolle Projekte entwickeln? Die Grossenbacher Systeme AG entwickelt und produziert anspruchsvolle Elektronik- und Systemlösungen für namhafte Industrie- und Medizintechnikkunden. Von Embedded Systems über HMI, Connectivity und Cyber Security bis zur Industrialisierung und Serienproduktion verbinden wir Engineering und Produktion unter einem Dach. Für den weiteren Ausbau unseres Geschäfts suchen wir eine technisch versierte und unternehmerisch denkende Persönlichkeit. Ihre Mission: Sie identifizieren attraktive Zielkunden und Marktchancen, öffnen neue Türen und entwickeln gemeinsam mit technischen Entscheidern konkrete Geschäftsmöglichkeiten. Dabei verkaufen Sie keine Standardprodukte: Sie verstehen die Herausforderung des Kunden und bringen sie mit den Engineering- und Produktionskompetenzen der Grossenbacher Systeme zusammen. Ihr Fokus liegt klar auf Neukunden, neuen Projekten und neuen Geschäftsfeldern – die Betreuung bestehender Kunden erfolgt durch unser Account Management. Ihre Aufgaben Was Sie bei uns bewegen Sie erschliessen systematisch neue Kunden und Projekte in unseren Zielmärkten und bauen eine belastbare Pipeline auf Sie führen Erstgespräche mit Entwicklungsleitern, technischen Entscheidern und Managementfunktionen und entwickeln daraus relevante Projektansätze Sie entwickeln neue Opportunities von der ersten Idee über die Qualifizierung bis zum konkreten Angebot und sorgen anschliessend für eine strukturierte Übergabe in die Kunden- und Projektorganisation Sie erkennen technologische und regulatorische Marktchancen und entwickeln daraus konkrete Business Opportunities Sie repräsentieren die Grossenbacher Systeme bei Zielkunden, Fachveranstaltungen, Messen und Technologiepartnern und bauen Ihr Netzwerk aus. Ihre Qualitäten Was Sie mitbringen Ein bestehendes Netzwerk im Industrie-, Embedded- oder Elektronikumfeld – mit Zugang zur Entwicklungs- und Entscheidungsebene Erfahrung im Business Development, technischen Vertrieb oder einer vergleichbaren marktnahen Funktion im B2B-Umfeld Technisches Verständnis aus Elektronik, Embedded Systems, Automatisierung oder Systemtechnik – Sie erfassen Themen rasch und leiten daraus einen klaren Kundennutzen ab Freude daran, aktiv auf neue Kunden zuzugehen – unternehmerisch, eigeninitiativ und mit konsequenter Nachverfolgung Kommunikationsstärke gegenüber technischen wie kommerziellen Entscheidern; sehr gute Deutsch- und gute Englischkenntnisse. Ihre Chancen und Perspektiven Was wir Ihnen bieten Gestaltungsspielraum in einer Schlüsselrolle, direkt der Geschäftsleitung unterstellt – kurze Wege, schnelle Entscheide Ein Umfeld, das laufend in Technologie und Fertigung investiert – mit direktem Zugang zu Engineering, Projektleitung und unseren technischen Spezialisten für Lösungskonzepte und Angebote Die Möglichkeit, das Business Development bei der Grossenbacher Systeme aktiv aufzubauen und die Funktion mit wachsendem Neugeschäft weiterzuentwickeln. Attraktive Anstellungsbedingungen mit leistungsabhängigem Anteil, Weiterbildung uvm. Haben wir Ihr Interesse geweckt? Dann freuen wir uns auf Ihre online Bewerbung. Fragen beantwortet Ihnen gerne: Astrid Weder, Leiterin Human Resources, +41 71 243 29 29. Online bewerben Bewerbung Personalberater Facebook LinkedIn Weiterleiten Drucken Show more Show less Seniority level Not Applicable Employment type Full-time Industries Computers and Electronics Manufacturing Referrals increase your chances of interviewing at elfab AG by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "b5050bb6aff1dac2",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/business-development-manager-new-business-embedded-solutions-m-w-d-at-elfab-ag-4503655290"
+   },
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Business Development Manager New Business Embedded Solutions (m/w/d)",
+   "company": "Grossenbacher Systeme AG",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/business-development-manager-new-business-embedded-solutions-m-w-d-at-grossenbacher-systeme-ag-4502850470",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "Die Grossenbacher Systeme AG ist ein international tätiges Unternehmen mit Hauptsitz in St. Gallen. Zur Ergänzung unseres Teams suchen wir an unserem Hauptsitz eine/n Business Development Manager New Business Embedded Solutions (m/w/d) Sie möchten neue Kunden gewinnen, neue Geschäftsmöglichkeiten erschliessen und daraus technisch anspruchsvolle Projekte entwickeln? Die Grossenbacher Systeme AG entwickelt und produziert anspruchsvolle Elektronik- und Systemlösungen für namhafte Industrie- und Medizintechnikkunden. Von Embedded Systems über HMI, Connectivity und Cyber Security bis zur Industrialisierung und Serienproduktion verbinden wir Engineering und Produktion unter einem Dach. Für den weiteren Ausbau unseres Geschäfts suchen wir eine technisch versierte und unternehmerisch denkende Persönlichkeit. Ihre Mission: Sie identifizieren attraktive Zielkunden und Marktchancen, öffnen neue Türen und entwickeln gemeinsam mit technischen Entscheidern konkrete Geschäftsmöglichkeiten. Dabei verkaufen Sie keine Standardprodukte: Sie verstehen die Herausforderung des Kunden und bringen sie mit den Engineering- und Produktionskompetenzen der Grossenbacher Systeme zusammen. Ihr Fokus liegt klar auf Neukunden, neuen Projekten und neuen Geschäftsfeldern – die Betreuung bestehender Kunden erfolgt durch unser Account Management. Ihre Aufgaben Was Sie bei uns bewegen Sie erschliessen systematisch neue Kunden und Projekte in unseren Zielmärkten und bauen eine belastbare Pipeline auf Sie führen Erstgespräche mit Entwicklungsleitern, technischen Entscheidern und Managementfunktionen und entwickeln daraus relevante Projektansätze Sie entwickeln neue Opportunities von der ersten Idee über die Qualifizierung bis zum konkreten Angebot und sorgen anschliessend für eine strukturierte Übergabe in die Kunden- und Projektorganisation Sie erkennen technologische und regulatorische Marktchancen und entwickeln daraus konkrete Business Opportunities Sie repräsentieren die Grossenbacher Systeme bei Zielkunden, Fachveranstaltungen, Messen und Technologiepartnern und bauen Ihr Netzwerk aus. Ihre Qualitäten Was Sie mitbringen Ein bestehendes Netzwerk im Industrie-, Embedded- oder Elektronikumfeld – mit Zugang zur Entwicklungs- und Entscheidungsebene Erfahrung im Business Development, technischen Vertrieb oder einer vergleichbaren marktnahen Funktion im B2B-Umfeld Technisches Verständnis aus Elektronik, Embedded Systems, Automatisierung oder Systemtechnik – Sie erfassen Themen rasch und leiten daraus einen klaren Kundennutzen ab Freude daran, aktiv auf neue Kunden zuzugehen – unternehmerisch, eigeninitiativ und mit konsequenter Nachverfolgung Kommunikationsstärke gegenüber technischen wie kommerziellen Entscheidern; sehr gute Deutsch- und gute Englischkenntnisse. Ihre Chancen und Perspektiven Was wir Ihnen bieten Gestaltungsspielraum in einer Schlüsselrolle, direkt der Geschäftsleitung unterstellt – kurze Wege, schnelle Entscheide Ein Umfeld, das laufend in Technologie und Fertigung investiert – mit direktem Zugang zu Engineering, Projektleitung und unseren technischen Spezialisten für Lösungskonzepte und Angebote Die Möglichkeit, das Business Development bei der Grossenbacher Systeme aktiv aufzubauen und die Funktion mit wachsendem Neugeschäft weiterzuentwickeln. Attraktive Anstellungsbedingungen mit leistungsabhängigem Anteil, Weiterbildung uvm. Haben wir Ihr Interesse geweckt? Dann freuen wir uns auf Ihre online Bewerbung. Fragen beantwortet Ihnen gerne: Astrid Weder, Leiterin Human Resources, +41 71 243 29 29. Online bewerben Bewerbung Personalberater Facebook LinkedIn Weiterleiten Drucken Show more Show less Seniority level Not Applicable Employment type Full-time Industries Appliances, Electrical, and Electronics Manufacturing Referrals increase your chances of interviewing at Grossenbacher Systeme AG by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "5e3274e3cce22adb",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/business-development-manager-new-business-embedded-solutions-m-w-d-at-grossenbacher-systeme-ag-4502850470"
+   },
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Prüfer (m/w/d) für die Qualitätssicherung",
+   "company": "ADVANCED COMPOSITE ENGINEERING LIMITED",
+   "location": "Salem, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/pr%C3%BCfer-m-w-d-f%C3%BCr-die-qualit%C3%A4tssicherung-at-advanced-composite-engineering-limited-4504575100",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "ACE Advanced Composite Engineering – Wir realisieren Leichtbauteile aus Faserverbundwerkstoffen von der Konstruktion u?ber Prototypen bis zur Serienfertigung für unsere erstklassigen Kunden aus der Automobil- und Luftfahrtbranche. Prüfer (m/w/d) für die Qualitätssicherung Deine Aufgaben Durchführung von Bauteilprüfungen nach Spezifikation und Zeichnung via Geometrielehren und optischen Kontrollen Bewertung und Dokumentation der Prüfergebnisse Bearbeitung interner Abweichungen und Reklamationen Einleitung von Korrekturmaßnahmen Dein Profil Abgeschlossene technische oder kaufmännische Ausbildung Erste Berufserfahrung von Vorteil (vorzugsweise im Automotive-Bereich) Kenntnisse der optischen Oberflächenbewertung im Lichttunnel sind wünschenswert Teamfähigkeit, Flexibilität und Einsatzbereitschaft Sehr gute Deutschkenntnisse in Wort und Schrift, Englischkenntnisse von Vorteil Bereitschaft zur Schichtarbeit in 2-Schicht Benefits Sicherer Arbeitsplatz in der zukunftsträchtigen CFK-Leichtbaubranche Sport- und Gesundheitsangebote (E-Gym, Fahrradleasing, Firmenlauf) Umfassende Einarbeitung in die CFK-Fertigung Kostenlose Parkplätze und gute Verkehrsanbindung Betriebliche Altersvorsorge Werde Teil unseres Teams! Bewirb Dich einfach und unkompliziert über “Jetzt bewerben” in nur wenigen Schritten. Auch wenn nicht alle Anforderungen auf Dich zutreffen, freuen wir uns über Deine Bewerbung. Sarah Pichol 07553 / 5908351 personal@ace-composite.com ACE Advanced Composite Engineering GmbH In Oberwiesen 18, 88682 Salem-Neufrach www.ace-composite.com Show more Show less Seniority level Not Applicable Employment type Full-time Industries Strategic Management Services Referrals increase your chances of interviewing at ADVANCED COMPOSITE ENGINEERING LIMITED by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "c09b20fc12c99433",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/pr%C3%BCfer-m-w-d-f%C3%BCr-die-qualit%C3%A4tssicherung-at-advanced-composite-engineering-limited-4504575100"
+   },
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Projektleiter Sondermaschinenbau in der Fördertechnik (m/w/d)",
+   "company": "Rocken®",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-sondermaschinenbau-in-der-f%C3%B6rdertechnik-m-w-d-at-rocken%C2%AE-4503608479",
+   "posted": "2026-12-20",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "fe4e7e6c667f9857",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-sondermaschinenbau-in-der-f%C3%B6rdertechnik-m-w-d-at-rocken%C2%AE-4503608479"
+   },
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Industrielackierer:in",
+   "company": "Bühler Group",
+   "location": "Uzwil, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/industrielackierer-in-at-b%C3%BChler-group-4503639922",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "d7ebef9c1d2d05cc",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/industrielackierer-in-at-b%C3%BChler-group-4503639922"
+   },
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Computer Numerical Control Machinist",
+   "company": "Leica Geosystems",
+   "location": "St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/computer-numerical-control-machinist-at-leica-geosystems-4502825717",
+   "posted": "2026-12-20",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "5e835b99fec8249f",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/computer-numerical-control-machinist-at-leica-geosystems-4502825717"
+   },
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Diagnostiker:in Störungssuche / Inbetriebsetzer:in",
+   "company": "SBB CFF FFS",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/diagnostiker-in-st%C3%B6rungssuche-inbetriebsetzer-in-at-sbb-cff-ffs-4504542403",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "658ce4ee038ba6dd",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/diagnostiker-in-st%C3%B6rungssuche-inbetriebsetzer-in-at-sbb-cff-ffs-4504542403"
+   },
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Verfahrenstechnik Spezialist (m/w/d)",
+   "company": "Rocken®",
+   "location": "Herisau, Appenzell Outer-Rhoden, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/verfahrenstechnik-spezialist-m-w-d-at-rocken%C2%AE-4503399886",
+   "posted": "2026-12-20",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "16564b445dcb2199",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/verfahrenstechnik-spezialist-m-w-d-at-rocken%C2%AE-4503399886"
+   },
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Projektleiter/in Prozessautomation (m/w/d)",
+   "company": "Rocken®",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-in-prozessautomation-m-w-d-at-rocken%C2%AE-4503637184",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "Dein zukünftiger Arbeitgeber ist im Bereich der Automationstechnik tätig. Als erfahrener Rekrutierungspartner in dieser Branche kennen wir die spannendsten Arbeitgeber. Wenn du mehr über das Unternehmen und die Stelle erfahren möchtest, dann bewirb dich jetzt auf die Stelle. Rolle Als Projektleiter/in verantwortest du die Planung und Umsetzung von Projekten in der Prozessautomation – von der Konzeptphase bis zur Inbetriebnahme. Du koordinierst technische und kaufmännische Aspekte, steuerst Termine und Kosten und begleitest die Umsetzung bei Kunden, teilweise auch im internationalen Umfeld. Verantwortung Planung und Erstellung von Elektro- und Steuerungsunterlagen für die Prozessautomation Projektsteuerung und Koordination inklusive Fortschritts-, Termin- und Kostenüberwachung Planung, Prüfung und Inbetriebnahme von industriellen Netzwerken und Bussystemen Hardware-Inbetriebnahmen und fachliche Koordination externer Partner bei Kunden vor Ort Technische und kaufmännische Unterstützung bei Kalkulationen und projektspezifischen Angeboten Qualifikationen Abgeschlossene elektrotechnische Grundausbildung, idealerweise als Automatiker/in EFZ oder Elektroinstallateur/in EFZ Weiterbildung im Bereich Elektrotechnik oder Automation Ausgeprägtes Interesse an Elektrotechnik, Automation sowie Mess-, Steuer- und Regelungstechnik Freude am direkten Kundenkontakt und an technisch anspruchsvollen Projekten Selbstständige, strukturierte und lösungsorientierte Arbeitsweise Benefits Interessante und abwechslungsreiche Tätigkeiten/Projekte Attraktive Vorsorge- und Versicherungsleistungen Eingespieltes und dynamisches Team 13. Monatsgehalt Markt- und leistungsgerechte Löhne Attraktive Weiterbildungs- und Entwicklungsmöglichkeiten ROCKEN Jobs https://rocken.jobs Profil Erstellen https://rocken.jobs/application/profil-erstellen/ new Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Construction Referrals increase your chances of interviewing at Rocken® by 2x See who you know",
+   "extra": {
+    "seniority": "Mid-Senior level",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "1760d4b1799d4e33",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-in-prozessautomation-m-w-d-at-rocken%C2%AE-4503637184"
+   },
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Gesamtprojektleiter Bau (m/w/d)",
+   "company": "Rocken®",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/gesamtprojektleiter-bau-m-w-d-at-rocken%C2%AE-4503619912",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "0acb1a0423690006",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/gesamtprojektleiter-bau-m-w-d-at-rocken%C2%AE-4503619912"
+   },
+   "first_seen": "2026-12-21"
+  },
+  {
+   "title": "Schwerpunktleiter:in Nachhaltiges Supply Chain Management und Mobilität (Professur) 80–100 %",
+   "company": "ZHAW School of Engineering",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/schwerpunktleiter-in-nachhaltiges-supply-chain-management-und-mobilit%C3%A4t-professur-80%E2%80%93100-%25-at-zhaw-school-of-engineering-4503661035",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "a7ed2e0c3e84a04f",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/schwerpunktleiter-in-nachhaltiges-supply-chain-management-und-mobilit%C3%A4t-professur-80%E2%80%93100-%25-at-zhaw-school-of-engineering-4503661035"
+   },
+   "first_seen": "2026-12-21"
+  },
   {
    "title": "Projektleiter/-in Research & Development (m/f/d)",
    "company": "SFS Group",
@@ -36,7 +565,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-in-research-development-m-f-d-at-sfs-group-4495311860"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Projektleiter Maschinenbau (m/w/d)",
@@ -60,7 +590,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-maschinenbau-m-w-d-at-rocken%C2%AE-4503368540"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Projektleiter:in Gebäudeautomation (m/w/d)",
@@ -84,7 +615,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-in-geb%C3%A4udeautomation-m-w-d-at-rocken%C2%AE-4503362764"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Co-Leitung Betreuung Maurerschule (70 - 90%)",
@@ -108,7 +640,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/co-leitung-betreuung-maurerschule-70-90%25-at-equal-jobs-4503360341"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Assistenzprofessur Tenure Track in Visueller Kommunikation 80–100 %",
@@ -132,7 +665,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/assistenzprofessur-tenure-track-in-visueller-kommunikation-80%E2%80%93100-%25-at-equal-jobs-4503363235"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Branding and Marketing Lead 80–100 %",
@@ -156,7 +690,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/branding-and-marketing-lead-80%E2%80%93100-%25-at-equal-jobs-4503361355"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Baufinanzierungsberater (m/w/d) in Vollzeit",
@@ -180,7 +715,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/baufinanzierungsberater-m-w-d-in-vollzeit-at-sparkasse-hegau-bodensee-4496007234"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Junior Consultant Analytics & AI, Qlik (80-100%) (w/m/d), DE, hybrid",
@@ -204,7 +740,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/junior-consultant-analytics-ai-qlik-80-100%25-w-m-d-de-hybrid-at-hico-group-ag-4502595212"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Content-Ersteller",
@@ -228,7 +765,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/content-ersteller-at-online-meisterschule-gmbh-4504357575"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Lehrer*innen für die Sekundaria (7.-10. Klasse) 70-100%",
@@ -252,7 +790,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/lehrer-innen-f%C3%BCr-die-sekundaria-7-10-klasse-70-100%25-at-die-untersee-%E2%80%93-freie-aktive-schule-kindergarten-radolfzell-4502596367"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Global Logistics Analyst",
@@ -276,7 +815,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/global-logistics-analyst-at-vat-group-4502577541"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Mitarbeiter Qulitätskontrolle (m/w/d)",
@@ -300,7 +840,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/mitarbeiter-qulit%C3%A4tskontrolle-m-w-d-at-h%C3%BCgli-n%C3%A4hrmittel-ag-4495821847"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Data Scientist (m/w/d)",
@@ -324,7 +865,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/data-scientist-m-w-d-at-k%C3%B6rber-pharma-4471460242"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Manager, Customer Success (German-speaking)",
@@ -348,7 +890,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/manager-customer-success-german-speaking-at-frontify-4470109325"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "PGA Golf Professional",
@@ -372,7 +915,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/pga-golf-professional-at-acm-golf-coaching-4504330828"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Fachplaner:in Gebäudeautomation (m/w/d)",
@@ -396,7 +940,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/fachplaner-in-geb%C3%A4udeautomation-m-w-d-at-rocken%C2%AE-4503360840"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Fachexpert:in zentrales Controlling (80-100%)",
@@ -420,7 +965,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/fachexpert-in-zentrales-controlling-80-100%25-at-equal-jobs-4503366037"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Researcher:in gesundheitsökonomische Forschung 80–100 %",
@@ -444,7 +990,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/researcher-in-gesundheits%C3%B6konomische-forschung-80%E2%80%93100-%25-at-equal-jobs-4503365149"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Business Applications & Automation Specialist (100%)",
@@ -468,7 +1015,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/business-applications-automation-specialist-100%25-at-iwc-schaffhausen-4495321751"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Geselle / Vorarbeiter Handwerk (m/w/d) Voll- oder Teilzeit - Steinbeck Immobilien-Service GmbH",
@@ -492,7 +1040,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/geselle-vorarbeiter-handwerk-m-w-d-voll-oder-teilzeit-steinbeck-immobilien-service-gmbh-at-steinbeck-immobilien-service-gmbh-4504361266"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Quereinsteiger gesucht: Werde UX/UI Designer mit KI (m/w/d)",
@@ -516,7 +1065,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/quereinsteiger-gesucht-werde-ux-ui-designer-mit-ki-m-w-d-at-bildung-f%C3%BCr-morgen-4504396004"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Geomatiker:in (m/w/d)",
@@ -540,7 +1090,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/geomatiker-in-m-w-d-at-rocken%C2%AE-4504325524"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Wir suchen DICH zur Verstärkung unseres jungen, engagierten Teams",
@@ -564,7 +1115,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/wir-suchen-dich-zur-verst%C3%A4rkung-unseres-jungen-engagierten-teams-at-physioswiss-4503378711"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Leiter Produktionsplanung und AVOR (m/w/d)",
@@ -588,7 +1140,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/leiter-produktionsplanung-und-avor-m-w-d-at-rocken%C2%AE-4503377061"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Kranführer (m/w) Kat. B - Copy",
@@ -614,7 +1167,8 @@
    "links": {
     "jobroom": "https://www.work24.com/jobs/kranfuehrer-mw-kat-b-copy-vacancies-7127-c.html"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Kassierer*in 40-50% (m/w/d)",
@@ -640,7 +1194,8 @@
    "links": {
     "jobroom": "https://live.solique.ch/manor/job/details/4119549/"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Baumaschinenführer (m/w) Belagsmaschinen",
@@ -666,7 +1221,8 @@
    "links": {
     "jobroom": "https://www.work24.com/jobs/baumaschinenfuehrer-mw-belagsmaschinen-vacancies-7271-a.html"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "SCHOTT | Project Buyer (m/f/d)*",
@@ -692,7 +1248,8 @@
    "links": {
     "jobroom": "https://join.schott.com/job/St_-Gallen-Project-Buyer-%28mfd%29-SG/1467779333/"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "SCHOTT | Global Category Manager (m/f/d)*",
@@ -718,7 +1275,8 @@
    "links": {
     "jobroom": "https://join.schott.com/job/St_-Gallen-Global-Category-Manager-%28mfd%29-SG/1467771333/"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Stationssekretär/in 60% Stellendetails | HOCH Health Ostschweiz",
@@ -744,7 +1302,8 @@
    "links": {
     "jobroom": "https://jobs.h-och.ch/job/Uznach-Stationssekret%C3%A4rin-60/1467577233/"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "<em>Fachfrau</em>/-mann Hauswirtschaft m.b.A. 100% Stellendetails | HOCH Health Ostschweiz",
@@ -770,7 +1329,8 @@
    "links": {
     "jobroom": "https://jobs.h-och.ch/job/Grabs-Fachfrau-mann-Hauswirtschaft-m_b_A_-100/1467680533/"
    },
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-20",
+   "carried_over": true
   },
   {
    "title": "Sachgebietsleitung (m/w/d) Kindertagespflege und Kita",
