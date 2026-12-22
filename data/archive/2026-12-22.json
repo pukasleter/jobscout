@@ -1,0 +1,1132 @@
+{
+ "generated_at": "2026-12-22T07:41:25+00:00",
+ "stats": {
+  "raw_per_source": {
+   "arbeitsagentur": 219,
+   "google_jobs": "deaktiviert",
+   "linkedin": 231,
+   "jobroom": 26
+  },
+  "excluded": 319,
+  "unique": 140,
+  "new": 46,
+  "carried_over": 0
+ },
+ "errors": {},
+ "jobs": [
+  {
+   "title": "DATENANALYST / DATENANALYSTIN (M/W/D) IN VOLLZEIT",
+   "company": "Polizeipräsidium Konstanz Land BW",
+   "location": "78467 Konstanz",
+   "country": "DE",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004189800-S",
+   "posted": null,
+   "salary": null,
+   "via": null,
+   "description": "**Beim Polizeipräsidium Konstanz ist zum nächstmöglichen Zeitpunkt bei der Kriminalpolizeidirektion, Kriminalinspektion 5 (Cybercrime und Digitale Spuren) am Standort Rottweil, nachfolgender Dienstposten zu besetzen:**\n**DATENANALYST / DATENANALYSTIN (M/W/D) IN VOLLZEIT**\n**IHRE AUFGABEN**\n- Ermittlungsunterstützung durch die forensische Analyse strukturierter Daten (unter Verwendung standardisierter Abläufe sowie speziell definierter Methoden und IT-gestützter Hilfsmittel bzw. Werkzeuge). Ziel ist die Gewinnung von Ermittlungsansätzen\n- Ermittlungsunterstützung durch Analyse, Auswertung\n- und Programmierung von Datenbanken\n- Erstellung von Untersuchungsberichten\n- Vertretung der Untersuchungsberichte vor Gericht\nDie Übertragung weiterer Aufgaben bzw. die Änderung des\nAufgabengebiets bleiben vorbehalten.\n**VON VORTEIL SIND**\n- Analytisches Denken, Kreativität sowie sorgfältiges, strukturiertes Arbeiten\n- Ausgeprägtes Kommunikations- und Präsentationsgeschick\n- Gute englische Sprachkenntnisse\n- Hohes Maß an Eigeninitiative sowie an fachlicher und sozialer Kompetenz\n- Gutes mündliches und schriftliches Ausdrucksvermögen\n- Organisationsvermögen und Teamfähigkeit\n- Bereitschaft zur ständigen Fortbildung\n- Kenntnisse über technische Abläufe im Telekommunikationsbereich sind von Vorteil.\n**IHRE VORAUSSETZUNGEN**\n- ein abgeschlossenes Hochschulstudium (Diplomgrad oder Bachelor of Science/ Engineering, mit Fachrichtung Informatik, z.B. Informatik, Wirtschaftsinformatik, Verwaltungsinformatik, Data-Science)\n- eine möglichst dreijährige, der Fachrichtung entsprechende Berufstätigkeit nach Abschluss des Studiums\n- Kenntnisse im Bereich der Aufbereitung, Zusammenführung und Analyse von umfangreichen strukturierten Daten\n- Kenntnisse im Bereich Datenbank- und Netzwerktechnik sowie Datenbankprogrammierung\n- Erfahrungen in Skriptprogrammierung/SQL Abfragesprache\n- **Erfahrungen im Umgang/Programmierung mit MS Access**\n**WIR BIETEN**\n- eine zukunftssichere Beschäftigung im Beamtenverhältnis (gehobener informationstechnischer Dienst) des Landes Baden-Württemberg als Datenanalyst/in. Bei Vorliegen der persönlichen und laufbahnrechtlichen Voraussetzungen erfolgt grundsätzlich eine Einstellung im Beamtenverhältnis auf Probe im Eingangsamt (A11). Andernfalls Einstellung zunächst als Beschäftigter nach TV-L\n- Aufstiegsmöglichkeiten bis Besoldungsgruppe A13, sofern die persönlichen und laufbahnrechtlichen Voraussetzungen vorliegen.\n- Zulagen des öffentlichen Dienstes (ggfs. Strukturzulage, Familienzuschlag bei Einstellung im Beamtenverhältnis)\n- Zuschuss für den öffentlichen Nahverkehr (JobTicketBW)\n- Flexible Arbeitszeiten (41 Stunden pro Woche)\nDas Polizeipräsidium Konstanz hat sich die Gleichstellung von Frauen und Männern zum Ziel gesetzt. Frauen werden ausdrücklich zur Bewerbung aufgefordert. Außerdem unterstützt das Polizeipräsidium Konstanz die Vereinbarkeit von Beruf und Familie durch flexible Arbeitszeitgestaltung im Rahmen der dienstlichen Möglichkeiten. Bewerbungen von schwerbehinderten und ihnen gleichgestellten behinderten Menschen werden ausdrücklich begrüßt und bei im Wesentlichen gleicher Eignung bevorzugt berücksichtigt. Es steht ihnen frei, im Rahmen Ihrer Bewerbung auf eine eventuell vorliegende Schwerbehinderung oder Gleichstellung mit schwerbehinderten Menschen i. S. v. § 2 Abs. 2 und 3 SGB IX hinzuweisen, wenn diese Eigenschaft im Bewerbungsverfahren besondere Berücksichtigung finden soll. Eine Vollzeitstelle ist grundsätzlich teilbar.\n**Bewerbungen bitte ausschließlich über unser** **Bewerbungsonlineportal:**\nhttps://bewerberportal.landbw.de/polizei\\_ext\\_dyn/bestimmungen.php?PP=PP\\_KN\nAUF GRUND DER AKTUELLEN PHP-PROBLEMATIK WELTWEIT, KANN UNSER BEWERBERPORTAL ZEITWEISE NICHT ERREICHBAR SEIN. AN EINER BEHEBUNG WIRD AKTUELL GEARBEITET.\nBEWERBUNGEN SIND DESHALB AUCH UNTER ANGABE DER KENNZIFFER PER E-MAIL AN [KONSTANZ.PP.VW.PERS.STELLENAUSSCHREIBUNG@POLIZEI.BWL.DE](mailto:KONSTANZ.PP.VW.PERS.STELLENAUSSCHREIBUNG@POLIZEI.BWL.DE) …",
+   "extra": {
+    "refnr": "10001-1004189800-S",
+    "query": "Gleichstellung",
+    "befristung": null,
+    "arbeitszeit": null
+   },
+   "id": "6b0df0f7abed8ec2",
+   "sources": [
+    "arbeitsagentur"
+   ],
+   "links": {
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004189800-S"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Akademische*r Mitarbeiter*in (w/m/d) in Teilzeit 90%",
+   "company": "Hochschule Ravensb.-Weingarten Land BW",
+   "location": "88250 Weingarten, Württemberg",
+   "country": "DE",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004189434-S",
+   "posted": null,
+   "salary": null,
+   "via": null,
+   "description": "Die RWU ist eine Hochschule für Angewandte Wissenschaften in einer der schönsten und wirtschaftsstärksten Regionen Europas. Im Zentrum unserer Arbeit stehen die Studierenden. Praxisnah und partnerschaftlich geben wir ihnen das Handwerkszeug, ihren beruflichen Weg selbständig zu gehen. Dabei verbinden wir Lehre mit angewandter Forschung und arbeiten an den gesellschaftlichen Herausforderungen unserer Zeit, regional verankert und weltweit vernetzt!\nZum nächstmöglichen Zeitpunkt ist an der\n**Fakultät Technologie und Management folgende Stelle zu besetzen:**\n# Akademische\\*r Mitarbeiter\\*in (w/m/d) in Teilzeit 90%\n**Bewerbungsfrist: 24.01.2027**\nStellen-Nr: 36/2026\nEingruppierung: E 11 TV-L (Tarifvertrag der Länder)\n## Ihr Aufgabenbereich umfasst insbesondere folgende Tätigkeiten:\n- Technische, fachliche und organisatorische Betreuung der Rechnerräume und Labore der Fakultät T (Administration, Beschaffungsvorbereitung, Wartung, Sicherheit)\n- Fachlich-praktische Unterstützung der Professorenschaft in Lehrveranstaltungen der technisch orientierten Studiengänge, insbesondere Digital Engineering und Wirtschaftsingenieurswesen (Software Engineering, Digital Twin, Digitale Steuerung, Softwareentwicklung, Physik-/Elektroniklabor) und Betreuung studentischer Projekte\n- Durchführung von Tutorien (insbesondere Mathematik und Programmiersprachen), eigenverantwortliche Verwaltung der Moodle-Kurse der Fakultät, technische und organisatorische Unterstützung der E-Klausuren in Moodle einschließlich der Infrastruktur\n- Zuarbeit zur Weiterentwicklung in o. g. Studiengängen sowie Unterstützung des Marketings der technisch-orientierten Studiengänge (Schülerprojekte, Messen, etc.)\n## Ihr Profil:\n- Studium mit dem Abschluss Bachelor oder Diplom (FH) in den Fächern Informatik, Elektrotechnik, Mechatronik, Maschinenbau, Wirtschaftsingenieurwesen oder in einem vergleichbaren Studiengang\n- Erforderlich: Fundierte Kenntnisse in den für die betreuten Lehrangebote einschlägigen Fachgebieten (insbesondere Programmierung, Mathematik und Elektronik/Physik) sowie die Fähigkeit, anwendungsorientierte Aufgaben und Materialien eigenständig fachlich und didaktisch aufzubereiten\n- Erforderlich: Fundierte Kenntnisse in der IT-Administration (Betriebssysteme, Netzwerk, Deployment)\n- Erfahrung mit Moodle (inkl. E-Assessment)\n- Teamfähigkeit\n- Freude in der Arbeit mit Studierenden\n**Inhaltliche Fragen beantwortet Ihnen gerne:**  Dekan Prof. Dr. Nils Hagen, E-Mail: nils.hagen[@rwu.de](https://mailto:nayan.kadam@rwu.de); Telefon: [0751 501-92](https://tel:07515019283)64\nDie RWU ist als familiengerechte Hochschule zertifiziert und fördert die Gleichstellung aller Geschlechter, bietet Ihnen flexible und familiengerechte Arbeitsbedingungen, zahlreiche Angebote zum Betrieblichen Gesundheitsmanagement, ein vergünstigtes Job Ticket, die Sozialleistungen des öffentlichen Dienstes wie z. B. betriebliche Altersvorsorge, und vieles mehr. Bei entsprechender Eignung werden schwerbehinderte Menschen bevorzugt berücksichtigt (bitte Nachweis beifügen).\nWir freuen uns auf Ihre Bewerbung mit aussagekräftigen Unterlagen über unser Online-Bewerbungsportal bis spätestens **24.01.2027**.",
+   "extra": {
+    "refnr": "10001-1004189434-S",
+    "query": "Gleichstellung",
+    "befristung": null,
+    "arbeitszeit": null
+   },
+   "id": "f6a90c496788a6fb",
+   "sources": [
+    "arbeitsagentur"
+   ],
+   "links": {
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004189434-S"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "BESCHÄFTIGTE/R IM BÜRODIENST  TEILZEIT 50 – 75 % (w/m/d)",
+   "company": "Polizeipräsidium Ravensburg Land BW",
+   "location": "88250 Weingarten, Württemberg",
+   "country": "DE",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004191291-S",
+   "posted": null,
+   "salary": null,
+   "via": null,
+   "description": "Dem **Polizeipräsidium Ravensburg** mit rund 1250 Mitarbeiterinnen und Mitarbeitern obliegt die Sicherheit in den Landkreisen Ravensburg, Sigmaringen und im Bodenseekreis.\nBei der Verwaltung, Referat Recht und Datenschutz des Polizeipräsidiums Ravensburg am **Dienstort Weingarten&#32;**ist zum nächstmöglichen Zeitpunkt **eine** **unbefristete Teilzeitstelle 50 – 75 %** als\nBeschäftigte/r im Bürodienst (w/m/d)\nals Tarifbeschäftigte/r zu besetzen.\n**VERWALTUNG, REFERAT RECHT UND DATENSCHUTZ**\nDas Referat Recht und Datenschutz ist neben dem Referaten Personal, sowie Finanzen- und Haushalt, eines von drei Referaten in der Verwaltung des Polizeipräsidiums Ravensburg.\nDas Referat ist zuständig für allgemeine Rechtsberatung innerhalb der Dienststelle sowie für die Vertretung der Dienststelle vor Arbeits-, Zivil- und Verwaltungsgerichten. Ihm obliegt die Dienst- und Fachaufsicht in Rechtsangelegenheiten. Weitere Aufgaben sind u.a. das Beschwerdemanagement, das Schadensrecht sowie die Informationssicherheit. Unsere Mitarbeitenden haben die unterschiedlichsten beruflichen Hintergründe.\n**IHRE AUFGABEN**\nZu den Aufgabenschwerpunkten gehören insbesondere:\nv  Vorzimmer des Verwaltungsleiters\nv  Prüfung von eingehenden Rechtsanwaltsrechnungen (Gebühren)\nv  Stellen von Kostenfestsetzungsanträgen bei Gericht\nv  Bearbeitung des Posteingangs (u. a. EGVP) sowie des Funktionspostfaches\nv  Erledigung von Schreibarbeiten und Rechtsrecherchen\nv  Führung von Übersichten und Listen\nv  Terminorganisation, Überwachung/Berechnung von Fristen (intern, gerichtlich)\nv  Unterstützung und Zuarbeit für die Sachbearbeiter/innen in unterschiedlichen Sachgebieten des Referats\nv  Protokollführung bei diversen Besprechungen\nv  sonstige administrative Tätigkeiten\nv  weitere Aufgaben auf Weisung\n**IHR PROFIL**\nv  Erfolgreich abgeschlossene mindestens dreijährige Ausbildung als Rechtsanwalts- oder Notarfachangestellte/r oder vergleichbare Ausbildung (z.B. Justizfachangestellte/r, Verwaltungsfachangestellte/r)\nv  Sehr gute EDV-Kenntnisse (MS-Office)\nv  Kenntnisse im Bereich Gerichtskosten (GVG) und Rechtsanwaltsvergütung (RVG)\nv  gute mündliche und schriftliche Ausdrucksfähigkeit\nv  Kenntnisse im Umgang mit juristischen Datenbanken (beck-online, juris)\nv  Kooperations- und Teamfähigkeit\nv  Einsatzbereitschaft\nv  Serviceorientiertes Handeln\nv  Kommunikationsfähigkeit und Aufgeschlossenheit\nv  Eigenständiges und selbstverantwortliches Arbeiten\nv  Organisationsgeschick\nv  Zuverlässigkeit\n**WIR BIETEN IHNEN**\nv  Eine verantwortungsvolle, abwechslungsreiche sowie herausfordernde Tätigkeit\nv  Ein unbefristetes Beschäftigungsverhältnis\nv  Bezahlung nach **Entgeltgruppe 6 TV – L**\nv  Einen sicheren und interessanten Arbeitsplatz mit planbaren und verlässlichen Rahmenbedingungen\nv  Als Teil der Polizei Baden-Württemberg spannende Einblicke in die Polizeiarbeit\nv  Unterstützung der Vereinbarkeit von Beruf und Familie durch flexible Arbeitszeitgestaltung im Rahmen der dienstlichen Möglichkeiten\nv  Unterstützung Ihrer Mobilität mit dem JobTicket BW und JobBike BW\nv  Betriebliche Altersvorsorge (VBL)\nv  Attraktive Angebote unseres Betrieblichen Gesundheitsmanagements\n**BESONDERE HINWEISE**\nDas Polizeipräsidium Ravensburg engagiert sich für Chancengleichheit i. S. d. Gesetzes zur Verwirklichung der Chancengleichheit von Frauen und Männern im öffentlichen Dienst in Baden-Württemberg (ChancenG).\nBewerbungen von schwerbehinderten und ihnen gleichgestellten behinderten Menschen werden ausdrücklich begrüßt und bei im Wesentlichen gleicher Eignung bevorzugt eingestellt. Es steht Ihnen frei, im Rahmen Ihrer Bewerbung auf eine eventuell vorliegende Schwerbehinderung oder Gleichstellung mit schwerbehinderten Menschen i.S.v. § 2 Abs. 2 und 3 SGB IX hinzuweisen, wenn diese Eigenschaft im Bewerbungsverfahren besondere Berücksichtigung finden soll.\nVor einer Einstellung bei einer Polizeibehörde ist eine Abfrage der Personendaten in den polizeilichen Informationssystemen des Landeskriminalamtes …",
+   "extra": {
+    "refnr": "10001-1004191291-S",
+    "query": "Gleichstellung",
+    "befristung": null,
+    "arbeitszeit": null
+   },
+   "id": "168aac1328b548c5",
+   "sources": [
+    "arbeitsagentur"
+   ],
+   "links": {
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004191291-S"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Zwei Pädagogische Fachkräfte (m/w/d) für die Kindertagesstätte Seegaddel in Vollzeit",
+   "company": "Gemeinde Immenstaad",
+   "location": "88090 Immenstaad am Bodensee",
+   "country": "DE",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004181458-S",
+   "posted": null,
+   "salary": null,
+   "via": null,
+   "description": "## Zwei Pädagogische Fachkräfte (m/w/d) für die Kindertagesstätte Seegaddel in Vollzeit | befristet aufgrund von Elternzeit\n## Deine Aufgaben:\n- Pädagogische Betreuung, Förderung und Begleitung der Kinder\n- Mitgestaltung der Gruppe sowie der Funktionsräume\n- Beobachtung und Dokumentation der Bildungs- und Entwicklungsprozesse der Kinder\n- Durchführung von Elterngesprächen und Erziehungspartnerschaft\n- Planen und organisieren der täglichen Arbeit, Feste und Aktivitäten\n- Teilnahme und Mitwirkung an Teambesprechungen\n- Eine Anpassung des Aufgabengebiets behalten wir uns vor\n## Dein Profil:\n- Abschluss mit staatlicher Anerkennung als Erzieher/in, Kindheitspädagogin oder Kindheitspädagoge oder eine gleichwertige Qualifikation\n- Freude an der pädagogischen Arbeit mit Kindern\n- Kenntnisse des Orientierungsplanes, Erfahrungen mit Portfolioarbeit\n- Selbständiges, fachkompetentes und eigenverantwortliches Arbeiten\n- Sicheres Auftreten, Leistungsbereitschaft, Flexibilität\n- Bereitschaft zur Weiter- und Fortentwicklung, z.B. zur Anleitung von Praktikantinnen und Praktikanten\n## Wir bieten Dir:\n- Eine Vergütung nach EG S8a TVöD-SuE und betriebliche Altersvorsorge\n- Persönliche und fachliche Fort- und Weiterbildungsmöglichkeiten\n- Betriebliches Gesundheitsmanagement (EGYM Wellpass), Corporate Benefits, Fahrradleasing durch Entgeltumwandlung, Jobticket\n## Interessiert? Dann freuen wir uns auf Ihre Online-Bewerbung!\n**Sie haben noch Fragen?**\nFrau Hartmann (Leitung Soziales) beantwortet Ihnen diese gerne per E-Mail an [LHartmann@immenstaad.de](https://mailto:LHartmann@immenstaad.de).\n*Chancengleichheit ist uns wichtig: Schwerbehinderte Bewerberinnen und Bewerber werden bei gleicher Eignung bevorzugt berücksichtigt.*\n**Haben wir Ihr Interesse geweckt?**\nDann freuen wir uns auf Ihre Bewerbung bis zum **31.01.2027**\nDirekt online: Über unser Portal auf [www.immenstaad.de](http://www.immenstaad.de/) unter Rathaus & Politik -> Stellenangebote",
+   "extra": {
+    "refnr": "10001-1004181458-S",
+    "query": "Chancengleichheit",
+    "befristung": null,
+    "arbeitszeit": null
+   },
+   "id": "cbb56f20504884b8",
+   "sources": [
+    "arbeitsagentur"
+   ],
+   "links": {
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004181458-S"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Persönliche/r Referent/in der Rektorin (m/w/d)",
+   "company": "Pädagogische Hochschule",
+   "location": "88250 Weingarten, Württemberg",
+   "country": "DE",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004188617-S",
+   "posted": null,
+   "salary": null,
+   "via": null,
+   "description": "Die Pädagogische Hochschule Weingarten -University of Education- ist eine bildungswissen­schaftliche Hochschule mit universitärem Profil und eine der größten staatlichen Hochschulen in Oberschwaben. Inter­national aus­gerichtet und regional verankert, ermöglichen wir  ein breites Spektrum in Lehre, Forschung und Weiter­bildung. In der barocken Klosteranlage auf dem Martinsberg finden Sie eine einmalige Atmosphäre, kurze Wege und direkten Kontakt zu Studierenden und Mitarbeitenden.\nZum nächstmöglichen Termin suchen wir ein/e\n# Persönliche/r Referent/in der Rektorin (m/w/d)\nEingruppierung: E13 TV-L\nArbeitsumfang: Teilzeit 50 %\nunbefristet\n### **Die vorgesehenen Aufgabenschwerpunkte sind:**\n- konzeptionelle Unterstützung und Begleitung der strategischen und operativen Weiterentwicklung der Hochschule, insbesondere des Qualitätsmanagements\n- organisatorische Unterstützung der Rektorin bei der Wahrnehmung ihrer Aufgaben, insbesondere: inhaltliche Terminvorbereitung, Vor- und Nachbereitung der Gremienarbeit\n- Monitoring und Koordination des Struktur- und Entwicklungsplans sowie Berichtserstellung\n(z. B. Jahresbericht)\n### **Sie erfüllen das folgende Anforderungsprofil:**\n- abgeschlossenes wissenschaftliches Hochschulstudium, Promotion von Vorteil\n- Berufserfahrungen im Hochschulbereich; Kenntnisse und Erfahrungen in hochschulspezifischen Strukturen und Gremien\n- Flexibilität und Fähigkeit, an der Schnittstelle zwischen den verschiedenen Bereichen der Hochschule integrierend zu wirken\n- Organisationstalent sowie sehr gute kommunikative Fähigkeiten\n- starkes Engagement und hohe zeitliche Flexibilität\n- gute IT-Anwendungskenntnisse sowie die Bereitschaft zu digitalen Arbeitsprozessen\n- selbstständiger, kreativer und lösungsorientierter Arbeitsstil\n- sehr gute Deutschkenntnisse, sichere Beherrschung der englischen Sprache, weitere Fremdsprachenkenntnisse erwünscht\n- Erfahrungen in Fragen des Qualitätsmanagements von Hochschulen erwünscht\n### **Freuen Sie sich auf**\n- eine verantwortungsvolle und abwechslungsreiche Tätigkeit im vielseitigen Arbeitsspektrum der PH Weingarten,\n- eine offene und vertrauensvolle Arbeitsatmosphäre in einem kleinen Team,\n- Work-Life-Balance durch sehr flexible Arbeitszeitmodelle und gleitende Arbeitszeit,\n- großzügige Möglichkeiten zu anteiliger Arbeitszeit im Mobilen Arbeiten,\n- die Zusatzversorgung des öffentlichen Dienstes und eine Jahressonderzahlung,\n- zahlreiche Angebote zum Betrieblichen Gesundheitsmanagement, darunter auch die geförderte Mitgliedschaft bei Epassi (bisher Hansefit),\n- die Förderung Ihrer umweltfreundlichen Mobilität durch das Jobticket BW und das Jobbike,\n- ein abwechslungsreiches Angebot in unserer Cafeteria und Mensa,\n- einen Arbeitsplatz in einer Region mit hohem Freizeitwert, nahe dem Bodensee und den Alpen.\nBei der Einstellung werden die Grundsätze des Allgemeinen Gleichbehandlungsgesetzes (AGG) berücksichtigt. Menschen mit Behinderung haben bei gleicher Eignung Vorrang. Ein Nachweis ist beizufügen.\nBei Fragen zu den Inhalten der Tätigkeit stehe ich Ihnen gerne zur Verfügung:\n**Prof. Dr. Bärbel Kopp,** Rektorin\nE-Mail: [rektorin@vw.ph-weingarten.de](mailto:rektorin@vw.ph-weingarten.de)\nBei Fragen zum Tarifrecht wenden Sie sich bitte an\n**Ute Sterk**, Personalsachbearbeitung,\nTel.: 0751/501-8230, E-Mail: [ute.sterk@vw.ph-weingarten.de](mailto:ute.sterk@vw.ph-weingarten.de)\n**Parallel zu dieser Ausschreibung bietet die PH Weingarten im Prorektorat Studium und Lehre eine weitere Teilzeitstelle mit einem Beschäftigungsumfang von 50 % als Referent/in für das Qualitätsmanagement an. Eine Kombination beider Stellen ist gegebenenfalls möglich. Wenn Sie sich für beide Tätigkeitsbereiche interessieren, freuen wir uns über Ihre Bewerbung auf beide Stellen.**\nIhre Bewerbung schicken Sie uns bitte unter Angabe der **Kennziffer V314 bis zum 18.01.2027** zu (bevorzugt per Mail und zusammengefasst in einem pdf-Dokument).\nMail: bewerbung@ph-weingarten.de\nPost: Pädagogische Hochschule …",
+   "extra": {
+    "refnr": "10001-1004188617-S",
+    "query": "Personalsachbearbeitung Teilzeit",
+    "befristung": null,
+    "arbeitszeit": null
+   },
+   "id": "3ff01f12bcac4d97",
+   "sources": [
+    "arbeitsagentur"
+   ],
+   "links": {
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004188617-S"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Referent/in für das Qualitätsmanagement (m/w/d)",
+   "company": "Pädagogische Hochschule",
+   "location": "88250 Weingarten, Württemberg",
+   "country": "DE",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004188394-S",
+   "posted": null,
+   "salary": null,
+   "via": null,
+   "description": "Die Pädagogische Hochschule Weingarten -University of Education- ist eine bildungswissen­schaftliche Hochschule mit universitärem Profil und eine der größten staatlichen Hochschulen in Oberschwaben. Inter­national aus­gerichtet und regional verankert, ermöglichen wir  ein breites Spektrum in Lehre, Forschung und Weiter­bildung. In der barocken Klosteranlage auf dem Martinsberg finden Sie eine einmalige Atmosphäre, kurze Wege und direkten Kontakt zu Studierenden und Mitarbeitenden.\nZum nächstmöglichen Termin suchen wir eine/n\n# Referent/in für das Qualitätsmanagement (m/w/d)\nEingruppierung: E13 TV-L\nArbeitsumfang: Teilzeit 50 %\nunbefristet\n### **Die vorgesehenen Aufgabenschwerpunkte sind:**\n- kontinuierliche Betreuung und Weiterentwicklung des Qualitätsmanagements\n- Koordination und Begleitung der Akkreditierungsverfahren sowie Unterstützung und Beratung der beteiligten Akteure in QM-Angelegenheiten\n- Vorbereitung und operative Unterstützung des Prozesses zur gemeinsamen Entwicklung der Systemakkreditierung sowie Weiterentwicklung von hochschulweiten Prozessen und Strukturen im Qualitätsmanagement\n- Management des digitalen Berichtswesens zur Akkreditierung der Studiengänge\n- Umsetzung und Unterstützung des Berichtswesens, insbesondere die zielgruppenspezifische Aufbereitung der Befragungsergebnisse\n- Kontinuierliche Weiterentwicklung von Befragungsinstrumenten in Abstimmung mit zentralen und dezentralen Akteuren\n- Schnittstelle zu den landes- und bundeweiten QM-Arbeitskreisen\n- Aufbereitung und Präsentation von Informationen für die Hochschul-, Fakultätsleitung und die Studiengänge\n### **Sie erfüllen das folgende Anforderungsprofil:**\n- abgeschlossenes wissenschaftliches Hochschulstudium oder vergleichbare Qualifikation\n- umfassende Kenntnisse und Erfahrung im Qualitätsmanagement\n- detaillierte Kenntnisse des Akkreditierungswesens und von Qualitätssicherungsprozessen in Studium und Lehre\n- fundierte Expertise in der Beratung unterschiedlicher Statusgruppen und Fachkulturen im Rahmen von Lehramtsstudiengängen erwünscht\n- Erfahrungen mit und in Agenturen zur Beratung und Unterstützung des Qualitätsmanagements erwünscht\n- strukturierte, verantwortungsbewusste und vorausschauende Arbeitsweise im Team\n- Bereitschaft und Fähigkeit zum Dialog mit den Akteur/innen vor Ort\n### **Freuen Sie sich auf**\n- eine verantwortungsvolle und abwechslungsreiche Tätigkeit im vielseitigen Arbeitsspektrum der PH Weingarten,\n- eine offene und vertrauensvolle Arbeitsatmosphäre in einem kleinen Team,\n- Work-Life-Balance durch sehr flexible Arbeitszeitmodelle und gleitende Arbeitszeit,\n- großzügige Möglichkeiten zu anteiliger Arbeitszeit im Mobilen Arbeiten,\n- die Zusatzversorgung des öffentlichen Dienstes und eine Jahressonderzahlung,\n- zahlreiche Angebote zum Betrieblichen Gesundheitsmanagement, darunter auch die geförderte Mitgliedschaft bei Epassi (bisher Hansefit),\n- die Förderung Ihrer umweltfreundlichen Mobilität durch das Jobticket BW und das Jobbike,\n- ein abwechslungsreiches Angebot in unserer Cafeteria und Mensa,\n- einen Arbeitsplatz in einer Region mit hohem Freizeitwert, nahe dem Bodensee und den Alpen.\nBei der Einstellung werden die Grundsätze des Allgemeinen Gleichbehandlungsgesetzes (AGG) berücksichtigt. Menschen mit Behinderung haben bei gleicher Eignung Vorrang. Ein Nachweis ist beizufügen.\nBei Fragen zu den Inhalten der Tätigkeit stehe ich Ihnen gerne zur Verfügung:\n**Prof. Dr. Bärbel Kopp,** Rektorin\nE-Mail: [rektorin@vw.ph-weingarten.de](https://mailto:rektorin@vw.ph-weingarten.de)\nBei Fragen zum Tarifrecht wenden Sie sich bitte an\n**Ute Sterk**, Personalsachbearbeitung,\nTel.: 0751/501-8230, E-Mail: [ute.sterk@vw.ph-weingarten.de](https://mailto:ute.sterk@vw.ph-weingarten.de)\n**Parallel zu dieser Ausschreibung bietet die PH Weingarten eine weitere Teilzeitstelle mit einem Beschäftigungsumfang von 50 % als Referent/in der Rektorin an. Eine Kombination beider Stellen ist gegebenenfalls möglich. Wenn Sie sich für beide …",
+   "extra": {
+    "refnr": "10001-1004188394-S",
+    "query": "Personalsachbearbeitung Teilzeit",
+    "befristung": null,
+    "arbeitszeit": null
+   },
+   "id": "f5a4a18024e364b0",
+   "sources": [
+    "arbeitsagentur"
+   ],
+   "links": {
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004188394-S"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Abschlussarbeit „Einführung digitaler Zwilling in der Zerspanung\"",
+   "company": "Liebherr Aerospace and Transportation",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/abschlussarbeit-%E2%80%9Eeinf%C3%BChrung-digitaler-zwilling-in-der-zerspanung-at-liebherr-aerospace-and-transportation-4503680408",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "Faszinierendes schaffen: Ihre Aufgaben Unterstützung bei der Einführung des digitalen Zwillings in der Zerspanung Anwendung der Software der Fa. Gemineers vor Ort an der Dreh- Fräsmaschine Erkenntnisse bezüglich digitalen Zwillings auswerten Prüfen welche Optimierungen aufgrund des digitalen Zwillings durchgeführt werden können? Handlungsempfehlung erstellen, bezüglich Umgangs mit digitalem Zwilling Empfehlung ausarbeiten ob flächendeckende Ausbreitung sinnvoll ist Stärken einbringen: Ihre Qualifikationen Student Maschinenbau, Wirtschaftsingenieur, Wirtschaftsinformatik, Physikalische Technik Gute Kenntnisse mit MS Office Interesse an dem Bereich Zerspanung Freiraum nutzen: Ihre Vorteile Bereit, etwas zu bewegen? Als innovatives Familienunternehmen wissen wir, dass Ihre Ideen unsere Zukunft sind – darum fördern wir Ihr Talent nachhaltig und übertragen Ihnen früh Verantwortung. Bei Liebherr haben Sie die Möglichkeit, die faszinierende Welt der Technik kennenzulernen und selbst mitzugestalten. Es erwarten Sie spannende Themen, ein gutes Arbeitsklima, in dem Zusammenhalt groß geschrieben wird und mit Liebherr ein zuverlässiger Partner an Ihrer Seite. Haben wir Ihr Interesse geweckt? Dann freuen wir uns über Ihre Online-Bewerbung. Bei Fragen kontaktieren Sie bitte Sarah Mayer. One Passion. Many Opportunities. Das Unternehmen Die Liebherr-Aerospace Lindenberg GmbH ist einer der führenden europäischen Hersteller von Flugzeugausrüstungen. Die Produkte sind an Bord vieler Großraumflugzeuge, Business-Jets und Hubschrauber im Einsatz. Das Programm umfasst neben Fahrwerken, Flugsteuerungs- und Betätigungssystemen auch Getriebe. Standort Liebherr-Aerospace Lindenberg GmbH Adelheidstraße 40 88046 Friedrichshafen Deutschland (DE) Kontakt Sarah Mayer sarah.mayer2@liebherr.com Show more Show less Seniority level Not Applicable Employment type Full-time Industries Industrial Machinery Manufacturing Referrals increase your chances of interviewing at Liebherr Aerospace and Transportation by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "bd42ab96c133ee85",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/abschlussarbeit-%E2%80%9Eeinf%C3%BChrung-digitaler-zwilling-in-der-zerspanung-at-liebherr-aerospace-and-transportation-4503680408"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Leiter Operations Baumer Germany (a)",
+   "company": "Baumer Group",
+   "location": "Stockach, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/leiter-operations-baumer-germany-a-at-baumer-group-4504400240",
+   "posted": "2026-12-22",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "bcf29224154ab947",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/leiter-operations-baumer-germany-a-at-baumer-group-4504400240"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Mitarbeiter für die Rechnungsprüfung (m/w/d)",
+   "company": "EDEKA BAUR",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/mitarbeiter-f%C3%BCr-die-rechnungspr%C3%BCfung-m-w-d-at-edeka-baur-4504873655",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "24f7b26b8748d019",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/mitarbeiter-f%C3%BCr-die-rechnungspr%C3%BCfung-m-w-d-at-edeka-baur-4504873655"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Leitung Finanzbuchhaltung (m/w/d)",
+   "company": "wenglor sensoric group",
+   "location": "Tettnang, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/leitung-finanzbuchhaltung-m-w-d-at-wenglor-sensoric-group-4483567108",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "Deine Aufgaben Du verfügst über mehrjährige Berufserfahrung einschließlich Personalführung im Finanz- und Rechnungswesen eines Unternehmens oder hast als Wirtschaftsprüfer umfangreiche Erfahrungen in der Prüfung und Beratung mittelständischer oder international tätiger Unternehmen gesammelt. Nun möchtest Du Verantwortung übernehmen und die Weiterentwicklung einer modernen Finanzorganisation aktiv mitgestalten. Fachliche und disziplinarische Führung des Teams Finanzbuchhaltung (3-4 Mitarbeitende) Verantwortung für die ordnungsgemäße Durchführung der Finanzbuchhaltung nach HGB sowie die Einhaltung gesetzlicher und steuerlicher Vorgaben Eigenständige Buchführung für diverse Holdinggesellschaften Erstellung von Monats-, Quartals- und Jahresabschlüssen sowie Konzernabschlüssen nach HGB für diverse Gesellschaften der wenglor Gruppe Sicherstellung einer termingerechten Debitoren-, Kreditoren-, Anlagen- und Hauptbuchhaltung Unterstützung bei der Erstellung und Pflege der Transfer-Price-Dokumentation sowie Begleitung von steuerlichen Betriebsprüfungen Weiterentwicklung, Standardisierung und Optimierung von buchhalterischen Prozessen, Richtlinien, internen Kontrollen und Berichtswesen SAP Key-User Ansprechpartner für Wirtschaftsprüfer, Steuerberater sowie interne Fachbereiche Mitwirkung an Digitalisierungs- und Automatisierungsprojekten mit Unterstützung von KI im Finanz- und Rechnungswesen Erstellung von Analysen, Auswertungen und Berichten für die Geschäftsleitung Dein Profil Erfolgreich abgeschlossenes Studium der Betriebswirtschaftslehre mit Schwerpunkt Rechnungswesen, Finanzen oder Steuern bzw. eine vergleichbare Qualifikation Mehrjährige Berufserfahrung in der Finanzbuchhaltung/Rechnungswesen in einem mittelständischen, international tätigen Industrieunternehmen oder in der Wirtschaftsprüfung Fundierte Kenntnisse im Handels- und Steuerrecht sowie in der Erstellung von Jahres- und Konzernabschlüssen nach HGB Erfahrung im Umgang mit konzerninternen Verrechnungspreisen (Transfer Pricing) und internationalen Intercompany-Prozessen Erste oder mehrjährige Führungserfahrung oder die Motivation, den nächsten Karriereschritt in eine Führungsrolle zu gehen Sehr gute Kenntnisse in ERP-Systemen, idealerweise SAP FI bzw. SAP S/4HANA Finance und sicherer Umgang mit MS Office Analytisches Denkvermögen sowie eine strukturierte, selbstständige und lösungsorientierte Arbeitsweise gepaart mit hoher Zahlenaffinität, Durchsetzungsstärke und Teamorientierung Ausgeprägte Kommunikations- und Führungskompetenz sowie ein hohes Maß an Verantwortungsbewusstsein Sehr gute Deutsch- sowie gute Englischkenntnisse in Wort und Schrift Das bieten wir Dir Spannende und abwechslungsreiche Aufgaben in einem innovativen, technologiegetriebenen Unternehmen Zusammenarbeit in einem motivierten Team Offene, familiäre Unternehmenskultur per du Flache Hierarchien und kurze Entscheidungswege Flexible Arbeitszeiten und moderne Arbeitsumgebung Firmenrestaurant \"founders Club\" mit frischen, regionalen Speisen Show more Show less Seniority level Not Applicable Employment type Full-time Industries Automation Machinery Manufacturing Referrals increase your chances of interviewing at wenglor sensoric group by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "f7d1fc6d35cedcc6",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/leitung-finanzbuchhaltung-m-w-d-at-wenglor-sensoric-group-4483567108"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Spezialist Messtechnik & Kalibrierung (m/w/d)",
+   "company": "ifm",
+   "location": "Tettnang, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/spezialist-messtechnik-kalibrierung-m-w-d-at-ifm-4503115616",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "Nur das, was man liebt, macht man wirk­lich mit 100% Leiden­schaft und Herz­blut. Als poten­zieller Arbeit­geber fordern wir dazu auf, das zu tun, was man liebt. Und wir bieten dafür das Spiel­feld. In einem inter­natio­nalen, inno­va­tiven Unter­nehmen, in dem jede:r persönliche Stärken und Leiden­schaften aus­leben kann. Mit einer Arbeit, die sinn­voll ist, mit vielfältigen Auf­gaben­be­reichen, Respekt, Offen­heit, Viel­falt, Mut und Wert­schätzung sowie viel Frei­raum, sich weiter­zu­ent­wickeln. Denn bei ifm zu arbeiten heißt: Do what you love. Spezialist Messtechnik & Kalibrierung (m/w/d) Kennziffer: 959 Die Aufgabe In unserem akkreditierten Kalibrierlabor sorgen wir mit präzisen Vergleichsmessungen dafür, dass Sensoren und Messgeräte zuverlässig und genau arbeiten. Unser Fokus liegt dabei auf physikalischen Messgrößen wie Druck, Temperatur und Durchfluss. Wir entwickeln unsere Mess- und Kalibrierverfahren kontinuierlich weiter und sorgen dafür, dass unsere Sensoren auch in anspruchsvollen Branchen wie der Pharma- und Lebensmittelindustrie präzise und normgerecht eingesetzt werden können. Unser Kalibrierlabor befindet sich auf einem kontinuierlichen Wachstumskurs, den Sie aktiv mitgestalten können. Freuen Sie sich auf ein vielseitiges Aufgabenfeld mit großem Gestaltungsspielraum: Sie entwickeln Strukturen und Prozesse weiter, treiben technische Optimierungen unserer Kalibrierverfahren voran und gestalten den weiteren Ausbau unseres Labors maßgeblich mit. Verantwortung für die Einführung & Weiterentwicklung neuer Kalibrierverfahren Kontinuierliche Optimierung, Digitalisierung und Automatisierung unserer Laborprozesse und Kalibrierverfahren Sicherstellung der Qualitäts- und Normanforderungen im Kalibrierlabor, z. B. durch Referenzmessungen und Vergleichsmessungen mit anderen Laboren Ermittlung und Bewertung von Messunsicherheiten nach GUM Bewertung und Plausibilisierung von Kalibrier- und Messergebnissen Sicherstellung einer normgerechten Dokumentation einschließlich der erforderlichen Freigabeprotokolle Mitverantwortung für die Einhaltung der Labornorm DIN EN ISO/IEC 17025 Enge Zusammenarbeit mit Produktion, Entwicklung und Produktmanagement Das Profil Auch wenn Sie bisher noch nicht in einem Kalibrierlabor gearbeitet haben, freuen wir uns über Ihre Bewerbung, wenn Sie einen guten messtechnischen Hintergrund und Interesse an diesem Themengebiet mitbringen. Technisches Studium oder Ausbildung mit Zusatzqualifikation wie z.B. Techniker/in Technisches Studium oder Ausbildung mit Zusatzqualifikation wie z.B. Techniker/in Erste Berufserfahrung in der Mess-, Prüf- oder Sensortechnik Idealerweise Kenntnisse in der Sensorik oder Kalibriertechnik Interesse an physikalischen Messgrößen und präziser Messtechnik Sehr gute Deutschkenntnisse (Sprachniveau C1 oder vergleichbar) und gute Englischkenntnisse. Mit Ihrer Offenheit für neue Technologien blicken Sie gerne über den Tellerrand und bringen sich als proaktiver Teamplayer bei uns ein. Hierbei überzeugen Sie uns durch Ihre strukturierte Arbeitsweise, Kreativität, Flexibilität und Zuverlässigkeit. Wir Bieten Unterstützung Ihrer Work-Life-Balance mit flexiblen Arbeitszeiten (Gleitzeit) anteilig Homeoffice 30 Tage Urlaub eine unbefristete Festanstellung eine sehr gute Betreuung und Einarbeitung - von Anfang an eine betriebliche Altersvorsorge Angebote zur Berufsunfähigkeitsversicherung ein betriebliches Gesundheitsmanagement ein modernes Betriebsrestaurant mit Außenterrasse und vergünstigten Angeboten die hauseigene ifmLernfabrik zur fachlichen und persönlichen Weiterbildung Weihnachts-/ Urlaubsgeld und Unternehmenserfolgsprämie eine offene, familiäre Unternehmenskultur mit kurzen Kommunikationswegen und flachen Hierarchien gemeinsame Events wie Firmenfeiern, Sportveranstaltungen u.v.m. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Automation Machinery Manufacturing Referrals increase your chances of interviewing at ifm by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "1b919ba005068682",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/spezialist-messtechnik-kalibrierung-m-w-d-at-ifm-4503115616"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Projektkoordinator im Bauwesen (m/w/d)",
+   "company": "Bembé Parkett GmbH & Co. KG",
+   "location": "Singen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/projektkoordinator-im-bauwesen-m-w-d-at-bemb%C3%A9-parkett-gmbh-co-kg-4504592511",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "cb481f17c7262519",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/projektkoordinator-im-bauwesen-m-w-d-at-bemb%C3%A9-parkett-gmbh-co-kg-4504592511"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Mitarbeiter/-in Instandhaltung (m/w/d) 80-100%",
+   "company": "De Martin Group",
+   "location": "Wängi, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-instandhaltung-m-w-d-80-100%25-at-de-martin-group-4503677192",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "Die De Martin Gruppe mit Hauptsitz in Wängi (Thurgau, Schweiz) ist ein international tätiges, mittelständisches Produktions- und Dienstleistungsunternehmen im Bereich der funktionellen, galvanischen, chemischen und physikalischen Beschichtungen. Das Familienunternehmen beschäftigt insgesamt rund 250 Mitarbeitende. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Metal Treatments Referrals increase your chances of interviewing at De Martin Group by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "bec3f028066346e6",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-instandhaltung-m-w-d-80-100%25-at-de-martin-group-4503677192"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Team Leader Maintenance",
+   "company": "VAT GROUP",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/team-leader-maintenance-at-vat-group-4504835059",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "Location: Haag, St. Gallen, CH Employment Type: Permanent About VAT Group At VAT, we change the world with vacuum solutions. As the world’s leading supplier of high-performance vacuum valves, we have been driving innovation for more than 60 years. With over 3,200 employees worldwide, we operate from our headquarters in Haag, Switzerland, with manufacturing sites in Switzerland, Malaysia and Romania, as well as sales and service hubs around the world. We are guided by our passions: integrity, teamwork, customer centricity, and innovation – always working together as #oneVAT. Joining us means becoming part of a passionate, international team where your voice is heard, your ideas matter, and your career growth is supported. Purpose of the Role As Team Leader, you and your team ensure high availability and reliability of our production equipment in the Machining and Vulcanizing areas. You coordinate maintenance activities, lead and develop your team members, and drive continuous improvement in processes, safety and equipment performance. Responsibilities Ensure occupational, equipment and machinery safety in the Machining and Vulcanizing areas Plan and coordinate maintenance, repair and optimisation activities in close collaboration with Production Ensure high equipment availability through sustainable fault resolution and preventive maintenance Analyse equipment failures and implement sustainable corrective and improvement measures Provide technical and personnel leadership and actively develop the maintenance team through coaching, goal setting and regular feedback Plan personnel resources and coordinate work assignments, holidays and absences Plan, prioritise and manage maintenance activities based on operational key performance indicators (KPIs) Contribute to budget planning, ensure budget compliance and promote cost-effective use of resources Contribute to improvement and investment projects and take responsibility for subprojects, such as Total Productive Maintenance (TPM), Lean Maintenance and equipment optimisation Ensure compliance with safety, quality and environmental standards while promoting a proactive maintenance culture Participate in on-call duties (approximately 3 to 4 times per year, one week at a time) Qualifications Completed vocational technical training as a polymechanic, automation technician, mechatronics technician or equivalent qualification Very good written and spoken German skills and good English skills (minimum B1 level) Further education in maintenance, such as a Maintenance Specialist with a Swiss Federal Diploma of Higher Education (FA), Business Processes or Process Engineering (HF), or an equivalent higher vocational qualification Several years of experience in the industrial maintenance of production equipment, special-purpose machinery, machine tools or automated systems At least 2 years of leadership experience in a technical or industrial environment Our commitment to inclusion, fairness and equal opportunities We believe in meaningful careers, continuous learning, and equal opportunities for everyone to drive our innovation and success. We welcome applicants from all backgrounds and are dedicated to fostering an inclusive and respectful workplace. If you have concerns, our compliance channel is available at our website. All reports are handled with strict confidentiality and in accordance with our Code of Conduct. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Semiconductor Manufacturing Referrals increase your chances of interviewing at VAT GROUP by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "6bfa01d87d490a40",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/team-leader-maintenance-at-vat-group-4504835059"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "CNC-Maschinist (alle) - Goldach",
+   "company": "Vogel Fensterbauer AG",
+   "location": "Goldach, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/cnc-maschinist-alle-goldach-at-vogel-fensterbauer-ag-4504564840",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "Vor über 100 Jahren gegründet, sind wir heute Schweizer Marktführer im historischen Fensterbau. Unsere geschickten Handwerker bauen auf modernster Maschinentechnik Fenster für historisch wertvolle Gebäude – ganz nach den Wünschen der Kunden. Denn wir wissen: Fenster sind die Augen des Hauses und zeigen seine Seele. Du willst auf modernster Maschinentechnik Fenster für historisch wertvolle Gebäude herstellen und einen Beitrag für eine lebenswerte Welt für zukünftige Generationen leisten? Dann bist Du bei uns richtig. Werde Teil unseres 50-köpfigen-Teams und realisiere mit uns grossartige Projekte! Deine Aufgaben: Selbständiges Bedienen und Einrichten unserer CNC-Bearbeitungszentren Erstellen und Anpassen von CNC-Programmen anhand von CAD-Plänen (z. B. WoodWOP) Bedienung unserer modernen HOMAG BMG 511 Profiline sowie der BOF 211 Optimat Rüsten und Vermessen von Werkzeugen Wartung, Pflege und kleinere Unterhaltsarbeiten an den CNC-Maschinen Mitarbeit bei der Optimierung von Fertigungsprozessen Unterstützung bei allgemeinen Schreinerarbeiten in der Produktion Davon profitierst du: Moderne Infrastruktur, leistungsstarker Maschinenpark (z.B. HOMAG BMG 511 Profiline und BOF 211 Optimat) Interessante und abwechslungsreiche Projekte Ein motiviertes und kollegiales Team Möglichkeiten zur fachlichen und persönlichen Weiterentwicklung Zeitgemässe Anstellungsbedingungen Das bringst du mit: Abgeschlossene Ausbildung als Schreiner/in EFZ oder vergleichbare Qualifikation Erfahrung im Umgang mit CNC-Bearbeitungszentren, sowie Kenntnis in der CNC-Programmierung (idealerweise WoodWOP) Technisches Verständnis und Qualitätsbewusstsein Selbstständige, zuverlässige und exakte Arbeitsweise Teamfähigkeit sowie Freude an abwechslungsreichen Arbeiten Gute Deutschkenntnisse Staplerausweis von Vorteil Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Construction Referrals increase your chances of interviewing at Vogel Fensterbauer AG by 2x See who you know",
+   "extra": {
+    "seniority": "Mid-Senior level",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "46ec7895ebb500dd",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/cnc-maschinist-alle-goldach-at-vogel-fensterbauer-ag-4504564840"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Deputy Manager Zara St. Gallen",
+   "company": "ZARA",
+   "location": "St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/deputy-manager-zara-st-gallen-at-zara-4503667309",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "Here customer satisfaction meets operational excellence, where the way the team engages turns everyday interactions into memorable experiences, and where every decision contributes to the store’s success. In this role, you lead the Customer Experience strategy, analysing KPIs, identifying opportunities, and making adjustments to ensure that every touchpoint reflects excellence. You guide the team, provide training, and model service that sets the standard for customer-centric behaviour. By embodying the Energies method, you inspire others to bring the same focus and energy to every interaction. We’re looking for people who thrive on combining vision with action – leaders who can organise teams, develop talent, and create an environment where both the customer and the team flourish. People who can oversee budgets, maintain product and image standards, and drive improvements in both space and processes, all while keeping the customer journey at the heart of every decision. Here, you’ll find the opportunity to shape experiences, refine operational flow, and elevate the team’s capabilities. Every store has its unique rhythm, and this is your chance to leave a mark through strategy, leadership, and innovation. Support, training, and growth opportunities are provided from day one. This role is more than leading operations. It’s about creating a store that balances service, aesthetics, and performance. Where you take it – that’s up to you. Show more Show less Seniority level Director Employment type Full-time Industries Retail Referrals increase your chances of interviewing at ZARA by 2x See who you know",
+   "extra": {
+    "seniority": "Director",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "6133062e2c679858",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/deputy-manager-zara-st-gallen-at-zara-4503667309"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Zolldeklarant:in",
+   "company": "Swiss Post",
+   "location": "St Margrethen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/zolldeklarant-in-at-swiss-post-4504069150",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "b7463ba72a8a0d8a",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/zolldeklarant-in-at-swiss-post-4504069150"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Chauffeur Kat. C/E 100% (w/m)",
+   "company": "Debrunner Koenig AG",
+   "location": "Eschlikon, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/chauffeur-kat-c-e-100%25-w-m-at-debrunner-koenig-ag-4502888267",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "Ihre Aufgaben Termingerechte Belieferung der Baustellen in der ganzen Deutschschweiz mit einem Sattelschlepper mit Kran Einhaltung der ARV1-Vorschriften Kontrolle von Materiallänge und Gewicht vor jeder Fahrt Unterstützung im Logistikbereich, inkl. Mithilfe beim Verlad und Unterstützung der Teamkollegen Sorgfältige Pflege und Unterhalt des Ihnen anvertrauten Fahrzeuge Ihre Qualitäten Führerausweis Kat. C/E, CZV-Nachweis, gültige CH-Fahrerlaubnis und Fahrerkarte Berufserfahrung im Baustellenverkehr sowie idealerweise Erfahrung in der Lastwagenkran-Bedienung Gute körperliche Verfassung und eine selbstständige, zuverlässige und verantwortungsbewusste Arbeitsweise Gute geographische Kenntnisse der Schweiz Professionelles und freundliches Auftreten sowie sehr gute Deutschkenntnisse Eigener und moderner Lastwagen Fortschrittliche Arbeits- und Anstellungsbedingungen und gute Sozialleistungen Keine auswärtigen Übernachtungen notwendig Eigenverantwortung in Ihrem Arbeitsbereich Abwechslungsreiche und verantwortungsvolle Tätigkeit in einem modernen Produktionsbetrieb Mindestens 5 Wochen Ferien Regelmässige Weiterbildungen Eine werteorientierte Unternehmenskultur (Zusammenarbeit, Exzellenz und Verantwortung) Weitere Auskünfte über die Stelle Martin Brönnimann Transportleiter +41 58 235 14 51 Show more Show less Seniority level Not Applicable Employment type Full-time Industries Building Materials Referrals increase your chances of interviewing at Debrunner Koenig AG by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "813aa073a81a746e",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/chauffeur-kat-c-e-100%25-w-m-at-debrunner-koenig-ag-4502888267"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Chauffeur Kat. C/E 100% (w/m)",
+   "company": "Debrunner Acifer AG",
+   "location": "Eschlikon, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/chauffeur-kat-c-e-100%25-w-m-at-debrunner-acifer-ag-4504810555",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "Ihre Aufgaben Termingerechte Belieferung der Baustellen in der ganzen Deutschschweiz mit einem Sattelschlepper mit Kran Einhaltung der ARV1-Vorschriften Kontrolle von Materiallänge und Gewicht vor jeder Fahrt Unterstützung im Logistikbereich, inkl. Mithilfe beim Verlad und Unterstützung der Teamkollegen Sorgfältige Pflege und Unterhalt des Ihnen anvertrauten Fahrzeuge Ihre Qualitäten Führerausweis Kat. C/E, CZV-Nachweis, gültige CH-Fahrerlaubnis und Fahrerkarte Berufserfahrung im Baustellenverkehr sowie idealerweise Erfahrung in der Lastwagenkran-Bedienung Gute körperliche Verfassung und eine selbstständige, zuverlässige und verantwortungsbewusste Arbeitsweise Gute geographische Kenntnisse der Schweiz Professionelles und freundliches Auftreten sowie sehr gute Deutschkenntnisse Eigener und moderner Lastwagen Fortschrittliche Arbeits- und Anstellungsbedingungen und gute Sozialleistungen Keine auswärtigen Übernachtungen notwendig Eigenverantwortung in Ihrem Arbeitsbereich Abwechslungsreiche und verantwortungsvolle Tätigkeit in einem modernen Produktionsbetrieb Mindestens 5 Wochen Ferien Regelmässige Weiterbildungen Eine werteorientierte Unternehmenskultur (Zusammenarbeit, Exzellenz und Verantwortung) Weitere Auskünfte über die Stelle Martin Brönnimann Transportleiter +41 58 235 14 51 Show more Show less Seniority level Not Applicable Employment type Full-time Industries Wholesale Referrals increase your chances of interviewing at Debrunner Acifer AG by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "7476793f6b8f3896",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/chauffeur-kat-c-e-100%25-w-m-at-debrunner-acifer-ag-4504810555"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Produktionsleiter:in",
+   "company": "BGP AG",
+   "location": "St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/produktionsleiter-in-at-bgp-ag-4504565708",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "Produktion führen. Zukunft gestalten. Unsere Auftraggeberin ist ein international tätiges Industrieunternehmen in der Ostschweiz. Technologische Kompetenz, hohe Qualitätsstandards und die kontinuierliche Weiterentwicklung von Produkten und Prozessen prägen das Unternehmen. Für die Führung und Weiterentwicklung eines wichtigen Produktionsbereichs suchen wir eine unternehmerisch denkende Persönlichkeit als Produktionsleiter (m/w/d) In dieser Funktion übernehmen Sie die personelle, fachliche und wirtschaftliche Verantwortung für einen Produktionsbereich mit rund 50 Mitarbeitenden. Sie stellen eine effiziente, qualitäts- und termingerechte Fertigung sicher, steuern Kapazitäten und Ressourcen und entwickeln Abläufe und Führungsstrukturen weiter. Sie fördern die Eigenverantwortung der Teams, stärken die Führungskräfte im operativen Alltag und verankern Lean Management, Shopfloor Management sowie den kontinuierlichen Verbesserungsprozess (KVP). In enger Zusammenarbeit mit Prozessentwicklung, Qualitätssicherung und weiteren Fachbereichen treiben Sie Optimierungen voran und stellen die Einhaltung der geltenden Qualitäts- und Sicherheitsstandards sicher. Für diese Aufgabe bringen Sie Führungserfahrung und Gestaltungswillen aus einem industriellen Produktionsumfeld mit. Sie verfügen über eine technische Grundausbildung mit entsprechender Weiterbildung, beispielsweise als Techniker HF, Prozessfachmann oder Werkmeister, sowie mehrjährige Erfahrung in der Führung von Mitarbeitenden. Moderne Produktionskonzepte, Lean Manufacturing, KVP und Qualitätsmanagement sind Ihnen aus der Praxis vertraut. Sie verstehen es, Prozesse systematisch zu verbessern, Verantwortung sinnvoll zu delegieren und Veränderungen gemeinsam mit den Teams umzusetzen. Dabei überzeugen Sie mit einer klaren Kommunikation, organisatorischem Geschick, einer pragmatischen Arbeitsweise und einem guten Verständnis für technische Zusammenhänge. Gute Deutschkenntnisse und Englischkenntnisse für die Zusammenarbeit im internationalen Umfeld setzen wir voraus. Es erwartet Sie eine verantwortungsvolle Führungsaufgabe mit Gestaltungsspielraum in einem internationalen Industrieunternehmen. Hannes Grabher oder Thomas Schäfer geben Ihnen gerne nähere Auskunft. Ihre Bewerbung reichen Sie bitte online ein. Volle Diskretion ist zugesichert. Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Staffing and Recruiting Referrals increase your chances of interviewing at BGP AG by 2x See who you know",
+   "extra": {
+    "seniority": "Mid-Senior level",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "8b15322957ff2c6b",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/produktionsleiter-in-at-bgp-ag-4504565708"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Maurer / Schaler (m/w/d)",
+   "company": "WALO Bertschinger",
+   "location": "Goldach, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/maurer-schaler-m-w-d-at-walo-bertschinger-4504897953",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "21 December 2026 100% Permanent position German (Intermediate) Schuppis 21, 9403 Goldach Show more Show less Seniority level Not Applicable Employment type Full-time Industries Construction Referrals increase your chances of interviewing at WALO Bertschinger by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "25d848191b0eeb47",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/maurer-schaler-m-w-d-at-walo-bertschinger-4504897953"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Projektleiter/in Projektmanagement Bau (m/w/d)",
+   "company": "Kanton St.Gallen",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-in-projektmanagement-bau-m-w-d-at-kanton-st-gallen-4495943199",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "363c6482259e811c",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-in-projektmanagement-bau-m-w-d-at-kanton-st-gallen-4495943199"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Produktionsmitarbeiter Lebensmittelindustrie (m/w/d) 80-100%",
+   "company": "jobcourier.ch",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/produktionsmitarbeiter-lebensmittelindustrie-m-w-d-80-100%25-at-jobcourier-ch-4504820977",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "108d8d5c420fcd77",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/produktionsmitarbeiter-lebensmittelindustrie-m-w-d-80-100%25-at-jobcourier-ch-4504820977"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Leitung Food Innovation 100%",
+   "company": "ABS Personalberatung AG",
+   "location": "St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/leitung-food-innovation-100%25-at-abs-personalberatung-ag-4504800765",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "e130a524654a0f40",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/leitung-food-innovation-100%25-at-abs-personalberatung-ag-4504800765"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Prozessfachmann/-frau AVOR/PPS (m/w/d)",
+   "company": "Rocken®",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/prozessfachmann-frau-avor-pps-m-w-d-at-rocken%C2%AE-4504006859",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "7c5402aa7973fc88",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/prozessfachmann-frau-avor-pps-m-w-d-at-rocken%C2%AE-4504006859"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Neue berufliche Herausforderung – Gleisbauer (m/w/d) | Region Frauenfeld",
+   "company": "Schilling Consulting",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/neue-berufliche-herausforderung-%E2%80%93-gleisbauer-m-w-d-region-frauenfeld-at-schilling-consulting-4504596285",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "Für ein etabliertes, zukunftsorientiertes Schweizer Familienunternehmen suchen wir motivierte Fachkräfte im Gleis- und Gleistiefbau. Quereinsteiger sind herzlich willkommen! Dein Profil: Abgeschlossene Berufslehre als Gleisbauer, Strassenbauer, Landschaftsgärtner, Gerüstbauer, Forstwart oder Maurer Freude an körperlicher Arbeit im Freien Deutschkenntnisse mindestens Niveau B1 Bereitschaft zu Nacht- und Wochenendeinsätzen Zuverlässigkeit, Teamgeist und Verantwortungsbewusstsein Das erwartet dich: Vielseitige Einsätze in der gesamten Deutschschweiz Moderne Maschinen und Arbeitsgeräte Attraktive Entwicklungsperspektiven Selbstständiges Arbeiten Kollegiales und dynamisches Arbeitsumfeld Wir freuen uns auf Ihre Bewerbung! Show more Show less Seniority level Not Applicable Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at Schilling Consulting by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "479b6c62c2762cda",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/neue-berufliche-herausforderung-%E2%80%93-gleisbauer-m-w-d-region-frauenfeld-at-schilling-consulting-4504596285"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Mitarbeiter*in Betreuung im Fachbereich Gemeinnützige Einsatzprogramme (GEP) 80-100%",
+   "company": "ORS Service AG",
+   "location": "Kreuzlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-betreuung-im-fachbereich-gemeinn%C3%BCtzige-einsatzprogramme-gep-80-100%25-at-ors-service-ag-4504802304",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "ab3361cdbe20c90a",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-betreuung-im-fachbereich-gemeinn%C3%BCtzige-einsatzprogramme-gep-80-100%25-at-ors-service-ag-4504802304"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Education Manager (m/w/d)",
+   "company": "SDS Swiss Dental Solutions AG",
+   "location": "Kreuzlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/education-manager-m-w-d-at-sds-swiss-dental-solutions-ag-4504070040",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "Einleitung SDS SWISS DENTAL SOLUTIONS ist ein junges, hochinnovatives und schnell wachsendes MedTech-Unternehmen mit einem motivierten Team rund um das Thema dentale Keramikimplantate. Wir sind führend in der Entwicklung, Herstellung und dem Vertrieb von Keramikzahnimplantaten aus dem Hochleistungswerkstoff Zirkonium-Dioxid und entwickeln in unserer SWISS BIOHEALTH CLINIC neue Behandlungskonzepte der biologischen Zahnheilkunde. Als Marktführer für dentale Zirkonimplantate vermarktet SDS sein umfangreiches Produktportfolio bereits in über 30 Ländern. Wir möchten unseren Erfolgskurs weiter ausbauen und suchen ab sofort zur Verstärkung unseres Teams für den Standort Kreuzlingen eine(n) Education Manager (m/w/d) mit Pensum 70 – 100% Ihre Aufgaben Eigenständige Planung, Organisation, Koordination und Durchführung von Online- und Präsenzfortbildungen im SWISS BIOHEALTH EDUCATION (SBE) sowie von externen Kursen, Kongressen und Events im In- und Ausland. Organisation und Koordination sämtlicher Veranstaltungsabläufe inklusive Terminplanung, Raumvorbereitung, Veranstaltungstechnik, Catering, Rahmenprogramm und Logistik. Organisation, Vorbereitung, Bereitstellung, Nachbereitung und Bestandsverwaltung von Workshop-, Fortbildungs- und Marketingmaterialien inklusive Verpackung und Versand für externe Veranstaltungen in Absprache mit den entsprechenden Abteilungen Eigenständiges Teilnehmermanagement von der Anmeldung über die Kommunikation und Betreuung vor Ort bis zur Nachbereitung, inklusive Umbuchungen, Stornierungen, Teilnahmebestätigungen und Zertifikaten. Organisation und Betreuung interner und externer Referenten inklusive Terminabstimmung, Briefing, Reiseplanung und organisatorischer Abwicklung. Administrative Betreuung der SDS-Zertifizierungsprogramme inklusive Verwaltung und Dokumentation von Schulungsnachweisen und Zertifizierungsstatus. Pflege und laufende Aktualisierung des nationalen und internationalen Education-Kalenders sowie der Kursangebote auf den relevanten Buchungs- und Kommunikationsplattformen. Koordination aller internen und externen Beteiligten sowie enge Zusammenarbeit mit Marketing, Sales, Supply Chain, IT und externen Dienstleistern. Unterstützung bei der Organisation internationaler Education-Aktivitäten in enger Abstimmung mit den lokalen Sales-Teams und Vertriebspartnern. Zusammenarbeit mit Marketing und Sales zur Bewerbung der Fortbildungsangebote und Optimierung der Kursauslastung. Sicherstellung eines hochwertigen, professionellen und einheitlichen Markenauftritts sowie einer positiven Teilnehmererfahrung bei sämtlichen Education-Aktivitäten. Erhebung und Auswertung von Teilnehmerfeedback sowie Unterstützung bei der kontinuierlichen Verbesserung der Fortbildungsangebote und Einhaltung definierter Qualitätsstandards. Überwachung und Auswertung relevanter Education-Kennzahlen wie Teilnehmerzahlen, Kursauslastung, Teilnehmerzufriedenheit und Veranstaltungskosten. Operative Kostenkontrolle, Rechnungsprüfung und wirtschaftliche Nachbereitung der Veranstaltungen sowie Unterstützung bei der Budgetplanung. Sicherstellung einer vollständigen und strukturierten Dokumentation aller Fortbildungen, Teilnehmerdaten und Veranstaltungsergebnisse in den relevanten Systemen. Kontinuierliche Optimierung, Standardisierung und Automatisierung administrativer und organisatorischer Education-Prozesse. Übernahme allgemeiner administrativer und organisatorischer Aufgaben im Education-Bereich. Ihr Profil Erfolgreich abgeschlossene kaufmännische Ausbildung oder vergleichbar Berufserfahrung in der Veranstaltungsbranche oder einer Eventagentur Kommunikationsstärke sowie ein freundliches und selbstbewusstes Auftreten Organisationstalent mit einer strukturierten Arbeitsweise, Eigeninitiative, sowie Zielstrebigkeit Teamfähigkeit und hohes Maß an Flexibilität, Belastbarkeit Kunden- und Dienstleistungsorientierung Sehr gute Erfahrung im Umgang mit Kunden Sehr gute MS-Office-Kenntnisse (Outlook, Word, Excel, Power Point) Sehr gute …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "3f72b89b603db774",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/education-manager-m-w-d-at-sds-swiss-dental-solutions-ag-4504070040"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Sachbearbeiter/in HR & Lohnbuchhaltung",
+   "company": "L+S AG, Design + Technics",
+   "location": "Amriswil, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-hr-lohnbuchhaltung-at-l%2Bs-ag-design-%2B-technics-4502853983",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "fca042b921b16fc7",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-hr-lohnbuchhaltung-at-l%2Bs-ag-design-%2B-technics-4502853983"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Medizinische/r Praxisassistent/in Endokrinologie",
+   "company": "Kantonsspital Münsterlingen",
+   "location": "Münsterlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/medizinische-r-praxisassistent-in-endokrinologie-at-kantonsspital-m%C3%BCnsterlingen-4504858577",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "00c7137b1d4997a1",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/medizinische-r-praxisassistent-in-endokrinologie-at-kantonsspital-m%C3%BCnsterlingen-4504858577"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Mitarbeiter:in Gastronomie",
+   "company": "Coop",
+   "location": "Arbon, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-gastronomie-at-coop-4504410450",
+   "posted": "2026-12-22",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "6e561fcad87ddae7",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-gastronomie-at-coop-4504410450"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "KLEBER (M/W/D) 100%",
+   "company": "General Dynamics European Land Systems",
+   "location": "Tägerwilen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/kleber-m-w-d-100%25-at-general-dynamics-european-land-systems-4489334439",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "480564714db44973",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/kleber-m-w-d-100%25-at-general-dynamics-european-land-systems-4489334439"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "ALLROUNDER INDUSTRIELACKIER UND/ODER KLEBER (M/W/D) 100%",
+   "company": "General Dynamics European Land Systems",
+   "location": "Tägerwilen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/allrounder-industrielackier-und-oder-kleber-m-w-d-100%25-at-general-dynamics-european-land-systems-4489345015",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "f137e017495bed17",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/allrounder-industrielackier-und-oder-kleber-m-w-d-100%25-at-general-dynamics-european-land-systems-4489345015"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "SANDSTRAHLER (M/W/D) 100%",
+   "company": "General Dynamics European Land Systems",
+   "location": "Tägerwilen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/sandstrahler-m-w-d-100%25-at-general-dynamics-european-land-systems-4489328748",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "c339aa6622431705",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/sandstrahler-m-w-d-100%25-at-general-dynamics-european-land-systems-4489328748"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Layout Designer (m/w/d)",
+   "company": "Rocken®",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/layout-designer-m-w-d-at-rocken%C2%AE-4504012663",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "5a23e99a97e903e8",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/layout-designer-m-w-d-at-rocken%C2%AE-4504012663"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Stammdatenmanager: in (m/w/d)",
+   "company": "Rocken®",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/stammdatenmanager-in-m-w-d-at-rocken%C2%AE-4504066228",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "0edf1e24b2d0fd9f",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/stammdatenmanager-in-m-w-d-at-rocken%C2%AE-4504066228"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Pravosodni policist, pooblaščena uradna oseba v Zavodu za prestajanje kazni zapora Dob, 2 delovni mesti",
+   "company": "Vlada Republike Slovenije",
+   "location": "Münsterlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/pravosodni-policist-poobla%C5%A1%C4%8Dena-uradna-oseba-v-zavodu-za-prestajanje-kazni-zapora-dob-2-delovni-mesti-at-vlada-republike-slovenije-4504407003",
+   "posted": "2026-12-22",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "9318d647e4eb1662",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/pravosodni-policist-poobla%C5%A1%C4%8Dena-uradna-oseba-v-zavodu-za-prestajanje-kazni-zapora-dob-2-delovni-mesti-at-vlada-republike-slovenije-4504407003"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Projektleiter:in Digitalisierung Gesundheitswesen (m/w/d)",
+   "company": "Rocken®",
+   "location": "Aadorf, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-in-digitalisierung-gesundheitswesen-m-w-d-at-rocken%C2%AE-4504072070",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "f3b53748c2f860a4",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-in-digitalisierung-gesundheitswesen-m-w-d-at-rocken%C2%AE-4504072070"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Administrator V (m/ž) v Oddelku za splošne zadeve",
+   "company": "Vlada Republike Slovenije",
+   "location": "Münsterlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/administrator-v-m-%C5%BE-v-oddelku-za-splo%C5%A1ne-zadeve-at-vlada-republike-slovenije-4504002326",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "c7992b3d02eac973",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/administrator-v-m-%C5%BE-v-oddelku-za-splo%C5%A1ne-zadeve-at-vlada-republike-slovenije-4504002326"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Okoljski inženir II v Oddelku za meteorološke, hidrološke in oceanografske storitve, Sektorju za izdelke in storitve, Uradu za meteorologijo, hidrologijo in oceanografijo",
+   "company": "Vlada Republike Slovenije",
+   "location": "Münsterlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/okoljski-in%C5%BEenir-ii-v-oddelku-za-meteorolo%C5%A1ke-hidrolo%C5%A1ke-in-oceanografske-storitve-sektorju-za-izdelke-in-storitve-uradu-za-meteorologijo-hidrologijo-in-oceanografijo-at-vlada-republike-slovenije-4503699444",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "d429fa59896d9ee9",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/okoljski-in%C5%BEenir-ii-v-oddelku-za-meteorolo%C5%A1ke-hidrolo%C5%A1ke-in-oceanografske-storitve-sektorju-za-izdelke-in-storitve-uradu-za-meteorologijo-hidrologijo-in-oceanografijo-at-vlada-republike-slovenije-4503699444"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Video Editor & Videograf (m/w/d) | 80–100 %",
+   "company": "Swissedits",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/video-editor-videograf-m-w-d-80%E2%80%93100-%25-at-swissedits-4503104915",
+   "posted": "2026-12-22",
+   "salary": null,
+   "via": null,
+   "description": "Video Editor & Videographer – Social Media (m/w/d) | 80–100 % + Medienproduktion und Projektkoordination Details zum Jobangebot Du stehst hinter der Kamera und weisst schon, mit welcher Szene Du das Video eröffnen willst. Dann passiert am Set etwas Ungeplantes. Du hältst drauf. Genau das wird Deine erste Szene. Für solche Momente suchen wir bei Swissedits jemanden, der beim Drehen schon an den Schnitt denkt und beim Schneiden versteht, was Menschen auf TikTok, Instagram und YouTube zum Weiterschauen bewegt. Wir arbeiten mit Unternehmen und Marken zusammen, deren Filialen Du vielleicht regelmässig besuchst oder deren Produkte Du selbst kaufst, sowie mit YouTubern und Influencern, denen Du womöglich schon länger folgst. Einige von uns stehen selbst vor der Kamera und haben eigene Communities aufgebaut. Wenn wir im Team über einen Einstieg diskutieren, bringen wir deshalb die Erfahrung von beiden Seiten der Kamera mit. Dein Schwerpunkt ist der Videoschnitt. Du bringst Tempo in die Postproduktion und weisst, wann ein schneller Schnitt funktioniert und wann eine Reaktion eine Sekunde länger stehen bleiben muss. Am Set führst Du selbstständig die Kamera und sorgst dafür, dass Bild, Licht und Ton stimmen. Dein Gespür für Social Media ist uns dabei genauso wichtig wie Dein technisches Können. So könnte ein Projekt bei Dir aussehen Eine Foodmarke lanciert ein neues Produkt. Am selben Drehtag filmst Du die Zubereitung in Nahaufnahme und fängst die erste Reaktion eines Gastes ein. Im Schnitt merkst Du, dass sein Gesichtsausdruck mehr erzählt als die geplante Einleitung. Du eröffnest das Video mit seiner Reaktion und zeigst erst danach, was er gerade probiert hat. Was Du bei uns machst Editing & Postproduktion Du schneidest TikToks, Reels, YouTube Shorts und längere YouTube-Videos für Marken und Creators mit ganz unterschiedlichen Handschriften. Du sichtest das Rohmaterial, findest die stärksten Momente und entwickelst daraus eine Geschichte, die auch ohne langes Intro funktioniert. Du gibst jedem Video mit Color Grading, Sounddesign, Musik, Untertiteln und Motion Graphics den passenden Look und Rhythmus. Du prüfst, ob wir virale Sounds für den geplanten Einsatz auf den jeweiligen Plattformen kommerziell nutzen dürfen. Fehlen die nötigen Rechte, recherchierst Du lizenzkonforme Alternativen, die in Stimmung und Timing zum Video passen. Du entwickelst unterschiedliche Einstiege und Schnittvarianten und passt die Videos an die jeweilige Plattform und Zielgruppe an. Du wählst passende Codecs, Dateiformate und Exporteinstellungen und prüfst vor der Abgabe Bild, Ton und Untertitel. Du organisierst und sicherst Rohmaterial, Projektdateien und Assets so, dass auch andere im Team jederzeit an einem Projekt weiterarbeiten können. Nach Abschluss übernimmst Du die Archivierung. Videografie & Produktion Du bereitest Drehs technisch vor und führst die Kamera im Studio und vor Ort selbstständig. Du wählst Kamera, Objektive, Licht und Ton passend zur Bildidee und zu den Bedingungen am Drehort aus. Du arbeitest je nach Format mit Gimbal, Stativ oder aus der Hand und hast auch bei spontanen Situationen Bildaufbau, Fokus und Ton im Griff. Du stimmst Dich mit Creators, Schauspieler:innen und unserem Produktionsteam ab und gibst bei Bedarf konkrete Anweisungen am Set. Du behältst im Blick, welche Einstellungen, Reaktionen und Detailaufnahmen Dir später im Schnitt noch fehlen könnten. Du kümmerst Dich gemeinsam mit dem Team um die Pflege und Organisation unseres Equipments und prüfst vor jedem Dreh, ob alles einsatzbereit ist. Konzeption & Projektkoordination von Vorteil Du bringst eigene Ideen für Formate, Hooks, visuelle Effekte und wiederkehrende Serien ein. Du beobachtest, welche Erzählweisen auf Social Media funktionieren, und überlegst, was davon zur jeweiligen Marke und zum Schweizer Publikum passt. Du erstellst Shotlists, schätzt den Aufwand für Dreh und Schnitt ein und planst mit dem Team, wer wann vor Ort sein muss und welches Equipment ihr braucht. …",
+   "extra": {
+    "seniority": "Mid-Senior level",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "b318d69ab7d97b83",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/video-editor-videograf-m-w-d-80%E2%80%93100-%25-at-swissedits-4503104915"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Berufsbeiständin / Berufsbeistand Kindesschutz 60%",
+   "company": "Gemeinde Neuhausen am Rheinfall",
+   "location": "Neuhausen, Schaffhausen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/berufsbeist%C3%A4ndin-berufsbeistand-kindesschutz-60%25-at-gemeinde-neuhausen-am-rheinfall-4504592506",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "Berufsbeiständin / Berufsbeistand Kindesschutz 60-100% Gemeinde Neuhausen am Rheinfall - Neuhausen am Rheinfall, Zentralstrasse 38 Die Gemeinde Neuhausen ist Sitzgemeinde einer von insgesamt drei Berufsbeistandschaften im Kanton Schaffhausen und entwickelt sich ebenfalls kontinuierlich und beharrlich weiter. Zur Unterstützung unserer sehr engagierten Kolleginnen- und Kollegen der Berufsbeistandschaft suchen wir nach Vereinbarung eine/n Berufsbeiständin / Berufsbeistand Kindesschutz 60-100 % Aufgaben Sie beraten und begleiten Kinder, Jugendliche und deren Erziehungsverantwortlichen im Rahmen von Kindesschutzmassnahmen Interdisziplinäre Zusammenarbeit mit Drittstellen wie Schulen, Fachpersonen, Institutionen und Behörden Erstellen von Rechenschaftsberichten, Stellungsnahmen zu Anträgen zuhanden der Kindes- und Erwachsenenschutzbehörde Mitwirkung und Weiterentwicklung der Dienstleistungen Voraussetzungen Sie verfügen über eine abgeschlossene Ausbildung im tertiären Bereich in Richtung Psychologie, Sozialarbeit oder Pädagogik Vorzugsweise verfügen Sie bereits über Erfahrungen in der Jugend- und Familienhilfe sowie in der Mandatsführung Wir wenden uns an eine verhandlungsgewandte, zielorientierte und durchsetzungsfähige Persönlichkeit mit einer hohen Sozialkompetenz sowie systemischem Denkvermögen. Sind Sie belastbar, fähig unter Zeitdruck zu arbeiten, flexibel und empathiefähig? Fallen Ihnen administrative Tätigkeiten leicht und können Sie sich gut schriftlich und mündlich ausdrücken? Dann freuen wir uns auf Ihre Bewerbung Wir bieten Interessante und anspruchsvolle Tätigkeit in einem abwechslungsreichen, lebhaften und interdisziplinären Umfeld Wertschätzende und kollegiale Zusammenarbeit in einem gut funktionierenden und motivierten Team Möglichkeit bestehende Strukturen und Prozesse aktiv mitzugestalten und weiter zu entwickeln Attraktive und flexible Anstellungs- und Arbeitsbedingungen (Jahresarbeitszeit) Regelmässige Intervision, Supervision und individuelle Förderung und Weiterentwicklungsmöglichkeiten Kontakt Rolf Fritschi Fachbereichsleiter Kindesschutz Gemeinde Neuhausen am Rheinfall Telefon: +41 52 674 22 23 Show more Show less Seniority level Entry level Employment type Part-time Industries Government Administration Referrals increase your chances of interviewing at Gemeinde Neuhausen am Rheinfall by 2x See who you know",
+   "extra": {
+    "seniority": "Entry level",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "29cc39abda0afa27",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/berufsbeist%C3%A4ndin-berufsbeistand-kindesschutz-60%25-at-gemeinde-neuhausen-am-rheinfall-4504592506"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Klassenassistent*in für eine Strukturklasse in Rapperswil ca. 18%",
+   "company": "Stiftung Balm",
+   "location": "Rapperswil, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/klassenassistent-in-f%C3%BCr-eine-strukturklasse-in-rapperswil-ca-18%25-at-stiftung-balm-4504077237",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "Möchten Sie Kinder mit besonderen Bedürfnissen im Schulalltag begleiten? Mit Geduld, Klarheit und einer wertschätzenden Haltung unterstützen Sie die Kinder und Lehrpersonen unserer Heilpädagogischen Schule im Schulalltag. Wir suchen per 1. Februar 2027 oder nach Vereinbarung eine*n pragmatische*n, reflektierte*n und beziehungsstarke*n Klassenassistent*in für eine Strukturklasse in Rapperswil ca. 18% In unserer Strukturklasse begleiten wir Kinder mit erhöhtem und teilweise sehr individuellem Unterstützungs- und Betreuungsbedarf. Klare Strukturen, verlässliche Beziehungen und ein konsequentes, zugleich wertschätzendes Handeln sind dabei besonders wichtig. Einsatzzeiten Mittwochs von 08.00 Uhr bis 11.45 Uhr Donnerstags von 11.45 Uhr bis 13.45 Uhr Freitags von 11.45 bis 15.00 Uhr Ihre Aufgaben Unterstützung der Lehrpersonen im Schulalltag Begleitung von Schülerinnen und Schülern während der Mittagsbetreuung, in den Pausen und im Unterricht Unterstützung beim Essen und bei der Alltagsbewältigung Übernahme einfacher pflegerischer Tätigkeiten (z.B. Zähneputzen, Toilettengang) Mitgestaltung eines sicheren und wertschätzenden Lernumfelds Sie bringen mit Erfahrung mit Kindern und Jugendlichen zwingend (Berufserfahrung oder eigene Kinder) Sehr gute psychische und physische Belastbarkeit sowie professioneller Umgang mit Nähe und Distanz Freude, Wertschätzung und Geduld im Umgang mit Kindern mit besonderen Bedürfnissen sowie Verständnis für ihre individuelle Situation Selbstreflexion, Kritikfähigkeit sowie Bereitschaft, sich mit Haltungs- und Wertethemen auseinanderzusetzen Hohe Hilfsbereitschaft, Flexibilität und Teamfähigkeit sowie selbständige und verlässliche Arbeitsweise Unser Angebot Eine abwechslungsreiche Tätigkeit in einer Stiftung, die sich für die Bedürfnisse von Menschen mit besonderen Bedürfnissen einsetzt Viele Möglichkeiten, Ihre Sozialkompetenzen voll einzubringen Sorgfältige Einführung und Unterstützung durch ein erfahrenes Team Gratis Verpflegung bei der Begleitarbeit Haben wir Ihr Interesse geweckt? Dann freuen wir uns jetzt schon auf Ihre Bewerbung. Bitte senden Sie uns Ihre Unterlagen via Onlinetool zu. Für weitere Informationen steht Ihnen Irene Rüegg, Leiterin Klassenassistenz Rapperswil, unter Tel. +41 55 220 10 52 gerne zur Verfügung. Menschen mit Beeinträchtigung ins Zentrum unseres Tuns zu stellen und gemeinsam mit ihnen Zukunftsperspektiven zu gestalten – darin sehen wir bei der Stiftung Balm unsere Aufgabe. Einen ersten Einblick in die Stiftung Balm erhalten Sie unter stiftungbalm.ch. Arbeitgeber*in Stiftung Balm Tätigkeit Sonderschulung Karrierelevel Berufserfahrene Pensum Teilzeit Eintrittsdatum 01.02.2027 Stiftung Balm | Burgeraustrasse 8 | 8640 Rapperswil SG Show more Show less Seniority level Not Applicable Employment type Full-time Industries Civic and Social Organizations Referrals increase your chances of interviewing at Stiftung Balm by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "183ba3e44e1e0bf9",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/klassenassistent-in-f%C3%BCr-eine-strukturklasse-in-rapperswil-ca-18%25-at-stiftung-balm-4504077237"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Fach- oder Lehrperson Werken, ca. 7%",
+   "company": "Stiftung Balm",
+   "location": "Rapperswil, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/fach-oder-lehrperson-werken-ca-7%25-at-stiftung-balm-4504072623",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "Möchten Sie Kinder und Jugendliche mit besonderen Bedürfnissen beim Entdecken ihrer handwerklichen Fähigkeiten begleiten? Mit Ihrem Werkunterricht begleiten Sie unsere Schülerinnen und Schüler dabei, Neues auszuprobieren, eigene Ideen umzusetzen und mit Stolz ihr Werkstück in den Händen zu halten. Wir suchen ab sofort oder nach Vereinbarung eine engagierte und selbständige Fach- oder Lehrperson Werken, ca. 7% (2 Lektionen, jeweils Dienstag Nachmittag) Ihre Aufgaben Durchführung von Werkunterricht auf der Mittelstufe (jeweils Dienstag, 13.40h -15.20h) Vor- und Nachbereitung der Lektionen Zusammenarbeit in einem interdisziplinären Team Teilnahme an Förderplansitzungen und Schulanlässen Sie Bringen Mit Ausbildung im pädagogischen, sozialpädagogischen, arbeitsagogischen oder handwerklichen Bereich Erfahrung in der Begleitung von jungen Menschen mit Beeinträchtigung oder im Schulbereich zwingend Handwerklicher Background oder ausgewiesene Erfahrung im Handwerk (z. B. Holzverarbeitung) von grossem Vorteil Freude an praktischer Arbeit mit Kindern und Jugendlichen Fähigkeit, Schülerinnen und Schüler individuell zu fördern und zu motivieren Selbständige, zuverlässige und belastbare Arbeitsweise Teamfähigkeit sowie wertschätzende Kommunikation Professioneller Umgang mit Nähe und Distanz Unser Angebot Eine abwechslungsreiche und verantwortungsvolle Tätigkeit mit viel Gestaltungsspielraum Die Möglichkeit, Jugendliche bei wichtigen Entwicklungsschritten in Richtung Arbeitswelt zu begleiten Zusammenarbeit in einem engagierten interdisziplinären Team Interne und externe Weiterbildungsmöglichkeiten Moderner Arbeitsplatz an attraktiver Lage Eine wertschätzende Arbeitsatmosphäre in einer etablierten Stiftung Haben wir Ihr Interesse geweckt? Dann freuen wir uns jetzt schon, Sie kennenzulernen. Ihre Bewerbungsunterlagen senden Sie uns bitte via Onlinetool. Für weitere Informationen steht Ihnen Marc Breitschmid, Rektor Heilpädagogische Schule, unter Tel. +41 55 220 10 50, oder Gaby Kälin, Leiterin HR, unter Tel. +41 55 220 65 88 gerne zur Verfügung. Einen ersten Einblick in die Stiftung Balm erhalten Sie unter stiftungbalm.ch. Arbeitgeber*in Stiftung Balm Tätigkeit Diverse (Bildung) Karrierelevel Berufserfahrene Pensum Teilzeit Eintrittsdatum Nach Vereinbarung Stiftung Balm | Burgeraustrasse 8 | 8640 Rapperswil SG Show more Show less Seniority level Not Applicable Employment type Full-time Industries Civic and Social Organizations Referrals increase your chances of interviewing at Stiftung Balm by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "fd32d27c65dd6a3d",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/fach-oder-lehrperson-werken-ca-7%25-at-stiftung-balm-4504072623"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Berater Kunden Service Center (w/m/d) - befristet von Januar bis September",
+   "company": "Raiffeisen Schweiz",
+   "location": "8058 Zürich oder St. Gallen",
+   "country": "CH",
+   "url": "https://ohws.prospective.ch/public/v1/jobs/a08d8f42-37f4-4735-b70f-ea796c1e65cb",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "**Wir leben Vielfalt und <em>Chancengleichheit</em>**\nWir fördern die unterschiedlichen Perspektiven, Erfahrungen und Kompetenzen in unseren Teams. Denn diese Vielfalt macht uns besonders und trägt entscheidend zu unserem Erfolg bei.",
+   "extra": {
+    "canton": "ZH",
+    "query": "Chancengleichheit",
+    "workload": "100-100 %",
+    "permanent": false,
+    "jobroom_id": "b751ce39-bced-41ea-9558-c15f560f906e"
+   },
+   "id": "6846175f4fe4449b",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://ohws.prospective.ch/public/v1/jobs/a08d8f42-37f4-4735-b70f-ea796c1e65cb"
+   },
+   "first_seen": "2026-12-22"
+  },
+  {
+   "title": "Team Lead Category Management",
+   "company": "Stadler Service AG",
+   "location": "8500 Frauenfeld",
+   "country": "CH",
+   "url": "https://ohws.prospective.ch/public/v1/jobs/8ae275c5-9e70-489c-b457-41fa0973b003",
+   "posted": "2026-12-21",
+   "salary": null,
+   "via": null,
+   "description": "**HOW YOU CAN MAKE AN IMPACT**\n* Provide functional and disciplinary leadership to an international team of approximately five Category Managers, including targeted employee development, objective setting, performance <em>evaluations</em> and succession planning\n* Establish and further develop global Category",
+   "extra": {
+    "canton": "TG",
+    "query": "Evaluation",
+    "workload": "80-100 %",
+    "permanent": true,
+    "jobroom_id": "c96249f6-2c90-4c91-8fcd-6b6056c7955c"
+   },
+   "id": "e9e7ba4a9bf340c3",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://ohws.prospective.ch/public/v1/jobs/8ae275c5-9e70-489c-b457-41fa0973b003"
+   },
+   "first_seen": "2026-12-22"
+  }
+ ]
+}
