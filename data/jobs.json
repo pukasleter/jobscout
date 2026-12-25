@@ -1,795 +1,601 @@
 {
- "generated_at": "2026-12-24T07:34:21+00:00",
+ "generated_at": "2026-12-25T07:47:49+00:00",
  "stats": {
   "raw_per_source": {
    "arbeitsagentur": 222,
    "google_jobs": "deaktiviert",
-   "linkedin": 250,
-   "jobroom": 32
+   "linkedin": 236,
+   "jobroom": 28
   },
-  "excluded": 355,
-  "unique": 131,
-  "new": 40,
+  "excluded": 348,
+  "unique": 121,
+  "new": 26,
   "carried_over": 0
  },
  "errors": {},
  "jobs": [
   {
-   "title": "Inbetriebsetzung (w/m/d) Sicherheitstechnik",
-   "company": "Siemens AG",
-   "location": "78462 Konstanz",
+   "title": "Scientist - 3D Cell Culture & Organoid Research for Space",
+   "company": "CHEManager International",
+   "location": "Meckenbeuren, Baden-Württemberg, Germany",
    "country": "DE",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1667614-1-S",
-   "posted": null,
+   "url": "https://de.linkedin.com/jobs/view/scientist-3d-cell-culture-organoid-research-for-space-at-chemanager-international-4505228562",
+   "posted": "2026-12-25",
    "salary": null,
    "via": null,
-   "description": "Begeistert von nachhaltiger Technik mit Tiefgang.\nDu hast Lust, weltweit bestehende Technologien in nachhaltige Zukunftstechnologien zu verwandeln? Dabei vertraust du auf deine eigenen Fähigkeiten und sorgfältige Arbeitsweise, kannst aber auch auf die Unterstützung eines regionalen Teams zurückgreifen. Komplexe Systeme? Große Projekte? Für dich kein Problem. Wir geben dir den Raum, eigenständige Entscheidungen zu treffen, welche Lösung für welchen Kunden die beste ist. Durch deine offene und empathische Art fällt es dir außerdem nicht schwer, mit anderen Kulturen und Mentalitäten zusammenzuarbeiten. Worauf wartest du noch? Lass uns gemeinsam die Zukunft gestalten.\n**Was wir dir bieten:**\n- Ein attraktives Vergütungspaket- Zugang zu Aktienplänen für Mitarbeitende- 30 Tage Urlaub sowie vielfältige, flexible Arbeitszeitmodelle, die eine Auszeit für dich und deine Familie ermöglichen- Flexible Weiterbildungsmöglichkeiten sowohl für deine berufliche, als auch persönliche Entwicklung, die du auf deine Interessen abstimmen kannst- Barrierefreie Standorte\nDa jeder von uns 300.000 Mitarbeitenden andere Benefits als besonders wichtig empfindet und wir an dieser Stelle nicht unser ganzes Benefit-Portfolio auflisten können, findest du [hier](https://www.siemens.com/de/de/unternehmen/jobs/benefits-was-wir-bieten.html) weitere Informationen.\nDie einzelnen Benefits unterliegen gesetzlichen, tarif-/vertraglichen oder betrieblichen Bedingungen.\nAls Inbetriebsetzer (w/m/d) sorgst du dafür, dass moderne Sicherheits- und Brandmeldeanlagen zuverlässig funktionieren, begleitest ihre Installation und Inbetriebnahme und unterstützt unsere Kunden mit deinem technischen Know-how.\n**Verändere die Welt von morgen:** - Du installierst vor Ort Sicherheitsanlagen, insbesondere Brandmeldetechnik und nimmst diese frist- und fachgerecht in Betrieb.- Du führst Funktionsprüfungen der Geräte und Sicherheitssysteme unter Beachtung des vereinbarten vertraglichen Leistungsumfangs sowie einschlägiger Vorschriften durch.- Darüber hinaus steuerst du Inbetriebnahmen von IT-Komponenten und Anlagenteilen gemäß Leistungsverzeichnis und erstellst entsprechende Aufmaße.- Du überprüfst Material, Apparaturen und Betriebsmittel auf Vollständigkeit und meldest Abweichungen an die zuständigen Ansprechpartner.- Du führst servicebezogene Kundengespräche, übernimmst Abnahmen und berätst Kunden zu Service- und Erweiterungsmöglichkeiten im Bereich BMA.- Du unterstützt aktiv die Digitalisierung, insbesondere bei der Fernaufschaltung von Anlagen auf zentrale Management- und Remote-Service-Systeme.- Perspektivisch übernimmst du die Einarbeitung neuer Mitarbeitender in dieser Funktion. - Zu deinen zusätzlichen Aufgaben zählen Inspektion, Wartung und Betriebssicherheit der zugeordneten Gefahrenmeldesysteme mit Schwerpunkt Brandmeldetechnik.\n**Diese Erfahrung bringst du mit:**- **Ausbildung:** Du verfügst über eine erfolgreich abgeschlossene Ausbildung im Bereich Elektrotechnik, Informationselektronik, Kommunikations- und Nachrichtentechnik oder eine vergleichbare Qualifikation.- **Erfahrungen und Kenntnisse:**- Du bringst mehrjährige Berufserfahrung in der Inbetriebnahme, Montage und/oder Service von sicherheitstechnischen Anlagen mit, insbesondere Brandmeldeanlagen.- Fundierte Kenntnisse in der IT-Technik zeichnen dich aus – insbesondere in folgenden Bereichen:- Netzwerktechnik (LAN/WAN)- Betriebssysteme (z. B. Windows-basierte Systeme)- Sicherer Umgang mit digitalen Endgeräten\n- **Arbeitsweise und** **Sprachkenntnisse:**- Darüber hinaus punktest du mit deiner zuverlässigen Arbeitsweise, einem kundenfreundlichen Auftreten, zukunftsorientierter Denkweise sowie mit sehr kooperativer Zusammenarbeit im Team.- Ein gültiger PKW-Führerschein und sehr gute Deutschkenntnisse runden dein Profil ab.- Du bringst die Bereitschaft zur Teilnahme an einer Rufbereitschaft mit.\nDu bist viel mehr als deine Qualifikationen und wir glauben an das Potenzial jeder einzelnen Person. Wir freuen uns darauf, dich …",
-   "extra": {
-    "refnr": "12465-1667614-1-S",
-    "query": "Chancengleichheit",
-    "befristung": null,
-    "arbeitszeit": null
-   },
-   "id": "6adb7d6b3f6bea1a",
-   "sources": [
-    "arbeitsagentur"
-   ],
-   "links": {
-    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1667614-1-S"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Doctoral Position in Immunology",
-   "company": "Universität Konstanz",
-   "location": "78464 Konstanz",
-   "country": "DE",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19772-785taujzz3-S",
-   "posted": null,
-   "salary": null,
-   "via": null,
-   "description": "# Doctoral Position in Immunology\n### (part time up to 65%, E 13 TV-L)\n**Reference no.: 2026/253. The position is immediately available for 3 years.**\nThe University of Konstanz is a dynamic and internationally successful research university with approximately 10,000 students. The campus university’s architecture promotes interdisciplinary cooperation and a sense of community among researchers, lecturers and students. The University of Konstanz has been continuously funded by the German Excellence Strategy since 2006.\nThe research project is part of the **Collaborative Research Center TRR355** ([https://trr355.uni-mainz.de](https://trr355.uni-mainz.de/)) and will investigate the stability and induction of human regulatory T cells (Tregs) under different proinflammatory conditions mimicking autoimmune disease environments.\nTo identify novel transcriptional and epigenetic regulators of human Treg cell function, we will perform pooled CRISPR knockout screens and validate candidate hits using *in vitro* co-culture assays and *in vivo* models. The goal is to identify novel molecular targets and develop potential therapeutic strategies to modulate Treg cell function. The project combines several disciplines, including immunology, cell biology, genetics, and molecular biology.\n## Your Responsibilities\n- Research in the field of gene signatures in Treg cell stability and induction\n- Conducting large scale CRISPR screens in human Treg cells\n- Interest in acquiring new skills and knowledge\n- Communicating your results by publishing research papers in  journals and conferences\n- Assist in teaching and supervising BSc and MSc students\n## Your Competencies\n- Master degree in Biology, Life Science, Biochemistry or similar with outstanding result\n- Strong motivation and determination\n- Enthusiasm for basic science and cell engineering\n- Experience in immunology and cell biology is a plus\n- Team player skills and enthusiasm to work in a multi-disciplinary, collaborative environment\n- Strong written and oral communications skills in English\n## We Offer\n- Supervision on the research project, excellent development opportunities, mentoring\n- Opportunities for collaborations with researchers at the at the University of Konstanz and international institutions\n- Professional infrastructure and student support\n- Excellent career and equal opportunity coaching\n(https://www.uni-konstanz.de/en/division-of-human-resources/job-opportunities/working-with-the-university-of-konstanz/)\nFor more information about the lab, please contact Kathrin Schumann at kathrin.schumann@uni-konstanz.de.\nWe look forward to receiving your application until **31.01.2027** via our [Online Application Portal](https://stellen.uni-konstanz.de/en/jobposting/f556fced61f5be8df5335edbf8998ecb04be22480/apply).\nApplications should contain:\n(i) a motivation letter,\n(ii) an academic CV,\n(iii) copies of all previous degrees, including detailed transcripts of records,\n(iv) the names and email addresses of two academic referees.\nThe University of Konstanz is committed to ensuring an environment that provides equal opportunities and promotes diversity, as well as a good balance between university and family life. As an equal opportunity employer, we strive to increase the number of women working in research and teaching. We also support working couples through our [dual career programme](https://www.uni-konstanz.de/en/equalopportunities/family/dual-career/). Persons with disabilities are explicitly encouraged to apply. They will be given preference if appropriately qualified (contact bv@uni-konstanz.de, + 49 7531 88-4016).",
-   "extra": {
-    "refnr": "19772-785taujzz3-S",
-    "query": "Diversity",
-    "befristung": null,
-    "arbeitszeit": null
-   },
-   "id": "05d6f02eecaa2f8d",
-   "sources": [
-    "arbeitsagentur"
-   ],
-   "links": {
-    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19772-785taujzz3-S"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Hidrolog III v Oddelku za hidrogeološke analize in modeliranje, Sektorju za hidrološke analize in modeliranje, Uradu za meteorologijo, hidrologijo in oceanografijo",
-   "company": "Vlada Republike Slovenije",
-   "location": "Münsterlingen, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/hidrolog-iii-v-oddelku-za-hidrogeolo%C5%A1ke-analize-in-modeliranje-sektorju-za-hidrolo%C5%A1ke-analize-in-modeliranje-uradu-za-meteorologijo-hidrologijo-in-oceanografijo-at-vlada-republike-slovenije-4504674809",
-   "posted": "2026-12-23",
-   "salary": null,
-   "via": null,
-   "description": "Vas zanima delo na področju hidrogeologije, spremljanje in proučevanje podzemnih voda ter modeliranje njihove dinamike? Agencija Republike Slovenije za okolje vas vabi v strokovno ekipo, ki spremlja hidrogeološke razmere, raziskuje vplive podnebnih sprememb na vodne vire ter razvija sodobne pristope za njihovo analizo in ocenjevanje ter napovedovanje dinamike podzemnih voda. Z izbranim/-o kandidatom/-ko bo sklenjeno delovno razmerje za določen čas osmih (8) mesecev pripravniške dobe, s polnim delovnim časom. Iščemo Motivirane Sodelavca/-ko, Ki Ga/-jo Zanimajo spremljanje hidrogeoloških razmer v stvarnem času ter analiza in interpretacija podatkov iz merilnih mrež, raziskovanje hidrogeoloških in hidrometeoroloških procesov ter vplivov podnebnih sprememb na vodne vire, interdisciplinarno sodelovanje in povezovanje znanj s področij geologije, hidrologije, meteorologije in geografije, modeliranje vodne bilance in hidrogeoloških procesov ter razvoj novih pristopov in orodij za podporo odločanju, priprava strokovnih analiz in posredovanje informacij različnim uporabnikom in širši javnosti, tudi prek medijev in družbenih omrežij, sodelovanje in izmenjava znanja s strokovnjaki doma in v tujini. Nudimo gibljiv delovni čas, mentorstvo in uvajanje, možnost izobraževanj, delo na pomembnih projektih, stabilno in varno delovno okolje, možnost strokovnega in osebnega razvoja in napredovanja, terensko delo, sodelovanje z različnimi deležniki, parkirno mesto, uvrstitev v 14. plačni razred kar znaša 1.857,96 EUR bruto pri čemer javni/-a uslužbenec/-ka pridobi pravico do izplačila osnovne plače postopno, na način iz 3. točke prvega odstavka 101. člena Zakona o skupnih temeljih sistema plač v javnem sektorju (Uradni list RS, št. 95/24, s spremembami in dopolnitvami). Kandidat/-ka Bo Na Delovnem Mestu Sodeloval/-a Pri spremljanju in analiziranju hidrogeoloških razmer ter obdelavi in interpretaciji, hidrogeoloških, hidrometeoroloških in prostorskih podatkov, modeliranju vodnih bilanc in hidrogeoloških procesov ter razvoju analitičnih orodij, pripravi strokovnih analiz, poročil in informacij, tudi v povezavi s podnebnimi spremembami in izrednimi okoljskimi dogodki, strokovni podpori uporabnikom hidrogeoloških podatkov, informacij in storitev ARSO ter pri pripravi in posodabljanju spletnih vsebin in objav na družbenih omrežjih, domačih in mednarodnih strokovnih ter razvojnih aktivnostih. Želena Znanja, Osebne Sposobnosti In Veščine izobrazba naravoslovne ali tehnične smeri, kot so geologija, vodarstvo, geografija ali sorodni študijski programi, osnovno poznavanje hidrogeoloških in hidrometeoroloških procesov, veselje do dela s podatki ter zanimanje za njihovo analizo in interpretacijo, zanimanje za uporabo in razvoj sodobnih analitičnih orodij, modeliranje naravnih procesov in geografskih informacijskih sistemov, sposobnost analitičnega razmišljanja in skupinskega dela, samoiniciativnost, radovednost in pripravljenost za pridobivanje novih znanj. Prednostni Kriterij sposobnost jasnega, pisnega in ustnega posredovanja strokovnih informacij različnim uporabnikom ter poznavanje uporabe orodij za analizo podatkov, programiranje, modeliranje oziroma prostorske analize (npr. R, Python, MODFLOW, GIS). Postopek prijave Kandidati/-ke za razpisano prosto strokovno-tehnično delovno mesto vložijo prijavo na obrazcu »prijavni obrazec« , ki je priloga tej javni objavi. Zaželeno je, da je prijavnemu obrazcu priložen tudi kratek življenjepis kjer kandidat/-ka poleg formalne izobrazbe navede tudi druga znanja in veščine, ki jih je pridobil/a. Kandidat/-ka vloži prijavo v elektronski obliki na elektronski naslov gp.arso@gov.si z označbo: »za javno objavo delovnega mesta hidrolog III, šifra DM 894, v Oddelku za hidrogeološke analize in modeliranje, Sektorju za hidrološke analize in modeliranje, Uradu za meteorologijo, hidrologijo in oceanografijo na Agenciji Republike Slovenije za okolje, pod zaporedno št. 10033-80/2026«. Prijava je možna do vključno četrtka, 31. 12. …",
+   "description": "Your Mission WORKING AT YURI IS LIKE: At Yuri, we develop innovative systems for microgravity research and spaceflight, enabling new applications in life sciences and beyond. Our projects combine advanced technologies with life sciences and are designed for challenging environments such as the ISS, free flyers, and future commercial space stations. We are looking for a Senior Scientist for 3D Cell Culture and Organoid Research who combines scientific curiosity with hands-on lab work and enjoys connecting researchers, partners, and engineers. About half of your time, you will drive our new research area of 3D cell culture and organoids: you coordinate partners and principal investigators (PIs) and build up and run our biological laboratory. In the other half, you support our Scientific Coordinator in projects with external scientists from any research field. For the projects assigned to you, you take full responsibility for turning the scientists' ideas into clear experiment requirements and for planning how their experiments will be carried out. No prior spaceflight experience is required. We will introduce you to the specifics of space experiments, and you will work closely with our experienced engineering team. Your Tasks 3D Cell Culture & Organoid Research Research: Drive Yuri's research on 3D cell culture and organoid models, including spheroids, and identify relevant research questions in microgravity. Present results to partners, customers, and funding agencies and contribute to publications. Partner & PI Coordination: Coordinate partners, PIs, and research institutes in Yuri's 3D cell culture and organoid projects. Align objectives, timelines, and deliverables, and organize the exchange of samples and data. Grant Applications: Identify funding opportunities and prepare grant applications (e.g. EU, ESA, DLR, or other national programmes) to fully or partially finance research projects, including scientific content, work plans, and budgets. Internal Biological Testing: Plan, perform, and evaluate initial biological tests, such as feasibility and biocompatibility tests and the adaptation of culture, fixation, and preservation protocols. Biological Laboratory: Set up and lead Yuri's biological laboratory, from selecting and installing equipment to daily operation, SOPs, and compliance with biosafety and occupational safety regulations. Supervise lab users and students. Support of External Scientists Experiment Requirements: For the projects assigned to you, coordinate the external scientists, independent of their research topic. Capture their biological needs and document them as clear experiment requirements that our engineers can build on. Experiment Planning: For your assigned projects, support the external scientists in defining how the biological part of each experiment is carried out: from sample preparation and transport before launch, through the experiment in space, to sample return and analysis after the flight, including the matching control experiments on ground. Collaboration with Engineering: Be the biological contact person for Yuri's engineers, assess technical solutions from a biological perspective, and support hardware tests with biological samples and project reviews. What You Need To Succeed Education: PhD in Biology, Biotechnology, Biomedical Sciences, Cell Biology, Tissue Engineering, or a similar life-science discipline. Experience: Several years of hands-on experience with 3D cell culture models, in particular spheroids and organoids. Methods: Strong expertise in sterile and 3D cell culture, microscopy, viability and functional assays, immunostaining, and the fixation and preservation of biological samples. Lab Organization: Experience in organizing lab work, including SOPs and safety rules Translating Science into Requirements: Ability to translate scientific needs into clear and precise requirements and to work closely with engineers. Communication: Strong communication and coordination skills. …",
    "extra": {
     "seniority": "Not Applicable",
     "employment_type": "Full-time",
     "applicants": "Be among the first 25 applicants"
    },
-   "id": "c8e8e74fe296232b",
+   "id": "06e9a6af3e17745e",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/hidrolog-iii-v-oddelku-za-hidrogeolo%C5%A1ke-analize-in-modeliranje-sektorju-za-hidrolo%C5%A1ke-analize-in-modeliranje-uradu-za-meteorologijo-hidrologijo-in-oceanografijo-at-vlada-republike-slovenije-4504674809"
+    "linkedin": "https://de.linkedin.com/jobs/view/scientist-3d-cell-culture-organoid-research-for-space-at-chemanager-international-4505228562"
    },
-   "first_seen": "2026-12-24"
+   "first_seen": "2026-12-25"
   },
   {
-   "title": "IIZ-Koordinator/in für die berufliche Integration (m/w/d)",
-   "company": "Kanton St.Gallen",
-   "location": "St Gallen, St Gallen, Switzerland",
+   "title": "Kommunikationswissenschaftler als Digital Marketing Manager (m/w/d)",
+   "company": "Microsynth AG",
+   "location": "Balgach, St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/iiz-koordinator-in-f%C3%BCr-die-berufliche-integration-m-w-d-at-kanton-st-gallen-4504975086",
+   "url": "https://ch.linkedin.com/jobs/view/kommunikationswissenschaftler-als-digital-marketing-manager-m-w-d-at-microsynth-ag-4504234159",
    "posted": "2026-12-24",
    "salary": null,
    "via": null,
-   "description": "Als der fünftgrösste Kanton der Schweiz mit rund 6000 Mitarbeitenden setzen wir uns bei der Kantonsverwaltung für das Gemeinwohl der Gesellschaft ein. Mit einer beeindruckenden Vielfalt an Leistungen betrifft unserer Arbeit alle Bereiche des Lebens, sei es Bildung, Wirtschaft, Recht, Sicherheit, Natur, Gesundheit, Bau, Kultur und Finanzen. Mit unserer sinnstiftenden Arbeit hinterlassen wir täglich einen kleinen Fussabdruck, da diese für über eine halbe Millionen Menschen relevant ist. Wir suchen für diese neu geschaffene Funktion eine/n kontaktfreudige/n und initiative/n Ihre Aufgaben Erarbeitung von tragfähigen Lösungen für die berufliche Integration mit Partnern aus Arbeitslosenversicherung, IV, Suva, Sozialhilfe sowie weiteren Bereichen Evaluation und Weiterentwicklung der IIZ im Kanton St.Gallen Fachliche und prozessuale Verantwortung für die IIZ innerhalb der Hauptabteilung Arbeitslosenversicherung, Sicherstellung einheitlicher Abläufe und Qualitätsstandards Leitung von Fachprojekten sowie Organisation und Moderation von Austauschgefässen, Arbeitsgruppen und Veranstaltungen Vertretung des Kantons St.Gallen in interkantonalen und nationalen Gremien zum Thema IIZ Verantwortung für die Kommunikation gegen innen und aussen sowie Beziehungs- und Netzwerkpflege Was Sie auszeichnet Abgeschlossenes Studium (Universität / Fachhochschule) in Betriebswirtschaft, Psychologie oder gleichwertige Aus- und Weiterbildung Einschlägige Erfahrung aus einer koordinierenden und vernetzenden Funktion in den Bereichen Sozialversicherung, Arbeitslosenversicherung, Arbeitsmarkt oder Arbeitsintegration Erfahrung in der Erarbeitung von Konzepten sowie Leitung und Umsetzung von Projekten Fähigkeit, verschiedene Interessen zusammenzubringen und verbindliche Lösungen zu erzielen Sicheres Auftreten sowie hohe Kommunikations- und Gesprächsführungskompetenzen Unsere Benefits Sinnstiftende, gesellschaftlich relevante Aufgabe Vielseitige und verantwortungsvolle Stelle mit Gestaltungsspielraum Hohe Selbständigkeit und Eigenverantwortung Moderne Infrastruktur an zentraler Lage in St.Gallen Verschiedene Arbeitszeitmodelle und Möglichkeit von Homeoffice Show more Show less Seniority level Not Applicable Employment type Full-time Industries Executive Offices Referrals increase your chances of interviewing at Kanton St.Gallen by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "a94bde258fda1c7c",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/iiz-koordinator-in-f%C3%BCr-die-berufliche-integration-m-w-d-at-kanton-st-gallen-4504975086"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Doctoral Position in Immunology",
-   "company": "University of Konstanz",
-   "location": "Constance, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/doctoral-position-in-immunology-at-university-of-konstanz-4505912976",
-   "posted": "2026-12-23",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "d49c33fa87a5e098",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/doctoral-position-in-immunology-at-university-of-konstanz-4505912976"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Interni poziv za napotitev nacionalnih strokovnjakov na mesta v Evropski komisiji – DECEMBER 2026 – rok za prijave 25. 2. 2027",
-   "company": "Vlada Republike Slovenije",
-   "location": "Münsterlingen, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/interni-poziv-za-napotitev-nacionalnih-strokovnjakov-na-mesta-v-evropski-komisiji-%E2%80%93-december-2026-%E2%80%93-rok-za-prijave-25-2-2027-at-vlada-republike-slovenije-4504683447",
-   "posted": "2026-12-23",
-   "salary": null,
-   "via": null,
-   "description": "Na podlagi 8. in 10. člena Zakona o napotitvi oseb v mednarodne civilne misije in mednarodne organizacije objavljamo interni poziv za napotitev nacionalnih strokovnjakov v različne generalne direktorate Evropske komisije. Kandidate prosimo, da pred prijavo natančno preverijo zahtevane pogoje o posameznem razpisanem mestu, kot jih navaja Evropska komisija (podrobnosti o razpisanih sekundiranih mestih so priložene). Iz posameznih priponk so razvidni tudi mesto opravljanja nalog in predvideno trajanje časa napotitve. Iz opisa posameznega delovnega mesta je tudi razvidno, ali je delovno mesto sofinancirano ali pa mora napotitev v celoti plačati država oz. organ, ki napotuje. Kandidati Morajo Svoji Prijavi (vlogi) Priložiti osebno ime, naslov stalnega in začasnega prebivališča ter elektronski naslov, na katerem je dosegljiv za komuniciranje z izbirno komisijo; datum rojstva; izjavo o državljanstvu Republike Slovenije; dokazila o izobrazbi in znanju tujih jezikov; izjavo, da ni bil pravnomočno obsojen zaradi naklepnega kaznivega dejanja, za katero se storilec preganja po uradni dolžnosti, in da ni bil obsojen na nepogojno kazen zapora v trajanju več kot šest mesecev; izjavo, da zoper njega ni vložena pravnomočna obtožnica zaradi naklepnega kaznivega dejanja, za katero se storilec preganja po uradni dolžnosti; izjavo, da ob morebitnih prejšnjih napotitvah v misijo ali mednarodno organizacijo ni bil razrešen dolžnosti ali opravljanja nalog iz krivdnih razlogov; izjavo, da za preverjanje pogojev za napotitev dovoljuje organu pridobitev zgoraj navedenih podatkov iz uradnih evidenc; soglasje predstojnika organa, če je kandidat kot javni uslužbenec zaposlen v javnem sektorju ali če je kandidat državni odvetnik; soglasje se mora nanašati na konkretno delovno mesto (ime generalnega direktorata, enoto in delovno mesto), na katerega se kandidat prijavlja (prilagamo vzorec soglasja); mnenje predstojnika organa, če je kandidat sodnik ali državni tožilec; izpolnjen elektronski CV obrazec, ki je objavljen na http://europass.cedefop.europa.eu/documents/curriculum-vitae; v obrazcu je treba navesti ime generalnega direktorata, enoto in natančen naziv mesta, na katerega se kandidat prijavlja. Kandidati prijave pošljejo na e-naslov napotitve.mzez@gov.si, ki je tudi kontaktni naslov za morebitna dodatna vprašanja. Notranji rok za prijave je 18. februar 2027. Veljavne so le prijave, ki bodo poslane na zgoraj navedeni elektronski naslov. Prijave bodo obravnavane in na Evropsko komisijo posredovane v skladu z Zakonom o napotitvi oseb v mednarodne civilne misije in mednarodne organizacije. Kandidati bodo o odločitvi izbirne komisije obveščeni najpozneje v petih delovnih dneh po opravljeni izbiri. Priloge 2027 02 February AGRI.H.4 VN (docx, 119 KB) 2027 02 February BUDG.B.4 VN (docx, 118 KB) 2027 02 February CNECT.01 VN (docx, 122 KB) 2027 02 February COMP.E.1 VN (docx, 118 KB) 2027 02 February COMP.F.2 VN (docx, 120 KB) 2027 02 February DEFIS.B.3 VN (docx, 120 KB) 2027 02 February DEFIS.C.3 VN (docx, 119 KB) 2027 02 February ENEST.B.1 VN (docx, 122 KB) 2027 02 February FISMA.D.4 VN (docx, 121 KB) 2027 02 February HOME.B.1 VN (docx, 122 KB) 2027 02 February HOME.D.4 VN (docx, 120 KB) 2027 02 February INTPA.C.2.A VN (docx, 121 KB) 2027 02 February INTPA.C.2.B VN (docx, 120 KB) 2027 02 February INTPA.E.2 VN (docx, 118 KB) 2027 02 February INTPA.E.4.A VN (docx, 121 KB) 2027 02 February INTPA.E.4.B VN (docx, 121 KB) 2027 02 February INTPA.E.4.C VN (docx, 121 KB) 2027 02 February INTPA.F.2.A VN (docx, 132 KB) 2027 02 February INTPA.F.2.B VN (docx, 130 KB) 2027 02 February JUST.C.3.001 VN (docx, 120 KB) 2027 02 February JUST.D.1 VN (docx, 123 KB) 2027 02 February MOVE.E.2 VN (docx, 116 KB) 2027 02 February OIB.RE.2.002 VN (docx, 129 KB) 2027 02 February REGIO.DDG.02.B VN (docx, 119 KB) 2027 02 February TAXUD.B.2 VN (docx, 121 KB) 2027 02 February TAXUD.B.5 VN (docx, 122 KB) SNE Privacy Statement (pdf, 707 KB) Soglasje (docx, 20 KB) Show more Show less Seniority …",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "927358247f0dd6ea",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/interni-poziv-za-napotitev-nacionalnih-strokovnjakov-na-mesta-v-evropski-komisiji-%E2%80%93-december-2026-%E2%80%93-rok-za-prijave-25-2-2027-at-vlada-republike-slovenije-4504683447"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Process Automation & AI Specialist (m/w/d)",
-   "company": "ETO GRUPPE",
-   "location": "Stockach, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/process-automation-ai-specialist-m-w-d-at-eto-gruppe-4504671341",
-   "posted": "2026-12-23",
-   "salary": null,
-   "via": null,
-   "description": "Zur weiteren Verstärkung unseres Teams im Bereich Digitalization & Compliance suchen wir Sie zum nächstmöglichen Zeitpunkt. Your tasks Analyse von Arbeitsabläufen mit Prozessverantwortlichen und Key Usern, Aufnahme von Anforderungen und erwartetem Nutzen sowie Erprobung von Prototypen mit den Fachbereichen Entwicklung von Workflows und Anbindung bestehender Anwendungen über APIs Integration bestehender KI-Modelle (z. B. LLMs) in Workflows inklusive Prüfung der Ergebnisse Abstimmung der Umsetzung, Begleitung von Tests und Einführung sowie Prüfung der Wirkung im Arbeitsalltag Sicherer Betrieb der Lösungen mit Zugriffsschutz, Fehlerbehandlung, Monitoring und Dokumentation Austausch mit unserer AI-Champions-Community und Übertragung bewährter Lösungen auf weitere Fachbereiche Your profile Abgeschlossene IT-Ausbildung oder Studium der Informatik, Wirtschaftsinformatik oder eine vergleichbare Qualifikation Sicherer Umgang mit API-Anbindung (REST, Webhooks), Datenformaten wie JSON und XML sowie Authentifizierung, zum Beispiel über Microsoft Entra ID oder API-Keys, in selbst entwickelten und produktiv eingesetzten Workflows Praktische Erfahrung mit der Einbindung bestehender KI-Modelle in Workflows sowie mit der Prüfung der Ergebnisse, etwa durch Stichproben oder menschliche Prüfschritte Strukturierte, eigenständige Arbeitsweise mit Blick auf Datenschutz, Informationssicherheit und Wartbarkeit Erfahrung in Prozessanalyse, Workshop-Moderation und Beratung von Fachbereichen Gute Deutsch- und Englischkenntnisse in Wort und Schrift Idealerweise Erfahrung mit Workflow-Plattformen wie Microsoft Power Automate oder n8n sowie Kenntnisse in SQL und Python oder JavaScript Wünschenswert ist zudem praktischer Umgang mit KI-Plattformen und -Assistenten wie Langdock, Microsoft Copilot, SAP Joule oder vergleichbaren Lösungen sowie mit RAG (KI-Antworten auf Basis passender Informationen aus internen Wissensquellen) We offer Flexible Arbeitszeiten und Möglichkeiten zum Mobilen Arbeiten Mitarbeiterrabatte für viele Produkte und Freizeitangebote Geförderte Betriebliche Altersvorsorge Stark unterstützte Vermögenswirksame Leistungen Gesundheits- und Sportangebote über HANSEFIT Unbefristeter Arbeitsvertrag Individuelle Weiterbildungsangebote zum Beispiel im Rahmen der ETO-Academy Vergünstigtes Essen in der Betriebskantine Gesundheitsvorsorge und medizinische Beratung durch Betriebsarzt Have we sparked your interest? Bewerben Sie sich direkt über unser Bewerberportal. Ihre Ansprechpartnerin ist Frau Ronja Wittleben (+49 7771 809-1900). Informationen zu unserem Datenschutz finden Sie auf unserer Karriereseite. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Automotive Referrals increase your chances of interviewing at ETO GRUPPE by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "b683e66fa947c407",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/process-automation-ai-specialist-m-w-d-at-eto-gruppe-4504671341"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Fachberatung 21c|ng & Germo (m/w/d)",
-   "company": "ZF BKK",
-   "location": "Friedrichshafen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/fachberatung-21c-ng-germo-m-w-d-at-zf-bkk-4503865632",
-   "posted": "2026-12-24",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "311a8a013ad6258b",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/fachberatung-21c-ng-germo-m-w-d-at-zf-bkk-4503865632"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "System Administrator (m/w/d) Netzwerk - Konstanz",
-   "company": "SEITENBAU GmbH",
-   "location": "Constance, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/system-administrator-m-w-d-netzwerk-konstanz-at-seitenbau-gmbh-4505918512",
-   "posted": "2026-12-23",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "ea7bae5de253d1ee",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/system-administrator-m-w-d-netzwerk-konstanz-at-seitenbau-gmbh-4505918512"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Leiter Finanzen / Controlling (m/w/d) 80-100%",
-   "company": "FactoryXperts International AG",
-   "location": "Eschlikon, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/leiter-finanzen-controlling-m-w-d-80-100%25-at-factoryxperts-international-ag-4504902127",
-   "posted": "2026-12-23",
-   "salary": null,
-   "via": null,
-   "description": "Wir sind die Experten für Neu- und Umbauten in den Bereichen Lebensmittel- und Getränkeindustrie, fertigende Industrie, sowie Intralogistik. Unsere Kunden vertrauen seit über 10 Jahren auf belastbare Konzepte, effiziente Produktions- und Logistikprozesse sowie praxisnahe Umsetzung. Planen Sie mit uns unsere erfolgreiche Zukunft! Stellenbeschreibung Das erwartet Sie: Sie verbinden operative Finanzverantwortung mit strategischem Weitblick. Finanzen: Eigenständige Erstellung und Konsolidierung der Finanzabschlüsse unserer Gesellschaften in der Schweiz und in Deutschland Controlling & Reporting: Schaffung fundierter Entscheidungsgrundlagen für die Geschäftsleitung und das Mutterhaus Führung: Leitung unseres dreiköpfigen Teams Finanzen & Administration Vertragsmanagement: Verwaltung und Controlling unserer Verträge Systeme: Betreuung des ERP-Systems im Finanzbereich (Microsoft Dynamics 365 / Navision) Unternehmensentwicklung: Mitgestaltung strategischer Initiativen und eigenverantwortliche Leitung interner Fachprojekte Eine vielseitige Position, in der Ihr Fachwissen ebenso gefragt ist, wie Ihr unternehmerisches Denken. Qualifikationen Womit begeistern Sie uns? Fundierte Ausbildung in Finanzen & Controlling und Berufserfahrung in vergleichbarer Position Analytisches und betriebswirtschaftliches Denkvermögen Versierter Umgang mit MS Office, insbesondere Excel Selbständige, präzise und verbindliche Arbeitsweise sowie Verantwortungsbewusstsein Sichere Deutsch- und Englischkenntnisse in Wort und Schrift (C1) Zusätzliche Informationen Wir bieten Ihnen mehr als Zahlen und Bilanzen! Bei uns erwarten Sie nicht nur spannende Aufgaben, sondern auch die Möglichkeit, wirklich etwas zu bewegen. Gestaltungs- und Handlungsspielraum ab dem ersten Tag Direkter Austausch mit der Geschäftsleitung Kurze Entscheidungswege und flache Hierarchien Ein motiviertes, innovatives Team mit echtem Teamspirit Raum für Ihre persönliche und berufliche Weiterentwicklung Die Möglichkeit, unsere Unternehmensentwicklung aktiv mitzugestalten Bereit, mit uns weiterzudenken? Dann freuen wir uns darauf, Sie kennenzulernen! Mehr zu dieser vielseitigen Position erzählen wir Ihnen gerne bei einem persönlichen Kennenlerngespräch. Ihre Ansprechperson: Andrea Lehmann, +41 71 929 91 66 Show more Show less Seniority level Associate Employment type Full-time Industries Food and Beverage Manufacturing Referrals increase your chances of interviewing at FactoryXperts International AG by 2x See who you know",
-   "extra": {
-    "seniority": "Associate",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "dfb7788fb97ded19",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/leiter-finanzen-controlling-m-w-d-80-100%25-at-factoryxperts-international-ag-4504902127"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Fachspezialist Customer Support",
-   "company": "EUGSTER / FRISMAG AG",
-   "location": "Amriswil, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/fachspezialist-customer-support-4503894221",
-   "posted": "2026-12-24",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "61ed3832bad13038",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/fachspezialist-customer-support-4503894221"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Application Manager PIM / DAM (a)",
-   "company": "Baumer Group",
-   "location": "Frauenfeld, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/application-manager-pim-dam-a-at-baumer-group-4504939893",
-   "posted": "2026-12-24",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "ba69c21eb111b508",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/application-manager-pim-dam-a-at-baumer-group-4504939893"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Business Development Manager Prozesssensoren (a)",
-   "company": "Baumer Group",
-   "location": "Frauenfeld, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/business-development-manager-prozesssensoren-a-at-baumer-group-4503837265",
-   "posted": "2026-12-23",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "c087c01701f1ad2f",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/business-development-manager-prozesssensoren-a-at-baumer-group-4503837265"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Leiter:in Werkstatt",
-   "company": "Fust",
-   "location": "Oberbüren, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/leiter-in-werkstatt-at-fust-4497287280",
-   "posted": "2026-12-23",
-   "salary": null,
-   "via": null,
-   "description": "Arbeiten, wo es läuft Bei Fust kauft die Schweiz ein! Wir sind stolz darauf, führende Anbieterin in den Bereichen Elektrohaushaltgeräte, Multimedia/Unterhaltungselektronik sowie Küchen- und Badumbau zu sein und mit unserem umfassenden Serviceangebot und unseren einzigartigen Dienstleistungen schaffen wir echten Mehrwert! Werde Teil unseres Teams und hilf uns, weiterhin Kundenerlebnisse zu schaffen! Ein Job bei Fust, und es läuft! Aufgaben Gesamtverantwortung für die personelle, organisatorische und wirtschaftliche Führung unserer Werkstatt mit rund 60 Mitarbeitenden inklusive Budgetplanung, Kostenkontrolle und Zielerreichung Führung und Weiterentwicklung der Mitarbeitenden und Teamleitenden sowie Förderung einer motivierenden, leistungsorientierten und wertschätzenden Arbeitskultur Strategische und operative Steuerung des Werkstattbetriebs mit Fokus auf effiziente Prozesse, optimale Ressourcennutzung und kontinuierliche Verbesserung der Abläufe Sicherstellung hoher Qualitätsstandards, termingerechter Auftragsabwicklung und Arbeitssicherheit unter Berücksichtigung der Wirtschaftlichkeit Weiterentwicklung des Leistungsangebots durch die Erschliessung neuer Geschäftsfelder, den Aufbau von Garantiepartnerschaften und die enge Zusammenarbeit mit internen und externen Anspruchsgruppen Anforderungen Betriebswirtschaftliche Ausbildung auf Stufe HF/FH/Universität oder vergleichbare Qualifikation durch mehrjährige relevante Berufserfahrung, idealerweise ergänzt durch einen technischen Hintergrund Mehrjährige Führungserfahrung in einer vergleichbaren Funktion mit ausgeprägter Sozialkompetenz, natürlicher Autorität und der Fähigkeit, Mitarbeitende zu motivieren und für gemeinsame Ziele zu begeistern Ausgeprägtes unternehmerisches Denken sowie fundierte Kenntnisse in der wirtschaftlichen Betriebsführung, Budgetverantwortung und strategischen Weiterentwicklung Hohe Entscheidungs- und Durchsetzungsstärke kombiniert mit klarer Kommunikation, einem überzeugenden Auftreten und der Fähigkeit, Veränderungen konsequent voranzutreiben Erfahrung in der Prozessoptimierung und idealerweise im Lean Management sowie eine pragmatische, lösungsorientierte und strukturierte Arbeitsweise Was wir bieten Anstellungsbedingungen : Weitgehend flexible Arbeitszeiten, Gratisparkplätze, Internes Coop-Restaurant mit reichaltiger Auswahl zu Vorzugspreisen, Moderne und helle Räumlichkeiten Vergünstigungen : Vergünstigungen in verschiedenen Coop-Formaten, 5-fache Anzahl Coop-Superpunkte, Bis zu 20% Rabatt auf verschiedene Versicherungsleistungen, Günstige Mobile- und Prepaid-Abos bei Coop Mobile, Reka-Card: Vergünstigungen bei Bezug, Personalrabatt auch für Partner:in (im gleichen Haushalt lebend), Rabatt auf das Reiseangebot ITS Coop Travel, CHF 650.- Gutschein für den Kauf eines SBB GA’s Weiterbildung : Interne Weiterbildungen, Unterstützung für externe Aus- und Weiterbildungen, Entwicklungsmöglichkeiten Kommunikation & Kultur : DU-Kultur in der gesamten Unternehmung, Orientierung an gemeinsamen Werten, interne App für Kommunikation mit den Mitarbeitenden Versicherungen : Pensionskasse: 2/3 wird von Coop einbezahlt (Basis), Verschiedene Sparpläne bei der Pensionskasse, Grosszügige und überobligatorische Versicherungsleistungen bei Unfall und Krankheit Ferien : Mindestens 25 Tage Ferien oder gemäss gültigem GAV, Nach Möglichkeit Unterstützung bei unbezahltem Urlaub Gesundheit : Update-Fitness: CHF 200.- Rabatt auf Jahresabonnement, Kostenlose und anonyme betriebliche Sozialberatung 24/7 Deine Ansprechpersonen bei Fust Steven Wohnlich Recruiting Specialist Tanja Voser Leiterin Business Partnering Show more Show less Seniority level Not Applicable Employment type Full-time Industries Retail Referrals increase your chances of interviewing at Fust by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "ee98dde9f90f5cb4",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/leiter-in-werkstatt-at-fust-4497287280"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Applikationsmanager:in 80–100 % mit Steuererfahrung",
-   "company": "Abraxas Informatik AG",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/applikationsmanager-in-80%E2%80%93100-%25-mit-steuererfahrung-at-abraxas-informatik-ag-4497634246",
-   "posted": "2026-12-23",
-   "salary": null,
-   "via": null,
-   "description": "Du begeisterst dich für den Kundenkontakt und möchtest die Zukunft unserer Fachapplikationen aktiv mitgestalten? Werde Teil des Teams Applikationsmanagement Steuern. Bei uns findest du ein kollegiales Arbeitsumfeld, in dem Eigeninitiative geschätzt wird und du Verantwortung übernehmen sowie deine Kompetenzen gezielt weiterentwickeln kannst. Deine Rolle Kunden betreuen: Du bist die zentrale Anlaufstelle bei Fragen rund um unsere Applikationen, klärst Anliegen und sorgst für nachhaltige Lösungen Bedürfnisse verstehen: Du analysierst, dokumentierst und priorisierst Anforderungen unserer Kunden Wissen sichern: Du erstellst und pflegst Betriebs- und Benutzerdokumentationen Zusammenarbeit koordinieren: Du steuerst Aufgaben und Schnittstellen zwischen internen IT-Stellen und externen Applikationsnutzenden Abläufe managen: Du stellst wiederkehrende Prozesse sicher und sorgst für einen reibungslosen Betrieb Dein Profil Abgeschlossene kaufmännische oder technische Ausbildung, ein Studium im Bereich Informatik oder ein vergleichbarer beruflicher Werdegang mit entsprechender IT-Expertise Du verfügst über Berufserfahrung im Steuerbereich, insbesondere in der Steuerberatung und im Treuhandwesen, der Wirtschaftsprüfung, in Steuerabteilungen von Unternehmen oder in der öffentlichen Verwaltung Erfahrung im Umgang mit Business Software und Interesse an Applikationsprozessen Analytisches und strukturiertes Denken, gepaart mit Freude an der Zusammenarbeit mit Kunden Stilsichere Deutschkenntnisse in Wort und Schrift auf mindestens C1-Niveau Deine Benefits Bis zu 60 % Home-Office bei einem 100 % Pensum möglich Ferienkauf (2 Wochen pro Jahr) 41h Woche mit flexiblen Arbeitszeiten bei einem Vollzeitpensum Mind. 25 Tage Ferien pro Jahr Förderung von Weiterbildungen zu 100 % finanziell oder zeitlich Kostenloses SBB-Halbtax-Abo für alle Mitarbeitenden Wir pflegen eine offene Du-Kultur – fühl dich also frei, uns deine Bewerbung gerne direkt in der Du-Form zu schicken. Show more Show less Seniority level Associate Employment type Full-time Industries IT Services and IT Consulting and Information Services Referrals increase your chances of interviewing at Abraxas Informatik AG by 2x See who you know",
-   "extra": {
-    "seniority": "Associate",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "8599f254fd64c1e9",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/applikationsmanager-in-80%E2%80%93100-%25-mit-steuererfahrung-at-abraxas-informatik-ag-4497634246"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Automatiker:in im Schaltanlagenbau",
-   "company": "EQUANS",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/automatiker-in-im-schaltanlagenbau-at-equans-4504686820",
-   "posted": "2026-12-23",
-   "salary": null,
-   "via": null,
-   "description": "Aufgaben In dieser abwechslungsreichen Tätigkeit bist du zuständig für den Bau von Steuerungs- und Automationssystemen anhand vorgegebener Unterlagen wie Schema und Aufbauzeichnungen, entsprechenden Normen und Vorschriften. Weiter bist du zuständig für die Montage der Schaltanlagen beim Kunden. Profil Du verfügst über eine Grundausbildung als Automatiker:in, Automatikmonteur:in oder Elektromonteur:in mit EFZ- Abschluss Du bist zuverlässig, loyal, motiviert und flexibel, hast ein gepflegtes Erscheinungsbild sowie einen sicheren Umgang mit den Kunden. Chance Vielseitige Tätigkeit in einem regional sehr gut verankertem Unternehmen Lebhaftes und herausforderndes Umfeld Sehr attraktive Sozialleistungen Modernes Arbeitsumfeld Ausgezeichnet mit dem Friendly Work Space Label Interne sowie Externe Weiterbildungsmöglichkeiten Diverse Mitarbeitervergünstigungen 4.5 Tage-Woche Die Arbeitsatmosphäre wie in einem Familienunternehmen, modernste Arbeitsmittel und die Sicherheit eines Grosskonzerns Aufgaben- In dieser abwechslungsreichen Tätigkeit bist du zuständig für den Bau von Steuerungs- und Automationssystemen anhand vorgegebener Unterlagen wie Schema und Aufbauzeichnungen, entsprechenden Normen und Vorschriften.- Weiter bist du zuständig für die Montage der Schaltanlagen beim Kunden.Profil- Du verfügst über eine Grundausbildung als Automatiker:in, Automatikmonteur:in oder Elektromonteur:in mit EFZ- Abschluss- Du bist zuverlässig, loyal, motiviert und flexibel, hast ein gepflegtes Erscheinungsbild sowie einen sicheren Umgang mit den Kunden.Chance- Vielseitige Tätigkeit in einem regional sehr gut verankertem Unternehmen- Lebhaftes und herausforderndes Umfeld- Sehr attraktive Sozialleistungen- Modernes Arbeitsumfeld- Ausgezeichnet mit dem Friendly Work Space Label- Interne sowie Externe Weiterbildungsmöglichkeiten- Diverse Mitarbeitervergünstigungen- 4.5 Tage-Woche- Die Arbeitsatmosphäre wie in einem Familienunternehmen, modernste Arbeitsmittel und die Sicherheit eines Grosskonzerns Show more Show less Seniority level Not Applicable Employment type Full-time Industries Environmental Services Referrals increase your chances of interviewing at EQUANS by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "4bdcc75db3f9b7ac",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/automatiker-in-im-schaltanlagenbau-at-equans-4504686820"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Projektleiter:in Brandmeldeanlagen",
-   "company": "EQUANS",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/projektleiter-in-brandmeldeanlagen-at-equans-4504696507",
-   "posted": "2026-12-23",
-   "salary": null,
-   "via": null,
-   "description": "Einleitung Für unser Team am Standort St. Gallen suchen wir eine:n engagierte:n Projektleiter:in im Bereich Brandmeldeanlagen, der/die Projekte mit Fachwissen, Organisationstalent und Leidenschaft erfolgreich zum Ziel führt. Aufgaben Leitung und Verantwortung für die fachliche, terminliche und kommerzielle Umsetzung von Projekten im Bereich Brandmeldeanlagen Planung und Organisation der Projektressourcen (Personal, Material, Zeit) Technische und kommerzielle Ansprechperson für Kunden während der gesamten Projektlaufzeit- Führung und Einsatzplanung der zugeteilten Techniker:innen Unterstützung des Verkaufs in der Akquisephase sowie Bearbeitung von Zusatzaufträgen Sicherstellung der vollständigen Verrechnung aller erbrachten Leistungen Verantwortung für das Claim Management und die Einhaltung von QHSE-Vorgaben Profil Abgeschlossene Ausbildung in Elektrotechnik oder Elektronik Mehrjährige Erfahrung im Projektmanagement, idealerweise im Bereich Brandmeldetechnik Zertifizierung als Fachmann Brandmeldeanlagen VKF und SES Projektleiter Brandschutz- Kenntnisse in Netzwerktechnik und fundierte EDV-Kenntnisse Selbständige, belastbare und kundenorientierte Persönlichkeit Betriebswirtschaftliches Verständnis Sehr gute Deutschkenntnisse in Wort und Schrift; Französisch- oder Englischkenntnisse von Vorteil Führerausweis Kategorie B Chance Vielfältige Herausforderungen: Spannende Projekte mit renommierten Unternehmen, Behörden und privaten Kunden. Gestaltungsspielraum: Hohe Eigenverantwortung und die Möglichkeit, innovative Lösungen zu entwickeln. Ein starkes Team: Ein kompetentes, kollegiales und motiviertes Umfeld, das dich unterstützt. Technologischer Fortschritt: Eine moderne IT-Umgebung mit hochwertigen Arbeitsmitteln. Attraktive Benefits: Überdurchschnittliche Sozialleistungen, ein exzellentes Aus- und Weiterbildungsangebot sowie ein Firmenfahrzeug (auch zur privaten Nutzung). Strukturierte Einarbeitung: Du wirst professionell in deine neue Rolle eingeführt und erhältst die Unterstützung, die du für deinen Erfolg benötigst. Wage den Schritt in ein spannendes und dynamisches Umfeld und sende uns deine vollständigen Bewerbungsunterlagen via CareerCenter auf unserer Homepage. Wir freuen uns auf Dich! EinleitungFür unser Team am Standort St. Gallen suchen wir eine:n engagierte:n Projektleiter:in im Bereich Brandmeldeanlagen, der/die Projekte mit Fachwissen, Organisationstalent und Leidenschaft erfolgreich zum Ziel führt. Aufgaben- Leitung und Verantwortung für die fachliche, terminliche und kommerzielle Umsetzung von Projekten im Bereich Brandmeldeanlagen- Planung und Organisation der Projektressourcen (Personal, Material, Zeit)- Technische und kommerzielle Ansprechperson für Kunden während der gesamten Projektlaufzeit- Führung und Einsatzplanung der zugeteilten Techniker:innen- Unterstützung des Verkaufs in der Akquisephase sowie Bearbeitung von Zusatzaufträgen- Sicherstellung der vollständigen Verrechnung aller erbrachten Leistungen- Verantwortung für das Claim Management und die Einhaltung von QHSE-Vorgaben Profil- Abgeschlossene Ausbildung in Elektrotechnik oder Elektronik- Mehrjährige Erfahrung im Projektmanagement, idealerweise im Bereich Brandmeldetechnik- Zertifizierung als Fachmann Brandmeldeanlagen VKF und SES Projektleiter Brandschutz- Kenntnisse in Netzwerktechnik und fundierte EDV-Kenntnisse- Selbständige, belastbare und kundenorientierte Persönlichkeit- Betriebswirtschaftliches Verständnis- Sehr gute Deutschkenntnisse in Wort und Schrift; Französisch- oder Englischkenntnisse von Vorteil- Führerausweis Kategorie B Chance- Vielfältige Herausforderungen: Spannende Projekte mit renommierten Unternehmen, Behörden und privaten Kunden.- Gestaltungsspielraum: Hohe Eigenverantwortung und die Möglichkeit, innovative Lösungen zu entwickeln.- Ein starkes Team: Ein kompetentes, kollegiales und motiviertes Umfeld, das dich unterstützt.- Technologischer Fortschritt: Eine moderne IT-Umgebung mit hochwertigen Arbeitsmitteln.- Attraktive …",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "4d822ab6a4b33973",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-in-brandmeldeanlagen-at-equans-4504696507"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Quality Manager (m/f/d)",
-   "company": "BRUSA HyPower",
-   "location": "Buchs (SG), St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/quality-manager-m-f-d-at-brusa-hypower-4505941423",
-   "posted": "2026-12-23",
-   "salary": null,
-   "via": null,
-   "description": "What you will move in this role: You are the first point of contact for all quality-related matters in your assigned customer projects, from the quotation phase through to Start of Production (SOP) and handover to Series Quality You are responsible for quality planning in accordance with APQP. You develop the Project Quality Plan, support Quality Gates, and contribute to Design and Process FMEAs, Control Plans, and inspection planning You are responsible for the Production Part Approval Process (PPAP / VDA PPF) with our customers and support the approval process for project-specific purchased parts from suppliers You act as the central quality interface with customers and ensure compliance with Customer-Specific Requirements (CSR) through reviews and assessments You coordinate quality deviations and customer complaints (8D), ensuring the sustainable implementation of corrective and preventive actions as well as the incorporation of lessons learned You monitor project quality maturity and progress using KPIs and reports, and contribute to product and process approvals as well as change management You ensure the planning and execution of the internal audit programme in accordance with ISO 9001, ISO 14001, and ISO 45001. This includes coordinating internal auditors, preparing audit reports, and following up on corrective actions and their effectiveness You prepare for and support customer and certification audits and actively contribute to the continuous improvement of the Integrated Management System What skills and experience you should bring: Degree in Electrical Engineering, Mechanical Engineering, Industrial Engineering, Quality Management, or a comparable technical qualification Several years of experience in Project Quality Management within a manufacturing company, ideally in power electronics or the automotive industry, including experience supporting production ramp-ups In-depth knowledge of FMEA, 8D, APQP, PPAP / VDA PPF, as well as MSA and SPC Solid knowledge of ISO 9001, ISO 14001, and ISO 45001, along with qualification as an Internal Auditor (ISO 19011). VDA 6.3 Process Auditor qualification is an advantage Ideally, knowledge of IATF 16949, ASPICE, and ISO 26262 Analytical, structured, and solution-oriented approach, combined with assertiveness and confidence when interacting with customers and auditors Very good command of English and good command of German, both written and spoken What makes us unique: We live the vision of making a positive contribution to the environment and society. Do you share our enthusiasm for E-Mobility and want to become part of our success story? We look forward to receiving your application with a letter of motivation, CV, certificates and references to: BRUSA HyPower AG Sophia Capaul HR Business Partner 9470 Buchs Show more Show less Seniority level Not Applicable Employment type Full-time Industries Electric Power Transmission, Control, and Distribution Referrals increase your chances of interviewing at BRUSA HyPower by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "1b92e0659df5da82",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/quality-manager-m-f-d-at-brusa-hypower-4505941423"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Abacus Consultant HR - Schwerpunkt Lohn (w/m/d) 80-100%",
-   "company": "BDO Switzerland",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/abacus-consultant-hr-schwerpunkt-lohn-w-m-d-80-100%25-at-bdo-switzerland-4505925848",
-   "posted": "2026-12-23",
-   "salary": null,
-   "via": null,
-   "description": "Dein nächster Karriereschritt bei BDO Wir sind der führende Vertriebspartner (Platin Logo Partner) von ABACUS Research AG. Rund 90 Mitarbeitende an 6 Standorten bieten unseren Kunden qualitativ hochstehende Dienstleistungen von der Beratung und Konzeption über die Einführung bis zur Schulung und zum Support. Wir realisieren massgeschneiderte, betriebswirtschaftliche Informatiklösungen mit ABACUS Business Software, der führenden ERP-Lösung in der Schweiz.Für unser HR-Team bei BDO Digital (Arbeitsort: Aarau, Solothurn, Bern, Zürich, St. Gallen oder Luzern) suchen wir eine engagierte und lernbereite Persönlichkeit, die ihre Expertise im Lohnbereich einbringt, ihren fachlichen Horizont erweitert und die HR-Beratung aktiv mitgestaltet. Damit gelingt es dir Du verfügst über eine kaufmännische oder betriebswirtschaftliche Ausbildung sowie mehrjährige Berufserfahrung in der Lohnadministration, Lohnberatung oder ERP-Beratung Du bringst fundiertes Fachwissen im Schweizer Lohnwesen und praktische Erfahrung mit Abacus Lohn mit Du hast Freude an der Beratung und bringst methodische Fähigkeiten im Projektmanagement, Requirement Engineering und Change-Management mit oder möchtest diese gezielt aufbauen Du arbeitest gerne konzeptionell im Team, bist lösungsorientiert und bleibst auch unter hohem Zeitdruck souverän Das bewegst du Du berätst unsere Kundinnen und Kunden ausgehend von ihren fachlichen und organisatorischen Bedürfnissen zu Abacus Lohn und den Zusatzlösungen Lohnbudget, Vergütungsrunde, MA-CheckIn und UKA Connect Du analysierst bestehende Prozesse, nimmst Kundenanforderungen strukturiert auf, entwickelst tragfähige Lösungskonzepte und führst Projekte mit deiner methodischen Stärke in den Bereichen Requirement Engineering, Projektmanagement, Change-Management und Kundenbetreuung erfolgreich zum Abschluss Du bist für die Neueinführung und Betreuung der Applikation Lohn/HR sowie für die termingerechte und wirtschaftliche Umsetzung der Projekte verantwortlich Neben der Parametrierung der Software führst du Schulungen durch und unterstützt deine Kundinnen und Kunden auch nach Projektabschluss professionell Gemeinsam mit unserem Sales-Team unterstützt du die Akquise neuer Kundinnen und Kunden, führst Präsentationen durch und repräsentierst BDO an Kundenveranstaltungen und Ausstellungen Du entwickelst die Produkte in unseren Fachgruppen gemeinsam mit deinen Kolleginnen und Kollegen weiter Was wir bieten Flexibilität, die zu deinem Leben passt Du entscheidest: 5, 6 oder 7 Wochen Ferien Jahresarbeitszeiten und Kompensation von Mehrstunden Homeoffice und ortsunabhängiges Arbeiten im Rahmen der Funktion Entwicklung mit Perspektive Unterstützung bei externen Weiterbildungen Breites internes Seminarangebot Individuelle Entwicklungs- und Karrieremöglichkeiten Mehr als nur Arbeit Halbtax-Abonnement Attraktive Vorsorge- und Versicherungsleistungen Diverse Mitarbeitendenvergünstigungen Vielseitige Tätigkeit Ganzheitlicher Einblick in viele Unternehmen Frühe Übernahme von Verantwortung möglich Interdisziplinäres Arbeiten mit Fachpersonen aus HR Consulting, Payroll, Sozialversicherungen und weiteren Beratungsbereichen Show more Show less Seniority level Not Applicable Employment type Full-time Industries Business Consulting and Services Referrals increase your chances of interviewing at BDO Switzerland by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "4d9ed093b7c964e0",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/abacus-consultant-hr-schwerpunkt-lohn-w-m-d-80-100%25-at-bdo-switzerland-4505925848"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Senior Maintenance Technician",
-   "company": "Advanced Sterilization Products",
-   "location": "Schaffhausen, Schaffhausen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/senior-maintenance-technician-at-advanced-sterilization-products-4489129058",
-   "posted": "2026-12-23",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "c0bfcca1fd7d9055",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/senior-maintenance-technician-at-advanced-sterilization-products-4489129058"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Global Product Manager",
-   "company": "medmix",
-   "location": "Haag (Rheintal), St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/global-product-manager-at-medmix-4489740678",
-   "posted": "2026-12-24",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "9ab59b9bc0817770",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/global-product-manager-at-medmix-4489740678"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Verfahrensassistenz (m/w/d)",
-   "company": "Kanton St.Gallen",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/verfahrensassistenz-m-w-d-at-kanton-st-gallen-4504969265",
-   "posted": "2026-12-24",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "8cd5dc7cf962d59d",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/verfahrensassistenz-m-w-d-at-kanton-st-gallen-4504969265"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Sachbearbeiter/in Zahlungsverkehr (m/w/d)",
-   "company": "Kanton St.Gallen",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-zahlungsverkehr-m-w-d-at-kanton-st-gallen-4504970251",
-   "posted": "2026-12-24",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "cc783b900ec806e1",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-zahlungsverkehr-m-w-d-at-kanton-st-gallen-4504970251"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Sachbearbeiter/in Verkehrszulassung (m/w/d)",
-   "company": "Kanton St.Gallen",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-verkehrszulassung-m-w-d-at-kanton-st-gallen-4504969266",
-   "posted": "2026-12-24",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "52a0b6a4bcb07ad9",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-verkehrszulassung-m-w-d-at-kanton-st-gallen-4504969266"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Projektleiter Maschinenbau & Rüstung (m/w/d)",
-   "company": "Rocken®",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/projektleiter-maschinenbau-r%C3%BCstung-m-w-d-at-rocken%C2%AE-4504920342",
-   "posted": "2026-12-23",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "d9e5d994e3a68cce",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-maschinenbau-r%C3%BCstung-m-w-d-at-rocken%C2%AE-4504920342"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Automatiker Schaltanlagenbau (m/w/d)",
-   "company": "Rocken®",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/automatiker-schaltanlagenbau-m-w-d-at-rocken%C2%AE-4504928012",
-   "posted": "2026-12-23",
-   "salary": null,
-   "via": null,
-   "description": "Ein etabliertes Unternehmen aus der Gebäude-, Energie- und Infrastrukturbranche entwickelt zukunftsorientierte technische Lösungen. Dich erwarten abwechslungsreiche Aufgaben, spannende Projekte und attraktive berufliche Entwicklungsperspektiven. Verantwortung Sie fertigen Steuerungs- und Automationssysteme nach technischen Vorgaben und setzen kundenspezifische Anforderungen im Schaltanlagenbau fachgerecht um. Anhand von Elektroschemas und Aufbauzeichnungen montieren Sie elektrische Komponenten und sorgen für einen präzisen Aufbau der Schaltanlagen. Sie übernehmen die Verdrahtung von Steuerungen und verbinden Schaltgeräte, Klemmen sowie weitere elektrotechnische Bauteile gemäss den vorgegebenen Unterlagen. Bei der Montage von Schaltanlagen beim Kunden integrieren Sie die vorbereiteten Systeme in die bestehende technische Infrastruktur. Sie kontrollieren die ausgeführten Montage- und Verdrahtungsarbeiten und überprüfen deren Übereinstimmung mit den technischen Zeichnungen. Während der Fertigung berücksichtigen Sie die geltenden elektrotechnischen Normen und Sicherheitsvorschriften und tragen zu einer hohen Ausführungsqualität bei. Im Austausch mit internen Fachpersonen und Kunden klären Sie technische Details und unterstützen die fachgerechte Umsetzung individueller Steuerungs- und Automationslösungen. Qualifikationen Abgeschlossene Berufsausbildung als Automatiker EFZ, Automatikmonteur EFZ oder Elektroinstallateur EFZ Fachkenntnisse im Schaltanlagenbau und in der Montage elektrischer Steuerungssysteme Sicherer Umgang mit Elektroschemas, Aufbauzeichnungen und technischen Fertigungsunterlagen Kenntnisse in der Verdrahtung und Montage von Automationskomponenten sowie den geltenden elektrotechnischen Vorschriften Erfahrung in der Montage von Schaltanlagen beim Kunden von Vorteil ROCKEN Jobs https://rocken.jobs Profil Erstellen https://rocken.jobs/application/profil-erstellen/ Show more Show less Seniority level Not Applicable Employment type Full-time Industries Appliances, Electrical, and Electronics Manufacturing Referrals increase your chances of interviewing at Rocken® by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "132bb441ca359c0b",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/automatiker-schaltanlagenbau-m-w-d-at-rocken%C2%AE-4504928012"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "HR Coordinator (m/w/d) - befristete Elternzeitvertretung",
-   "company": "Diehl Aviation",
-   "location": "Überlingen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/hr-coordinator-m-w-d-befristete-elternzeitvertretung-at-diehl-aviation-4504671400",
-   "posted": "2026-12-23",
-   "salary": null,
-   "via": null,
-   "description": "Das sind Ihre Aufgaben: Sie übernehmen eigenständig die operative Personalarbeit entlang des gesamten Employee Life Cycles und bearbeiten personaladministrative Vorgänge von der Einstellung bis zum Austritt. Sie bearbeiten eigenverantwortlich vielfältige Personalangelegenheiten, beispielsweise Elternzeit, Bildungszeit, Zeugnisse, Alterssicherung und Nebentätigkeiten. Sie bilden die Schnittstelle zu unserem HR-Shared-Service-Center und stimmen sich mit diesem bezüglich abrechnungsrelevanten Themen ab. Sie betreuen unsere Praktikanten und Werkstudenten und sind kompetenter Ansprechpartner (m/w/d) für Mitarbeitende und Führungskräfte in personaladministrativen Fragestellungen und unterstützen bei der Anwendung arbeitsrechtlicher, tariflicher und betrieblicher Regelungen. Sie wirken aktiv bei der Optimierung und Digitalisierung unserer HR-Prozesse mit. Das bringen Sie mit: Sie verfügen über eine abgeschlossene kaufmännische Ausbildung, idealerweise mit einer Weiterbildung im Personalbereich, oder ein abgeschlossenes betriebswirtschaftliches Studium. Sie bringen idealerweise erste Berufserfahrung in der operativen Personalarbeit sowie Kenntnisse im Arbeits- und Tarifrecht, vorzugsweise in der Metall- und Elektroindustrie, mit. Sie zeichnen sich durch eine strukturierte, sorgfältige und eigenständige Arbeitsweise sowie ein hohes Verantwortungsbewusstsein und Diskretion im Umgang mit vertraulichen Personaldaten aus. Sie überzeugen durch ausgeprägte Serviceorientierung, Kommunikationsstärke und Teamfähigkeit und haben Freude an der Zusammenarbeit mit Mitarbeitenden, Führungskräften und unterschiedlichen Fachbereichen. Sie sind sicher im Umgang mit MS Office und verfügen über gute Englischkenntnisse. Bewerbungen schwerbehinderter Mitarbeiter (m/w/d) werden bei gleicher Eignung bevorzugt behandelt. Sollten Sie das wünschen, geben Sie bitte dazu - auf freiwilliger Basis – Ihren SB-Status bei Ihrer Bewerbung an. Land/Standort Überlingen Funktionsbereich Human Resources/Personal Einstiegslevel Direkteinstieg - Berufserfahrung wünschenswert Arbeitsmodus vor Ort Arbeitszeitmodell Vollzeit Arbeitsverhältnis befristet Unternehmensbereiche Diehl Aviation Start 01.02.2027 Diese Benefits bieten wir Ihnen - und mehr: Individuelle Entwicklungsmöglichkeiten Tarifliche Vergütung Flexible Arbeitszeiten Familienunternehmen Kantine Mach bei Diehl, was dir wichtig ist. Diehl Aerospace GmbH Selina Eberle Alte Nußdorfer Straße 23 88662 Überlingen selina.eberle@diehl.com Jetzt bewerben Show more Show less Seniority level Not Applicable Employment type Full-time Industries Aviation and Aerospace Component Manufacturing Referrals increase your chances of interviewing at Diehl Aviation by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "b03ff72277a454bf",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/hr-coordinator-m-w-d-befristete-elternzeitvertretung-at-diehl-aviation-4504671400"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "HR Fachfrau/-mann",
-   "company": "thurmed AG",
-   "location": "Münsterlingen, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/hr-fachfrau-mann-at-thurmed-ag-4505990602",
-   "posted": "2026-12-23",
-   "salary": null,
-   "via": null,
-   "description": "Für unser HR Service Center Team suchen wir per sofort oder nach Vereinbarung eine/n HR Fachfrau/-mann 100% Sie übernehmen Personaladministration entlang des gesamten Mitarbeitenden-Lebenszyklus für den eigenen Zuständigkeitsbereich Beratung und Unterstützung von Mitarbeitenden und Führungskräften personaladministrativen Fragestellungen Administrative Unterstützung im Rekrutierungs- und Onboardingprozess Mitarbeit bei der Weiterentwicklung und Digitalisierung der HR-Prozesse und Dienstleistungen des HR Service Centers Sie bringen mit Kaufmännische Grundausbildung mit Eidg. Fachausweis HR-Fachfrau/-mann oder gleichwertige Ausbildung Mehrjährige Praxiserfahrung in einer vergleichbaren Position, von Vorteil im Gesundheitswesen Hohe IT-Affinität sowie ausgeprägtes Prozess- und Qualitätsbewusstsein Hohe Dienstleitungs- und Kundenorientierung sowie ausgeprägte Kommunikations- und Teamfähigkeit Darauf dürfen Sie sich freuen Ein vielseitiges Aufgabengebiet mit viel Eigenverantwortung und Fokus auf Teamwork wartet. Wir sind ein modernes, erfolgreiches und zukunftsorientiertes Unternehmen - auf Wunsch mit Parkplatz, sehr guter ÖV-Anbindung, firmeneigener Kita und gutem Personalrestaurant. Ihre Kontaktperson «Ein gutes Team entsteht durch Menschen, die mitdenken, Verantwortung übernehmen und Freude an ihrer Arbeit haben. Vielleicht sind Sie genau die Verstärkung, die wir suchen. Ich freue mich darauf, Sie kennenzulernen.» Nicolas Müller Teamleiter +41 58 144 55 98 Die thurmed AG stellt sich vor Die thurmed AG erbringt Leistungen im Gesundheitswesen des Kantons Thurgau und der angrenzenden Regionen. Sie betreibt die Spital Thurgau AG, zu der unter anderem die Kantonsspitäler Frauenfeld und Münsterlingen, die Psychiatrischen Dienste Thurgau, die Klinik St. Katharinental sowie weitere Gesellschaften, welche Leistungen in und für das Gesundheitswesen erbringen, gehören. Wir bevorzugen Direktbewerbungen, Stellenvermittler verzichten bitte auf eine Kontaktaufnahme. ALLE UNSERE OFFENEN STELLEN Show more Show less Seniority level Not Applicable Employment type Full-time Industries Professional Services Referrals increase your chances of interviewing at thurmed AG by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "0e106d292651ba3c",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/hr-fachfrau-mann-at-thurmed-ag-4505990602"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Fachperson Rechnungswesen und Personal (m/w/d)",
-   "company": "Rocken®",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/fachperson-rechnungswesen-und-personal-m-w-d-at-rocken%C2%AE-4504677576",
-   "posted": "2026-12-23",
-   "salary": null,
-   "via": null,
-   "description": "Lohn - CHF95'000 - 115'000 Ein regional etabliertes Schweizer Unternehmen aus der Automobilbranche verbindet Handel und Service unter einem Dach. Die Nähe zum operativen Tagesgeschäft ermöglicht dir, wirtschaftliche Zusammenhänge unmittelbar zu erleben und deine kaufmännischen Stärken gezielt einzusetzen. Rolle Als Fachperson Rechnungswesen und Personal bei unserem ROCKEN Partner verantwortest du die Buchhaltung zweier Standorte und betreust die Lohn und Personalthemen. Du erstellst die Abschlüsse und führst ein kleines Team von ein bis zwei Mitarbeitenden. Verantwortung Du führst die Finanzbuchhaltung inklusive Debitoren, Kreditoren und Zahlungsverkehr und erstellst Monats-, Quartals- und Jahresabschlüsse. Konten stimmst du regelmässig ab, erstellst MWST-Abrechnungen und betreust Inkassofälle. Die Lohnbuchhaltung und das Personalwesen betreust du ebenso wie Statistiken und die Datenpflege im Buchhaltungssystem. Zudem führst du ein bis zwei Mitarbeitende. Qualifikationen Du hast eine kaufmännische Ausbildung und die Weiterbildung zur Fachperson Finanz- und Rechnungswesen abgeschlossen und bringst Berufserfahrung im Rechnungswesen mit. MS Office, insbesondere Word und Excel, beherrschst du sehr gut. Abacus ist von Vorteil. Du arbeitest selbstständig, erfasst neue Aufgaben schnell und setzt sie effizient um. Auf Deutsch kommunizierst du auf muttersprachlichem Niveau. Benefits Kostenlose Früchte und Getränke Eingespieltes und dynamisches Team Interessante und abwechslungsreiche Tätigkeiten/Projekte Komfortables Büro mit moderner Infrastruktur Markt- und leistungsgerechte Löhne Beteiligung oder Übernahme Parkplatz Familienfreundliche Anstellungsbedingungen, Kinderbetreuung ROCKEN Jobs https://rocken.jobs Profil Erstellen https://rocken.jobs/application/profil-erstellen/ new Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Internet Publishing Referrals increase your chances of interviewing at Rocken® by 2x See who you know",
+   "description": "Wir sind ein unabhängiges und international tätiges Biotechunternehmen mit Hauptsitz in der Schweiz sowie Betriebsstätten in Göttingen, Wien und Lyon. Unsere Haupttätigkeiten liegen in der chemischen DNA- und RNA-Synthese und der DNA- und RNA-Analytik. In Balgach suchen wir per sofort oder nach Vereinbarung: Digital Marketing Manager (80-100%) Zu Deinen Tätigkeiten gehören: Du entwickelst unser digitales Marketing weiter und sorgst für eine professionelle und wirkungsvolle Umsetzung. Du planst und realisierst digitale Marketingkampagnen mit dem Ziel, Sichtbarkeit, Nachfrage und qualifizierte Leads zu steigern. Du entwickelst unsere Website und weitere digitale Kontaktpunkte mit Fokus auf Customer Experience, Nutzerführung und Conversion kontinuierlich weiter. Du etablierst effiziente und skalierbare Prozesse für Leadgenerierung, Leadentwicklung und Marketing-Automation und gestaltest gemeinsam mit Sales einen funktionierenden Prozess. Du machst die Wirkung unserer Marketingaktivitäten messbar, analysierst die Ergebnisse und leitest daraus Verbesserungsmassnahmen ab. Du arbeitest mit Sales, Product Management und den Fachbereichen zusammen und übersetzt Markt-, Kunden- und Produktwissen in wirkungsvolle Marketingmassnahmen. Du bringst mit: Selbständige, strukturierte und stark umsetzungsorientierte Arbeitsweise. Mehrjährige Berufserfahrung im digitalen B2B-Marketing, idealerweise in einem technologie- oder wissenschaftsnahen Umfeld. Fundierte Erfahrung in der Konzeption und Umsetzung digitaler Marketingmassnahmen sowie in der Gewinnung und Entwicklung von Leads. Gutes Verständnis für datengetriebenes Marketing und die Fähigkeit, Ergebnisse zu analysieren und daraus konkrete Verbesserungsmassnahmen abzuleiten. Sicherheit im Umgang mit den gängigen Methoden und Technologien des digitalen Marketings und die Fähigkeit, diese zielgerichtet und praxisnah einzusetzen. Insbesondere SEO und SEA, Web Analytics und Tracking, CMS sowie E-Mail-Marketing oder Marketing Automation. Sehr gute Deutsch- und Englischkenntnisse. Wir bieten: eine neu geschaffene Funktion mit viel Gestaltungsspielraum in der Weiterentwicklung unseres Marketings. eine vielseitige und anspruchsvolle Tätigkeit in einem angenehmen Arbeitsklima Eigenverantwortung und eine sehr interessante Produktpalette in einem höchstdynamischen Umfeld. ein kooperatives Miteinander, eine offene Kommunikation, kurze Entscheidungswege sowie überzeugende Rahmenbedingungen bilden bei uns die Basis für den gemeinsamen Erfolg. Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Marketing Services Referrals increase your chances of interviewing at Microsynth AG by 2x See who you know",
    "extra": {
     "seniority": "Mid-Senior level",
     "employment_type": "Full-time",
     "applicants": "Be among the first 25 applicants"
    },
-   "id": "734eb5d2ee2883bb",
+   "id": "5060ab20b55c888c",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/fachperson-rechnungswesen-und-personal-m-w-d-at-rocken%C2%AE-4504677576"
+    "linkedin": "https://ch.linkedin.com/jobs/view/kommunikationswissenschaftler-als-digital-marketing-manager-m-w-d-at-microsynth-ag-4504234159"
    },
-   "first_seen": "2026-12-24"
+   "first_seen": "2026-12-25"
   },
   {
-   "title": "HR Business Partner (m/f/d) 80-100%",
-   "company": "BRUSA HyPower",
-   "location": "Buchs (SG), St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/hr-business-partner-m-f-d-80-100%25-at-brusa-hypower-4505940470",
-   "posted": "2026-12-23",
+   "title": "(Associate) Product Manager (f/m/d) Lifecycle & Optimization",
+   "company": "KÖNIGSTEINER Services GmbH",
+   "location": "Radolfzell, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/associate-product-manager-f-m-d-lifecycle-optimization-at-k%C3%B6nigsteiner-services-gmbh-4505239040",
+   "posted": "2026-12-25",
    "salary": null,
    "via": null,
-   "description": "What you will move in this role: You support managers and employees within your assigned business area on all HR matters throughout the employee life cycle and act as a trusted sparring partner on complex people and organizational topics. You support managers in performance management, talent management and succession planning processes, while fostering the targeted development of employees and organizational units. You advise managers and employees on employment law and social insurance matters and ensure the compliant implementation of HR processes. You are responsible for the recruitment of qualified professionals and leaders within your assigned business area. You lead local and international HR projects and actively contribute to their successful implementation. You support the continuous development of the HR strategy and actively help shape related processes, tools and standards. What skills and experience you should bring: Completed degree with a focus on Human Resources, Business Administration, or further education in Human Resources Management (e.g., Swiss Federal Diploma in HR Management / HR Specialist Certificate). Several years of professional experience in a similar role, preferably within an international industrial environment. Sound knowledge of Swiss employment law and social insurance regulations. Enjoy working closely with a wide range of stakeholders across the organization. High level of initiative, a structured working style, and strong communication skills. Excellent German and English language skills, both written and spoken. What makes us unique: We live the vision of making a positive contribution to the environment and society. Do you share our enthusiasm for E-Mobility and want to become part of our success story? We look forward to receiving your application with a letter of motivation, CV, certificates and references to: BRUSA HyPower AG Sophia Capaul HR Business Partner 9470 Buchs Show more Show less Seniority level Not Applicable Employment type Part-time Industries Electric Power Transmission, Control, and Distribution Referrals increase your chances of interviewing at BRUSA HyPower by 2x See who you know",
+   "description": "We Are Seeking a Product Manager To Join The Lifecycle & Optimization Product Management Team To Contribute To The Lifecycle Management Of Our Optical And Electromagnetic Tracking Portfolio. As Part Of The Global Product Management Team, You Will Serve As a Product Expert, Support Customer-facing Teams, And Collaborate Across Functions To Drive Product Quality, Performance, And Lifecycle Improvements Serve as the product expert for the full portfolio, supporting Customer Experience, Product Integration and Sales with product knowledge and guidance. Gather and analyze customer feedback to identify product improvements and inform roadmap recommendations. Conduct product health checks across the optical and electromagnetic portfolios, working with Operations, R&D and Quality to address issues and implement corrective and preventive actions. Partner with global R&D teams to prioritize and improve hardware, software, firmware and disposable products throughout their lifecycle. Manage product end-of-life planning, including phase-out strategies, customer communication and migration options. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Professional Services Referrals increase your chances of interviewing at KÖNIGSTEINER Services GmbH by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "29baf3960d2c9a4f",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/associate-product-manager-f-m-d-lifecycle-optimization-at-k%C3%B6nigsteiner-services-gmbh-4505239040"
+   },
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Mitarbeiter (w/m/d) Büro",
+   "company": "Fielmann Group",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/mitarbeiter-w-m-d-b%C3%BCro-at-fielmann-group-4504225746",
+   "posted": "2026-12-24",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "2448978d8067ebd5",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/mitarbeiter-w-m-d-b%C3%BCro-at-fielmann-group-4504225746"
+   },
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Applikations- und Digitalisierungsverantwortliche/n Hotellerie",
+   "company": "Kantonsspital Frauenfeld",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/applikations-und-digitalisierungsverantwortliche-n-hotellerie-at-kantonsspital-frauenfeld-4506178264",
+   "posted": "2026-12-24",
+   "salary": null,
+   "via": null,
+   "description": "Zur Ergänzung des Teams Hotellerie suchen wir per 1. Februar 2027 oder nach Vereinbarung eine engagierte Persönlichkeit als Applikations- und Digitalisierungsverantwortliche/n Hotellerie 60-100% Ein Patient/-in ändert ihre Menüwahl auf ihrem Tablet. Wie erfährt die Küche rechtzeitig davon? Solche Fragen klärst Du bei der Spital Thurgau AG direkt mit den Teams vor Ort. Du übernimmst die fachliche Verantwortung für die Applikationen der Hotellerie und entwickelst diese gemeinsam mit der Informatik weiter. Dabei hinterfragst Du bestehende Abläufe, erkennst Optimierungs- und Digitalisierungspotenzial und gestaltest die Weiterentwicklung der Hotellerie aktiv mit. Dein Hauptarbeitsort ist Frauenfeld, wobei Du standortübergreifend tätig bist und die Fachbereiche auch vor Ort begleitest. Du übernimmst Analyse der betrieblichen Abläufe gemeinsam mit den Fachbereichen sowie Identifikation von Möglichkeiten zur Vereinfachung, Standardisierung und Automatisierung von Prozessen Betreuung, Optimierung und Weiterentwicklung der Fachapplikationen der Hotellerie in enger Zusammenarbeit mit den Fachverantwortlichen und der Informatik Vertretung der Hotellerie in bereichsübergreifenden Projekten sowie Leitung ausgewählter Applikations-, Digitalisierungs- und Einführungsprojekte Support, Beratung und Schulung interner Anwenderinnen und Anwender bei der Einführung neuer Applikationen oder deren Weiterentwicklung Analyse, Aufbau und Pflege der Systemdokumentation aller Applikationen der Hotellerie Das bringst Du mit Abgeschlossene Berufslehre in der Informatik oder eine vergleichbare Ausbildung mit ausgeprägter IT-Affinität Fundierte Erfahrung in der Betreuung und Weiterentwicklung administrativer Fachapplikationen Affinität zur Hotellerie oder zum Facility Management sowie Interesse an deren betrieblichen Abläufen und Herausforderungen Ausgeprägtes Verständnis für betriebswirtschaftliche und fachbereichsübergreifende Prozesse Selbständige, zuverlässige und strukturierte Arbeitsweise Analytisches und vernetztes Denken sowie eine lösungs- und dienstleistungsorientierte Grundhaltung Teamfähige und kommunikative Persönlichkeit mit Freude am direkten Austausch mit den Fachbereichen Eigeninitiative und Interesse an der aktiven Mitgestaltung und Leitung von Digitalisierungs- und Optimierungsprojekten Bereitschaft zur standortübergreifenden Tätigkeit; Führerausweis Kategorie B und entsprechende Mobilität sind von Vorteil Darauf darfst Du Dich freuen Wir bieten viel Eigenverantwortung und ein breites Aufgabengebiet mit Fokus auf Teamwork. Es erwartet Dich eine moderne Infrastruktur in einem zukunfts­orientierten und erfolgreichen Dienstleistungsunternehmen. Auf Wunsch mit Parkplatz, sehr guter ÖV-Anbindung, firmeneigener Kita und gutem Personalrestaurant. Deine Ansprechpartnerin «Ich freue mich, dass Du dich für die Position interessierst und Teil des Teams Hotellerie werden möchtest. Deine Fragen beantworte ich gerne.» Sandra Frey Co-Leiterin Hotellerie +41 58 144 67 00 Die Spital Thurgau stellt sich Dir vor Zum erfolgreichen Unternehmen Spital Thurgau AG gehören die Kantonsspitäler in Frauenfeld und Münsterlingen, die Psychiatrischen Dienste Thurgau in Münsterlingen und Weinfelden sowie die Klink St. Katharinental für Rehabilitation und Langzeitpflege in Diessenhofen. Ebenfalls betreiben wir zentrale medizinische und administrative Dienste und Institute. Wir bieten ein umfassendes Leistungsangebot und investieren stetig in die hochwertige Infrastruktur. Unseren rund 4’100 Mitarbeitenden bieten wir attraktive Arbeitsumgebungen, interdisziplinäre Zusammenarbeit und gezielte Entwicklungsmöglichkeiten. Werde auch Du Teil unserer Erfolgsgeschichte! Wir bevorzugen Direktbewerbungen, Stellenvermittler verzichten bitte auf eine Kontaktaufnahme. ALLE UNSERE OFFENEN STELLEN Show more Show less Seniority level Not Applicable Employment type Full-time Industries Consumer Services Referrals increase your chances of interviewing at Kantonsspital Frauenfeld by 2x See …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "8ac2b2d1e536e9bd",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/applikations-und-digitalisierungsverantwortliche-n-hotellerie-at-kantonsspital-frauenfeld-4506178264"
+   },
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Prozess Manager/in Planung",
+   "company": "Talmatch",
+   "location": "Wil, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/prozess-manager-in-planung-at-talmatch-4506155573",
+   "posted": "2026-12-24",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "a94ed00f04ccd32b",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/prozess-manager-in-planung-at-talmatch-4506155573"
+   },
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Automatiker (m/w/d)",
+   "company": "Work Selection",
+   "location": "St Margrethen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/automatiker-m-w-d-at-work-selection-4504156182",
+   "posted": "2026-12-24",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "e662a4dce604f2b4",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/automatiker-m-w-d-at-work-selection-4504156182"
+   },
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Mitarbeiter:in Kommissionierung / Koordinator:in",
+   "company": "Fust",
+   "location": "Oberbüren, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-kommissionierung-koordinator-in-at-fust-4504979715",
+   "posted": "2026-12-24",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "10d12b6743682ec5",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-kommissionierung-koordinator-in-at-fust-4504979715"
+   },
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Field Service Technician (m/w/d)",
+   "company": "Syntegon",
+   "location": "Beringen, Schaffhausen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/field-service-technician-m-w-d-at-syntegon-4496905849",
+   "posted": "2026-12-24",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "f3c70ef9c79682e7",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/field-service-technician-m-w-d-at-syntegon-4496905849"
+   },
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Personalsachbearbeiter (m/w/d)",
+   "company": "OETINGER Aluminium: Weißenhorn I Neu-Ulm I Velvary",
+   "location": "Stockach, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/personalsachbearbeiter-m-w-d-at-oetinger-aluminium-wei%C3%9Fenhorn-i-neu-ulm-i-velvary-4504200394",
+   "posted": "2026-12-24",
+   "salary": null,
+   "via": null,
+   "description": "Gemeinsam Kreisläufe schließen – Aluminiumschmelze und Recycling vereint Am Standort Stockach betreiben wir mit der AS Oxidwerke GmbH ein Aluminiumschmelzwerk sowie eine Anlage zur Salzschlackenaufbereitung und bündeln damit umfassende Kompetenz entlang des Aluminiumkreislaufs. Wir produzieren hochwertige Aluminium-Walzbarren und führen Materialien aus der Aluminiumproduktion nachhaltig in den Wertstoffkreislauf zurück. Mit modernen Anlagen, kontinuierlicher Weiterentwicklung und einem engagierten Team leisten wir einen wichtigen Beitrag zur ressourcenschonenden und zukunftsfähigen Aluminiumindustrie. Aufgaben Unterstützung bei administrativen Aufgaben rund um die Personalbetreuung und beim operativen Tagesgeschäft Ansprechpartner für die Personalleitung und unsere Mitarbeitenden Zeitmanagement und Pflege der digitalen Personalakten Tägliche Arbeitszeit 6.00 Uhr bis 14.30 Uhr (inkl. 30min Pause) Qualifikationen Abgeschlossene kaufmännische Ausbildung mit Erfahrung in der Personalarbeit Kenntnisse im Lohnsteuer- und Sozialversicherungsrecht Sicherer Umgang mit den MS-Office Programmen Kenntnisse in LOGA von Vorteil Zuverlässigkeit, Engagement sowie selbstständige und strukturierte Arbeitsweise Benefits: Unbefristete Tätigkeit in einem zukunftsorientierten Unternehmen Fundierte Einarbeitung und bedarfsorientierte Weiterbildungsmöglichkeiten Sichere berufliche Perspektive in einer zukunftsweisenden Branche mit nachhaltigen Ansätzen Hast du Lust, diese verantwortungsvolle Aufgabe zu übernehmen? Dann komm in unser Team. Sende uns hierfür bitte Deine Bewerbungsunterlagen. Kontakt Silke Sailer Head of HR Tel: +4917612576030 Show more Show less Seniority level Associate Employment type Full-time Industries Utilities Referrals increase your chances of interviewing at OETINGER Aluminium: Weißenhorn I Neu-Ulm I Velvary by 2x See who you know",
+   "extra": {
+    "seniority": "Associate",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "fd813bba026b3df8",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/personalsachbearbeiter-m-w-d-at-oetinger-aluminium-wei%C3%9Fenhorn-i-neu-ulm-i-velvary-4504200394"
+   },
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Sachbearbeiter*in operativer Support Gesundheitswesen",
+   "company": "Vebego AG",
+   "location": "Münsterlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-operativer-support-gesundheitswesen-at-vebego-ag-4506140802",
+   "posted": "2026-12-24",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "118066e6933b38c8",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-operativer-support-gesundheitswesen-at-vebego-ag-4506140802"
+   },
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Fachspezialist/in Payroll 100%",
+   "company": "SPAR Schweiz",
+   "location": "St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/fachspezialist-in-payroll-100%25-at-spar-schweiz-4506162632",
+   "posted": "2026-12-24",
+   "salary": null,
+   "via": null,
+   "description": "Deine Aufgaben Verantwortung für die termingerechte und korrekte Lohnverarbeitung (gemeinsam im Team) Erstellung von Reports, Statistiken und Auswertungen im Payroll-Bereich Selbstständige Abwicklung von Quellensteuer und Familienzulagen Mitarbeit bei Jahresabschlüssen und HR-Projekten Mitwirkung im SAP-Customizing Identifikation und Umsetzung von Optimierungspotenzialen in Payroll-Prozessen Dein Profil Kaufmännische Grundausbildung mit Weiterbildung im Bereich Payroll Erfahrung in der Lohnverarbeitung Sicherer Umgang mit SAP und MS Office (insbesondere Excel) Kenntnisse im Bereich UKA von Vorteil Stilsichere Deutschkenntnisse, weitere Sprachen von Vorteil Teamorientierte, verantwortungsbewusste und eigeninitiative Arbeitsweise Was wir dir bieten Vielseitige HR-Funktion mit Eigenverantwortung und Gestaltungsspielraum Interne und externe Weiterbildungs- und Entwicklungsmöglichkeiten Fünf Wochen Ferien, ab 50 Jahren oder nach zehn Dienstjahren sechs Wochen Bis zu CHF 300.– jährlich für deine Gesundheitsvorsorge Kostenlose Parkplätze am Arbeitsort Show more Show less Seniority level Entry level Employment type Full-time Industries Retail Referrals increase your chances of interviewing at SPAR Schweiz by 2x See who you know",
+   "extra": {
+    "seniority": "Entry level",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "cd58368fda6e0fbf",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/fachspezialist-in-payroll-100%25-at-spar-schweiz-4506162632"
+   },
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "HR Business Partner*in 80 - 100%",
+   "company": "Group Micarna",
+   "location": "Bazenheid, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/hr-business-partner-in-80-100%25-at-group-micarna-4502474149",
+   "posted": "2026-12-24",
+   "salary": null,
+   "via": null,
+   "description": "Du verstehst HR als strategischen Partner des Business und möchtest etwas bewegen? Bei der Micarna berätst und begleitest du Führungskräfte auf Augenhöhe, gestaltest die Führungs- und Unternehmenskultur aktiv mit und treibst Veränderungen voran. Dabei verbindest du unternehmerisches Denken mit einem Gespür für Menschen und leistest einen wichtigen Beitrag zur Zukunft unserer Organisation. Was du bewegst Du agierst als Sparringpartner der Führungskräfte deiner zugeteilten Bereiche und unterstützt sie bei wichtigen personellen und unternehmerischen Entscheidungen Du begleitest organisatorische Veränderungen, unterstützt die Weiterentwicklung unserer Führungs- und Unternehmenskultur und gestaltest Veränderungsprozesse aktiv mit Du treibst zentrale HR-Themen wie Talentmanagement, Nachfolgeplanung und Führungskräfteentwicklung in deinen Betreuungsbereichen voran Du begleitest komplexe und sensible Personalsituationen, insbesondere bei Konflikten, arbeitsrechtlichen Fragestellungen und anspruchsvollen Führungssituationen Du analysierst HR-Kennzahlen, erkennst Handlungsfelder und leitest daraus gezielte Massnahmen für deine Betreuungsbereiche ab Du arbeitest eng mit unseren spezialisierten HR-Teams aus Recruiting, Learning & Development, BGM und dem HR Shared Service Center zusammen Was du mitbringst Bildung: Abgeschlossene Grund- oder Weiterbildung Fachrichtung: Eidgenössischer Fachausweis als HR-Fachfrau/-mann oder eine vergleichbare höhere Ausbildung Berufserfahrung: Mindestens 5 Jahre Berufserfahrung als HR Business Partner in einer vergleichbaren Funktion Erfahrung in der Beratung von Führungskräften und im Umgang mit anspruchsvollen Personalsituationen Fundierte Kenntnisse des Schweizer Arbeitsrechts sowie der gängigen HR-Prozesse und -Instrumente Ausgeprägte Beratungs- und Kommunikationsfähigkeiten sowie unternehmerisches Denken Selbstständige, strukturierte und lösungsorientierte Arbeitsweise Hohe Sozialkompetenz, Diskretion und Durchsetzungsvermögen Affinität zu digitalen HR-Systemen und sicherer Umgang mit Microsoft-Anwendungen Deutsch (C1) Französisch (A2) Was wir dir bieten Mutterschaftsurlaub / Vaterschaftsurlaub: 18 Wochen bezahlter Mutterschaftsurlaub / 8 Wochen Vaterschaftsurlaub (4 Wochen bezahlt und 4 Wochen unbezahlt) Berufliche Vorsorge: Umfassend abgesichert in der Migros-Pensionskasse – mit erstklassigen und attraktiven Leistungen Handy-Abo: Spitzenpreise auf Handy-, TV- und Internet-Abos bei Galaxus, Sunrise oder Wingo Cumulus-Punkte: 2-fach Cumulus-Punkte auf Food und 5-fach auf Non Food-Artikel Migros Bank: Die Migros gewährt höhere Zinssätze auf dem Privat- sowie Anlagenkonto für ihre Mitarbeitenden Ferien: 5 bis 7 Wochen Ferien pro Jahr abhängig von Alter und Dienstzugehörigkeit Klubschule Migros: Rückerstattung von 70% der Kurskosten, bis maximal CHF 1'000.- pro Kalenderjahr Du-Kultur: Bei Migros duzt man sich – weil’s einfach entspannter ist Es werden nur Online-Bewerbungen über das Bewerbungsportal berücksichtigt. Kontakt Herr Fabio Wehrli HR Recruiting und Sourcing Spezialist Keine passenden Stellen? Gib ein Suchabo auf, um passende Stellenangebote bequem per E-Mail zu erhalten. Job-Abo erstellen Show more Show less Seniority level Not Applicable Employment type Part-time Industries Retail Referrals increase your chances of interviewing at Group Micarna by 2x See who you know",
    "extra": {
     "seniority": "Not Applicable",
     "employment_type": "Part-time",
     "applicants": "Be among the first 25 applicants"
    },
-   "id": "1a7a02db05fe4864",
+   "id": "1299debc614b5c57",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/hr-business-partner-m-f-d-80-100%25-at-brusa-hypower-4505940470"
+    "linkedin": "https://ch.linkedin.com/jobs/view/hr-business-partner-in-80-100%25-at-group-micarna-4502474149"
    },
-   "first_seen": "2026-12-24"
+   "first_seen": "2026-12-25"
   },
   {
-   "title": "Fachexpertin / Fachexperte HR Payroll (80%)",
+   "title": "Fachspezialist/in Recruiting 30 - 50%",
+   "company": "SPAR Schweiz",
+   "location": "St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/fachspezialist-in-recruiting-30-50%25-at-spar-schweiz-4506173268",
+   "posted": "2026-12-24",
+   "salary": null,
+   "via": null,
+   "description": "So begeisterst du Talente für SPAR Du gestaltest zielgruppengerechte Stelleninserate und optimierst unsere Recruitingkanäle Identifikation und aktive Ansprache geeigneter Kandidatinnen und Kandidaten Durchführung von Bewerbungsgesprächen und Auswahlverfahren Beratung und Unterstützung unserer Führungskräfte im Recruiting Du stärkst unsere Candidate Experience entlang des gesamten Bewerbungsprozesses Du analysierst Recruitingkennzahlen und leitest Optimierungsmassnahmen ab Das zeichnet dich aus Kaufmännische Ausbildung mit Weiterbildung im HR oder Marketing Berufserfahrung im Recruiting oder in der Personalvermittlung von Vorteil Begeisterung für moderne Recruitingansätze und Arbeitgeberkommunikation Kreativität und Gespür für unterschiedliche Zielgruppen Selbstständige, strukturierte und lösungsorientierte Arbeitsweise Kommunikationsstärke und Freude an der Zusammenarbeit mit unterschiedlichen Anspruchsgruppen Sicherer Umgang mit digitalen Recruitingtools und MS Office Was wir dir bieten Vielseitige HR-Funktion mit Eigenverantwortung und Gestaltungsspielraum Interne und externe Weiterbildungs- und Entwicklungsmöglichkeiten Fünf Wochen Ferien, ab 50 Jahren oder nach zehn Dienstjahren sechs Wochen Bis zu CHF 300.– jährlich für deine Gesundheitsvorsorge Kostenlose Parkplätze am Arbeitsort Show more Show less Seniority level Entry level Employment type Part-time Industries Retail Referrals increase your chances of interviewing at SPAR Schweiz by 2x See who you know",
+   "extra": {
+    "seniority": "Entry level",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "5737b38c2c76fb30",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/fachspezialist-in-recruiting-30-50%25-at-spar-schweiz-4506173268"
+   },
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Buchhalter (m/w/d) 80-100%",
+   "company": "Michael Page",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/buchhalter-m-w-d-80-100%25-at-michael-page-4506147989",
+   "posted": "2026-12-24",
+   "salary": null,
+   "via": null,
+   "description": "Sicherer Arbeitsplatz in wachsendem Industrieunternehmen Spannende Aufgaben mit Entwicklungsperspektiven im Finance-Team About Our Client Unser Kunde ist ein etabliertes Schweizer Produktionsunternehmen, das sich auf die Entwicklung und Herstellung hochwertiger Verpackungslösungen für die Lebensmittel- und Konsumgüterindustrie spezialisiert hat. Job Description Führung der laufenden Finanzbuchhaltung Verantwortung für die Debitoren- und Kreditorenbuchhaltung Verbuchung und Abstimmung der Bankkonten Durchführung von Kontenabstimmungen und Abklärungen Unterstützung bei Monats-, Quartals- und Jahresabschlüssen Erstellung und Kontrolle der MWST-Abrechnungen Unterstützung im Zahlungsverkehr und Cash Management Erstellung von Auswertungen und Reports Mitarbeit bei Budget- und Forecast-Prozessen Unterstützung bei internen und externen Revisionen Optimierung und Weiterentwicklung bestehender Finanzprozesse Zusammenarbeit mit internen Abteilungen und internationalen Ansprechpartnern The Successful Applicant Abgeschlossene kaufmännische Ausbildung Weiterbildung im Finanz- und Rechnungswesen von Vorteil Mehrjährige Berufserfahrung in der Finanzbuchhaltung Gute Kenntnisse der Schweizer Rechnungslegung nach OR Erfahrung mit MWST-Abrechnungen Sehr gute MS-Office-Kenntnisse, insbesondere Excel Gute ERP-Kenntnisse, idealerweise SAP oder Abacus Sehr gute Deutschkenntnisse in Wort und Schrift Gute Englischkenntnisse von Vorteil Selbstständige, strukturierte und genaue Arbeitsweise Hohe Zahlenaffinität und ausgeprägtes Verantwortungsbewusstsein What's On Offer Verantwortungsvolle Position in einem erfolgreichen Schweizer Industrieunternehmen Abwechslungsreiche Tätigkeit mit breitem Aufgabengebiet Moderne Arbeitsbedingungen und flexible Arbeitszeiten Möglichkeit für Homeoffice Kollegiales und professionelles Finance-Team Individuelle Weiterbildungs- und Entwicklungsmöglichkeiten Moderne Infrastruktur am Standort Gossau SG Langfristige Perspektive in einem stabilen Unternehmen Quote job ref: JN-122026-7170773 Show more Show less Seniority level Not Applicable Employment type Full-time Industries Staffing and Recruiting Referrals increase your chances of interviewing at Michael Page by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "1db1743d0385357d",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/buchhalter-m-w-d-80-100%25-at-michael-page-4506147989"
+   },
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Leiter:in Payroll & HR Administration 80-100% (w/m/d)",
+   "company": "Equal.Jobs",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/leiter-in-payroll-hr-administration-80-100%25-w-m-d-at-equal-jobs-4506158211",
+   "posted": "2026-12-24",
+   "salary": null,
+   "via": null,
+   "description": "Für unser HR-Team der Burckhardt Compression AG in Winterthur suchen wir zur Verstärkung eine/einen Leiter:in Payroll & HR Administration 80-100% (w/m/d) Du möchtest nicht nur verwalten, sondern wirklich etwas bewegen? Bei uns übernimmst du die End-to-End-Verantwortung für Payroll und HR Administration: Alle Fäden laufen bei dir zusammen, und du entscheidest mit. Du führst ein starkes, eingespieltes Team, in dem sich HR Management und Payroll gegenseitig unterstützen. Gemeinsam gestalten wir die Transformation unserer HR-Welt bis Ende 2027. Das Erwartet Dich Du führst und entwickelst ein 6-köpfiges Team aus Payroll, HR Operations und Empfang – mit individuellem Coaching, gezieltem Delegieren und Gesprächen auf Augenhöhe Du gestaltest die Transformation mit: Du leitest HR-, Digitalisierungs- und Automatisierungsprojekte, begleitest die Einführung von UKG HR Service Delivery und bist Key-User für SuccessFactors, SAP, UKA und RTM Du verantwortest HR-Administration, Payroll, Zeitwirtschaft und Sozialversicherungen entlang des Employee Lifecycles – inklusive des monatlichen Lohnlaufs (ca. 900 Abrechnungen, inkl. Verwaltungsräte und Sonderfälle), den du in der Stellvertretung auch selbst durchführst Du steuerst die Jahresendarbeiten und Deklarationen (AHV, UVG, KTG, Swissmem, Lohnausweise) sowie sozialversicherungs- und quellensteuerrechtliche Sonderfälle Du bist die gefragte Ansprechperson für Führungskräfte, HR, Verwaltungsrat und Geschäftsleitung zu Payroll, Lohnsteuer, Boni sowie Bonus- und Aktienplänen (STI, LTI, PSU) und lieferst Reporting, Kennzahlen, Budget und Forecast mit Controlling und Finance Du bist Single Point of Contact bei Audits und Revisionen (u. a. EY) und für das IKS, betreust Expats und Entsendungen und überarbeitest Personalreglemente sowie Schichtbewilligungen rechtskonform Das Bringst Du Mit Kaufmännische oder betriebswirtschaftliche Ausbildung mit Weiterbildung in Human Resources oder Sozialversicherungen Mehrjährige Payroll- und Führungserfahrung mit Teams aus unterschiedlichen Funktionen Fundierte Kenntnisse im Schweizer Sozialversicherungs-, Steuer- und Arbeitsrecht sowie in Bonus- und Aktienplänen (STI, LTI, PSU); internationale Sozialversicherungen und Expat-Payroll sind ein Plus Hohe IT-Affinität, sehr gute Excel-Kenntnisse und Erfahrung mit HR-Systemen (SAP HR, SuccessFactors, UKA, RTM), Prozessmanagement und HR-/Payroll-Projekten; solide Grundkenntnisse in der Finanzbuchhaltung Eine Führungspersönlichkeit mit Menschlichkeit: vernetzt und analytisch denkend, genau, eigenverantwortlich, dienstleistungsorientiert und diskret gegenüber Verwaltungsrat, Geschäftsleitung und oberem Kader Sehr gute Deutsch- und Englischkenntnisse in Wort und Schrift Das Bekommst Du Ein eingespieltes Team und eine top Zusammenarbeit: HR Management und Payroll unterstützen sich gegenseitig Sehr hohe Datenqualität und moderne HR-Tools – aktuell führen wir UKG HR Service Delivery ein Echten Gestaltungsspielraum: Du prägst die Transformation bis zum Zielzustand Ende 2027 mit Flexible Arbeitsbedingungen mit regelmässigem Homeoffice, Beteiligung an Aus- und Weiterbildungen und Entwicklungsmöglichkeiten Eine attraktive Position, bei der alle administrativen Fäden zusammenlaufen – mit strukturiertem Einführungsprozess, überdurchschnittlicher Pensionskasse und sehr guter ÖV-Anbindung Eine wertschätzende, inklusive Kultur in einem dynamischen, internationalen Umfeld mit engagierten Mitarbeitenden Bereit für den nächsten Schritt? Du bringst vieles mit, aber nicht alles? Dann melde dich trotzdem – wir lernen dich gerne kennen! Sende uns deine vollständigen Bewerbungsunterlagen. Wir freuen uns auf dich! Burckhardt Compression AG | Standort Winterthur Tobias Wyser | Tel.: +41 52 261 53 77 Burckhardt Compression schafft führende Kompressor-Lösungen für eine nachhaltige Energiezukunft und den langfristigen Erfolg seiner Kunden. Das Unternehmen ist weltweit der einzige Hersteller von Kolbenkompressoren mit umfassenden Technologie- und …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "5ef1501eeaa56164",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/leiter-in-payroll-hr-administration-80-100%25-w-m-d-at-equal-jobs-4506158211"
+   },
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Assistent:in im Bereich Dienstleistung und Weiterbildung 50–60%",
+   "company": "Equal.Jobs",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/assistent-in-im-bereich-dienstleistung-und-weiterbildung-50%E2%80%9360%25-at-equal-jobs-4506147619",
+   "posted": "2026-12-24",
+   "salary": null,
+   "via": null,
+   "description": "Sind Sie begeistert von lebenslangem Lernen und haben eine Leidenschaft für Sprachen und Kulturen? Lieben Sie den persönlichen Kontakt mit Studierenden, Dozierenden und Berufspraktiker:innen? Sind Sie ein Organisationstalent, das sich von den Veränderungen in der Sprachenindustrie nicht abschrecken lässt? Dann suchen wir genau Sie! Dafür suchen wir Sie Kernaufgaben Administrative und organisatorische Unterstützung: Sie unterstützen die Leitung Weiterbildung und Dienstleistung des Instituts für Mehrsprachige Kommunikation (IMK) administrativ und organisatorisch. Dabei koordinieren Sie Termine, bereiten Sitzungen vor und sorgen für einen reibungslosen Ablauf der täglichen Aufgaben. Administration von Weiterbildungskursen und Zertifikatslehrgängen: Sie übernehmen die vollständige Administration von Weiterbildungskursen und Zertifikatslehrgängen am IMK. Dies umfasst die Bearbeitung von Anmeldungen, die Organisation von Raumreservationen, die Erstellung von Rechnungen sowie die Ausstellung von Zertifikaten. Werbung und Beratung: Sie sind verantwortlich für die Werbung und Beratung von Weiterbildungsinteressent:innen. Sie informieren über die Lernangebote des IMK, pflegen die entsprechenden Datenbanken und stehen als kompetente Ansprechperson zur Verfügung. Betreuung von Teilnehmenden und Dozierenden: Sie betreuen Teilnehmende und Dozierende sowohl vor Ort als auch online. Sie sind die erste Anlaufstelle für Fragen und Anliegen und sorgen dafür, dass alle Beteiligten optimal unterstützt werden. Unterstützung bei digitalen und online Lernangeboten: Sie unterstützen bei der Organisation und Verwaltung von digitalen und online Lernangeboten. Sie helfen bei der Implementierung neuer Lernplattformen und stellen sicher, dass die technischen Voraussetzungen für einen erfolgreichen Kursbetrieb gegeben sind. Teilnahme an Gremien: Sie nehmen aktiv an den entsprechenden Gremien innerhalb des Departements teil und vertreten das Institut in Belangen der Weiterbildungsadministration. Sie bringen Ihre Expertise ein und tragen zur Weiterentwicklung der Weiterbildungsangebote bei. Optionale Aufgaben Mitarbeit bei der Entwicklung von Weiterbildungsangeboten: Unterstützung bei der Konzeption, Planung und Einführung neuer Weiterbildungsangebote sowie bei der Weiterentwicklung bestehender Programme. Dazu gehören die Mitarbeit bei Markt- und Bedarfsabklärungen, sowie die Begleitung von Ausschreibungen und Angebotsanpassungen. Ansprechperson bei Dienstleistungsanfragen:Sie sind die Ansprechperson bei Dienstleistungsanfragen und Unterstützen bei der Beratung und Organisation von Dienstleistungen. Dabei arbeiten Sie eng mit den Professuren des IMK zusammen, um massgeschneiderte Lösungen zu entwickeln. Was Sie auszeichnet Allgemeine Voraussetzungen Sie haben eine abgeschlossene kaufmännische Ausbildung (KV-Abschluss) oder ein abgeschlossenes Bachelorstudium und bringen mehrere Jahre Berufserfahrung in der Sekretariatsarbeit, in der Sprachindustrie oder in der Weiterbildung mit. Sie sind bereit, gelegentlich samstags zu arbeiten, um Veranstaltungen und Kurse zu betreuen. Fach- Und Methodenkompetenzen Sie sind anpassungsfähig und offen für neue Technologien und Lernmethoden. Ihre Fähigkeit zur eigenständigen Analyse und Prioritätensetzung hilft Ihnen, Aufgaben effizient und zielgerichtet zu erledigen. Sie verfügen über methodische und organisatorische Kompetenzen, die es Ihnen ermöglichen, Projekte und Kurse strukturiert und erfolgreich zu verwalten. Ihre Erfahrung mit online, hybrid und blended learning Weiterbildungsangeboten sowie Ihre Begeisterung für Digitalisierung und Sprachtechnologien machen Sie zu einer wertvollen Unterstützung im Team. Sie kommunizieren stilsicher (Wort und Schrift) in Deutsch und verfügen über gute Kenntnisse in Englisch, Französisch, Italienisch oder Spanisch. Sozialkompetenzen Sie sind flexibel und anpassungsfähig, was Ihnen hilft, sich schnell auf neue Situationen und Anforderungen einzustellen. Ihr Verständnis für …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "d848b1691b2aa87a",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/assistent-in-im-bereich-dienstleistung-und-weiterbildung-50%E2%80%9360%25-at-equal-jobs-4506147619"
+   },
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Assistent/in Kinderschutzzentrum (50%)",
    "company": "Stiftung Ostschweizer Kinderspital",
    "location": "St Gallen, St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/fachexpertin-fachexperte-hr-payroll-80%25-at-stiftung-ostschweizer-kinderspital-4504903169",
-   "posted": "2026-12-23",
+   "url": "https://ch.linkedin.com/jobs/view/assistent-in-kinderschutzzentrum-50%25-at-stiftung-ostschweizer-kinderspital-4505209290",
+   "posted": "2026-12-24",
    "salary": null,
    "via": null,
-   "description": "Zur Verstärkung unseres Teams HR Payroll & Controlling suchen wir per 1. Mai 2027 oder nach Vereinbarung eine erfahrene und systemaffine Fachperson, die sich sowohl in der operativen Lohnverarbeitung als auch in der Weiterentwicklung unserer HR-Systeme und -Prozesse einbringen möchte. Fachexpertin / Fachexperte HR Payroll (80%) jetzt bewerben Ihre Aufgaben Sie stellen gemeinsam mit dem Team die korrekte und termingerechte Lohnverarbeitung für rund 1'000 Mitarbeitende sicher. Sie bearbeiten anspruchsvolle Fragestellungen rund um Lohn, Sozialversicherungen und Quellensteuern und sind Ansprechperson für interne und externe Stellen. Sie wirken bei den Monats- und Jahresabschlussarbeiten mit und leisten einen wesentlichen Beitrag zur Qualitätssicherung im Payroll. Sie betreuen und optimieren unser SAP HCM, analysieren komplexe systemtechnische Fragestellungen und nehmen nach Möglichkeit selbstständig Customizing-Aufgaben wahr. Sie bringen Ihre fachliche und systemtechnische Expertise aktiv in die Weiterentwicklung unserer HR-Systemlandschaft ein, insbesondere in die bevorstehende Ablösung von SAP HCM, das Projekt smartPEP sowie weitere Digitalisierungsprojekte innerhalb des HRM. Ihr Profil Sie verfügen über eine kaufmännische Grundausbildung und eine Weiterbildung im Bereich Payroll. Sie bringen mehrjährige Erfahrung in der Lohnverarbeitung sowie fundierte Kenntnisse im schweizerischen Sozialversicherungswesen mit. Sie verfügen über sehr gute Kenntnisse in SAP HCM, idealerweise auch im Customizing. Sie haben sehr gute Excel-Kenntnisse; Erfahrungen mit Polypoint PEP und Power BI sind von Vorteil. Sie verfügen über ein ausgeprägtes technisches und analytisches Verständnis und haben Freude daran, komplexe system- und prozessbezogene Fragestellungen zu lösen. Sie begeistern sich für Digitalisierung und Automatisierung und haben Interesse daran, neue Systeme und Prozesse aktiv mitzugestalten. Sie arbeiten selbstständig, strukturiert und lösungsorientiert und zeichnen sich durch ein hohes Qualitäts- und Verantwortungsbewusstsein aus. Sie sind eine initiative, teamorientierte und dienstleistungsorientierte Persönlichkeit, die ihr Fachwissen gerne einbringt und weitergibt. Wir bieten Ihnen Verantwortung, weil wir auf die Kompetenz unserer Mitarbeitenden vertrauen Perspektiven, weil wir uns zusammen mit Ihnen stetig weiterentwickeln Wissen, weil wir die interne und externe Weiterbildung fördern Teamwork, weil wir wissen, dass wir das Ziel nur gemeinsam erreichen Abwechslung, weil wir Ihnen eine anspruchsvolle und vielseitige Fachfunktion an der Schnittstelle zwischen Payroll, HR-Systemen und Digitalisierung bieten Modernes Arbeitsumfeld, weil Sie im neuen Ostschweizer Kinderspital von einer zeitgemässen Infrastruktur profitieren Ihr Arbeitsbereich Unser HRM-Team betreut rund 1'000 Mitarbeitende des Ostschweizer Kinderspitals und befindet sich in einer spannenden Phase der Weiterentwicklung. Aufgrund der bevorstehenden Projekte verstärken wir unseren Bereich HR Payroll & Controlling mit einer zusätzlichen Fachperson. Die neu geschaffene Funktion verbindet anspruchsvolle Payroll-Aufgaben mit systemtechnischen Fragestellungen und bietet die Möglichkeit, unsere zukünftige HR-Systemlandschaft aktiv mitzugestalten und die Digitalisierung unserer HR-Prozesse voranzutreiben. Ihre Ansprechperson Nicole Terlizzi Bereichsleiterin HRM / Mitglied der Spitalleitung +41 71 243 76 71 Show more Show less Seniority level Not Applicable Employment type Full-time Industries Hospitals and Health Care Referrals increase your chances of interviewing at Stiftung Ostschweizer Kinderspital by 2x See who you know",
+   "description": "",
    "extra": {
-    "seniority": "Not Applicable",
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "ad80dfeb7365ef6a",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/assistent-in-kinderschutzzentrum-50%25-at-stiftung-ostschweizer-kinderspital-4505209290"
+   },
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Sachbearbeiter Tarife & Analysen (w/m/d), 80-100%, Winterthur/hybrid",
+   "company": "Sanitas Krankenversicherung",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-tarife-analysen-w-m-d-80-100%25-winterthur-hybrid-at-sanitas-krankenversicherung-4504227800",
+   "posted": "2026-12-25",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "139beb04771cbcb8",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-tarife-analysen-w-m-d-80-100%25-winterthur-hybrid-at-sanitas-krankenversicherung-4504227800"
+   },
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Sachbearbeiter/in Auftragsabwicklung und Export 80-100% (m/w/d)",
+   "company": "Rocken®",
+   "location": "Schaffhausen, Schaffhausen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-auftragsabwicklung-und-export-80-100%25-m-w-d-at-rocken%C2%AE-4504995314",
+   "posted": "2026-12-24",
+   "salary": null,
+   "via": null,
+   "description": "Lohn - CHF78'000 - 84'500 Dein zukünftiger Arbeitgeber ist im Technologieumfeld für Verkehrs- und Transportlösungen tätig. Als Spezialisten für die Vermittlung von Fachkräften in dieser Branche bringen wir dich mit dem passenden Arbeitgeber zusammen. Wenn du mehr über das Unternehmen und die Stelle erfahren möchtest, dann bewirb dich jetzt auf die Stelle. Verantwortung Erfassung und Bearbeitung eingehender Kundenbestellungen bis zum Versand. Erstellung der erforderlichen Export- und Lieferpapiere. Überwachung offener Aufträge und Abstimmung der Lieferfristen. Kommunikation mit Kunden sowie internen Fachstellen. Unterstützung der Mitarbeitenden bei Fragen zur ERP-Anwendung. Pflege und Kontrolle relevanter Stammdaten im System. Übernahme allgemeiner Büro- und Verwaltungsarbeiten. Gegenseitige Stellvertretung in der Auftragsbearbeitung und Logistik. Qualifikationen Abgeschlossene kaufmännische Lehre oder eine gleichwertige Weiterbildung. Berufspraxis in der administrativen Auftragsbearbeitung. Kenntnisse in der EU-Exportabwicklung und Versandadministration. Erfahrung mit ERP-Lösungen, idealerweise SelectLine. Sicherer Umgang mit MS Office und digitalen Arbeitsmitteln. Französischkenntnisse sind von Vorteil. Exakte, eigenständige Arbeitsweise und ausgeprägtes Organisationstalent. Sehr gute Deutschkenntnisse sowie Englischkenntnisse auf mindestens B2-Niveau. Benefits Flexible Arbeitszeitgestaltung Markt- und leistungsgerechte Löhne Attraktive Weiterbildungs- und Entwicklungsmöglichkeiten Interessante und abwechslungsreiche Tätigkeiten/Projekte Eingespieltes und dynamisches Team Flache Hierarchien ROCKEN Jobs https://rocken.jobs Profil Erstellen https://rocken.jobs/application/profil-erstellen/ new Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Government Administration Referrals increase your chances of interviewing at Rocken® by 2x See who you know",
+   "extra": {
+    "seniority": "Mid-Senior level",
     "employment_type": "Full-time",
     "applicants": "Be among the first 25 applicants"
    },
-   "id": "0a685bbb0b3a14bf",
+   "id": "cb1b739b6bc86d14",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/fachexpertin-fachexperte-hr-payroll-80%25-at-stiftung-ostschweizer-kinderspital-4504903169"
+    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-auftragsabwicklung-und-export-80-100%25-m-w-d-at-rocken%C2%AE-4504995314"
    },
-   "first_seen": "2026-12-24"
+   "first_seen": "2026-12-25"
   },
   {
-   "title": "Fachspezialist/in Arbeitslosenversicherung (m/w/d)",
-   "company": "Kanton St.Gallen",
-   "location": "St Gallen, St Gallen, Switzerland",
+   "title": "Gebäudetechnikplaner Heizung (m/w/d)",
+   "company": "Rocken®",
+   "location": "Uznach, St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/fachspezialist-in-arbeitslosenversicherung-m-w-d-at-kanton-st-gallen-4504974094",
+   "url": "https://ch.linkedin.com/jobs/view/geb%C3%A4udetechnikplaner-heizung-m-w-d-at-rocken%C2%AE-4505205055",
    "posted": "2026-12-24",
    "salary": null,
    "via": null,
-   "description": "Als der fünftgrösste Kanton der Schweiz mit rund 6000 Mitarbeitenden setzen wir uns bei der Kantonsverwaltung für das Gemeinwohl der Gesellschaft ein. Mit einer beeindruckenden Vielfalt an Leistungen betrifft unserer Arbeit alle Bereiche des Lebens, sei es Bildung, Wirtschaft, Recht, Sicherheit, Natur, Gesundheit, Bau, Kultur und Finanzen. Mit unserer sinnstiftenden Arbeit hinterlassen wir täglich einen kleinen Fussabdruck, da diese für über eine halbe Millionen Menschen relevant ist. Als Verstärkung des Teams suchen wir per sofort oder nach Vereinbarung eine/n Ihre Aufgaben Klären der Anspruchsberechtigung der Versicherten Entscheiden über die Vermittlungsfähigkeit und Beurteilung der Arbeitsbemühungen von Versicherten Beurteilen der Zumutbarkeit einer Arbeitsstelle Einleiten von Abklärungen bei pflichtwidrigem Verhalten der Versicherten und verfügen von Sanktionen Abklären komplexer Sachverhalte und entscheiden bei Einsprachen Beraten von Versicherten, Mitarbeitenden der RAV und Arbeitgebenden Was Sie auszeichnet Grundausbildung als Kaufmann/-frau EFZ Berufserfahrung, vorzugsweise in der öffentlichen Verwaltung, nahe eines Rechtsdienstes oder in einer Anwaltskanzlei Erfahrung im Verfassen von Verfügungen Gute mündliche und schriftliche Ausdrucksweise Sehr gute PC-Anwenderkenntnisse (MS Office) Unsere Benefits Anspruchsvolle und interessante Tätigkeit Professionelle Einarbeitung in einem kompetenten Team Interessante Weiterbildungsmöglichkeiten Moderne Büroinfrastruktur in Gehdistanz zum Bahnhof Show more Show less Seniority level Not Applicable Employment type Full-time Industries Executive Offices Referrals increase your chances of interviewing at Kanton St.Gallen by 2x See who you know",
+   "description": "",
    "extra": {
-    "seniority": "Not Applicable",
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "ba9ad0ea740850c8",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/geb%C3%A4udetechnikplaner-heizung-m-w-d-at-rocken%C2%AE-4505205055"
+   },
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Technische*r Projektleiter*in (100%)",
+   "company": "Bartholet Ropeways AG",
+   "location": "Flums, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/technische-r-projektleiter-in-100%25-at-bartholet-ropeways-ag-4504991735",
+   "posted": "2026-12-24",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "7ddec35b49208e41",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/technische-r-projektleiter-in-100%25-at-bartholet-ropeways-ag-4504991735"
+   },
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Projektleiter Immobilienentwicklung 80-100% (m/w/d)",
+   "company": "Onyx Circle",
+   "location": "Winkeln, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-immobilienentwicklung-80-100%25-m-w-d-at-onyx-circle-4462802662",
+   "posted": "2026-12-24",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "79b9b420cf7c1dab",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-immobilienentwicklung-80-100%25-m-w-d-at-onyx-circle-4462802662"
+   },
+   "first_seen": "2026-12-25"
+  },
+  {
+   "title": "Baumanager (m/w/d)",
+   "company": "Rocken®",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/baumanager-m-w-d-at-rocken%C2%AE-4505219167",
+   "posted": "2026-12-24",
+   "salary": null,
+   "via": null,
+   "description": "Lohn - CHF115'000 - 120'000 Rolle Im Kundenauftrag suchen wir per sofort oder nach Vereinbarung eine erfahrene, verhandlungsstarke und verantwortungsbewusste Persönlichkeit für das eigenständige Baumanagement anspruchsvoller Neubau- und Umbauprojekte. In dieser vielseitigen Funktion begleiten Sie komplexe Hochbauvorhaben von der Planung über die Bauausführung bis zur erfolgreichen Inbetriebnahme und übernehmen die technische, organisatorische sowie wirtschaftliche Steuerung der Realisierungsprozesse. Als direkte Ansprechperson für Auftraggebende koordinieren Sie die Zusammenarbeit zwischen Architekt:innen, Fachplanenden und ausführenden Unternehmen und verantworten das Ausschreibungs- und Vergabewesen sowie die Kosten- und Terminüberwachung. Mit Ihrer langjährigen Bauleitungserfahrung, Ihrem ausgeprägten Durchsetzungsvermögen und Ihrer partnerschaftlichen Arbeitsweise gewährleisten Sie eine professionelle und qualitativ hochwertige Umsetzung anspruchsvoller Architekturprojekte. Verantwortung Eigenverantwortliches Baumanagement im Hochbau: Sie übernehmen die selbstständige technische, organisatorische und wirtschaftliche Betreuung anspruchsvoller Neubau- und Umbauprojekte von der Planung bis zur Inbetriebnahme. Übergeordnete Bauleitung und Realisierungssteuerung: Sie koordinieren sämtliche relevanten Bauprozesse, strukturieren die einzelnen Ausführungsschritte und gewährleisten eine effiziente sowie zielgerichtete Projektrealisierung. Ausschreibungsmanagement und Devisierung: Sie erstellen fundierte Leistungsverzeichnisse und Ausschreibungsunterlagen unter Berücksichtigung technischer, gestalterischer und wirtschaftlicher Projektanforderungen. Vergabewesen und Unternehmerverhandlungen: Sie analysieren eingehende Offerten, beurteilen angebotene Leistungen und führen zielgerichtete Verhandlungen zur wirtschaftlich und technisch überzeugenden Vergabe von Bauleistungen. Baukostenmanagement und Projektcontrolling: Sie überwachen die laufende Kostenentwicklung, beurteilen finanzielle Auswirkungen von Projektänderungen und initiieren geeignete Massnahmen zur Einhaltung vereinbarter Budgetvorgaben. Bauterminplanung und Meilensteinsteuerung: Sie entwickeln verbindliche Terminprogramme, koordinieren komplexe zeitliche Abhängigkeiten und überwachen die fristgerechte Erreichung definierter Projektziele. Baustellenorganisation und Gewerkeplanung: Sie organisieren die Einsätze ausführender Unternehmen und Handwerksbetriebe und gewährleisten eine effiziente sowie aufeinander abgestimmte Bauausführung. Bauherrenbetreuung und Auftraggeberkommunikation: Sie fungieren als direkte Ansprechperson für Auftraggebende, informieren transparent über den Projektfortschritt und unterstützen fundierte Entscheidungen während des gesamten Projektverlaufs. Interdisziplinäre Planungs- und Ausführungskoordination: Sie stimmen technische und organisatorische Anforderungen mit Architekt:innen, Fachplanenden und weiteren Projektbeteiligten ab und gewährleisten eine konstruktive Zusammenarbeit. Technische und architektonische Qualitätssicherung: Sie kontrollieren die fachgerechte Umsetzung der Bauleistungen und stellen die Einhaltung vereinbarter konstruktiver, gestalterischer und technischer Qualitätsanforderungen sicher. Bauprozessoptimierung und lösungsorientiertes Projektmanagement: Sie erkennen potenzielle Herausforderungen frühzeitig, entwickeln geeignete Massnahmen und fördern effiziente sowie wirtschaftlich überzeugende Bauabläufe. Abnahmemanagement und Inbetriebnahme: Sie koordinieren abschliessende Bauarbeiten, begleiten Bauabnahmen und überwachen die Bearbeitung offener Mängel und Pendenzen bis zur erfolgreichen Inbetriebnahme. Qualifikationen Abgeschlossene Ausbildung im Baugewerbe oder als Bauleiter:in beziehungsweise Architekt:in, verbunden mit fundierten bautechnischen, konstruktiven und projektbezogenen Fachkenntnissen. Langjährige Berufserfahrung in der Realisierung und selbstständigen Führung anspruchsvoller Neubau- und Umbauprojekte, ergänzt …",
+   "extra": {
+    "seniority": "Mid-Senior level",
     "employment_type": "Full-time",
     "applicants": "Be among the first 25 applicants"
    },
-   "id": "9ba2a1a4bfff6a32",
+   "id": "c91dbe52927116c2",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/fachspezialist-in-arbeitslosenversicherung-m-w-d-at-kanton-st-gallen-4504974094"
+    "linkedin": "https://ch.linkedin.com/jobs/view/baumanager-m-w-d-at-rocken%C2%AE-4505219167"
    },
-   "first_seen": "2026-12-24"
+   "first_seen": "2026-12-25"
   },
   {
-   "title": "Talent Acquisition Manager, Open Programmes ES HSG (m/w/d)",
-   "company": "Universität St.Gallen (HSG)",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/talent-acquisition-manager-open-programmes-es-hsg-m-w-d-at-universit%C3%A4t-st-gallen-hsg-4500438420",
+   "title": "Leitung sozialer Dienst (m/w/D)",
+   "company": "Pflegezentrum Hegau GmbH",
+   "location": "Singen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/leitung-sozialer-dienst-m-w-d-at-pflegezentrum-hegau-gmbh-4504203949",
    "posted": "2026-12-24",
    "salary": null,
    "via": null,
@@ -799,188 +605,40 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "3e5c082a44ec461d",
+   "id": "5c8c870f167e717e",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/talent-acquisition-manager-open-programmes-es-hsg-m-w-d-at-universit%C3%A4t-st-gallen-hsg-4500438420"
+    "linkedin": "https://de.linkedin.com/jobs/view/leitung-sozialer-dienst-m-w-d-at-pflegezentrum-hegau-gmbh-4504203949"
    },
-   "first_seen": "2026-12-24"
+   "first_seen": "2026-12-25"
   },
   {
-   "title": "Berater/in für arbeitsmarktliche Massnahmen (m/w/d)",
-   "company": "Kanton St.Gallen",
-   "location": "Wil, St Gallen, Switzerland",
+   "title": "<em>HR</em> <em>Fachfrau</em>/-mann",
+   "company": "thurmed AG",
+   "location": "8596 Münsterlingen",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/berater-in-f%C3%BCr-arbeitsmarktliche-massnahmen-m-w-d-at-kanton-st-gallen-4504963554",
+   "url": "https://rekrutierung.stgag.ch/Vacancies/3974/Description/1?lang=ger",
    "posted": "2026-12-24",
    "salary": null,
    "via": null,
-   "description": "Als der fünftgrösste Kanton der Schweiz mit rund 6000 Mitarbeitenden setzen wir uns bei der Kantonsverwaltung für das Gemeinwohl der Gesellschaft ein. Mit einer beeindruckenden Vielfalt an Leistungen betrifft unserer Arbeit alle Bereiche des Lebens, sei es Bildung, Wirtschaft, Recht, Sicherheit, Natur, Gesundheit, Bau, Kultur und Finanzen. Mit unserer sinnstiftenden Arbeit hinterlassen wir täglich einen kleinen Fussabdruck, da diese für über eine halbe Millionen Menschen relevant ist. Wir suchen per 1. März 2027 oder nach Vereinbarung eine/n Ihre Aufgaben Informieren und Beraten der Stellensuchenden und Arbeitgebern über die Möglichkeiten und Voraussetzungen der verschiedenen arbeitsmarktlichen Massnahmen Organisieren von Einsatz- und Praktikumsplätzen in enger Zusammenarbeit mit den Personalberatenden, Bildungsinstituten, Arbeitgebern und Stellensuchenden Beurteilen von Gesuchen sowie Verfassen von Verfügungen Verantwortlich für die Abwicklung der Beschäftigungsangebote, Praktika und Einarbeitungszuschüsse Was Sie auszeichnet Kaufmännische Grundausbildung oder gleichwertige Ausbildung Berufserfahrung, vorzugsweise aus dem Personal-/Sozialversicherungsbereich oder Kurswesen Exakte Arbeitsweise und Freude am Kundenkontakt Dienstleistungsorientierte Denk- und Handlungsweise Sehr gute Anwenderkenntnisse der heutigen ICT-Tools Hervorragender mündlicher und schriftlicher Ausdruck Unsere Benefits Hohe Selbstständigkeit und Eigenverantwortung Verschiedene Arbeitszeitmodelle und Möglichkeit von Homeoffice Rahmenbedingungen für eine ausgewogene Work-Life-Balance Moderne Infrastruktur Arbeitsplatz in Gehdistanz zum Bahnhof Show more Show less Seniority level Not Applicable Employment type Part-time Industries Executive Offices Referrals increase your chances of interviewing at Kanton St.Gallen by 2x See who you know",
+   "description": "Für unser <em>HR</em> Service Center Team suchen wir per sofort oder nach Vereinbarung eine/n\n# <em>HR</em> <em>Fachfrau</em>/-mann #\n### 100% ###\n## Sie übernehmen ##\n *  Personaladministration entlang des gesamten Mitarbeitenden-Lebenszyklus für den eigenen Zuständigkeitsbereich\n *  Beratung und Unterstützung von Mitarbeitenden",
    "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Part-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "2cc7f32ee4926487",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/berater-in-f%C3%BCr-arbeitsmarktliche-massnahmen-m-w-d-at-kanton-st-gallen-4504963554"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Fachspezialist:in Zulassung und Anrechnung (m/w/d)",
-   "company": "Universität St.Gallen (HSG)",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/fachspezialist-in-zulassung-und-anrechnung-m-w-d-at-universit%C3%A4t-st-gallen-hsg-4499851970",
-   "posted": "2026-12-24",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "995c483498040821",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/fachspezialist-in-zulassung-und-anrechnung-m-w-d-at-universit%C3%A4t-st-gallen-hsg-4499851970"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Mitarbeiter/in Administration Berufsakademie und Grundbildung",
-   "company": "Kanton St.Gallen",
-   "location": "Wattwil, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-administration-berufsakademie-und-grundbildung-at-kanton-st-gallen-4504974091",
-   "posted": "2026-12-24",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "d4ad131e2e9dc174",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-administration-berufsakademie-und-grundbildung-at-kanton-st-gallen-4504974091"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Leiter/in RAV St.Gallen (m/w/d)",
-   "company": "Kanton St.Gallen",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/leiter-in-rav-st-gallen-m-w-d-at-kanton-st-gallen-4504967435",
-   "posted": "2026-12-24",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "e4f55218e782e695",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/leiter-in-rav-st-gallen-m-w-d-at-kanton-st-gallen-4504967435"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Unterhaltsreiniger (m/w/d) 10-50% - ID: 15744",
-   "company": "Dussmann Service AG",
-   "location": "9245 Oberbüren",
-   "country": "CH",
-   "url": "https://www.job-room.ch/job-search/370de4fe-3304-45dc-b794-aaf077a83367",
-   "posted": "2026-12-24",
-   "salary": null,
-   "via": null,
-   "description": "Wir stehen für <em>Chancengleichheit</em>, die Verhinderung jeglicher Form von Diskriminierung sowie die Förderung einer Kultur der Wertschätzung von Vielfalt. Werde jetzt Teil der Dussmannschaft.",
-   "extra": {
-    "canton": "SG",
-    "query": "Chancengleichheit",
-    "workload": "10-50 %",
-    "permanent": true,
-    "jobroom_id": "370de4fe-3304-45dc-b794-aaf077a83367"
-   },
-   "id": "5a874d9adf0c569e",
-   "sources": [
-    "jobroom"
-   ],
-   "links": {
-    "jobroom": "https://www.job-room.ch/job-search/370de4fe-3304-45dc-b794-aaf077a83367"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Gebäudetechnikplaner Fachrichtung Sanitär",
-   "company": "Work4You AG",
-   "location": "8400 Winterthur",
-   "country": "CH",
-   "url": "https://www.more-jobs.ch/emploi/gebaudetechnikplaner-fachrichtung-sanitar-608518.html?utm_source=job-room.ch&utm_medium=job-board&utm_campaign=jobroom-publication&utm_content=morejobs_db-608518",
-   "posted": "2026-12-23",
-   "salary": null,
-   "via": null,
-   "description": "Koordination und Abstimmung mit verschiedenen Fachbereichen der Gebäudetechnik\n- Erfolgreicher Lehrabschluss als Gebäudetechnikplaner/in Fachrichtung Sanitär\n- Gute Kenntnisse in CAD-Anwendungen (Erfahrung mit 2D- und 3D-Lösungen von Vorteil)\n- Interesse an allen Fachbereichen der Gebäudetechnik und der <em>Projektkoordination</em>",
-   "extra": {
-    "canton": "ZH",
-    "query": "Projektkoordination",
+    "canton": "TG",
+    "query": "HR Fachfrau",
     "workload": "100-100 %",
-    "permanent": false,
-    "jobroom_id": "4b5a1e56-b6f6-4f78-bde5-ffcb63e6e6e5"
-   },
-   "id": "eb38326d8249bd9d",
-   "sources": [
-    "jobroom"
-   ],
-   "links": {
-    "jobroom": "https://www.more-jobs.ch/emploi/gebaudetechnikplaner-fachrichtung-sanitar-608518.html?utm_source=job-room.ch&utm_medium=job-board&utm_campaign=jobroom-publication&utm_content=morejobs_db-608518"
-   },
-   "first_seen": "2026-12-24"
-  },
-  {
-   "title": "Senior Projektleiterin / Projektleiter ICT 80-100%",
-   "company": "Kanton Aargau",
-   "location": "9470 Buchs",
-   "country": "CH",
-   "url": "https://ictjobs.ch/projektleitung-agilitaet/senior-projektleiterin-projektleiter-ict-80-100/",
-   "posted": "2026-12-23",
-   "salary": null,
-   "via": null,
-   "description": "Steuern von Projektteams und Lieferanten; Koordination und Durchführung von <em>Evaluationen</em> und öffentlichen Beschaffungsvorhaben.",
-   "extra": {
-    "canton": "SG",
-    "query": "Evaluation",
-    "workload": "80-100 %",
     "permanent": true,
-    "jobroom_id": "12d524f4-d004-4ed6-bdcb-f7ca5e374e1e"
+    "jobroom_id": "c2f4dad9-ebd7-4b5f-8c80-a97d52df24b9"
    },
-   "id": "12c77c781906ca72",
+   "id": "90d35a46194dcd9a",
    "sources": [
     "jobroom"
    ],
    "links": {
-    "jobroom": "https://ictjobs.ch/projektleitung-agilitaet/senior-projektleiterin-projektleiter-ict-80-100/"
+    "jobroom": "https://rekrutierung.stgag.ch/Vacancies/3974/Description/1?lang=ger"
    },
-   "first_seen": "2026-12-24"
+   "first_seen": "2026-12-25"
   }
  ]
 }
