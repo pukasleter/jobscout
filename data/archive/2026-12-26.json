@@ -1,0 +1,378 @@
+{
+ "generated_at": "2026-12-26T07:24:55+00:00",
+ "stats": {
+  "raw_per_source": {
+   "arbeitsagentur": 222,
+   "google_jobs": "deaktiviert",
+   "linkedin": 152,
+   "jobroom": 28
+  },
+  "excluded": 276,
+  "unique": 109,
+  "new": 15,
+  "carried_over": 0
+ },
+ "errors": {},
+ "jobs": [
+  {
+   "title": "Technical Business Development Manager Contact Elements | BAUMANN Group",
+   "company": "BAUMANN Group",
+   "location": "Eschenbach, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/technical-business-development-manager-contact-elements-baumann-group-at-baumann-group-4499795976",
+   "posted": "2026-12-26",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "055092deddee4bfd",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/technical-business-development-manager-contact-elements-baumann-group-at-baumann-group-4499795976"
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "title": "DH-Studium BWL Personalmanagement (m/w/d)",
+   "company": "Hügli Nahrungsmittel GmbH",
+   "location": "Radolfzell, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/dh-studium-bwl-personalmanagement-m-w-d-at-h%C3%BCgli-nahrungsmittel-gmbh-4465065253",
+   "posted": "2026-12-25",
+   "salary": null,
+   "via": null,
+   "description": "Werde Teil der Bell Food Group und gestalte mit uns die Zukunft der Ernährung! 🚀 Als führendes Unternehmen der Lebensmittelbranche verbinden wir Tradition mit Innovation und schaffen hochwertige Produkte, die Millionen Menschen begeistern. Bringe deine Leidenschaft, Kreativität und dein Talent ein – spannende Karrierechancen warten auf dich! Du möchtest ein Studium mit dem Bachelor abschließen und dabei BWL- und HR-Theorie aus dem Hörsaal direkt in die Praxis umsetzen können? Dann ist das DH-Studium BWL Personalmanagement genau richtig für dich! Deine Aufgaben: Du wirst während des Studiums in der HR-Abteilung alle relevanten Prozesse kennen lernen und im operativen Tagesgeschäft mitwirken in der Rekrutierung und im Personalmarketing unterstützen unser Ausbildungskonzept kennenlernen und mitgestalten die Personalentwicklung begleiten im Controlling und der Entgeltabrechnung unterstützen Einblicke in unsere Auftragsplanung sowie unsere Produktionsprozesse in der Produktion erhalten das erworbene Praxiswissen in Theoriephasen an der Dualen Hochschule vertiefen Weiterführende Informationen zum Studiengang findest du hier. Studienbeginn ist der 1. Oktober 2027 - vor Studienbeginn leistest du ein bezahltes einmonatiges Vorpraktikum bei Hügli ab und schnupperst so schon einmal Hügli-Luft organisierter Ablauf des Studiums durch einen strukturierten Ausbildungsplan über alle relevanten Abteilungen Theoriephasen an der Hochschule wechseln alle 3 Monate mit Praxisphasen in unserem Unternehmen zuständige Hochschule ist die Duale Hochschule Baden-Württemberg / Lörrach das Studium dauert 3 Jahre Abschluss als „Bachelor of Arts\" (B.A.) Das bringst du mit: Du besitzt zum Studienbeginn die allgemeine oder fachgebundene Hochschulreife mit guten Noten in den Kernfächern Du bist interessiert an betriebswirtschaftlichen Zusammenhängen und Personalarbeit Du hast Freude an Mathematik und fundierte Englischkenntnisse Du zeigst ein hohes Engagement, Eigeninitiative, Ausdauer sowie Selbstständigkeit Du bist belastbar, analytisch und flexibel Du überzeugst durch ein angenehmes Auftreten und Teamfähigkeit Das erwartet dich bei uns: Work-Life-Balance Mehr als 30 Tage frei im Jahr und durch flexibles Arbeiten an 4,5 Tagen die Woche ist ein früher Start ins Wochenende möglich. Mobilität Mit unserem Fahrkostenzuschuss, der guten Anbindung an den ÖPNV sowie ausreichend Parkplätzen für Auto und Fahrrad sind unsere Mitarbeitenden mobil. Berufliche Weiterentwicklungsmöglichkeiten Highlight ist unser Auslandsaufenthalt, außerdem erwarten dich regelmäßige Treffen mit Kurzschulungen, eigenständige Projekte und eine Übernahmegarantie (mind. 6 Monate) . Gesundheit Mit HANSEFIT können alle Mitarbeitenden Angebote für Sport-, Freizeit- & Wellnessangebote in ganz Deutschland nutzen. Zusätzlich bietet unser JobRad die Möglichkeit, umweltfreundlich und fit mobil zu bleiben Firmenevents Vielseitige Firmenevents sorgen für eine tolle Gemeinschaft und eine familiäre Arbeitsatmosphäre. Faire Löhne und Sozialleistungen Auch unsere Auszubildenden profitieren von Urlaubsgeld, Jahressondervergütung und betrieblicher Altersvorsorge. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Food and Beverage Manufacturing Referrals increase your chances of interviewing at Hügli Nahrungsmittel GmbH by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "6a558edfceb4ee06",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/dh-studium-bwl-personalmanagement-m-w-d-at-h%C3%BCgli-nahrungsmittel-gmbh-4465065253"
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "title": "Fachspezialist Instandhaltungsoptimierung - Lean & KVP (a) 100%",
+   "company": "Geberit Schweiz",
+   "location": "Rapperswil-Jona, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/fachspezialist-instandhaltungsoptimierung-lean-kvp-a-100%25-at-geberit-schweiz-4495746645",
+   "posted": "2026-12-25",
+   "salary": null,
+   "via": null,
+   "description": "HAUPTAUFGABEN In deiner Funktion bist du verantwortlich die Prinzipien des Lean Managements (GPS) in den Bereich der Instandhaltung zu integrieren, um die Effizienz, Verfügbarkeit und Zuverlässigkeit von Anlagen und Maschinen zu maximieren. GPS steht bei Geberit für das Geberit Produktionssystem. Es basiert auf den Prinzipien des Lean Managements und umfasst unter anderem kontinuierliche Verbesserung (KVP), standardisierte Prozesse sowie die Vermeidung von Verschwendung. Dies beinhaltet insbesondere folgende Tätigkeiten: Umsetzung von Lean-Prinzipien (5S, KVP, etc.) in der Instandhaltung zur Reduzierung von Verschwendung und Steigerung der Effizienz Entwicklung und Implementierung präventiver Instandhaltungsstrategien unter Berücksichtigung der GPS-Standards Auswertung von Anlagendaten via SCADA zur Identifikation von Schwachstellen sowie Einleitung der notwendigen Verbesserungsmassnahmen und Wartungsschritte Vertretung der Standpunkte der Instandhaltung in Projekten der Produktion Erstellung, Überprüfung und Einführung von Wartungschecklisten und -plänen Durchführung von Ursachenanalysen bei Anlagenstörungen und Entwicklung nachhaltiger Lösungen PROFIL Du bringst einen technischen Berufsabschluss (z.B. Automatiker) mit. Eine weiterführende Ausbildung im technischen Bereich ist von Vorteil. Zudem zeichnen dich folgende Eigenschaften und Fähigkeiten aus: Fundiertes Wissen über Instandhaltungsprozesse, Anlagentechnik und präventive Wartungsmethoden Stärken in Datenanalyse, Problemlösung und strukturiertem Vorgehen Fundierte Fachkenntnisse der Fertigungs- und Produktionsprozesse Versierter Umgang mit MS-Office Programmen sowie gute SAP-Verarbeitungskenntnisse Selbständiges Arbeiten und ein hohes Mass an Eigenverantwortung Teamgeist, Zuverlässigkeit und Leistungswille Hohe Einsatzbereitschaft und Entscheidungsfreudigkeit ERGÄNZENDE HINWEISE Für diese Position berücksichtigen wir ausschliesslich Direktbewerbungen. WIR BIETEN Unternehmenskultur: Basierend auf unserem Kompass Entlohnung: Marktgerechter Lohn, Bonus und Aktienprogramm sowie attraktive Lohnnebenleistungen (REKA-Pay, Mobilitätsbeitrag und vieles mehr) Arbeitszeiten: 40h Arbeitswoche und mind. 5 Ferienwochen pro Kalenderjahr Förderung: Individuelle Unterstützung bei Weiterbildungen Verpflegung: Abwechslungsreiche, vergünstigte Verpflegung im hochwertigen Personalrestaurant in Jona Und vieles mehr: Erfahre hier alles über unsere Benefits BEWERBUNG & KONTAKT Teilst du unsere Werte und fühlst du dich in einem kollegialen sowie bodenständigen Umfeld wohl? Dann freuen wir uns auf deine Bewerbung! KONTAKT Isabelle Rotzler Talent Recruiter Geberit Produktions AG CH-8645 Jona +41 55 221 61 49 Show more Show less Seniority level Not Applicable Employment type Full-time Industries Construction Referrals increase your chances of interviewing at Geberit Schweiz by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "1c0cac89fa2f827a",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/fachspezialist-instandhaltungsoptimierung-lean-kvp-a-100%25-at-geberit-schweiz-4495746645"
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "title": "Key-User:in und Koordinator:in Customer Service Weiterbildung 80–100 %",
+   "company": "Equal.Jobs",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/key-user-in-und-koordinator-in-customer-service-weiterbildung-80%E2%80%93100-%25-at-equal-jobs-4506348265",
+   "posted": "2026-12-25",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "c2778dfff7349d48",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/key-user-in-und-koordinator-in-customer-service-weiterbildung-80%E2%80%93100-%25-at-equal-jobs-4506348265"
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "title": "Wissenschaftliche:r Assistent:in Internationales 50 %",
+   "company": "Equal.Jobs",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/wissenschaftliche-r-assistent-in-internationales-50-%25-at-equal-jobs-4506348267",
+   "posted": "2026-12-25",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "02f4e8bf8c90f48c",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/wissenschaftliche-r-assistent-in-internationales-50-%25-at-equal-jobs-4506348267"
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "title": "EHS- und Manufacturing Excellence Manager (m/w/d)",
+   "company": "Constellium",
+   "location": "Bodenseekreis, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/ehs-und-manufacturing-excellence-manager-m-w-d-at-constellium-4498192271",
+   "posted": "2026-12-25",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "5bced1a5bd89e386",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/ehs-und-manufacturing-excellence-manager-m-w-d-at-constellium-4498192271"
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "title": "Service Provider Manager Customer Service (all genders)",
+   "company": "HolidayCheck",
+   "location": "Bottighofen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/service-provider-manager-customer-service-all-genders-at-holidaycheck-4490311610",
+   "posted": "2026-12-25",
+   "salary": null,
+   "via": null,
+   "description": "Real people. Real data. Better holidays. Bei HolidayCheck arbeiten wir gemeinsam daran, Urlaub besser zu machen. Technologie eröffnet uns neue Möglichkeiten, unsere Ideen machen etwas daraus. Bei uns hast Du den Freiraum, etwas zu bewegen und dabei über Dich hinauszuwachsen. Wenn Reisende Fragen haben oder Hilfe brauchen, unterstützen unsere externen Call-Center-Dienstleister im Customer Service. Als Vendor Manager sorgst Du dafür, dass diese Zusammenarbeit reibungslos läuft und die Servicequalität durchgehend hoch bleibt. Du steuerst unsere Dienstleister und entwickelst die Partnerschaften langfristig weiter. Dabei bist Du die zentrale Verbindung zwischen ihnen und unserem Customer Service. Das erwartet Dich Steuere unsere externen Call-Center-Dienstleister und entwickle die Zusammenarbeit langfristig weiter Behalte KPIs und SLAs im Blick, erkenne Abweichungen früh und leite gemeinsam mit den Dienstleistern passende Maßnahmen ein Finde Optimierungspotenziale in Prozessen und Abläufen und setze sie gemeinsam mit den Dienstleistern und unseren internen Teams um Sorge als zentrale Schnittstelle zwischen unserem Customer Service und den Dienstleistern für transparenten Austausch und klare Erwartungen Löse Herausforderungen und Konflikte lösungsorientiert und bringe unterschiedliche Perspektiven und Interessen zusammen Baue Reporting und Monitoring auf und leite daraus konkrete Handlungsempfehlungen für eine bessere Servicequalität ab Das bringst Du mit Erfahrung im klassischen Customer Service oder Call Center Management, idealerweise in der Steuerung externer Dienstleister Sicherer Umgang mit KPIs, SLAs und Reportings, um Performance einzuordnen und Maßnahmen abzuleiten Die Fähigkeit, unterschiedliche Interessen zusammenzubringen, und Freude am Aufbau vertrauensvoller Beziehungen Analytisches Denken und ein gutes Gespür dafür, Zusammenhänge zu erkennen Eine proaktive, pragmatische Arbeitsweise, mit der Du Lösungen konsequent vorantreibst Sehr gute Deutsch- und Englischkenntnisse für den Austausch mit unseren Dienstleistern und internen Teams Unser „All-Inclusive-Package” für Dich Flexibilität & Vertrauen Hybrides Arbeiten mit zwei Büro-Tagen pro Woche für echten Teamspirit und Austausch 20 Tage Workation innerhalb der EU – arbeite, wo andere Urlaub machen Flexible Arbeitszeiten für Deinen individuellen Rhythmus Entwicklung & Kultur Vielfältige Lern- und Trainingsangebote für Deine persönliche Weiterentwicklung Internationale Unternehmenskultur mit über 30 Nationalitäten #TeamHolidayCheck – weil Zusammenhalt bei uns großgeschrieben wird Extras & Wertschätzung Jubiläumsboni, Corporate Benefits & individuelle Hardwareauswahl Zuschüsse für Deine Gesundheit, Fitness & Kinderbetreuung Gesunde & leckere Mahlzeiten im Office – frisch und mit Liebe gemacht Bist Du bereit, Dich dem HolidayCheck-Abenteuer anzuschließen? Dann schnapp Dir Deinen Koffer voller Talente und schicke uns Deine Bewerbung! About Us Let’s make holidays better – together! HolidayCheck is one of Europe’s leading digital companies for holidaymakers. We bring together under one roof the hotel review and travel booking portal HolidayCheck, the tour operator HolidayCheck Reisen, and our rental car platform. Our vision? Make holidays better! Our culture? Colorful, international, and diverse! Here, people with a wide range of skills and personalities come together to create an inspiring environment – full of ideas, learning opportunities, and team spirit. Sounds like you? Then join our team! Show more Show less Seniority level Not Applicable Employment type Full-time Industries Travel Arrangements Referrals increase your chances of interviewing at HolidayCheck by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "58 applicants"
+   },
+   "id": "50ae52d56127e46f",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/service-provider-manager-customer-service-all-genders-at-holidaycheck-4490311610"
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "title": "Projektleiter:in Bauausführung & örtliche Bauleitung (60–100%) (m/w/d)",
+   "company": "Rocken®",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-in-bauausf%C3%BChrung-%C3%B6rtliche-bauleitung-60%E2%80%93100%25-m-w-d-at-rocken%C2%AE-4505234980",
+   "posted": "2026-12-25",
+   "salary": null,
+   "via": null,
+   "description": "Rolle Du übernimmst gerne Verantwortung, denkst voraus und möchtest Bauprojekte aktiv mitgestalten? Als Bauleiter:in begleitest du Projekte über sämtliche Ausführungsphasen und bist die zentrale Ansprechperson für die Koordination und Qualität auf der Baustelle. Dabei verbindest du bautechnisches Fachwissen mit organisatorischem Geschick und einer strukturierten Arbeitsweise. Verantwortung NPK-Leistungsverzeichnisse gemäss BKP und e-BKP-H erstellen und aufbereiten Aussagekräftige Baubeschriebe inklusive möglicher Projektoptionen ausarbeiten Die gesamte örtliche Bauleitung von der ersten Begehung bis zur Übergabe verantworten Bauabläufe koordinieren und die Ausführung vor Ort überwachen Qualitätskontrollen durchführen und die Einhaltung der baulichen Vorgaben sicherstellen Die Zusammenarbeit zwischen Bauherrschaft, Architektur, Fachplanung und Behörden koordinieren Als kompetente Ansprechperson für die verschiedenen Projektbeteiligten auftreten Qualifikationen Abgeschlossene Berufsausbildung oder Weiterbildung im Bauwesen Weiterbildung als Techniker:in oder Bauleiter:in Analytische und strukturierte Denkweise sowie eine sorgfältige Arbeitsweise Erfahrung mit Messerli oder einer vergleichbaren Bauadministrationssoftware Interesse an digitalen Arbeitsprozessen Ausgeprägte Kommunikationsfähigkeit und Freude an der Zusammenarbeit im Team Sehr gute Deutschkenntnisse in Wort und Schrift Benefits Interessante und abwechslungsreiche Tätigkeiten/Projekte Attraktive Weiterbildungs- und Entwicklungsmöglichkeiten Eingespieltes und dynamisches Team Markt- und leistungsgerechte Löhne ROCKEN Jobs https://rocken.jobs Profil Erstellen https://rocken.jobs/application/profil-erstellen/ new Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Construction Referrals increase your chances of interviewing at Rocken® by 2x See who you know",
+   "extra": {
+    "seniority": "Mid-Senior level",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "5b23a00a84ab7f26",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-in-bauausf%C3%BChrung-%C3%B6rtliche-bauleitung-60%E2%80%93100%25-m-w-d-at-rocken%C2%AE-4505234980"
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "title": "QMS & EHS Representative (m/f/d)",
+   "company": "Variosystems",
+   "location": "Steinach, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/qms-ehs-representative-m-f-d-at-variosystems-4498209219",
+   "posted": "2026-12-25",
+   "salary": null,
+   "via": null,
+   "description": "Unternehmensbeschreibung Variosystems entwickelt und fertigt elektronische Lösungen für Branchen, in denen Zuverlässigkeit entscheidend ist – darunter Medtech & Life Science, Industrie & Automation, Aerospace & Defence sowie Smart Infrastructure & Environment. Als langfristiger Partner von Innovatoren und Marktführern begleiten wir unsere Kunden entlang der gesamten Wertschöpfungskette: von der Idee und Entwicklung über validierte Baugruppen bis hin zur globalen Produktion. In unserem weltweiten Netzwerk arbeiten mehr als 2.800 Mitarbeitende gemeinsam daran, Ideen in zuverlässige elektronische Systeme zu überführen. Stellenbeschreibung Zentrale Ansprechperson am Standort für Themen rund um Umwelt, Gesundheit und Arbeitssicherheit sowie Unterstützung der lokalen QMS-Aktivitäten Beratung und Unterstützung von Management, Führungskräften und Mitarbeitenden bezüglich EHS-Anforderungen, Risikoprävention und gesetzlicher Compliance Pflege und kontinuierliche Verbesserung von EHS-Prozessen und Initiativen gemäss gesetzlichen, unternehmensinternen sowie ISO 14001- und ISO 45001-Anforderungen Durchführung von Risikobeurteilungen, Gefährdungsanalysen, Arbeitsplatzinspektionen und Umweltbewertungen sowie Umsetzung entsprechender Verbesserungsmassnahmen Untersuchung von Unfällen, Beinaheunfällen, unsicheren Zuständen und Umweltvorfällen inklusive Ursachenanalyse und Nachverfolgung von Massnahmen Planung und Koordination von EHS-Schulungen, Einführungen neuer Mitarbeitender, Sensibilisierungskampagnen, Notfallübungen und Sicherheitskommunikation Pflege und Weiterentwicklung der Sicherheitsorganisation inklusive Sicherstellung der EKAS- und ASA-Konformität Durchführung interner Audits sowie Unterstützung bei Zertifizierungs-, Kunden- und Behördenaudits im Bereich EHS und Managementsysteme Unterstützung von Management Reviews durch KPI-Reporting, Leistungsanalysen und Nachverfolgung von Verbesserungsmassnahmen Mitarbeit bei CAPA-Prozessen, Untersuchungen von Nichtkonformitäten, Risikomanagementaktivitäten sowie kontinuierlichen Verbesserungsinitiativen Schrittweise Übernahme zusätzlicher Verantwortung für das lokale integrierte Managementsystem einschliesslich der Unterstützung von Compliance-Aktivitäten nach ISO 9001, ISO 13485 und EN 9100 Förderung einer Kultur der Sicherheit, Qualität, Eigenverantwortung und kontinuierlichen Verbesserung im gesamten Unternehmen Qualifikationen Abgeschlossene technische Ausbildung, idealerweise ergänzt durch eine Weiterbildung in Arbeitssicherheit, Umweltmanagement oder Qualitätsmanagement Ausbildung als Sicherheitsbeauftragte/r (SiBe) 2-3 Jahre Berufserfahrung im Bereich EHS, Qualitätsmanagement oder integrierte Managementsysteme in einem Produktionsumfeld Sehr gute Kenntnisse der Normen ISO 14001 und ISO 45001; Kenntnisse von ISO 9001, ISO 13485 und EN 9100 sind von Vorteil Ausbildung als interne/r Auditor/in von Vorteil Erfahrung mit Risikoanalysen, Audits, Unfalluntersuchungen, CAPA-Prozessen und kontinuierlicher Verbesserung Ausgeprägte Kommunikations-, Schulungs- und Stakeholder-Management-Fähigkeiten Analytische Denkweise sowie eine strukturierte und lösungsorientierte Arbeitsweise Gute SAP- und Microsoft-Office-Kenntnisse Sehr gute Deutsch- und Englischkenntnisse in Wort und Schrift Bereitschaft zu Reisen innerhalb der Schweiz (ca. 20-30 %) sowie vereinzelt innerhalb Europas zur Unterstützung standortübergreifender Qualitäts- und EHS-Initiativen Zusätzliche Informationen Eine anspruchsvolle Tätigkeit in einem global tätigen, dynamischen Elektronikunternehmen Zusammenarbeit in einem passionierten und kollegialen Team Ein umfangreiches Weiterbildungsangebot und Entwicklungsmöglichkeiten Betriebliches Gesundheitsmanagement mit verschiedenen Benefits Einen Arbeitsort in unmittelbarer Nähe zur Stadt St. Gallen und zum Bodensee Show more Show less Seniority level Associate Employment type Full-time Industries Electrical Equipment Manufacturing Referrals increase your chances of interviewing at …",
+   "extra": {
+    "seniority": "Associate",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "98fca6298862cfd7",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/qms-ehs-representative-m-f-d-at-variosystems-4498209219"
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "title": "Manager Logistics and Foreign Trade (m/f/d)",
+   "company": "Variosystems",
+   "location": "Steinach, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/manager-logistics-and-foreign-trade-m-f-d-at-variosystems-4498218009",
+   "posted": "2026-12-25",
+   "salary": null,
+   "via": null,
+   "description": "Unternehmensbeschreibung Variosystems entwickelt und fertigt elektronische Lösungen für Branchen, in denen Zuverlässigkeit entscheidend ist – darunter Medtech & Life Science, Industrie & Automation, Aerospace & Defence sowie Smart Infrastructure & Environment. Als langfristiger Partner von Innovatoren und Marktführern begleiten wir unsere Kunden entlang der gesamten Wertschöpfungskette: von der Idee und Entwicklung über validierte Baugruppen bis hin zur globalen Produktion. In unserem weltweiten Netzwerk arbeiten mehr als 2.800 Mitarbeitende gemeinsam daran, Ideen in zuverlässige elektronische Systeme zu überführen. Stellenbeschreibung Sicherstellung einer konformen, effizienten und kostenoptimierten globalen Transport-, Zoll- und Exportkontrollabwicklung inkl. Strategie und Prozessstandardisierung Steuerung von Carriern, Spediteuren und Logistikdienstleistern, Verhandlung von Frachtraten und Gestaltung zuverlässiger, kosteneffizienter Transportkonzepte Festlegung der Zollstrategie und Verantwortung für Zolltarifierung, Ursprungs- und Präferenzursprungsregeln, Zollverfahren und Zollaudits Einhaltung von Exportkontroll-, Sanktions- und Embargovorschriften zur Minimierung regulatorischer Risiken Verantwortung für die SAP-Stammdaten-Governance und weltweit einheitliche Logistik- und Aussenhandelsprozesse Optimierung der Logistik- und Frachtkosten sowie Leitung der Prozessexzellenz in allen internationalen Logistik- und Aussenhandelsaktivitäten Sicherheitsverantwortliche/r für den Status «Bekannter Versender» Erstellung und Abwicklung von Gefahrgut- (DGR) und Batteriesendungen Dokumentation sowie Schulung von Mitarbeitenden Leitung logistikrelevanter Projekte und Optimierungsinitiativen Unterstützung der operativen Logistik und Zollabfertigung Zusammenarbeit mit Customer Success Management, Customer Buyers, Warehouse (Logistics & Transport Specialist), Procurement, Logistikpartnern, Spediteuren, Kunden, Behörden und Region Head Qualifikationen Abgeschlossene Ausbildung oder Studium in Logistik, Supply Chain, Spedition, Import/Export oder Aussenhandel mit entsprechender Weiterbildung Mehrjährige Erfahrung in internationaler Logistik und Aussenhandel, idealerweise im Industrie- oder Elektronikumfeld Fundierte Kenntnisse der Transport-, Zoll-, Exportkontroll- und Trade-Compliance-Vorschriften Fundierte ERP-Kenntnisse, insbesondere SAP (inkl. Stammdaten), und Erfahrung im Vertragsmanagement Strategisches Denken, Kundenorientierung, Kommunikations-, Präsentations- und Verhandlungsstärke sowie Konfliktfähigkeit Sehr gute Deutsch- und gute Englischkenntnisse in Wort und Schrift Zusätzliche Informationen Flache Hierarchien, direkte Kommunikation sowie eine Unternehmenskultur geprägt von Integrität, Mut und Verantwortungsbewusstsein Ein dynamisches Arbeitsumfeld, in dem Entscheidungen effizient getroffen werden und Momentum nicht durch lange Freigabeprozesse verloren geht Zusammenarbeit mit Kolleginnen, Kollegen und Kunden aus unterschiedlichen Ländern, Branchen und Perspektiven Ein Arbeitsumfeld geprägt von Technologie, Neugier und kontinuierlicher Verbesserung. Anspruchsvolle Herausforderungen mit Skalierung, fachlicher Tiefe und genügend Komplexität, um kontinuierliches Lernen zu fördern Flexibles Arbeitszeitmodell Show more Show less Seniority level Executive Employment type Full-time Industries Electrical Equipment Manufacturing Referrals increase your chances of interviewing at Variosystems by 2x See who you know",
+   "extra": {
+    "seniority": "Executive",
+    "employment_type": "Full-time",
+    "applicants": "30 applicants"
+   },
+   "id": "a688dd39b4f4470b",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/manager-logistics-and-foreign-trade-m-f-d-at-variosystems-4498218009"
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "title": "Chemical Specialist Launch Team",
+   "company": "Ball Corporation",
+   "location": "Widnau, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/chemical-specialist-launch-team-at-ball-corporation-4445326419",
+   "posted": "2026-12-25",
+   "salary": null,
+   "via": null,
+   "description": "Further your career at Ball, a world leader in manufacturing sustainable aluminium packaging. Achieve extraordinary things when you join our team, and make a difference in your professional development, the community, and around the globe! Ball is thrilled to receive Newsweek's 2023 Top 100 Global Most Loved Workplace award! As a sustainable product leader, we have over 16,000 global team members. From endlessly recyclable aluminum cans, and cups, to aerosol bottles, our goal is to contribute to a better community, society, and world. Your Opportunity to Make an Impact Role At Ball, every role contributes to something bigger. Learn how this opportunity will allow you to grow your career while making a lasting impact on our business, our communities, and our planet: As a Process Expert, you will play a key role in supporting start-ups, new line installations, and line conversions across the EMEA region. This position is focused on driving performance, process stability, and operational excellence within chemical processing areas while partnering closely with plant teams and project stakeholders. A critical success factor for this role is deep hands-on experience in can manufacturing environments. How You'll Make a Difference The responsibilities below represent more than daily tasks. They are opportunities to make a difference, collaborate with talented colleagues, and contribute to meaningful outcomes: Lead process performance and optimization activities during start-ups, new builds, and line conversions. Perform specialized process and chemical adjustments to improve efficiency, quality, and environmental performance. Drive troubleshooting and root-cause analysis for complex process and equipment-related issues. Provide technical leadership and support to ensure reliable operation of front-end processing equipment. Train and coach site teams in process understanding, performance standards, and autonomous operation. Support emergency breakdown recovery, size conversions, and capability building across manufacturing sites. Identify waste reduction opportunities and support continuous improvement and preventive maintenance initiatives. What Helps You Thrive In This Role We're looking for curious minds, collaborative spirits, and motivated professionals ready to make an impact. Here are the skills and experiences that will help you succeed in this role: Proven can manufacturing experience is essential, including at least 3 years of experience as a CPO or CPM Degree in Chemical Engineering or a related discipline would be considered an advantage Strong hands-on expertise with washers, wastewater treatment systems, soluble oil systems, filtration systems, and cooling towers. Demonstrated capability in equipment setup, troubleshooting, process optimization, and chemical process control. Ability to train, coach, and transfer technical knowledge to operational teams; Train-the-Trainer certification is advantageous. Experience supporting line launches, rebuilds, or conversion projects is preferred. Strong analytical skills, continuous improvement mindset, flexibility to travel extensively, and fluency in English. Work Environment: This position requires around 70–80% travel across the EMEA region to visit and support our plants, while the remaining time would be home-based. Hiring Range for Netherlands 54,000 – 77,320 EUR gross per year. The final salary will be determined based on the candidate’s education, experience, knowledge, skills, and abilities, as well as internal equity and market benchmarks. Depending on these factors, the actual offer may fall above or below the posted range.Incentive Plan: This position is eligible to participate in Ball’s annual incentive compensation program. Please note that compensation may vary by country. If you are based outside of the Netherlands and move forward in the process, the recruiter will share the relevant salary range for your location via email. Comprehensive Benefits Package: life and …",
+   "extra": {
+    "seniority": "Mid-Senior level",
+    "employment_type": "Full-time",
+    "applicants": "34 applicants"
+   },
+   "id": "b137fe4bfe563d9e",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/chemical-specialist-launch-team-at-ball-corporation-4445326419"
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "title": "Seminarleiter / Sozialpädagoge (m/w/d)",
+   "company": "Bildungswerk der Bayerischen Wirtschaft (bbw-Gruppe)",
+   "location": "Wasserburg (Bodensee), Bavaria, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/seminarleiter-sozialp%C3%A4dagoge-m-w-d-at-bildungswerk-der-bayerischen-wirtschaft-bbw-gruppe-4506336683",
+   "posted": "2026-12-25",
+   "salary": null,
+   "via": null,
+   "description": "Semi­nar­leiter / Sozi­al­päd­agoge (m/w/d) Wenn Sie.. Menschen in schwierigen Lebenslagen begleiten möchten, Freude daran haben, individuelle Stärken zu fördern und Perspektiven zu eröffnen.. dann sind Sie bei uns genau richtig! Wer wir sind... die bfz stehen in der Arbeitsmarktpolitik der öffentlichen Hand zur Seite: Im Auftrag von Arbeitsagenturen oder Jobcentern bieten sie zusammen mit regionalen Partnern Aus- und Weiterbildungen an. Die bfz-Mitarbeiter*innen qualifizieren alle Altersgruppen entsprechend der Anforderungen der modernen Arbeitswelt - und unterstützen sie damit bei der Vermittlung in Job oder Ausbildung und bei der Integration ins Berufsleben. 1983 gegründet sind die bfz bayernweit und in angrenzenden Regionen in Baden-Württemberg an 18 Hauptstandorten und 150 Schulungsorten vertreten. Die bfz sind eine Gesellschaft der Unternehmensgruppe des Bildungswerks der Bayerischen Wirtschaft e. V. Zur Verstärkung unseres motivierten Teams im bfz Unterallgäu Bodensee Oberschwaben sind zum nächstmöglichen Zeitpunkt zwei Stellen als Seminarleiter / Sozialpädagoge (m/w/d) in Voll- oder Teilzeit (mindestens 19,5 Stunden/Woche) mit Dienstsitz in Lindau zu besetzen. Die Zielgruppe sind Erwachsene. Berufliche Fortbildungszentren der Bayerischen Wirtschaft (bfz) gGmbH Dienstort: Lindau Bewerbungsschluss: 15.01.2027 Aufga­ben­ge­biet Sozialpädagogische Begleitung und Stabilisierung der Teilnehmer*innen Vorbereitung und Durchführung von Gruppen- und Einzelcoaching Unterstützung bei der Berufsorientierung Kompetenzfeststellung und Potenzialanalysen (Empowerment) Unterstützung im Bereich Digital- und Medienkompetenz Kontakte zu Auftraggebern Verwaltungstechnische und organisatorische Aufgaben Referenteneinsatzplanung in Absprache mit dem unmittelbaren Vorgesetzten Profil Abgeschlossenes Studium (Sozialpädagogik, Pädagogik, Soziale Arbeit; Diplom, Bachelor, Master) oder vergleichbare anerkannte pädagogische Qualifikation Empathie, interkulturelle Kompetenz Erfahrung in der Arbeit mit Menschen Teamfähigkeit Sicherer Umgang mit MS-Office Angebot Flexible und familienfreundliche Arbeitszeitgestaltung, Teilzeitmodelle, Sabbatical 30 Tage Urlaub (bei einer 5-Tage-Woche), 24.12. & 31.12. frei, 2 zusätzliche Bonustage möglich, bezahlte Freistellung zu verschiedenen Anlässen Branchenübliche und tätigkeitsorientierte Vergütung, attraktive soziale Leistungen, vermögenswirksame Leistungen, private Krankenzusatzversicherung, Förderung für Weiterbildungen, Krankengeldzuschuss, Prämien Angebote zur Gesundheitsförderung, JobRad, betriebliche Altersvorsorge und Unfallversicherung modern ausgestattete Arbeitsplätze und eine offene, vertrauensvolle Arbeitsatmosphäre Zusammenarbeit in kleinen Teams, wertschätzende Unternehmenskultur und gleichzeitig die Vorteile einer großen, national und international auftretenden Unternehmensgruppe Sinnstiftende, anspruchsvolle und abwechslungsreiche Tätigkeiten mit viel Gestaltungsspielraum für eigene Ideen, Talente und Stärken Vielfältige berufliche Entwicklungschancen und zahlreiche Schulungsangebote in unserem Weiterbildungscampus Weitere Informationen zu unseren attraktiven Rahmenbedingungen und Sozialleistungen finden Sie in unserem aktuellen Personal- und Sozialbericht. Kontakt Sie haben noch Fragen? Wenden Sie sich gerne an: Linda Saalbach, Tel.: +49 8382 9651-17 Wir freuen uns auf Ihre Bewerbung! Die Umsetzung der „Charta der Vielfalt“ in unserer Organisation hat zum Ziel, ein wertschätzendes Arbeitsumfeld für alle Mitarbeitenden zu schaffen – unabhängig von Behinderung, Alter, ethnischer Herkunft und Nationalität, Geschlecht und geschlechtlicher Identität, körperlichen und geistigen Fähigkeiten, Religion und Weltanschauung, sexueller Orientierung und sozialer Herkunft. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Higher Education Referrals increase your chances of interviewing at Bildungswerk der Bayerischen Wirtschaft (bbw-Gruppe) by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "a5b067930c0fac55",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/seminarleiter-sozialp%C3%A4dagoge-m-w-d-at-bildungswerk-der-bayerischen-wirtschaft-bbw-gruppe-4506336683"
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "title": "Wissenschaftliche Mitarbeiter:in BSc Pflege 60–80 %",
+   "company": "Equal.Jobs",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/wissenschaftliche-mitarbeiter-in-bsc-pflege-60%E2%80%9380-%25-at-equal-jobs-4506350183",
+   "posted": "2026-12-25",
+   "salary": null,
+   "via": null,
+   "description": "Sie sind ein Organisationstalent mit grosser Begeisterung für Pflege und Pädagogik und unterstützen den Bachelorstudiengang Pflege nahe am akademischen Kerngeschäft. Dafür suchen wir Sie Sie verantworten Aufgaben nahe dem akademischen Kerngeschäft der Lehre im BSc Pflege Sie leisten einen Beitrag zur Sicherstellung und kontinuierlichen Weiterentwicklung der Qualität des Studiengangs und arbeiten in unterrichtsbezogenen Arbeits- und Projektgruppen mit Sie übernehmen mit Support und Coaching delegierte Unterrichtseinheiten, gemäss den Zielen und Inhalten der Modulbeschreibungen und sichern deren Einbettung im Curriculum gemäss Abschlusskompetenzen Sie tragen zur konstruktiven Zusammenarbeit im BScN-Team sowie mit den Mitarbeitenden des Instituts Pflege und des Departements Gesundheit bei und vernetzen sich Was Sie auszeichnet Für diese anspruchsvolle und vielseitige Tätigkeit bringen Sie eine pflegerische Grundausbildung (mindestens Bachelor of Science in Pflege) und vertiefte Kenntnisse im organisatorisch-kaufmännischen Bereich mit. Sie arbeiten exakt und sind äusserst versiert im Umgang mit MS Office; zudem haben Sie Interesse, sich in andere IT-Applikationen einzuarbeiten. Ihre hohen konzeptionellen und organisatorischen Kompetenzen, die Fähigkeit zum eigenverantwortlichen Arbeiten sowie eine ausgeprägte kommunikative Fähigkeit mit stilsicherem Deutsch und guten Englischkenntnissen zeichnen Sie aus. Zudem bringen Sie Dienstleistungsbereitschaft mit und zeigen sich flexibel und offen gegenüber Neuerungen. Da arbeiten Sie Die ZHAW Zürcher Hochschule für Angewandte Wissenschaften ist mit über 14'000 Studierenden und über 11'000 Weiterbildungsteilnehmenden sowie mit rund 3'700 Mitarbeitenden eine der grössten Mehrsparten-Fachhochschulen der Schweiz. Departement Gesundheit Das Departement Gesundheit ist das grösste und renommierteste Schweizer Bildungs- und Forschungszentrum für Ergotherapie, Hebammenwissenschaft und reproduktive Gesundheit, Pflege, Physiotherapie und Public Health. Wir stehen für eine Unternehmenskultur, in der wir Mitarbeitende zu Verantwortung ermutigen sowie auch neue Wege in der Organisation einschlagen und sind seit 2014 als Friendly Workspace zertifiziert. Wir setzen uns für diverse Teams ein, um Gleichstellung und Vielfalt zu fördern. Wir bieten Ihnen ein flexibles Arbeitsumfeld, das sich mit Ihrer persönlichen Lebenssituation vereinbaren lässt. Warum an der ZHAW arbeiten? Wir bieten Raum zum Gestalten und Bewegen, wir leben Respekt und fördern Vielfalt. Was macht die Arbeit an der ZHAW besonders? Arbeitswelt Benefits Karriere und Entwicklung Bewerbungsprozess Onboarding International Welcome Centre Noch Fragen? Dann melden Sie sich bei uns! Fragen zum Bewerbungsprozess? Sabrina Leu Recruiting Manager sabrina.leu@zhaw.ch Fragen zur ausgeschriebenen Vakanz? Dr. Irène Ris Studiengangleitung und Dozentin BSc Pflege +41 58 934 63 94 irene.ris@zhaw.ch Show more Show less Seniority level Not Applicable Employment type Full-time Industries Technology, Information and Internet Referrals increase your chances of interviewing at Equal.Jobs by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "7d204f9633f617e3",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/wissenschaftliche-mitarbeiter-in-bsc-pflege-60%E2%80%9380-%25-at-equal-jobs-4506350183"
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "title": "Wissenschaftliche:r Mitarbeiter:in Direktion 40%",
+   "company": "Equal.Jobs",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/wissenschaftliche-r-mitarbeiter-in-direktion-40%25-at-equal-jobs-4506344421",
+   "posted": "2026-12-25",
+   "salary": null,
+   "via": null,
+   "description": "Möchten Sie wissenschaftlich arbeiten und gleichzeitig Einblick bekommen in das vielfältige Aufgabengebiet einer Departementsleitung? Dann freuen wir uns darauf, Sie kennenzulernen. Dafür suchen wir Sie Sie recherchieren, analysieren und bereiten relevante Themen adressatengerecht auf Sie wirken bei der Entwicklung von Grundlagen, Konzepten und Entscheidungsunterlagen mit Sie arbeiten an Fragestellungen mit Schnittstellen zu Wissenschaft und Hochschulentwicklung in den Bereichen Gesundheit und Bildung Was Sie auszeichnet Sie sind neugierig, denken analytisch und haben Freude daran, komplexe Themen strukturiert aufzubereiten und weiterzuentwickeln: Abgeschlossenes Hochschulstudium (Master) Interesse an wissenschaftlicher Arbeit Erste Erfahrung im wissenschaftlichen Arbeiten Analytische und strukturierte Arbeitsweise Sehr gute schriftliche Ausdrucksfähigkeit in Deutsch und Englisch Selbstständigkeit, Eigeninitiative und Freude am Mitgestalten Da arbeiten Sie Die ZHAW Zürcher Hochschule für Angewandte Wissenschaften ist mit über 14'000 Studierenden und über 11'000 Weiterbildungsteilnehmenden sowie mit rund 3'700 Mitarbeitenden eine der grössten Mehrsparten-Fachhochschulen der Schweiz. Departement Gesundheit Das Departement Gesundheit ist das grösste und renommierteste Schweizer Bildungs- und Forschungszentrum für Ergotherapie, Hebammenwissenschaft und reproduktive Gesundheit, Pflege, Physiotherapie und Public Health. Wir stehen für eine Unternehmenskultur, in der wir Mitarbeitende zu Verantwortung ermutigen sowie auch neue Wege in der Organisation einschlagen und sind seit 2014 als Friendly Workspace zertifiziert. Wir setzen uns für diverse Teams ein, um Gleichstellung und Vielfalt zu fördern. Wir bieten Ihnen ein flexibles Arbeitsumfeld, das sich mit Ihrer persönlichen Lebenssituation vereinbaren lässt. Warum an der ZHAW arbeiten? Wir bieten Raum zum Gestalten und Bewegen, wir leben Respekt und fördern Vielfalt. Was macht die Arbeit an der ZHAW besonders? Arbeitswelt Benefits Karriere und Entwicklung Bewerbungsprozess Onboarding International Welcome Centre Noch Fragen? Dann melden Sie sich bei uns! Fragen zum Bewerbungsprozess? Sabrina Leu Recruiting Manager sabrina.leu@zhaw.ch Fragen zur ausgeschriebenen Vakanz? Prof. Dr. Andreas Gerber-Grote Direktor Departement Gesundheit +41 58 934 48 20 andreas.gerber-grote@zhaw.ch Show more Show less Seniority level Not Applicable Employment type Full-time Industries Technology, Information and Internet Referrals increase your chances of interviewing at Equal.Jobs by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "da8d7b7478149ae9",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/wissenschaftliche-r-mitarbeiter-in-direktion-40%25-at-equal-jobs-4506344421"
+   },
+   "first_seen": "2026-12-26"
+  },
+  {
+   "title": "Fachfrau/-mann Gesundheit (90 %), Alterszentrum Adlergarten",
+   "company": "Equal.Jobs",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/fachfrau-mann-gesundheit-90-%25-alterszentrum-adlergarten-at-equal-jobs-4506351190",
+   "posted": "2026-12-25",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "83e7cf2ecfbe996c",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/fachfrau-mann-gesundheit-90-%25-alterszentrum-adlergarten-at-equal-jobs-4506351190"
+   },
+   "first_seen": "2026-12-26"
+  }
+ ]
+}
