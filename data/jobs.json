@@ -1,19 +1,672 @@
 {
- "generated_at": "2026-12-26T07:24:55+00:00",
+ "generated_at": "2026-12-27T07:24:42+00:00",
  "stats": {
   "raw_per_source": {
    "arbeitsagentur": 222,
    "google_jobs": "deaktiviert",
-   "linkedin": 152,
-   "jobroom": 28
+   "linkedin": 171,
+   "jobroom": 24
   },
-  "excluded": 276,
-  "unique": 109,
-  "new": 15,
-  "carried_over": 0
+  "excluded": 279,
+  "unique": 121,
+  "new": 27,
+  "carried_over": 15
  },
  "errors": {},
  "jobs": [
+  {
+   "title": "Tutor /Nanny (m/w/d) für gehobenen Privathaushalt",
+   "company": "OPMG GmbH",
+   "location": "88662 Überlingen, Bodensee",
+   "country": "DE",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/21115-BB-637132-7878-8657-S",
+   "posted": null,
+   "salary": null,
+   "via": null,
+   "description": "Für einen gehobenen Privathaushalt suchen wir eine erfahrene Tutorin bzw. Nanny (m/w/d) zur individuellen Betreuung der Kinder. Sie übernehmen die Hausaufgabenbetreuung, bereiten Prüfungen vor und etablieren eine verlässliche Lernroutine. Mit Empathie, Geduld und einer liebevoll konsequenten Haltung fördern Sie die Selbstständigkeit der Kinder und wecken nachhaltige Freude am Lernen.\nDAS IST OPMG\nHandverlesenes Personal für Entscheidungsträger von Weltrang.\nAls internationale Personalberatung vermitteln wir ausgewählte Persönlichkeiten an anspruchsvolle Privathaushalte, Family Offices und exklusive unternehmerische Umfelder. Als diskreter Ansprechpartner und langfristiger Partner begleiten wir unsere Kunden und Kandidaten auch über die erfolgreiche Vermittlung hinaus.\nERFAHRUNG, DIE VERTRAUEN SCHAFFT\nUnsere langjährige internationale Erfahrung in der Spitzengastronomie, Luxushotellerie und exklusiven Privathaushalten prägt unser Verständnis für die besonderen Anforderungen unseres Umfelds.\nOPMG - BUILDING CONNECTIONS\nwww.opmgstaff.com\nStartdatum:\n * Ab sofort oder nach Vereinbarung\nGehalt:\n * Eine attraktive monatliche Bruttovergütung ab €5.500 brutto, die individuell auf Ihre persönlichen Erfahrungen, fachlichen Qualifikationen und Kompetenzen abgestimmt wird\nArbeitszeiten:\n * Die Arbeitszeit umfasst 40 Wochenstunden, verteilt auf fünf Arbeitstage\n * Da sich die Tätigkeit am Schul- und Familienalltag orientiert, wird Ihre Bereitschaft, gelegentlich auch in den Abendstunden oder an Wochenenden flexibel zu unterstützen, sehr geschätzt\nAufgaben:\nSchulische Begleitung und individuelle Förderung - der Schwerpunkt Ihrer Tätigkeit\n * Eigenständige Gestaltung des Nachhilfe- und Förderunterrichts mit fachlich fundierter Vermittlung und Vertiefung schulischer Lerninhalte, insbesondere in Deutsch, Mathematik und Englisch\n * Individuelle Förderung der Kinder entsprechend ihrem Lernstand, ihren Stärken und persönlichen Entwicklungsbedürfnissen\n * Schaffung einer verlässlichen Lernstruktur mit festen Lernzeiten, kontinuierlicher Hausaufgabenbegleitung und altersgerechten Lernangeboten, auch während der Schulferien\n * Vorausschauende und strukturierte Vorbereitung auf Klassenarbeiten, Tests und schulische Übergänge\n * Spielerische und motivierende Vermittlung von Lernmethoden sowie Förderung von Lesefreude, sprachlicher Entwicklung und natürlicher Neugier\n * Vertrauensvoller Austausch mit den Eltern und nach Absprache mit den Lehrkräften sowie regelmäßige Rückmeldungen zur schulischen Entwicklung der Kinder\nFörderung von Selbstständigkeit und Eigenverantwortung\n * Liebevoll konsequente Anleitung der Kinder zur eigenständigen Organisation ihrer schulischen Aufgaben und persönlichen Materialien\n * Entwicklung altersgerechter Routinen und Wochenstrukturen, die den Kindern Orientierung geben und ihr Zeitmanagement stärken\n * Verlässliche Begleitung des Schulalltags mit dem Ziel, dass die Kinder gut vorbereitet, organisiert und pünktlich in der Schule ankommen\nHerzliche Begleitung im Alltag\n * Aufmerksame und fürsorgliche Begleitung der Kinder durch ihren Tagesablauf, von der Morgen- bis zur Abendroutine\n * Begleitung bei Mahlzeiten, Freizeitaktivitäten, Terminen und gemeinsamen Ausflügen\n * Schaffung eines vertrauensvollen und beständigen Umfelds, in dem sich die Kinder wohlfühlen, entfalten und zunehmend selbstständig entwickeln können\n *\nAnforderungen:\n * Ein abgeschlossenes Lehramts- oder pädagogisches Studium, beispielsweise im Bereich Grundschule, Sekundarstufe, Erziehungs- oder Sozialwissenschaften, oder eine vergleichbare Qualifikation mit fundierter Unterrichts- und Nachhilfeerfahrung\n * Mindestens drei bis fünf Jahre Berufserfahrung im Unterrichten, in der Nachhilfe oder als Gouvernante bzw. Privatlehrkraft sowie Freude an der Begleitung von Kindern unterschiedlicher Alters- und Schulstufen\n * Fundierte Kenntnisse in den Kernfächern Deutsch, Mathematik und Englisch sowie Vertrautheit mit den Lehrplänen des deutschen Schulsystems bis …",
+   "extra": {
+    "refnr": "21115-BB-637132-7878-8657-S",
+    "query": "Sozialwissenschaften",
+    "befristung": null,
+    "arbeitszeit": null
+   },
+   "id": "b969ee7bb65b17ac",
+   "sources": [
+    "arbeitsagentur"
+   ],
+   "links": {
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/21115-BB-637132-7878-8657-S"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "Sachbearbeiter/in Kundendienst 100%",
+   "company": "yellowshark® AG",
+   "location": "Flawil, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-kundendienst-100%25-at-yellowshark%C2%AE-ag-4497744221",
+   "posted": "2026-12-26",
+   "salary": null,
+   "via": null,
+   "description": "Unser Kunde ist ein namhafter und bestens positionierter Akteur in der Schweizer Bauzulieferbranche. Als kompetenter Partner für das Bauhaupt- und Baunebengewerbe steht das Unternehmen für ein breit gefächertes Sortiment, hochwertige Produkte und innovative Lösungen. Mit ausgeprägter Marktkompetenz, langjähriger Expertise und einem hohen Qualitätsanspruch geniesst es bei seiner Kundschaft einen ausgezeichneten Ruf. Zur Verstärkung des Teams suchen wir eine engagierte, dienstleistungsstarke Persönlichkeit als Mitarbeiter/in Kundendienst in einer vielseitigen Drehscheibenfunktion. Fühlen Sie sich von dieser spannenden Herausforderung angesprochen? Dann freuen wir uns auf Ihre vollständigen Bewerbungsunterlagen! Aufgaben Sie koordinieren und überwachen Termine mit Kunden, Lieferanten und Spediteuren in einer Drehscheibenfunktion Schriftliche und telefonische Auftragsabwicklung und Korrespondenz (vom Auftragseingang bis zur Fakturierung) in Deutsch, Englisch und Französisch Pflege der Kundenstammdaten im CRM allgemeine administrative Tätigkeiten Mitarbeit an Teilprojekten Profil Eine kaufmännische oder technische Berufsausbildung Berufserfahrung in einer ähnlichen Rolle, Erfahrungen idealerweise Handel/Baubranche Sehr gute Sprachkenntnisse in Deutsch und gute Sprachkenntnisse in Französisch (mind. B1) Gute IT-Anwendung: MS-Office und ERP-Systeme Technisches Verständnis sowie Interesse an technischen Produkten Wissenswertes Beteiligung an externen Weiterbildungen Flache Hierarchien Fortschrittliche Anstellungsbedingungen Kostenlose Parkplätze Mindestens 5 Wochen Ferien Show more Show less Seniority level Not Applicable Employment type Full-time Industries Human Resources Services Referrals increase your chances of interviewing at yellowshark® AG by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "8ede9329861e8f75",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-kundendienst-100%25-at-yellowshark%C2%AE-ag-4497744221"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "Project Leader - Internal Logistics (m/w/d)",
+   "company": "ifm",
+   "location": "Tettnang, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/project-leader-internal-logistics-m-w-d-at-ifm-4497574004",
+   "posted": "2026-12-26",
+   "salary": null,
+   "via": null,
+   "description": "Nur das, was man liebt, macht man wirklich mit 100% Leidenschaft und Herzblut. Als potenzieller Arbeitgeber fordern wir dazu auf, das zu tun, was man liebt. Und wir bieten dafür das Spielfeld. In einem internationalen, innovativen Unternehmen, in dem jede:r persönliche Stärken und Leidenschaften ausleben kann. Mit einer Arbeit, die sinnvoll ist, mit vielfältigen Aufgabenbereichen, Respekt, Offenheit, Vielfalt, Mut und Wertschätzung sowie viel Freiraum, sich weiterzuentwickeln. Denn bei ifm zu arbeiten heißt: Do what you love. Project Leader - Internal Logistics (m/w/d) Kennziffer: 978 Die Aufgabe Leitung bereichsübergreifender Projekte, beispielsweise im Rahmen von Produktionsverlagerungen und Produktänderungen Analyse, Gestaltung und Optimierung bestehender sowie neu entstehender Supply-Chain-Strukturen unter Berücksichtigung globaler Produktionsverlagerungen und Kosteneffizienz Entwicklung und Implementierung von Kennzahlen sowie Controllinginstrumenten Ableitung und Umsetzung von Maßnahmen zur Prozessoptimierung sowie Gestaltung und Einführung neuer Prozesse Überführung von Projekten in operative Prozesse Das Profil Abgeschlossenes Studium der Betriebswirtschaft, idealerweise mit Schwerpunkt Supply Chain Management oder mehrere Jahre Berufserfahrung Erfahrung im Projektmanagement Analytische und prozessorientierte Denkweise sowie eigenverantwortliche und selbstständige Arbeitsweise Sehr gute Deutsch- und Englischkenntnisse (mindestens Niveau B2, idealerweise C1) Erfahrung im Umgang mit ERP-Systemen, idealerweise in SAP Wir Bieten Sicherheit eines international tätigen Familienunternehmens Vielseitiges Aufgabenfeld mit der Möglichkeit zur individuellen Weiterentwicklung je nach Vorkenntnissen und Interessen Individuelle fundierte Einarbeitung Flexible Arbeitszeiten mit Gleitzeitkonto sowie attraktive Home Office- & Remote-Angebote Unternehmensprämie, Weihnachts- und Urlaubsgeld Betriebliches Gesundheitsmanagement und diverse Fitness- und Sportangebote Weitere attraktive Angebote wie gemeinsame Events, Firmenfeiern, Sportveranstaltungen, Bike Leasing, Corporate Benefits, Betriebsrestaurant, Kinderferienbetreuung, Betriebliche Altersvorsorge, Berufsunfähigkeitsversicherung u.v.m. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Automation Machinery Manufacturing Referrals increase your chances of interviewing at ifm by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "72b48e0cb571e6f3",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/project-leader-internal-logistics-m-w-d-at-ifm-4497574004"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "Leiter:in Werkstatt Instandhaltung",
+   "company": "Coop",
+   "location": "Gossau, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/leiter-in-werkstatt-instandhaltung-at-coop-4497534628",
+   "posted": "2026-12-26",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "115f5c14d9fb5461",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/leiter-in-werkstatt-instandhaltung-at-coop-4497534628"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "Manager Product Certification and Standards (a) 80-100%",
+   "company": "Geberit Schweiz",
+   "location": "Rapperswil-Jona, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/manager-product-certification-and-standards-a-80-100%25-at-geberit-schweiz-4505295785",
+   "posted": "2026-12-27",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "57cb6c786171b8c0",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/manager-product-certification-and-standards-a-80-100%25-at-geberit-schweiz-4505295785"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "Zeichner Tiefbau (m/w/d)",
+   "company": "Rocken®",
+   "location": "Uznach, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/zeichner-tiefbau-m-w-d-at-rocken%C2%AE-4504450557",
+   "posted": "2026-12-26",
+   "salary": null,
+   "via": null,
+   "description": "Lohn - CHF80'000 - 95'000 Rolle In dieser Position bearbeitest du eigenständig Projekte im Tiefbau , speziell Verkehrs- und Infrastrukturprojekte. Du planst Sanierungsprojekte, erstellst technische Unterlagen und Modelle und unterstützt die Projektleitung bei der fachlichen Abstimmung mit allen Beteiligten – sowohl im Büro als auch vor Ort. Du wirkst aktiv bei der zeichnerischen Darstellung, Modellierung und Visualisierung mit und trägst zur erfolgreichen Umsetzung der Projekte bei. Verantwortung Selbstständige Bearbeitung von Projekten im Bereich Strassenbau, Werkleitungsbau, Kanalisation und Infrastruktur Planung von Sanierungsprojekten und Begleitung von Inbetriebnahmen Zeichnerische Umsetzung von Planungsentwürfen und Ausführungsunterlagen in Abstimmung mit der Projektleitung Mitarbeit in BIM- und 3D-Projekten, Modellierung und Visualisierung von Infrastrukturprojekten Unterstützung bei der fachlichen Abstimmung mit Projektbeteiligten und Behörden Mitwirkung an der Optimierung von Planungsprozessen und Sicherstellung von Qualitätsstandards Optional: Teilprojekt- oder Bauleitungsaufgaben bei Eigenprojekten Qualifikationen Abgeschlossene Ausbildung als Zeichner:in EFZ / Bauzeichner:in Ingenieurbau oder vergleichbare Qualifikation Fundierte Erfahrung in Tiefbauprojekten, vorzugsweise Verkehrs- und Infrastrukturprojekte Sehr gute Kenntnisse in CAD-Software (Allplan, AutoCAD, Civil 3D, ggf. BricsCAD) Erfahrung oder Interesse an BIM und 3D-Modellierung von Vorteil Eigenständige, strukturierte und lösungsorientierte Arbeitsweise Teamfähigkeit und kommunikative Stärke Sicherer Umgang mit MS Office und gängigen EDV-Programmen Sehr gute Deutschkenntnisse in Wort und Schrift Benefits Eingespieltes und dynamisches Team Flache Hierarchien Interessante und abwechslungsreiche Tätigkeiten/Projekte ROCKEN Jobs https://rocken.jobs Profil Erstellen https://rocken.jobs/application/profil-erstellen/ new Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Construction Referrals increase your chances of interviewing at Rocken® by 2x See who you know",
+   "extra": {
+    "seniority": "Mid-Senior level",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "f60f8811d87caa1e",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/zeichner-tiefbau-m-w-d-at-rocken%C2%AE-4504450557"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "Gerüstbau-Kolonnenführer",
+   "company": "QuadreX Handwerk GmbH & Co. KG",
+   "location": "Singen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/ger%C3%BCstbau-kolonnenf%C3%BChrer-at-quadrex-handwerk-gmbh-co-kg-4505504007",
+   "posted": "2026-12-26",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "867696a27ae61623",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/ger%C3%BCstbau-kolonnenf%C3%BChrer-at-quadrex-handwerk-gmbh-co-kg-4505504007"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "angesteller Senior Immobilienberater:in 100% – Region Weinfelden – Weinfelden",
+   "company": "properti",
+   "location": "Weinfelden, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienberater-in-100%25-%E2%80%93-region-weinfelden-%E2%80%93-weinfelden-at-properti-4506390723",
+   "posted": "2026-12-26",
+   "salary": null,
+   "via": null,
+   "description": "Job Beschreibung Bewirb dich jetzt für die Position angesteller Senior Immobilienberater:in 100% – Region Weinfelden – Weinfelden und lass uns gemeinsam Grosses erreichen! Werde Teil eines erfolgreichen Teams und erziele Erfolge, die über deine bisherigen Möglichkeiten hinausgehen. Hungrig auf mehr? Properti ist der führende und mehrfach ausgezeichnete PropTech-Makler der Schweiz. Wir vereinen bestens ausgebildete Experten mit den aktuellsten Technologien auf einer intelligenten Plattform, um Kunden, Makler und Service-Partner risikofreie, flexible und vereinfachte Services zu ermöglichen. Solltest du dir eine Tätigkeit im Sales in Weinfelden vorstellen können, bewirb dich jetzt für die Stelle mit vollständigen Bewerbungsunterlagen. Aufgaben Volle Verantwortung für deinen Markt: Du entwickelst dein lokales Maklergeschäft eigenständig – von der Mandatsgewinnung bis zum erfolgreichen Abschluss. Strategische Eigentümerberatung auf Top-Niveau: Du berätst Verkäufer:innen faktenbasiert, datengetrieben und lösungsorientiert – nicht mit Bauchgefühl, sondern mit Marktverständnis. End-to-End Ownership des Verkaufsprozesses: Bewertung, Vermarktung, Verhandlung und Abschluss liegen in deiner Hand. Performance statt Aktionismus: Du arbeitest mit klaren KPIs, priorisierst Chancen und steuerst deine Pipeline datenbasiert – nicht nach Gefühl. Lokale Sichtbarkeit als Local Hero: Du baust nachhaltige Präsenz in deinem Markt auf und führst lokale Kundenevents durch – unterstützt durch eine starke Brand, Marketing Suite und KI-gestützte Akquisetools. Langfristige Kundenbeziehungen: Du denkst nicht in Transaktionen, sondern in Vertrauen und langfristigen Kundenbeziehungen Repräsentation auf Excellence-Niveau: Du trittst professionell auf – gegenüber Kund:innen, Partnern und im Markt. Deine Performance prägt die Wahrnehmung der Marke. Job Anforderungen Nachweisbare Excellence: Mindestens 5+ Jahre hauptberufliche Erfahrung als Immobilienmakler:in. Professionelle Substanz: Fundierte Ausbildung im Immobilienbereich als eidg. dipl. Immobilienvermarkter:in FA, IREM- oder SAQ-zertifizierte:r Berater:in. Bachelor oder Master mit Vertiefung in Immobilien Unternehmer statt Angestellter: Du denkst in Ergebnissen, nicht in Arbeitszeiten. Du übernimmst Ownership für deinen Markt, deine Kund:innen und deine Performance. Integrität ohne Kompromisse: Einwandfreier Strafregister- und Betreibungsauszug sind selbstverständlich. Vertrauen ist die Basis – das ist nicht verhandelbar. Mobil & präsent im Markt: Eigenes Fahrzeug und gültiger Führerschein. Wer lokal sichtbar sein will, muss lokal präsent sein. Kommunikation auf Top-Niveau: Verhandlungssicher in Deutsch, sehr gute Englischkenntnisse. Du bewegst dich souverän zwischen Eigentümer:innen, Investoren und Entscheidungsträger:innen. Digital first: Du arbeitest effizient, datenbasiert und technologieaffin. Job Vorteile Vergütung, die Leistung widerspiegelt: Leistungsorientiertes Provisionsmodell mit Lohngarantie, Splits bis zu 50 %, jährliche Performance-Bonifikationen sowie Beteiligungsoptionen ab Partner Level. Kein Provisionsdeckel – dein Einkommen richtet sich nach Performance, nicht nach Präsenzzeit. Freiheit mit Struktur: Hohe unternehmerische Freiheit in der Gestaltung deines Marktes und Arbeitstags. Du arbeitest selbstständig, gestützt durch klare Prozesse und Strukturen, die Orientierung geben, ohne einzuengen. Leads, Marke und Sichtbarkeit: Zugang zu qualifizierten Leads, starke Markenpräsenz und professionelle Marketingunterstützung. Weniger Administration, mehr Fokus: Durch unsere intelligente Plattform und zentralen Services werden administrative Aufgaben auf ein Minimum reduziert. Weiterentwicklung mit Perspektive: Kontinuierliche fachliche und persönliche Weiterentwicklung in Immobilienwissen, Sales-Exzellenz, Verhandlungsführung und Leadership. Langfristige Perspektiven vom Top-Performer bis zur Leadership- oder Partner-Rolle. Professionelles Arbeitsumfeld: Leistungsorientiertes Umfeld ohne interne …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "dec0cb191f808eeb",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienberater-in-100%25-%E2%80%93-region-weinfelden-%E2%80%93-weinfelden-at-properti-4506390723"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "angesteller Senior Immobilienvermittler:in 100% – Region Weinfelden – Weinfelden",
+   "company": "properti",
+   "location": "Weinfelden, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienvermittler-in-100%25-%E2%80%93-region-weinfelden-%E2%80%93-weinfelden-at-properti-4506385842",
+   "posted": "2026-12-26",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "53acb229eb3732c4",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienvermittler-in-100%25-%E2%80%93-region-weinfelden-%E2%80%93-weinfelden-at-properti-4506385842"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "angesteller Senior Immobilienmakler:in 100% – Weinfelden – Weinfelden",
+   "company": "properti",
+   "location": "Weinfelden, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienmakler-in-100%25-%E2%80%93-weinfelden-%E2%80%93-weinfelden-at-properti-4506396642",
+   "posted": "2026-12-26",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "ea239fe4cc9a9cf7",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienmakler-in-100%25-%E2%80%93-weinfelden-%E2%80%93-weinfelden-at-properti-4506396642"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "angesteller Senior Immobilienberater:in 100% – Region Bischofszell – Bischofszell",
+   "company": "properti",
+   "location": "Bischofszell, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienberater-in-100%25-%E2%80%93-region-bischofszell-%E2%80%93-bischofszell-at-properti-4506383962",
+   "posted": "2026-12-26",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "de33040839e84cd7",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienberater-in-100%25-%E2%80%93-region-bischofszell-%E2%80%93-bischofszell-at-properti-4506383962"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "angesteller Senior Immobilienberater:in 100% – Region Amriswil – Amriswil",
+   "company": "properti",
+   "location": "Amriswil, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienberater-in-100%25-%E2%80%93-region-amriswil-%E2%80%93-amriswil-at-properti-4506606012",
+   "posted": "2026-12-26",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "3f8dedc04be3fa7f",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienberater-in-100%25-%E2%80%93-region-amriswil-%E2%80%93-amriswil-at-properti-4506606012"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "Junior Immobilienberater:in 100% – Weinfelden – Weinfelden",
+   "company": "properti",
+   "location": "Weinfelden, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/junior-immobilienberater-in-100%25-%E2%80%93-weinfelden-%E2%80%93-weinfelden-at-properti-4506606011",
+   "posted": "2026-12-26",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "24834ce2dc32ebbb",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/junior-immobilienberater-in-100%25-%E2%80%93-weinfelden-%E2%80%93-weinfelden-at-properti-4506606011"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "Junior Immobilienvermittler:in 100% – Weinfelden – Weinfelden",
+   "company": "properti",
+   "location": "Weinfelden, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/junior-immobilienvermittler-in-100%25-%E2%80%93-weinfelden-%E2%80%93-weinfelden-at-properti-4506399496",
+   "posted": "2026-12-26",
+   "salary": null,
+   "via": null,
+   "description": "Job Beschreibung Bewirb dich jetzt für die Position Junior Immobilienvermittler:in 100% – Weinfelden – Weinfelden und lass uns gemeinsam Grosses erreichen! Werde Teil eines erfolgreichen Teams und erziele Erfolge, die über deine bisherigen Möglichkeiten hinausgehen. Hungrig auf mehr? Properti ist der führende und mehrfach ausgezeichnete PropTech-Makler der Schweiz. Wir vereinen bestens ausgebildete Experten mit den aktuellsten Technologien auf einer intelligenten Plattform, um Kunden, Makler und Service-Partner risikofreie, flexible und vereinfachte Services zu ermöglichen. Solltest du dir eine Tätigkeit im Sales in Weinfelden vorstellen können, bewirb dich jetzt für die Stelle mit vollständigen Bewerbungsunterlagen. Aufgaben Volle Verantwortung für deinen Markt: Du entwickelst dein lokales Maklergeschäft eigenständig – von der Mandatsgewinnung bis zum erfolgreichen Abschluss. Strategische Eigentümerberatung auf Top-Niveau: Du berätst Verkäufer:innen faktenbasiert, datengetrieben und lösungsorientiert – nicht mit Bauchgefühl, sondern mit Marktverständnis. End-to-End Ownership des Verkaufsprozesses: Bewertung, Vermarktung, Verhandlung und Abschluss liegen in deiner Hand. Performance statt Aktionismus: Du arbeitest mit klaren KPIs, priorisierst Chancen und steuerst deine Pipeline datenbasiert – nicht nach Gefühl. Lokale Sichtbarkeit als Local Hero: Du baust nachhaltige Präsenz in deinem Markt auf und führst lokale Kundenevents durch – unterstützt durch eine starke Brand, Marketing Suite und KI-gestützte Akquisetools. Langfristige Kundenbeziehungen: Du denkst nicht in Transaktionen, sondern in Vertrauen und langfristigen Kundenbeziehungen Repräsentation auf Excellence-Niveau: Du trittst professionell auf – gegenüber Kund:innen, Partnern und im Markt. Deine Performance prägt die Wahrnehmung der Marke. Job Anforderungen Nachweisbare Excellence: Mindestens 2+ Jahre hauptberufliche Erfahrung als Immobilienmakler:in. Professionelle Substanz: Fundierte Ausbildung im Immobilienbereich als eidg. dipl. Immobilienvermarkter:in FA, IREM- oder SAQ-zertifizierte:r Berater:in. Bachelor oder Master mit Vertiefung in Immobilien Unternehmer statt Angestellter: Du denkst in Ergebnissen, nicht in Arbeitszeiten. Du übernimmst Ownership für deinen Markt, deine Kund:innen und deine Performance. Integrität ohne Kompromisse: Einwandfreier Strafregister- und Betreibungsauszug sind selbstverständlich. Vertrauen ist die Basis – das ist nicht verhandelbar. Mobil & präsent im Markt: Eigenes Fahrzeug und gültiger Führerschein. Wer lokal sichtbar sein will, muss lokal präsent sein. Kommunikation auf Top-Niveau: Verhandlungssicher in Deutsch, sehr gute Englischkenntnisse. Du bewegst dich souverän zwischen Eigentümer:innen, Investoren und Entscheidungsträger:innen. Digital first: Du arbeitest effizient, datenbasiert und technologieaffin. Job Vorteile Vergütung, die Leistung widerspiegelt: Leistungsorientiertes Provisionsmodell mit Lohngarantie, Splits bis zu 50 %, jährliche Performance-Bonifikationen sowie Beteiligungsoptionen ab Partner Level. Kein Provisionsdeckel – dein Einkommen richtet sich nach Performance, nicht nach Präsenzzeit. Freiheit mit Struktur: Hohe unternehmerische Freiheit in der Gestaltung deines Marktes und Arbeitstags. Du arbeitest selbstständig, gestützt durch klare Prozesse und Strukturen, die Orientierung geben, ohne einzuengen. Leads, Marke und Sichtbarkeit: Zugang zu qualifizierten Leads, starke Markenpräsenz und professionelle Marketingunterstützung. Weniger Administration, mehr Fokus: Durch unsere intelligente Plattform und zentralen Services werden administrative Aufgaben auf ein Minimum reduziert. Weiterentwicklung mit Perspektive: Kontinuierliche fachliche und persönliche Weiterentwicklung in Immobilienwissen, Sales-Exzellenz, Verhandlungsführung und Leadership. Langfristige Perspektiven vom Top-Performer bis zur Leadership- oder Partner-Rolle. Professionelles Arbeitsumfeld: Leistungsorientiertes Umfeld ohne interne Politik, mit …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "a4a2cd7d90ad78b8",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/junior-immobilienvermittler-in-100%25-%E2%80%93-weinfelden-%E2%80%93-weinfelden-at-properti-4506399496"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "angesteller Senior Immobilienvermittler:in 100% – Region Amriswil – Amriswil",
+   "company": "properti",
+   "location": "Amriswil, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienvermittler-in-100%25-%E2%80%93-region-amriswil-%E2%80%93-amriswil-at-properti-4506399498",
+   "posted": "2026-12-26",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "521db16eec2fa48f",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienvermittler-in-100%25-%E2%80%93-region-amriswil-%E2%80%93-amriswil-at-properti-4506399498"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "Junior Immobilienmakler:in 100% – Weinfelden – Weinfelden",
+   "company": "properti",
+   "location": "Weinfelden, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/junior-immobilienmakler-in-100%25-%E2%80%93-weinfelden-%E2%80%93-weinfelden-at-properti-4506389774",
+   "posted": "2026-12-26",
+   "salary": null,
+   "via": null,
+   "description": "Job Beschreibung Bewirb dich jetzt für die Position Junior Immobilienmakler:in 100% – Weinfelden – Weinfelden und lass uns gemeinsam Grosses erreichen! Werde Teil eines erfolgreichen Teams und erziele Erfolge, die über deine bisherigen Möglichkeiten hinausgehen. Hungrig auf mehr? Properti ist der führende und mehrfach ausgezeichnete PropTech-Makler der Schweiz. Wir vereinen bestens ausgebildete Experten mit den aktuellsten Technologien auf einer intelligenten Plattform, um Kunden, Makler und Service-Partner risikofreie, flexible und vereinfachte Services zu ermöglichen. Solltest du dir eine Tätigkeit im Sales in Weinfelden vorstellen können, bewirb dich jetzt für die Stelle mit vollständigen Bewerbungsunterlagen. Aufgaben Volle Verantwortung für deinen Markt: Du entwickelst dein lokales Maklergeschäft eigenständig – von der Mandatsgewinnung bis zum erfolgreichen Abschluss. Strategische Eigentümerberatung auf Top-Niveau: Du berätst Verkäufer:innen faktenbasiert, datengetrieben und lösungsorientiert – nicht mit Bauchgefühl, sondern mit Marktverständnis. End-to-End Ownership des Verkaufsprozesses: Bewertung, Vermarktung, Verhandlung und Abschluss liegen in deiner Hand. Performance statt Aktionismus: Du arbeitest mit klaren KPIs, priorisierst Chancen und steuerst deine Pipeline datenbasiert – nicht nach Gefühl. Lokale Sichtbarkeit als Local Hero: Du baust nachhaltige Präsenz in deinem Markt auf und führst lokale Kundenevents durch – unterstützt durch eine starke Brand, Marketing Suite und KI-gestützte Akquisetools. Langfristige Kundenbeziehungen: Du denkst nicht in Transaktionen, sondern in Vertrauen und langfristigen Kundenbeziehungen Repräsentation auf Excellence-Niveau: Du trittst professionell auf – gegenüber Kund:innen, Partnern und im Markt. Deine Performance prägt die Wahrnehmung der Marke. Job Anforderungen Nachweisbare Excellence: Mindestens 2+ Jahre hauptberufliche Erfahrung als Immobilienmakler:in. Professionelle Substanz: Fundierte Ausbildung im Immobilienbereich als eidg. dipl. Immobilienvermarkter:in FA, IREM- oder SAQ-zertifizierte:r Berater:in. Bachelor oder Master mit Vertiefung in Immobilien Unternehmer statt Angestellter: Du denkst in Ergebnissen, nicht in Arbeitszeiten. Du übernimmst Ownership für deinen Markt, deine Kund:innen und deine Performance. Integrität ohne Kompromisse: Einwandfreier Strafregister- und Betreibungsauszug sind selbstverständlich. Vertrauen ist die Basis – das ist nicht verhandelbar. Mobil & präsent im Markt: Eigenes Fahrzeug und gültiger Führerschein. Wer lokal sichtbar sein will, muss lokal präsent sein. Kommunikation auf Top-Niveau: Verhandlungssicher in Deutsch, sehr gute Englischkenntnisse. Du bewegst dich souverän zwischen Eigentümer:innen, Investoren und Entscheidungsträger:innen. Digital first: Du arbeitest effizient, datenbasiert und technologieaffin. Job Vorteile Vergütung, die Leistung widerspiegelt: Leistungsorientiertes Provisionsmodell mit Lohngarantie, Splits bis zu 50 %, jährliche Performance-Bonifikationen sowie Beteiligungsoptionen ab Partner Level. Kein Provisionsdeckel – dein Einkommen richtet sich nach Performance, nicht nach Präsenzzeit. Freiheit mit Struktur: Hohe unternehmerische Freiheit in der Gestaltung deines Marktes und Arbeitstags. Du arbeitest selbstständig, gestützt durch klare Prozesse und Strukturen, die Orientierung geben, ohne einzuengen. Leads, Marke und Sichtbarkeit: Zugang zu qualifizierten Leads, starke Markenpräsenz und professionelle Marketingunterstützung. Weniger Administration, mehr Fokus: Durch unsere intelligente Plattform und zentralen Services werden administrative Aufgaben auf ein Minimum reduziert. Weiterentwicklung mit Perspektive: Kontinuierliche fachliche und persönliche Weiterentwicklung in Immobilienwissen, Sales-Exzellenz, Verhandlungsführung und Leadership. Langfristige Perspektiven vom Top-Performer bis zur Leadership- oder Partner-Rolle. Professionelles Arbeitsumfeld: Leistungsorientiertes Umfeld ohne interne Politik, mit klaren …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "3f01995803d7d0b1",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/junior-immobilienmakler-in-100%25-%E2%80%93-weinfelden-%E2%80%93-weinfelden-at-properti-4506389774"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "angesteller Senior Immobilienvermittler:in 100% – Region Bischofszell – Bischofszell",
+   "company": "properti",
+   "location": "Bischofszell, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienvermittler-in-100%25-%E2%80%93-region-bischofszell-%E2%80%93-bischofszell-at-properti-4506396634",
+   "posted": "2026-12-26",
+   "salary": null,
+   "via": null,
+   "description": "Job Beschreibung Bewirb dich jetzt für die Position angesteller Senior Immobilienvermittler:in 100% – Region Bischofszell – Bischofszell und lass uns gemeinsam Grosses erreichen! Werde Teil eines erfolgreichen Teams und erziele Erfolge, die über deine bisherigen Möglichkeiten hinausgehen. Hungrig auf mehr? Properti ist der führende und mehrfach ausgezeichnete PropTech-Makler der Schweiz. Wir vereinen bestens ausgebildete Experten mit den aktuellsten Technologien auf einer intelligenten Plattform, um Kunden, Makler und Service-Partner risikofreie, flexible und vereinfachte Services zu ermöglichen. Solltest du dir eine Tätigkeit im Sales in Bischofszell vorstellen können, bewirb dich jetzt für die Stelle mit vollständigen Bewerbungsunterlagen. Aufgaben Volle Verantwortung für deinen Markt: Du entwickelst dein lokales Maklergeschäft eigenständig – von der Mandatsgewinnung bis zum erfolgreichen Abschluss. Strategische Eigentümerberatung auf Top-Niveau: Du berätst Verkäufer:innen faktenbasiert, datengetrieben und lösungsorientiert – nicht mit Bauchgefühl, sondern mit Marktverständnis. End-to-End Ownership des Verkaufsprozesses: Bewertung, Vermarktung, Verhandlung und Abschluss liegen in deiner Hand. Performance statt Aktionismus: Du arbeitest mit klaren KPIs, priorisierst Chancen und steuerst deine Pipeline datenbasiert – nicht nach Gefühl. Lokale Sichtbarkeit als Local Hero: Du baust nachhaltige Präsenz in deinem Markt auf und führst lokale Kundenevents durch – unterstützt durch eine starke Brand, Marketing Suite und KI-gestützte Akquisetools. Langfristige Kundenbeziehungen: Du denkst nicht in Transaktionen, sondern in Vertrauen und langfristigen Kundenbeziehungen Repräsentation auf Excellence-Niveau: Du trittst professionell auf – gegenüber Kund:innen, Partnern und im Markt. Deine Performance prägt die Wahrnehmung der Marke. Job Anforderungen Nachweisbare Excellence: Mindestens 5+ Jahre hauptberufliche Erfahrung als Immobilienmakler:in. Professionelle Substanz: Fundierte Ausbildung im Immobilienbereich als eidg. dipl. Immobilienvermarkter:in FA, IREM- oder SAQ-zertifizierte:r Berater:in. Bachelor oder Master mit Vertiefung in Immobilien Unternehmer statt Angestellter: Du denkst in Ergebnissen, nicht in Arbeitszeiten. Du übernimmst Ownership für deinen Markt, deine Kund:innen und deine Performance. Integrität ohne Kompromisse: Einwandfreier Strafregister- und Betreibungsauszug sind selbstverständlich. Vertrauen ist die Basis – das ist nicht verhandelbar. Mobil & präsent im Markt: Eigenes Fahrzeug und gültiger Führerschein. Wer lokal sichtbar sein will, muss lokal präsent sein. Kommunikation auf Top-Niveau: Verhandlungssicher in Deutsch, sehr gute Englischkenntnisse. Du bewegst dich souverän zwischen Eigentümer:innen, Investoren und Entscheidungsträger:innen. Digital first: Du arbeitest effizient, datenbasiert und technologieaffin. Job Vorteile Vergütung, die Leistung widerspiegelt: Leistungsorientiertes Provisionsmodell mit Lohngarantie, Splits bis zu 50 %, jährliche Performance-Bonifikationen sowie Beteiligungsoptionen ab Partner Level. Kein Provisionsdeckel – dein Einkommen richtet sich nach Performance, nicht nach Präsenzzeit. Freiheit mit Struktur: Hohe unternehmerische Freiheit in der Gestaltung deines Marktes und Arbeitstags. Du arbeitest selbstständig, gestützt durch klare Prozesse und Strukturen, die Orientierung geben, ohne einzuengen. Leads, Marke und Sichtbarkeit: Zugang zu qualifizierten Leads, starke Markenpräsenz und professionelle Marketingunterstützung. Weniger Administration, mehr Fokus: Durch unsere intelligente Plattform und zentralen Services werden administrative Aufgaben auf ein Minimum reduziert. Weiterentwicklung mit Perspektive: Kontinuierliche fachliche und persönliche Weiterentwicklung in Immobilienwissen, Sales-Exzellenz, Verhandlungsführung und Leadership. Langfristige Perspektiven vom Top-Performer bis zur Leadership- oder Partner-Rolle. Professionelles Arbeitsumfeld: Leistungsorientiertes Umfeld …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "e22ce20c5e62e6ed",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienvermittler-in-100%25-%E2%80%93-region-bischofszell-%E2%80%93-bischofszell-at-properti-4506396634"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "angesteller Senior Immobilienmakler:in 100% – Bischofszell – Bischofszell",
+   "company": "properti",
+   "location": "Bischofszell, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienmakler-in-100%25-%E2%80%93-bischofszell-%E2%80%93-bischofszell-at-properti-4506390722",
+   "posted": "2026-12-26",
+   "salary": null,
+   "via": null,
+   "description": "Job Beschreibung Bewirb dich jetzt für die Position angesteller Senior Immobilienmakler:in 100% – Bischofszell – Bischofszell und lass uns gemeinsam Grosses erreichen! Werde Teil eines erfolgreichen Teams und erziele Erfolge, die über deine bisherigen Möglichkeiten hinausgehen. Hungrig auf mehr? Properti ist der führende und mehrfach ausgezeichnete PropTech-Makler der Schweiz. Wir vereinen bestens ausgebildete Experten mit den aktuellsten Technologien auf einer intelligenten Plattform, um Kunden, Makler und Service-Partner risikofreie, flexible und vereinfachte Services zu ermöglichen. Solltest du dir eine Tätigkeit im Sales in Bischofszell vorstellen können, bewirb dich jetzt für die Stelle mit vollständigen Bewerbungsunterlagen. Aufgaben Volle Verantwortung für deinen Markt: Du entwickelst dein lokales Maklergeschäft eigenständig – von der Mandatsgewinnung bis zum erfolgreichen Abschluss. Strategische Eigentümerberatung auf Top-Niveau: Du berätst Verkäufer:innen faktenbasiert, datengetrieben und lösungsorientiert – nicht mit Bauchgefühl, sondern mit Marktverständnis. End-to-End Ownership des Verkaufsprozesses: Bewertung, Vermarktung, Verhandlung und Abschluss liegen in deiner Hand. Performance statt Aktionismus: Du arbeitest mit klaren KPIs, priorisierst Chancen und steuerst deine Pipeline datenbasiert – nicht nach Gefühl. Lokale Sichtbarkeit als Local Hero: Du baust nachhaltige Präsenz in deinem Markt auf und führst lokale Kundenevents durch – unterstützt durch eine starke Brand, Marketing Suite und KI-gestützte Akquisetools. Langfristige Kundenbeziehungen: Du denkst nicht in Transaktionen, sondern in Vertrauen und langfristigen Kundenbeziehungen Repräsentation auf Excellence-Niveau: Du trittst professionell auf – gegenüber Kund:innen, Partnern und im Markt. Deine Performance prägt die Wahrnehmung der Marke. Job Anforderungen Nachweisbare Excellence: Mindestens 5+ Jahre hauptberufliche Erfahrung als Immobilienmakler:in. Professionelle Substanz: Fundierte Ausbildung im Immobilienbereich als eidg. dipl. Immobilienvermarkter:in FA, IREM- oder SAQ-zertifizierte:r Berater:in. Bachelor oder Master mit Vertiefung in Immobilien Unternehmer statt Angestellter: Du denkst in Ergebnissen, nicht in Arbeitszeiten. Du übernimmst Ownership für deinen Markt, deine Kund:innen und deine Performance. Integrität ohne Kompromisse: Einwandfreier Strafregister- und Betreibungsauszug sind selbstverständlich. Vertrauen ist die Basis – das ist nicht verhandelbar. Mobil & präsent im Markt: Eigenes Fahrzeug und gültiger Führerschein. Wer lokal sichtbar sein will, muss lokal präsent sein. Kommunikation auf Top-Niveau: Verhandlungssicher in Deutsch, sehr gute Englischkenntnisse. Du bewegst dich souverän zwischen Eigentümer:innen, Investoren und Entscheidungsträger:innen. Digital first: Du arbeitest effizient, datenbasiert und technologieaffin. Job Vorteile Vergütung, die Leistung widerspiegelt: Leistungsorientiertes Provisionsmodell mit Lohngarantie, Splits bis zu 50 %, jährliche Performance-Bonifikationen sowie Beteiligungsoptionen ab Partner Level. Kein Provisionsdeckel – dein Einkommen richtet sich nach Performance, nicht nach Präsenzzeit. Freiheit mit Struktur: Hohe unternehmerische Freiheit in der Gestaltung deines Marktes und Arbeitstags. Du arbeitest selbstständig, gestützt durch klare Prozesse und Strukturen, die Orientierung geben, ohne einzuengen. Leads, Marke und Sichtbarkeit: Zugang zu qualifizierten Leads, starke Markenpräsenz und professionelle Marketingunterstützung. Weniger Administration, mehr Fokus: Durch unsere intelligente Plattform und zentralen Services werden administrative Aufgaben auf ein Minimum reduziert. Weiterentwicklung mit Perspektive: Kontinuierliche fachliche und persönliche Weiterentwicklung in Immobilienwissen, Sales-Exzellenz, Verhandlungsführung und Leadership. Langfristige Perspektiven vom Top-Performer bis zur Leadership- oder Partner-Rolle. Professionelles Arbeitsumfeld: Leistungsorientiertes Umfeld ohne interne …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "5a4b6928e5b0c0ed",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienmakler-in-100%25-%E2%80%93-bischofszell-%E2%80%93-bischofszell-at-properti-4506390722"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "Junior Immobilienberater:in 100% – Amriswil – Amriswil",
+   "company": "properti",
+   "location": "Amriswil, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/junior-immobilienberater-in-100%25-%E2%80%93-amriswil-%E2%80%93-amriswil-at-properti-4506392671",
+   "posted": "2026-12-26",
+   "salary": null,
+   "via": null,
+   "description": "Job Beschreibung Bewirb dich jetzt für die Position Junior Immobilienberater:in 100% – Amriswil – Amriswil und lass uns gemeinsam Grosses erreichen! Werde Teil eines erfolgreichen Teams und erziele Erfolge, die über deine bisherigen Möglichkeiten hinausgehen. Hungrig auf mehr? Properti ist der führende und mehrfach ausgezeichnete PropTech-Makler der Schweiz. Wir vereinen bestens ausgebildete Experten mit den aktuellsten Technologien auf einer intelligenten Plattform, um Kunden, Makler und Service-Partner risikofreie, flexible und vereinfachte Services zu ermöglichen. Solltest du dir eine Tätigkeit im Sales in Amriswil vorstellen können, bewirb dich jetzt für die Stelle mit vollständigen Bewerbungsunterlagen. Aufgaben Volle Verantwortung für deinen Markt: Du entwickelst dein lokales Maklergeschäft eigenständig – von der Mandatsgewinnung bis zum erfolgreichen Abschluss. Strategische Eigentümerberatung auf Top-Niveau: Du berätst Verkäufer:innen faktenbasiert, datengetrieben und lösungsorientiert – nicht mit Bauchgefühl, sondern mit Marktverständnis. End-to-End Ownership des Verkaufsprozesses: Bewertung, Vermarktung, Verhandlung und Abschluss liegen in deiner Hand. Performance statt Aktionismus: Du arbeitest mit klaren KPIs, priorisierst Chancen und steuerst deine Pipeline datenbasiert – nicht nach Gefühl. Lokale Sichtbarkeit als Local Hero: Du baust nachhaltige Präsenz in deinem Markt auf und führst lokale Kundenevents durch – unterstützt durch eine starke Brand, Marketing Suite und KI-gestützte Akquisetools. Langfristige Kundenbeziehungen: Du denkst nicht in Transaktionen, sondern in Vertrauen und langfristigen Kundenbeziehungen Repräsentation auf Excellence-Niveau: Du trittst professionell auf – gegenüber Kund:innen, Partnern und im Markt. Deine Performance prägt die Wahrnehmung der Marke. Job Anforderungen Nachweisbare Excellence: Mindestens 2+ Jahre hauptberufliche Erfahrung als Immobilienmakler:in. Professionelle Substanz: Fundierte Ausbildung im Immobilienbereich als eidg. dipl. Immobilienvermarkter:in FA, IREM- oder SAQ-zertifizierte:r Berater:in. Bachelor oder Master mit Vertiefung in Immobilien Unternehmer statt Angestellter: Du denkst in Ergebnissen, nicht in Arbeitszeiten. Du übernimmst Ownership für deinen Markt, deine Kund:innen und deine Performance. Integrität ohne Kompromisse: Einwandfreier Strafregister- und Betreibungsauszug sind selbstverständlich. Vertrauen ist die Basis – das ist nicht verhandelbar. Mobil & präsent im Markt: Eigenes Fahrzeug und gültiger Führerschein. Wer lokal sichtbar sein will, muss lokal präsent sein. Kommunikation auf Top-Niveau: Verhandlungssicher in Deutsch, sehr gute Englischkenntnisse. Du bewegst dich souverän zwischen Eigentümer:innen, Investoren und Entscheidungsträger:innen. Digital first: Du arbeitest effizient, datenbasiert und technologieaffin. Job Vorteile Vergütung, die Leistung widerspiegelt: Leistungsorientiertes Provisionsmodell mit Lohngarantie, Splits bis zu 50 %, jährliche Performance-Bonifikationen sowie Beteiligungsoptionen ab Partner Level. Kein Provisionsdeckel – dein Einkommen richtet sich nach Performance, nicht nach Präsenzzeit. Freiheit mit Struktur: Hohe unternehmerische Freiheit in der Gestaltung deines Marktes und Arbeitstags. Du arbeitest selbstständig, gestützt durch klare Prozesse und Strukturen, die Orientierung geben, ohne einzuengen. Leads, Marke und Sichtbarkeit: Zugang zu qualifizierten Leads, starke Markenpräsenz und professionelle Marketingunterstützung. Weniger Administration, mehr Fokus: Durch unsere intelligente Plattform und zentralen Services werden administrative Aufgaben auf ein Minimum reduziert. Weiterentwicklung mit Perspektive: Kontinuierliche fachliche und persönliche Weiterentwicklung in Immobilienwissen, Sales-Exzellenz, Verhandlungsführung und Leadership. Langfristige Perspektiven vom Top-Performer bis zur Leadership- oder Partner-Rolle. Professionelles Arbeitsumfeld: Leistungsorientiertes Umfeld ohne interne Politik, mit klaren …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "6ff1bf3d21c9b333",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/junior-immobilienberater-in-100%25-%E2%80%93-amriswil-%E2%80%93-amriswil-at-properti-4506392671"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "Junior Immobilienvermittler:in 100% – Amriswil – Amriswil",
+   "company": "properti",
+   "location": "Amriswil, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/junior-immobilienvermittler-in-100%25-%E2%80%93-amriswil-%E2%80%93-amriswil-at-properti-4506600380",
+   "posted": "2026-12-26",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "a36aae8fe26fe0fc",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/junior-immobilienvermittler-in-100%25-%E2%80%93-amriswil-%E2%80%93-amriswil-at-properti-4506600380"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "angesteller Senior Immobilienmakler:in 100% – Amriswil – Amriswil",
+   "company": "properti",
+   "location": "Amriswil, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienmakler-in-100%25-%E2%80%93-amriswil-%E2%80%93-amriswil-at-properti-4506396637",
+   "posted": "2026-12-26",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "06c7d8ff11f5fdba",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienmakler-in-100%25-%E2%80%93-amriswil-%E2%80%93-amriswil-at-properti-4506396637"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "Junior Immobilienmakler:in 100% – Bischofszell – Bischofszell",
+   "company": "properti",
+   "location": "Bischofszell, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/junior-immobilienmakler-in-100%25-%E2%80%93-bischofszell-%E2%80%93-bischofszell-at-properti-4506387785",
+   "posted": "2026-12-26",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "c26ab399c3806c21",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/junior-immobilienmakler-in-100%25-%E2%80%93-bischofszell-%E2%80%93-bischofszell-at-properti-4506387785"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "Junior Immobilienvermittler:in 100% – Bischofszell – Bischofszell",
+   "company": "properti",
+   "location": "Bischofszell, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/junior-immobilienvermittler-in-100%25-%E2%80%93-bischofszell-%E2%80%93-bischofszell-at-properti-4506604233",
+   "posted": "2026-12-26",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "5aa135e34951991d",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/junior-immobilienvermittler-in-100%25-%E2%80%93-bischofszell-%E2%80%93-bischofszell-at-properti-4506604233"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "Lizenznehmer Immobilien – Region Frauenfeld – Frauenfeld",
+   "company": "properti",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/lizenznehmer-immobilien-%E2%80%93-region-frauenfeld-%E2%80%93-frauenfeld-at-properti-4506384940",
+   "posted": "2026-12-26",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "0fa23a414c80d315",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/lizenznehmer-immobilien-%E2%80%93-region-frauenfeld-%E2%80%93-frauenfeld-at-properti-4506384940"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "Selbständiger Franchisenehmer Immobilien – Region Frauenfeld – Frauenfeld",
+   "company": "properti",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/selbst%C3%A4ndiger-franchisenehmer-immobilien-%E2%80%93-region-frauenfeld-%E2%80%93-frauenfeld-at-properti-4506396640",
+   "posted": "2026-12-26",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "610f736cb334ae75",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/selbst%C3%A4ndiger-franchisenehmer-immobilien-%E2%80%93-region-frauenfeld-%E2%80%93-frauenfeld-at-properti-4506396640"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "Energiemanager/-in",
+   "company": "Jobup",
+   "location": "9500 Wil",
+   "country": "CH",
+   "url": "https://www.jobup.ch/fr/emplois/detail/1177c57f-6076-4f80-b70c-259b3a21e9bb/",
+   "posted": "2026-12-25",
+   "salary": null,
+   "via": null,
+   "description": ", reporting et prévisions des données énergétiques ainsi que création de tableaux de bord\n *  Identification des mesures d'efficacité énergétique\n *  Gestion de projet de la conception à la mise en service des projets de construction neuve et de rénovation liés à l'énergie&nbsp;\n *  Installation et <em>évaluation</em>",
+   "extra": {
+    "canton": "SG",
+    "query": "Evaluation",
+    "workload": "100-100 %",
+    "permanent": true,
+    "jobroom_id": "124e9c3b-7dbb-421c-8b2b-03dfef28b0c2"
+   },
+   "id": "54a58999634325b5",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://www.jobup.ch/fr/emplois/detail/1177c57f-6076-4f80-b70c-259b3a21e9bb/"
+   },
+   "first_seen": "2026-12-27"
+  },
+  {
+   "title": "Conseiller(ère) clientèle entreprises Sargans",
+   "company": "Jobup",
+   "location": "7320 Sargans",
+   "country": "CH",
+   "url": "https://www.jobup.ch/fr/emplois/detail/d526ee1b-5a91-4cfb-b92e-40d7df043f4b/",
+   "posted": "2026-12-25",
+   "salary": null,
+   "via": null,
+   "description": "qu-une formation supérieure dans la finance ou la banque (HF, FH, université ou qualification comparable)\n *  Expérience solide et de plusieurs années dans le conseil clientèle entreprises avec une expertise avérée dans le crédit et le financement\n *  Connaissances approfondies dans l-analyse et l-<em>évaluation</em>",
+   "extra": {
+    "canton": "SG",
+    "query": "Evaluation",
+    "workload": "100-100 %",
+    "permanent": true,
+    "jobroom_id": "3d6b9d30-8c8e-4faa-9323-c24a0e6550e2"
+   },
+   "id": "a0a6045f6ef5024a",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://www.jobup.ch/fr/emplois/detail/d526ee1b-5a91-4cfb-b92e-40d7df043f4b/"
+   },
+   "first_seen": "2026-12-27"
+  },
   {
    "title": "Technical Business Development Manager Contact Elements | BAUMANN Group",
    "company": "BAUMANN Group",
@@ -36,7 +689,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/technical-business-development-manager-contact-elements-baumann-group-at-baumann-group-4499795976"
    },
-   "first_seen": "2026-12-26"
+   "first_seen": "2026-12-26",
+   "carried_over": true
   },
   {
    "title": "DH-Studium BWL Personalmanagement (m/w/d)",
@@ -60,7 +714,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/dh-studium-bwl-personalmanagement-m-w-d-at-h%C3%BCgli-nahrungsmittel-gmbh-4465065253"
    },
-   "first_seen": "2026-12-26"
+   "first_seen": "2026-12-26",
+   "carried_over": true
   },
   {
    "title": "Fachspezialist Instandhaltungsoptimierung - Lean & KVP (a) 100%",
@@ -84,7 +739,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/fachspezialist-instandhaltungsoptimierung-lean-kvp-a-100%25-at-geberit-schweiz-4495746645"
    },
-   "first_seen": "2026-12-26"
+   "first_seen": "2026-12-26",
+   "carried_over": true
   },
   {
    "title": "Key-User:in und Koordinator:in Customer Service Weiterbildung 80–100 %",
@@ -108,7 +764,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/key-user-in-und-koordinator-in-customer-service-weiterbildung-80%E2%80%93100-%25-at-equal-jobs-4506348265"
    },
-   "first_seen": "2026-12-26"
+   "first_seen": "2026-12-26",
+   "carried_over": true
   },
   {
    "title": "Wissenschaftliche:r Assistent:in Internationales 50 %",
@@ -132,7 +789,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/wissenschaftliche-r-assistent-in-internationales-50-%25-at-equal-jobs-4506348267"
    },
-   "first_seen": "2026-12-26"
+   "first_seen": "2026-12-26",
+   "carried_over": true
   },
   {
    "title": "EHS- und Manufacturing Excellence Manager (m/w/d)",
@@ -156,7 +814,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/ehs-und-manufacturing-excellence-manager-m-w-d-at-constellium-4498192271"
    },
-   "first_seen": "2026-12-26"
+   "first_seen": "2026-12-26",
+   "carried_over": true
   },
   {
    "title": "Service Provider Manager Customer Service (all genders)",
@@ -180,7 +839,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/service-provider-manager-customer-service-all-genders-at-holidaycheck-4490311610"
    },
-   "first_seen": "2026-12-26"
+   "first_seen": "2026-12-26",
+   "carried_over": true
   },
   {
    "title": "Projektleiter:in Bauausführung & örtliche Bauleitung (60–100%) (m/w/d)",
@@ -204,7 +864,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-in-bauausf%C3%BChrung-%C3%B6rtliche-bauleitung-60%E2%80%93100%25-m-w-d-at-rocken%C2%AE-4505234980"
    },
-   "first_seen": "2026-12-26"
+   "first_seen": "2026-12-26",
+   "carried_over": true
   },
   {
    "title": "QMS & EHS Representative (m/f/d)",
@@ -228,7 +889,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/qms-ehs-representative-m-f-d-at-variosystems-4498209219"
    },
-   "first_seen": "2026-12-26"
+   "first_seen": "2026-12-26",
+   "carried_over": true
   },
   {
    "title": "Manager Logistics and Foreign Trade (m/f/d)",
@@ -252,7 +914,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/manager-logistics-and-foreign-trade-m-f-d-at-variosystems-4498218009"
    },
-   "first_seen": "2026-12-26"
+   "first_seen": "2026-12-26",
+   "carried_over": true
   },
   {
    "title": "Chemical Specialist Launch Team",
@@ -276,7 +939,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/chemical-specialist-launch-team-at-ball-corporation-4445326419"
    },
-   "first_seen": "2026-12-26"
+   "first_seen": "2026-12-26",
+   "carried_over": true
   },
   {
    "title": "Seminarleiter / Sozialpädagoge (m/w/d)",
@@ -300,7 +964,8 @@
    "links": {
     "linkedin": "https://de.linkedin.com/jobs/view/seminarleiter-sozialp%C3%A4dagoge-m-w-d-at-bildungswerk-der-bayerischen-wirtschaft-bbw-gruppe-4506336683"
    },
-   "first_seen": "2026-12-26"
+   "first_seen": "2026-12-26",
+   "carried_over": true
   },
   {
    "title": "Wissenschaftliche Mitarbeiter:in BSc Pflege 60–80 %",
@@ -324,7 +989,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/wissenschaftliche-mitarbeiter-in-bsc-pflege-60%E2%80%9380-%25-at-equal-jobs-4506350183"
    },
-   "first_seen": "2026-12-26"
+   "first_seen": "2026-12-26",
+   "carried_over": true
   },
   {
    "title": "Wissenschaftliche:r Mitarbeiter:in Direktion 40%",
@@ -348,7 +1014,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/wissenschaftliche-r-mitarbeiter-in-direktion-40%25-at-equal-jobs-4506344421"
    },
-   "first_seen": "2026-12-26"
+   "first_seen": "2026-12-26",
+   "carried_over": true
   },
   {
    "title": "Fachfrau/-mann Gesundheit (90 %), Alterszentrum Adlergarten",
@@ -372,7 +1039,8 @@
    "links": {
     "linkedin": "https://ch.linkedin.com/jobs/view/fachfrau-mann-gesundheit-90-%25-alterszentrum-adlergarten-at-equal-jobs-4506351190"
    },
-   "first_seen": "2026-12-26"
+   "first_seen": "2026-12-26",
+   "carried_over": true
   }
  ]
 }
