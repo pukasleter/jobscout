@@ -1,366 +1,99 @@
 {
- "generated_at": "2026-12-28T08:19:48+00:00",
+ "generated_at": "2026-12-29T08:28:36+00:00",
  "stats": {
   "raw_per_source": {
-   "arbeitsagentur": 220,
+   "arbeitsagentur": 217,
    "google_jobs": "deaktiviert",
-   "linkedin": 125,
-   "jobroom": 9
+   "linkedin": 160,
+   "jobroom": 11
   },
-  "excluded": 235,
-  "unique": 103,
-  "new": 11,
-  "carried_over": 42
+  "excluded": 252,
+  "unique": 119,
+  "new": 24,
+  "carried_over": 0
  },
  "errors": {},
  "jobs": [
   {
-   "title": "Sachbearbeiter/in Aboservice 30 %",
-   "company": "Meier + Cie AG Schaffhausen",
-   "location": "Schaffhausen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-aboservice-30-%25-at-meier-%2B-cie-ag-schaffhausen-4506679687",
-   "posted": "2026-12-28",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "e54892fc6e5c574e",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-aboservice-30-%25-at-meier-%2B-cie-ag-schaffhausen-4506679687"
-   },
-   "first_seen": "2026-12-28"
-  },
-  {
-   "title": "Spezialist/in Accounting / Finanzbuchhaltung (m/w/d)",
-   "company": "Sunovis GmbH",
-   "location": "Singen, Baden-Württemberg, Germany",
+   "title": "Sozialarbeiter:in (w/m/d) R139/26",
+   "company": "Zentrum für Psychiatrie Reichenau",
+   "location": "78479 Reichenau, Baden",
    "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/spezialist-in-accounting-finanzbuchhaltung-m-w-d-at-sunovis-gmbh-4505533271",
-   "posted": "2026-12-27",
-   "salary": null,
-   "via": null,
-   "description": "Über uns Komm zur Sunovis-Unternehmensgruppe und arbeite an der Energieversorgung der Zukunft. Die Sunovis-Unternehmensgruppe versteht sich als höchst flexibler und kompetenter Partner von der Projektentwicklung, Finanzierung bis zur Realisierung und Wartung schlüssel­fer­ti­ger Photovoltaikkraftwerke. Die Marke Sunovis steht für kompromisslose Qualität, Transparenz und Agilität. Dank unseres lückenlosen Servicekonzept und umfassendem Know-how sichern wir die maximale Ausschöpfung erneuerbarer Energien mit nachhaltiger Rendite – das Plus an Sonne eben. Seit Anfang 2022 gehört die Sunovis-Unternehmensgruppe zur Brookfield Unternehmensgruppe. Brookfield ist ein globaler Asset Manager und einer der weltweit größten Betreiber von Wind- und Solaranlagen mit einem globalen Netzwerk und Expertise im Betrieb und der Entwicklung erneuerbarer Energien. Deine Aufgaben Du verantwortest eigenständig die Debitoren-, Kreditoren-, Finanz- und Anlagenbuchhaltung für mehrere Gesellschaften, inkl. Verbuchung von Geschäftsvorfällen, Rückstellungen, Wertberichtigungen für die Monats-, Quartals-, und Jahresabschlusserstellung Du erstellst und übermittelst eigenständig die konsolidierte Umsatzsteuervoranmeldung der Holding-Gesellschaft Darüber hinaus verantwortest Du eigenständig die Durchführung und Überwachung des Zahlungsverkehrs sowie des Mahnwesens für die Holding-Gesellschaft und einen Teil ihrer Tochtergesellschaften Du erstellst selbständig die entsprechenden Monats- und Quartalsabschlüsse und unterstützt die Abteilungsleitung bei der Erstellung von Jahresabschlüssen nach HGB und Steuerrecht für die Holding-Gesellschaft und deren Tochtergesellschaften In der Zusammenarbeit mit Wirtschaftsprüfern und Steuerberatern bist Du die kompetente Ansprechperson Zudem trägst Du zur Optimierung und Entwicklung von Ablaufprozessen im Bereich Buchhaltung bei Dein Profil Du verfügst über eine abgeschlossene kaufmännische Ausbildung mit darauf aufbauender Weiterbildung, z.B. Bilanzbuchhalter/in IHK (International) oder Studium der Betriebswirtschaftslehre (Uni/FH) Mehrjährige einschlägige Berufserfahrung im Finanz- und Rechnungswesen eines deutschen Unternehmens zeichnet dich aus und wird für diese Stelle vorausgesetzt Bilanz- und Abschlusssicherheit nach HGB und Steuerrecht Kenntnisse in der Bilanzierung nach IFRS sind von Vorteil Du bringst darüber hinaus sehr gute Kenntnisse im Umgang mit MS-Office, insbesondere im Excel mit und bist sicher im Umgang mit DATEV Du verfügst über sehr gute Deutsch- und Englischkenntnisse in Wort & Schrift Gewissenhafte Arbeitsweise verbunden mit hohem Maß an Verantwortungsbewusstsein, Teamfähigkeit und Freude an der Arbeit runden dein Profil ab Warum wir? Ein unbefristetes Arbeitsverhältnis in einem innovativen und kontinuierlich wachsenden Unternehmen mit flexiblen Arbeitszeiten Eine attraktive Vergütung und einen Arbeitgeberzuschuss zur betrieblichen Altersvorsorge in Höhe von bis zu 20% und wir bieten in individuellen Fällen einen Zuschuss zur Kinderbetreuung Unsere Unternehmenskultur ist geprägt von Teamspirit, offener Kommunikation und einer dynamischen Atmosphäre, flachen Hierarchien und kurze Entscheidungswegen Einen Arbeitsplatz in einer attraktiven Region mit hohem Freizeitwert Uns liegt die Gesundheit unserer Mitarbeiter am Herzen, weshalb wir besonderen Wert auf eine ergonomische und moderne Arbeitsplatzausstattung legen und übernehmen 100% der Hansefit-Mitgliedschaft Wir sorgen außerdem für das leibliches Wohl mit kostenlosem Kaffee oder Tee, Getränken und Snacks am Arbeitsplatz Teamspirit liegt uns am Herzen, weshalb wir regelmäßige Mitarbeiterevents veranstalten Unser Büro liegt zentral und verfügt über eine sehr gute Verkehrsanbindung. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Renewables & Environment Referrals increase your chances of interviewing at Sunovis GmbH by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "52523e88fcab886c",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/spezialist-in-accounting-finanzbuchhaltung-m-w-d-at-sunovis-gmbh-4505533271"
-   },
-   "first_seen": "2026-12-28"
-  },
-  {
-   "title": "Fachspezialist Finanz- und Rechnungswesen (m/w/d)",
-   "company": "Rocken®",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/fachspezialist-finanz-und-rechnungswesen-m-w-d-at-rocken%C2%AE-4504907878",
-   "posted": "2026-12-27",
-   "salary": null,
-   "via": null,
-   "description": "Eine gemeinnützige Institution aus dem Sozialwesen setzt sich für die Selbstbestimmung und gesellschaftliche Teilhabe von Menschen mit Unterstützungsbedarf ein. Hier verbindest du deine berufliche Tätigkeit mit einem gesellschaftlichen Mehrwert. Verantwortung Sie führen die Finanzbuchhaltung mit Hauptbuch, Debitoren, Kreditoren, Kasse und Bank und verantworten die korrekte Verbuchung sämtlicher Geschäftsvorfälle. Monats- und Jahresabschlüsse erstellen Sie nach Schweizer OR und begleiten die jährliche Revision als fachliche Ansprechperson. Sie betreuen die Anlage- und Betriebsbuchhaltung, berechnen Abschreibungen nach IVSE-Vorgaben und erstellen Kostenstellen- und Kostenträgerrechnungen inklusive Betriebsabrechnungsbogen. Für die kantonalen Leistungsvereinbarungen bereiten Sie Budgets, Jahresrechnungen und Schlussabrechnungen auf und stellen eine nachvollziehbare finanzielle Berichterstattung sicher. Sie erstellen Mehrwertsteuerabrechnungen, bearbeiten die finanziellen Aspekte der Bewohneradministration und koordinieren Abrechnungen mit Bewohnenden und Kostenträgern. Gemeinsam mit der kaufmännischen Leitung entwickeln Sie die Budget-, Finanz- und Liquiditätsplanung weiter und unterstützen bei Bedarf die laufende Lohnbuchhaltung. Als fachliche Ansprechperson begleiten Sie das Administrationsteam bei buchhalterischen Fragestellungen und koordinieren finanzielle Anliegen mit Revisionsstellen, Banken, Lieferanten und Behörden. Qualifikationen Abgeschlossene kaufmännische Berufsausbildung EFZ mit Weiterbildung im Rechnungswesen, idealerweise eidg. Fachausweis Finanz- und Rechnungswesen oder Diplom Sachbearbeiter Rechnungswesen Mehrjährige Berufserfahrung in der Finanzbuchhaltung sowie sichere Kenntnisse in der Erstellung von Jahresabschlüssen nach Schweizer OR Fundierte Kenntnisse in der Kostenstellen- und Kostenträgerrechnung Erfahrung im Sozial- oder Gesundheitswesen beziehungsweise in einer subventionierten Institution von Vorteil sowie sicherer Umgang mit Buchhaltungssoftware und Microsoft Excel Sehr gute Deutschkenntnisse in Wort und Schrift ROCKEN Jobs https://rocken.jobs Profil Erstellen https://rocken.jobs/application/profil-erstellen/ Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Internet Publishing Referrals increase your chances of interviewing at Rocken® by 2x See who you know",
-   "extra": {
-    "seniority": "Mid-Senior level",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "097228798a5be46b",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/fachspezialist-finanz-und-rechnungswesen-m-w-d-at-rocken%C2%AE-4504907878"
-   },
-   "first_seen": "2026-12-28"
-  },
-  {
-   "title": "Sachbearbeiter Inkasso (alle)",
-   "company": "SWICA Organisation de Santé",
-   "location": "Winterthur, Zurich, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-inkasso-alle-at-swica-organisation-de-sant%C3%A9-4506663571",
-   "posted": "2026-12-27",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "17a7c75dbdd3ff1c",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-inkasso-alle-at-swica-organisation-de-sant%C3%A9-4506663571"
-   },
-   "first_seen": "2026-12-28"
-  },
-  {
-   "title": "Projektleiter (m/w/d) Automotive High Performance Computing (HPC)",
-   "company": "ZF Group",
-   "location": "Radolfzell, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/projektleiter-m-w-d-automotive-high-performance-computing-hpc-at-zf-group-4504743245",
-   "posted": "2026-12-27",
-   "salary": null,
-   "via": null,
-   "description": "Stellenbeschreibung: Über das Team: Diese Position ist Teil der ZF-Geschäftseinheit ADAS & HPC, die intern als „Capri“ bekannt ist. Diese Geschäftseinheit soll an Harman International – ein Unternehmen von Samsung und globaler Innovator im Bereich Automobiltechnologie – veräußert werden, was eine einzigartige Gelegenheit darstellt, Teil eines spannenden neuen Kapitels im ADAS-Bereich zu sein. Wir verstärken unser Team im Bereich R&D Customer Applications (UWA) am Standort Radolfzell. Was Sie erwarten können als Projektleiter (m/w/d) Automotive High Performance Computing (HPC): Gesamtverantwortung für Planung, Steuerung und Erfolg von HPC bezogenen Projekten (z. B. Domänencontroller, Zonenarchitektur, KI /ADAS Plattformen) Führung fachlicher Projektteams (intern/extern), inkl. Ressourcen-, Kapazitäts- und Budgetplanung sowie Stakeholder Management gegenüber OEMs, Lieferanten und internen Managementgremien Vorbereitung und Durchführung von Management Reviews, Statusberichten und Entscheidungsvorlagen anhand der Projektkennzahlen (Kosten, Qualität, Risiken) Aktive Mitarbeit in der technischen Projektarbeit, z. B.: Strukturierung von Entwicklungsaufgaben im HPC Umfeld, Abstimmung von Hardware/Software-Schnittstellen sowie Unterstützung bei Architektur, Konzept und Make-or-Buy-Entscheidungen Erstellung und Pflege von Projektplänen, Arbeitspaketen und Roadmaps Koordination und Nachverfolgung von Entwicklungs- und Reifegradmeilensteinen Unterstützung bei der Industrialisierung und Übergabe in Serie Ihr Profil als Projektleiter (m/w/d) Automotive High Performance Computing (HPC): Abgeschlossenes Studium im Bereich Informatik, Elektrotechnik, Fahrzeugtechnik oder vergleichbar mit Mehrjährige Erfahrung in der Projektleitung oder Teilprojektleitung im Automotive Umfeld Fundierte Kenntnisse in High Performance Computing, Steuergeräte Architekturen oder softwaredefinierten Fahrzeugen Erfahrung in der Zusammenarbeit mit OEMs und Tier 1 Lieferanten Sicherer Umgang mit Projektmanagement Methoden (klassisch, agil oder hybrid) Fähigkeit, sowohl strategisch auf Managementebene als auch operativ im Projektteam zu arbeiten Teamorientiertes Führungsverständnis ohne disziplinarische Linie Strukturierte, lösungsorientierte Arbeitsweise Hohes Verantwortungsbewusstsein und Entscheidungsstärke sowie sehr gute Deutsch- und Englischkenntnisse Warum sollten Sie sich für ZF in Radofzell entscheiden? Attraktive Vergütung: IG Metall Tarifvertrag Learning@ZF Velo (Fahrradleasing) Homeoffice-Zuschuss bezuschusstes Betriebsrestaurant kostenlose Parkplätze, Gleitzeit Mobile work (Homeoffice) bis 60% Betriebliche Altersvorsorge Einstufung: Bis max. EG16, je nach Erfüllung der oben aufgeführten Aufgaben und Anforderungen Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Motor Vehicle Manufacturing Referrals increase your chances of interviewing at ZF Group by 2x See who you know",
-   "extra": {
-    "seniority": "Mid-Senior level",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "ebb90915dd1a24da",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/projektleiter-m-w-d-automotive-high-performance-computing-hpc-at-zf-group-4504743245"
-   },
-   "first_seen": "2026-12-28"
-  },
-  {
-   "title": "Betriebsleiter:in Bahninfrastruktur (m/w/d)",
-   "company": "Rocken®",
-   "location": "Frauenfeld, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/betriebsleiter-in-bahninfrastruktur-m-w-d-at-rocken%C2%AE-4505525310",
-   "posted": "2026-12-27",
-   "salary": null,
-   "via": null,
-   "description": "Ein etabliertes Unternehmen ist in der Lebensmittelbranche tätig. Als Spezialisten für die Vermittlung von Fachkräften in dieser Branche bringen wir dich mit dem passenden Arbeitgeber zusammen. Wenn du mehr über das Unternehmen und die Stelle erfahren möchtest, dann bewirb dich jetzt auf die Stelle. Rolle Du übernimmst die Gesamtverantwortung für den Bereich Gebäude und Infrastruktur und führst ein eingespieltes Team. Dabei steuerst du Bau-, Sanierungs- und Infrastrukturprojekte und verantwortest als Betriebsleiter:in Bahninfrastruktur den sicheren und nachhaltigen Betrieb der Bahnanlagen. Gleichzeitig entwickelst du Organisation, Prozesse und Zusammenarbeit kontinuierlich weiter. Verantwortung Gesamtverantwortung für den Bereich Gebäude und Infrastruktur Führung und Weiterentwicklung des Teams Planung, Steuerung und Umsetzung von Bau-, Sanierungs- und Infrastrukturprojekten Verantwortung für die Bahninfrastruktur sowie Koordination mit Behörden, Fachstellen und externen Partnern Sicherstellung eines wirtschaftlichen und nachhaltigen Anlagen-, Gebäude- und Reinigungsmanagements Verantwortung für Budgets, Investitionen und Unterhaltsmassnahmen Verhandlung und Betreuung externer Dienstleister und Partnerunternehmen sowie Verantwortung für Beschaffungs- und Vertragswesen Weiterentwicklung von Prozessen, Standards und Arbeitsabläufen zur Sicherstellung einer effizienten Organisation Enge Zusammenarbeit mit internen Anspruchsgruppen aus Produktion, Technik, Logistik und Management Qualifikationen Technische Ausbildung mit Weiterbildung in Bau, Infrastruktur oder Facility Management oder einer vergleichbaren Fachrichtung Mehrjährige Berufs- und Führungserfahrung in einer vergleichbaren Funktion Fundierte Kenntnisse im Bauwesen; Erfahrung im Umfeld von Bahnanlagen und Gleisinfrastrukturen ist von Vorteil Bereitschaft, Verantwortung für anspruchsvolle Projekte zu übernehmen Ausgeprägte organisatorische Fähigkeiten sowie eine strukturierte und lösungsorientierte Arbeitsweise Hohe Sozialkompetenz, Durchsetzungsvermögen und Kommunikationsstärke Unternehmerisches Denken und Gespür für nachhaltige Entwicklungen Benefits Teilweise Krankenversicherung Flexible Arbeitszeitgestaltung Homeoffice Beteiligung oder Übernahme ÖV-Abonnements Attraktive Weiterbildungs- und Entwicklungsmöglichkeiten Interessante und abwechslungsreiche Tätigkeiten/Projekte ROCKEN Jobs https://rocken.jobs Profil Erstellen https://rocken.jobs/application/profil-erstellen/ new Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Internet Publishing Referrals increase your chances of interviewing at Rocken® by 2x See who you know",
-   "extra": {
-    "seniority": "Mid-Senior level",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "dcea1d66a43ed62e",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/betriebsleiter-in-bahninfrastruktur-m-w-d-at-rocken%C2%AE-4505525310"
-   },
-   "first_seen": "2026-12-28"
-  },
-  {
-   "title": "Baumanagement Hochbau (m/w/d)",
-   "company": "Rocken®",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/baumanagement-hochbau-m-w-d-at-rocken%C2%AE-4504483890",
-   "posted": "2026-12-27",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "6eed20488fa914b3",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/baumanagement-hochbau-m-w-d-at-rocken%C2%AE-4504483890"
-   },
-   "first_seen": "2026-12-28"
-  },
-  {
-   "title": "Spezialist Produktionssteuerung & Planung (m/f/d)",
-   "company": "SFS Group",
-   "location": "Heerbrugg, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/spezialist-produktionssteuerung-planung-m-f-d-at-sfs-group-4505521740",
-   "posted": "2026-12-27",
-   "salary": null,
-   "via": null,
-   "description": "In der Produktionssteuerung bist du ein zentraler Taktgeber unserer Supply Chain. Du koordinierst Produktionsaufträge, Kapazitäten und Termine entlang der gesamten Wertschöpfungskette und sicherst gemeinsam mit Produktion, Verkauf und Projektleitung die Lieferfähigkeit. Bei Engpässen und Eskalationen übernimmst du Verantwortung, schaffst Transparenz und leitest wirksame Massnahmen ein. Wenn du in einem dynamischen Umfeld operativ anpacken und unsere Produktionsplanung aktiv weiterentwickeln willst, ist diese Stelle für dich gemacht. Your Tasks Planen, Steuern und Koordinieren der Produktionsaufträge im verantworteten Bereich entlang der Wertschöpfungskette, termingerecht, kundenorientiert und wirtschaftlich Analysieren von Engpässen, Abstimmen geeigneter Massnahmen mit den beteiligten Bereichen und Sicherstellen der Kundenversorgung Koordinieren der Produktions- und Kapazitätsplanung, Abgleichen von Bedarfen mit verfügbaren Kapazitäten sowie Aufbereiten der notwendigen Daten und Auswertungen Organisieren von Hochlaufplanungen bei Neuanläufen entlang der Versorgungskette Übernehmen der Federführung bei Eskalationen: Lieferpläne erstellen, Massnahmen einleiten und in kritischen Situationen Verantwortung übernehmen Your profile Abgeschlossene technische oder kaufmännische Grundausbildung; eine Weiterbildung als Techniker HF Unternehmensprozesse, Betriebswirtschafter HF oder Wirtschaftsingenieur HF/FH Erfahrung in der Produktionssteuerung, Disposition oder Fertigungsplanung Fortgeschrittene SAP-Kenntnisse im Modul PP sowie gutes Schnittstellenverständnis in MM und SD; sicherer Umgang mit MS Office, insbesondere Excel Gute Englischkenntnisse von Vorteil We offer Anstellung in einem zukunftsorientierten Unternehmen mit attraktiven Anstellungsbedingungen Sechs Wochen Ferien & und zusätzlicher Ferienkauf möglich Jährliche Erfolgsbeteiligung Personalrestaurant mit attraktiven Preisen Flexibles Mobilitätskonzept für deinen Arbeitsweg Weitere Benefits: https://join.sfs.com/ch/de/benefits/ Show more Show less Seniority level Not Applicable Employment type Full-time Industries Fabricated Metal Products Referrals increase your chances of interviewing at SFS Group by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "418207d8eb9dd762",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/spezialist-produktionssteuerung-planung-m-f-d-at-sfs-group-4505521740"
-   },
-   "first_seen": "2026-12-28"
-  },
-  {
-   "title": "Baukalkulator (m/w/d)",
-   "company": "Work Selection",
-   "location": "Winterthur, Zurich, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/baukalkulator-m-w-d-at-work-selection-4506686338",
-   "posted": "2026-12-28",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "a0015b09a174450f",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/baukalkulator-m-w-d-at-work-selection-4506686338"
-   },
-   "first_seen": "2026-12-28"
-  },
-  {
-   "title": "Schwerpunktleiter:in Nachhaltiges Supply Chain Management und Mobilität (Professur) 80–100 %",
-   "company": "Equal.Jobs",
-   "location": "Winterthur, Zurich, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/schwerpunktleiter-in-nachhaltiges-supply-chain-management-und-mobilit%C3%A4t-professur-80%E2%80%93100-%25-at-equal-jobs-4506676917",
-   "posted": "2026-12-28",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "5dc9747f6ca6f399",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/schwerpunktleiter-in-nachhaltiges-supply-chain-management-und-mobilit%C3%A4t-professur-80%E2%80%93100-%25-at-equal-jobs-4506676917"
-   },
-   "first_seen": "2026-12-28"
-  },
-  {
-   "title": "CEO Thurbo AG (m/w)",
-   "company": "SBB CFF FFS",
-   "location": "Kreuzlingen, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/ceo-thurbo-ag-m-w-at-sbb-cff-ffs-4506669476",
-   "posted": "2026-12-28",
-   "salary": null,
-   "via": null,
-   "description": "Thurbo ist die Regionalbahn der Ostschweiz und die drittgrösste Betreiberin im Schweizer Regionalverkehr. Über 500 Mitarbeitende, 110 Fahrzeuge und ein Streckennetz von 658 Kilometern: Das ist Thurbo. Als eigenständiges Unternehmen der SBB AG mit Beteiligung des Kantons Thurgau betreiben wir S-Bahn-Linien in der ganzen Ostschweiz. Als CEO gestaltest du den öffentlichen Verkehr einer ganzen Region mit. Stell noch heute die Weichen für deine Herausforderung als Kreuzlingen Deine Aufgaben Operative Gesamtverantwortung für die Thurbo AG: Mit deiner Geschäftsleitung führst du das Unternehmen und setzt die Unternehmensstrategie um, im Rahmen der Vorgaben von Verwaltungsrat, Statuten, SBB-Konzernrichtlinien sowie der Eigner SBB und Kanton Thurgau. In enger Zusammenarbeit mit dem Verwaltungsrat verantwortest du die strategische Ausrichtung und Umsetzung der Thurbo AG und entwickelst Organisation, Prozesse und Leistungsangebot stetig weiter. Damit die Thurbo AG wirtschaftlich auf Kurs bleibt, optimierst du die Abgeltungen im regionalen Personenverkehr, stellst eine kostengünstige Produktion sicher und behältst die Ertrags- und Finanzlage laufend im Blick. In der Region Ostschweiz positionierst du die Thurbo AG als verlässliche Partnerin gegenüber den einzelnen Bestellerkantonen. Gegenüber Eignern, Behörden, Medien und weiteren Stakeholdern repräsentierst du die Thurbo AG in der Gesamtverantwortung. Dein Profil Mit einem Hochschulabschluss in Betriebswirtschaft oder Technik und betriebswirtschaftlicher Weiterbildung hast du ein starkes fachliches Fundament. In mehrstufigen Organisationen überzeugst du tatkräftig, authentisch und werteorientiert. Dafür bringst du ausgewiesene Führungserfahrung, Engagement, Kundenverständnis und Verantwortungsbewusstsein mit. Hohe Sozialkompetenz, Empathie, Struktur und Nahbarkeit zeichnen dich aus. Kommunikationsfähigkeit und umfassende Kompetenz im Stakeholder-Management sind für dich unerlässlich. Ein breites Netzwerk, regionale Verankerung sowie ein verantwortungsvolles Auftreten und Brückenbauerfähigkeiten runden dein Profil ab. Idealerweise bringst du Fachkompetenz im öffentlichen Verkehr und Freizeitmarkt-Erfahrung mit. Mit Weitsicht und Geschick verhandelst du, bringst Menschen zusammen, verstehst politische Abläufe und schätzt komplexe Organisationen richtig ein. Klar und fokussiert kommunizierst du auf Deutsch; weitere Fremdsprachen sind ein Plus. Kontakt und Bewerbung Nicolas Germanier, Verwaltungsratspräsident Thurbo AG, beantwortet gern deine Fragen Telefon +41 79 593 38 02 E-Mail nicolas.germanier@sbb.ch). Überzeugt? Dann bewirb dich jetzt – wir freuen uns auf dich! Zum Bewerbungsprozess SBB Recruiting Support Telefon +41 51 220 20 29 E-Mail recruiting@sbb.ch Bewerbungsfrist: Show more Show less Seniority level Not Applicable Employment type Full-time Industries Truck Transportation Referrals increase your chances of interviewing at SBB CFF FFS by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "406122b5e9690db3",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/ceo-thurbo-ag-m-w-at-sbb-cff-ffs-4506669476"
-   },
-   "first_seen": "2026-12-28"
-  },
-  {
-   "title": "Tutor /Nanny (m/w/d) für gehobenen Privathaushalt",
-   "company": "OPMG GmbH",
-   "location": "88662 Überlingen, Bodensee",
-   "country": "DE",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/21115-BB-637132-7878-8657-S",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19200-dc8j66np2t-S",
    "posted": null,
    "salary": null,
    "via": null,
-   "description": "Für einen gehobenen Privathaushalt suchen wir eine erfahrene Tutorin bzw. Nanny (m/w/d) zur individuellen Betreuung der Kinder. Sie übernehmen die Hausaufgabenbetreuung, bereiten Prüfungen vor und etablieren eine verlässliche Lernroutine. Mit Empathie, Geduld und einer liebevoll konsequenten Haltung fördern Sie die Selbstständigkeit der Kinder und wecken nachhaltige Freude am Lernen.\nDAS IST OPMG\nHandverlesenes Personal für Entscheidungsträger von Weltrang.\nAls internationale Personalberatung vermitteln wir ausgewählte Persönlichkeiten an anspruchsvolle Privathaushalte, Family Offices und exklusive unternehmerische Umfelder. Als diskreter Ansprechpartner und langfristiger Partner begleiten wir unsere Kunden und Kandidaten auch über die erfolgreiche Vermittlung hinaus.\nERFAHRUNG, DIE VERTRAUEN SCHAFFT\nUnsere langjährige internationale Erfahrung in der Spitzengastronomie, Luxushotellerie und exklusiven Privathaushalten prägt unser Verständnis für die besonderen Anforderungen unseres Umfelds.\nOPMG - BUILDING CONNECTIONS\nwww.opmgstaff.com\nStartdatum:\n * Ab sofort oder nach Vereinbarung\nGehalt:\n * Eine attraktive monatliche Bruttovergütung ab €5.500 brutto, die individuell auf Ihre persönlichen Erfahrungen, fachlichen Qualifikationen und Kompetenzen abgestimmt wird\nArbeitszeiten:\n * Die Arbeitszeit umfasst 40 Wochenstunden, verteilt auf fünf Arbeitstage\n * Da sich die Tätigkeit am Schul- und Familienalltag orientiert, wird Ihre Bereitschaft, gelegentlich auch in den Abendstunden oder an Wochenenden flexibel zu unterstützen, sehr geschätzt\nAufgaben:\nSchulische Begleitung und individuelle Förderung - der Schwerpunkt Ihrer Tätigkeit\n * Eigenständige Gestaltung des Nachhilfe- und Förderunterrichts mit fachlich fundierter Vermittlung und Vertiefung schulischer Lerninhalte, insbesondere in Deutsch, Mathematik und Englisch\n * Individuelle Förderung der Kinder entsprechend ihrem Lernstand, ihren Stärken und persönlichen Entwicklungsbedürfnissen\n * Schaffung einer verlässlichen Lernstruktur mit festen Lernzeiten, kontinuierlicher Hausaufgabenbegleitung und altersgerechten Lernangeboten, auch während der Schulferien\n * Vorausschauende und strukturierte Vorbereitung auf Klassenarbeiten, Tests und schulische Übergänge\n * Spielerische und motivierende Vermittlung von Lernmethoden sowie Förderung von Lesefreude, sprachlicher Entwicklung und natürlicher Neugier\n * Vertrauensvoller Austausch mit den Eltern und nach Absprache mit den Lehrkräften sowie regelmäßige Rückmeldungen zur schulischen Entwicklung der Kinder\nFörderung von Selbstständigkeit und Eigenverantwortung\n * Liebevoll konsequente Anleitung der Kinder zur eigenständigen Organisation ihrer schulischen Aufgaben und persönlichen Materialien\n * Entwicklung altersgerechter Routinen und Wochenstrukturen, die den Kindern Orientierung geben und ihr Zeitmanagement stärken\n * Verlässliche Begleitung des Schulalltags mit dem Ziel, dass die Kinder gut vorbereitet, organisiert und pünktlich in der Schule ankommen\nHerzliche Begleitung im Alltag\n * Aufmerksame und fürsorgliche Begleitung der Kinder durch ihren Tagesablauf, von der Morgen- bis zur Abendroutine\n * Begleitung bei Mahlzeiten, Freizeitaktivitäten, Terminen und gemeinsamen Ausflügen\n * Schaffung eines vertrauensvollen und beständigen Umfelds, in dem sich die Kinder wohlfühlen, entfalten und zunehmend selbstständig entwickeln können\n *\nAnforderungen:\n * Ein abgeschlossenes Lehramts- oder pädagogisches Studium, beispielsweise im Bereich Grundschule, Sekundarstufe, Erziehungs- oder Sozialwissenschaften, oder eine vergleichbare Qualifikation mit fundierter Unterrichts- und Nachhilfeerfahrung\n * Mindestens drei bis fünf Jahre Berufserfahrung im Unterrichten, in der Nachhilfe oder als Gouvernante bzw. Privatlehrkraft sowie Freude an der Begleitung von Kindern unterschiedlicher Alters- und Schulstufen\n * Fundierte Kenntnisse in den Kernfächern Deutsch, Mathematik und Englisch sowie Vertrautheit mit den Lehrplänen des deutschen Schulsystems bis …",
+   "description": "## Verantwortung im ZfP Reichenau.\nDie Klinik für Forensische Psychiatrie und Psychotherapie versorgt 150 gem. 63 StGB untergebrachte Patient:innen. Das ZfP Reichenau ist Lehrkrankenhaus der Universität Konstanz und bietet vielfältige Möglichkeiten.\n# Sozialarbeiter:in (w/m/d) R139/26\n# Standort:\nMRV Reichenau\n# Kennziffer: R139/26\n### Ihre Aufgaben:\n- Mitarbeit im multiprofessionellen Team einer forensischen Behandlungsstation\n- Fallmanagement, individuelle Planung der sozialen Eingliederung\n- Zusammenarbeit und Kooperation mit Einrichtungen der Justiz und Institutionen des gemeinde- und sozialpsychiatrischen Versorgungsnetzwerks\n### Ihr Profil:\n- Abgeschlossenes Bachelor-Studium oder Diplom-Studium der Sozialen Arbeit\n- Interesse an der Arbeit mit psychisch erkrankten Straffälligen\n- Sozialrechtliche Kenntnisse\n- Führerschein Klasse B\n- Gute Deutschkenntnisse in Wort und Schrift\n### Wir bieten Ihnen:\n- Unbefristeter Arbeitsvertrag\n- Teilzeit oder Vollzeit (80 - 100 %)\n- Flache Hierarchien und ein kollegiales Arbeitsklima\n- Spannendes Arbeitsfeld an der Schnittstelle von Psychiatrie, Justiz und Sozialarbeit\n- Interne Weiterbildungsmöglichkeiten in Sozialrecht, Risikoeinschätzung und Fallanalyse\n- Regelmäßige Intervision und externe Supervision\n- Eintritt zum nächstmöglichen Zeitpunkt\n- Bewerbungsfrist: 31.01.2027\n- Referenznummer R139/26\n- voraussichtliche Eingruppierung unter Berücksichtigung der individuellen Erfahrungen und Qualifikationen in **S12 TV-L**\n### Fragen zur Stellenanzeige?\n**Michaela Ott, Sozialdienstkoordinatorin Maßregelvollzug, michaela.ott@zfp-reichenau.de.**\nChancengleichheit ist fester Bestandteil unserer Personalpolitik. Schwerbehinderte Menschen werden bei entsprechender Eignung bevorzugt berücksichtigt.\nWir freuen uns auf Ihre Online Bewerbung über unser Bewerbungsportal bis spätestens **31.01.2027**.\n[Online bewerben](https://jobs.zfp-reichenau.de/de/jobposting/5a60a346e83b9ccbac666d247baca783f148c7410/apply?stripLinks=false)\n## Stelle teilen:\n[](https://www.linkedin.com/shareArticle?url=https://jobs.zfp-reichenau.de/jobposting/5a60a346e83b9ccbac666d247baca783f148c741) [](https://www.xing-share.com/app/user?op=share;sc_p=xing-share;url=https://jobs.zfp-reichenau.de/jobposting/5a60a346e83b9ccbac666d247baca783f148c741) [](https://www.facebook.com/sharer/sharer.php?u=https://jobs.zfp-reichenau.de/jobposting/5a60a346e83b9ccbac666d247baca783f148c741) [](mailto:?subject=Sozialarbeiter:in%20(w/m/d)%20R139/26&body=https://jobs.zfp-reichenau.de/jobposting/5a60a346e83b9ccbac666d247baca783f148c741) [](whatsapp://send?text=https://jobs.zfp-reichenau.de/jobposting/5a60a346e83b9ccbac666d247baca783f148c741)\nWeitere Informationen unter [www.zfp-reichenau.de/karriere](https://www.zfp-reichenau.de/karriere)\nZfP Reichenau, Personalmanagement\nFeursteinstraße 55\n 78479 Reichenau\nEin Unternehmen der  -Gruppe Baden-Württemberg",
    "extra": {
-    "refnr": "21115-BB-637132-7878-8657-S",
-    "query": "Sozialwissenschaften",
+    "refnr": "19200-dc8j66np2t-S",
+    "query": "Chancengleichheit",
     "befristung": null,
     "arbeitszeit": null
    },
-   "id": "b969ee7bb65b17ac",
+   "id": "647537b4a87b8065",
    "sources": [
     "arbeitsagentur"
    ],
    "links": {
-    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/21115-BB-637132-7878-8657-S"
+    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19200-dc8j66np2t-S"
    },
-   "first_seen": "2026-12-27",
-   "carried_over": true
+   "first_seen": "2026-12-29"
   },
   {
-   "title": "Sachbearbeiter/in Kundendienst 100%",
-   "company": "yellowshark® AG",
-   "location": "Flawil, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-kundendienst-100%25-at-yellowshark%C2%AE-ag-4497744221",
-   "posted": "2026-12-26",
-   "salary": null,
-   "via": null,
-   "description": "Unser Kunde ist ein namhafter und bestens positionierter Akteur in der Schweizer Bauzulieferbranche. Als kompetenter Partner für das Bauhaupt- und Baunebengewerbe steht das Unternehmen für ein breit gefächertes Sortiment, hochwertige Produkte und innovative Lösungen. Mit ausgeprägter Marktkompetenz, langjähriger Expertise und einem hohen Qualitätsanspruch geniesst es bei seiner Kundschaft einen ausgezeichneten Ruf. Zur Verstärkung des Teams suchen wir eine engagierte, dienstleistungsstarke Persönlichkeit als Mitarbeiter/in Kundendienst in einer vielseitigen Drehscheibenfunktion. Fühlen Sie sich von dieser spannenden Herausforderung angesprochen? Dann freuen wir uns auf Ihre vollständigen Bewerbungsunterlagen! Aufgaben Sie koordinieren und überwachen Termine mit Kunden, Lieferanten und Spediteuren in einer Drehscheibenfunktion Schriftliche und telefonische Auftragsabwicklung und Korrespondenz (vom Auftragseingang bis zur Fakturierung) in Deutsch, Englisch und Französisch Pflege der Kundenstammdaten im CRM allgemeine administrative Tätigkeiten Mitarbeit an Teilprojekten Profil Eine kaufmännische oder technische Berufsausbildung Berufserfahrung in einer ähnlichen Rolle, Erfahrungen idealerweise Handel/Baubranche Sehr gute Sprachkenntnisse in Deutsch und gute Sprachkenntnisse in Französisch (mind. B1) Gute IT-Anwendung: MS-Office und ERP-Systeme Technisches Verständnis sowie Interesse an technischen Produkten Wissenswertes Beteiligung an externen Weiterbildungen Flache Hierarchien Fortschrittliche Anstellungsbedingungen Kostenlose Parkplätze Mindestens 5 Wochen Ferien Show more Show less Seniority level Not Applicable Employment type Full-time Industries Human Resources Services Referrals increase your chances of interviewing at yellowshark® AG by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "8ede9329861e8f75",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-in-kundendienst-100%25-at-yellowshark%C2%AE-ag-4497744221"
-   },
-   "first_seen": "2026-12-27",
-   "carried_over": true
-  },
-  {
-   "title": "Project Leader - Internal Logistics (m/w/d)",
-   "company": "ifm",
-   "location": "Tettnang, Baden-Württemberg, Germany",
+   "title": "Sachbearbeiter (w/m/d) im Facility Management - Immenstaad am Bodensee bei Friedrichshafen",
+   "company": "Apleona Italy",
+   "location": "Immenstaad am Bodensee, Baden-Württemberg, Germany",
    "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/project-leader-internal-logistics-m-w-d-at-ifm-4497574004",
-   "posted": "2026-12-26",
+   "url": "https://de.linkedin.com/jobs/view/sachbearbeiter-w-m-d-im-facility-management-immenstaad-am-bodensee-bei-friedrichshafen-at-apleona-italy-4504789244",
+   "posted": "2026-12-28",
    "salary": null,
    "via": null,
-   "description": "Nur das, was man liebt, macht man wirklich mit 100% Leidenschaft und Herzblut. Als potenzieller Arbeitgeber fordern wir dazu auf, das zu tun, was man liebt. Und wir bieten dafür das Spielfeld. In einem internationalen, innovativen Unternehmen, in dem jede:r persönliche Stärken und Leidenschaften ausleben kann. Mit einer Arbeit, die sinnvoll ist, mit vielfältigen Aufgabenbereichen, Respekt, Offenheit, Vielfalt, Mut und Wertschätzung sowie viel Freiraum, sich weiterzuentwickeln. Denn bei ifm zu arbeiten heißt: Do what you love. Project Leader - Internal Logistics (m/w/d) Kennziffer: 978 Die Aufgabe Leitung bereichsübergreifender Projekte, beispielsweise im Rahmen von Produktionsverlagerungen und Produktänderungen Analyse, Gestaltung und Optimierung bestehender sowie neu entstehender Supply-Chain-Strukturen unter Berücksichtigung globaler Produktionsverlagerungen und Kosteneffizienz Entwicklung und Implementierung von Kennzahlen sowie Controllinginstrumenten Ableitung und Umsetzung von Maßnahmen zur Prozessoptimierung sowie Gestaltung und Einführung neuer Prozesse Überführung von Projekten in operative Prozesse Das Profil Abgeschlossenes Studium der Betriebswirtschaft, idealerweise mit Schwerpunkt Supply Chain Management oder mehrere Jahre Berufserfahrung Erfahrung im Projektmanagement Analytische und prozessorientierte Denkweise sowie eigenverantwortliche und selbstständige Arbeitsweise Sehr gute Deutsch- und Englischkenntnisse (mindestens Niveau B2, idealerweise C1) Erfahrung im Umgang mit ERP-Systemen, idealerweise in SAP Wir Bieten Sicherheit eines international tätigen Familienunternehmens Vielseitiges Aufgabenfeld mit der Möglichkeit zur individuellen Weiterentwicklung je nach Vorkenntnissen und Interessen Individuelle fundierte Einarbeitung Flexible Arbeitszeiten mit Gleitzeitkonto sowie attraktive Home Office- & Remote-Angebote Unternehmensprämie, Weihnachts- und Urlaubsgeld Betriebliches Gesundheitsmanagement und diverse Fitness- und Sportangebote Weitere attraktive Angebote wie gemeinsame Events, Firmenfeiern, Sportveranstaltungen, Bike Leasing, Corporate Benefits, Betriebsrestaurant, Kinderferienbetreuung, Betriebliche Altersvorsorge, Berufsunfähigkeitsversicherung u.v.m. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Automation Machinery Manufacturing Referrals increase your chances of interviewing at ifm by 2x See who you know",
+   "description": "Zum nächstmöglichen Zeitpunkt suchen wir am Standort Immenstaad am Bodensee einen Sachbearbeiter I Kaufmännischer Mitarbeiter (w/m/d) – Schwerpunkt Auftragsmanagement und Faktura - JobID 27768 . Arbeiten Sie dort, wo Technik auf Luftfahrt trifft. In dieser Position sind Sie ein wichtiger Teil unserer kaufmännischen Organisation und übernehmen insbesondere Aufgaben im Auftragsmanagement und der kaufmännischen Abwicklung. Das Machen Sie Bei Uns Unterstützung im Angebotswesen und bei der Einholung von Lieferantenangeboten Analyse und Bearbeitung offener Forderungen und Verbindlichkeiten Auftragsbezogenes Bestellwesen von Dienstleistungen und Materialien nach Vorgabe Verursachungsgerechte Verbuchung von Kosten Erstellung von Angeboten, Nachträgen sowie deren Nachverfolgung und Auftragsanlage Das Wünschen Wir Uns Von Ihnen Abgeschlossene kaufmännische Berufsausbildung als Industriekaufmann, Kauffrau für Büromanagement (w/m/d) oder eine vergleichbare Ausbildung Berufserfahrung aus einer vergleichbaren Tätigkeit Selbstständige, sorgfältige und strukturierte Arbeitsweise Ausgeprägte Eigeninitiative sowie gute kommunikative Fähigkeiten Gute Deutschkenntnisse in Wort und Schrift müssen vorhanden sein Darauf Können Sie Sich Freuen Zukunftssicherer Arbeitsplatz Individuelles Gehaltspaket 60 % Weihnachtsgeld 30 Tage Urlaub im Jahr plus Weihnachten und Silvester frei Hauseigener Tarifvertrag Flexible Arbeitszeiten von Montag bis Freitag Mobiles Arbeiten Strukturierte und umfassende Einarbeitung Vielfältige Weiterbildungs- und Entwicklungsmöglichkeiten Betriebliche Altersvorsorge JobRad-Leasing Interessiert? Werden Sie Teil unseres Teams! Wir leben Vielfalt und Chancengleichheit. Wir freuen uns daher über alle qualifizierten Bewerbungen unabhängig von Geschlecht, ethnischer Herkunft, Religion, sexueller Orientierung, Alter oder etwaigen Beeinträchtigungen. Bewerben Sie sich in nur wenigen Klicks über das Bewerbungsformular! Wir freuen uns auf Ihre Bewerbung! Ansprechpartner Thorsten Rössle +49 173 8900 497 Wir bitten Personalberater und -dienstleister von einer Kontaktaufnahme abzusehen. Die angegebenen Kontaktdaten sind ausschließlich für Bewerbende gedacht. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Facilities Services Referrals increase your chances of interviewing at Apleona Italy by 2x See who you know",
    "extra": {
     "seniority": "Not Applicable",
     "employment_type": "Full-time",
     "applicants": "Be among the first 25 applicants"
    },
-   "id": "72b48e0cb571e6f3",
+   "id": "cd9f1961985c96fc",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/project-leader-internal-logistics-m-w-d-at-ifm-4497574004"
+    "linkedin": "https://de.linkedin.com/jobs/view/sachbearbeiter-w-m-d-im-facility-management-immenstaad-am-bodensee-bei-friedrichshafen-at-apleona-italy-4504789244"
    },
-   "first_seen": "2026-12-27",
-   "carried_over": true
+   "first_seen": "2026-12-29"
   },
   {
-   "title": "Leiter:in Werkstatt Instandhaltung",
-   "company": "Coop",
+   "title": "Assistenz (m/w/d) Projektmanagment",
+   "company": "FERCHAU",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/assistenz-m-w-d-projektmanagment-at-ferchau-4438584282",
+   "posted": "2026-12-28",
+   "salary": null,
+   "via": null,
+   "description": "Die besten Köpfe für die unterschiedlichsten Aufgaben zu finden sowie Menschen und Technologien zu verbinden, und zwar täglich aufs Neue - dafür schätzen unsere Kunden FERCHAU. Unterstütze uns: als ambitionierte:r Kolleg:in, der:die wie wir Technologien auf die nächste Stufe bringen möchte. Wir realisieren spannende Projekte für namhafte Kunden in allen Technologiebereichen und für alle Branchen und überzeugen täglich mit fundierter Expertise und fachlichem Know-how. Als Berufseinsteiger:in oder Berufserfahrene:r unterstützt du deine Kolleg:innen mit neuen Ideen und festigst dein Wissen durch praktische Erfahrungen. Assistenz (m/w/d) Projektmanagment Diese Herausforderungen übernimmst du Durchführung administrativer und kaufmännischer Tätigkeiten Bearbeitung von Bestellanforderungen und Anfragen bis zur Erstellung und Pflege von Projektabrechnungen Terminplanung und Koordination Dokumentation von Projektfortschritten und Ergebnissen Unterstützung des Projektmanagements Kommunikation mit internen und externen Ansprechpartner:innen Das bieten wir dir Unbefristeter Arbeitsvertrag Networking und einfach Spaß haben bei Teamevents, Weihnachtsfeiern oder Sommerfesten Flexible Arbeitszeitgestaltung für beste Work-Life-Balance Satte Rabatte mit Einkaufsvergünstigen z. B. bei Reisen, Elektronik oder Autos Jahresbrutto abhängig von Qualifikation & Praxiserfahrung Überzeuge uns mit deinen Qualifikationen Abgeschlossene kaufmännische Ausbildung oder vergleichbare Qualifikation Erfahrung im Bereich Projektmanagement oder in Assistenzfunktionen Kenntnisse in der Nutzung von MS Office, insbesondere Excel und Word Vertrautheit mit ERP-Systemen wie SAP wünschenswert Fließende Deutsch- sowie sehr gute Englischkenntnisse in Wort und Schrift sind in deinem Aufgabengebiet unumgänglich Unser Team lebt von Vielfalt, von Expert:innen, die ihre unterschiedlichen Stärken für die gemeinsamen Ziele einbringen möchten. Bewirb dich! Online bei Frau Melanie Junginger. Das nächste Level wartet auf dich! Melanie Junginger Personalreferentin FERCHAU GmbH Otto-Lilienthal-Straße 6 88046 Friedrichshafen Deutschland Fon +49 7541 700 76-26 Melanie.Junginger@ferchau.com Show more Show less Seniority level Not Applicable Employment type Full-time Industries Engineering Services Referrals increase your chances of interviewing at FERCHAU by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "84 applicants"
+   },
+   "id": "b0f32a540dc6f6f7",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/assistenz-m-w-d-projektmanagment-at-ferchau-4438584282"
+   },
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Abacus Technical Consultant Finance & Payroll (m/w/d)",
+   "company": "Rocken®",
    "location": "Gossau, St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/leiter-in-werkstatt-instandhaltung-at-coop-4497534628",
-   "posted": "2026-12-26",
+   "url": "https://ch.linkedin.com/jobs/view/abacus-technical-consultant-finance-payroll-m-w-d-at-rocken%C2%AE-4505585175",
+   "posted": "2026-12-28",
    "salary": null,
    "via": null,
    "description": "",
@@ -369,23 +102,22 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "115f5c14d9fb5461",
+   "id": "8c3b3ffe281dab0f",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/leiter-in-werkstatt-instandhaltung-at-coop-4497534628"
+    "linkedin": "https://ch.linkedin.com/jobs/view/abacus-technical-consultant-finance-payroll-m-w-d-at-rocken%C2%AE-4505585175"
    },
-   "first_seen": "2026-12-27",
-   "carried_over": true
+   "first_seen": "2026-12-29"
   },
   {
-   "title": "Manager Product Certification and Standards (a) 80-100%",
-   "company": "Geberit Schweiz",
-   "location": "Rapperswil-Jona, St Gallen, Switzerland",
+   "title": "Abacus Consultant im Bereich Finanzen (a)",
+   "company": "Axept Business Software AG",
+   "location": "St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/manager-product-certification-and-standards-a-80-100%25-at-geberit-schweiz-4505295785",
-   "posted": "2026-12-27",
+   "url": "https://ch.linkedin.com/jobs/view/abacus-consultant-im-bereich-finanzen-a-at-axept-business-software-ag-4504799577",
+   "posted": "2026-12-28",
    "salary": null,
    "via": null,
    "description": "",
@@ -394,702 +126,238 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "57cb6c786171b8c0",
+   "id": "2d51d2c1c43fee93",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/manager-product-certification-and-standards-a-80-100%25-at-geberit-schweiz-4505295785"
+    "linkedin": "https://ch.linkedin.com/jobs/view/abacus-consultant-im-bereich-finanzen-a-at-axept-business-software-ag-4504799577"
    },
-   "first_seen": "2026-12-27",
-   "carried_over": true
+   "first_seen": "2026-12-29"
   },
   {
-   "title": "Zeichner Tiefbau (m/w/d)",
-   "company": "Rocken®",
-   "location": "Uznach, St Gallen, Switzerland",
+   "title": "Sachbearbeiter Rechnungskorrekturen (w/m/d), 80%, Winterthur / hybrid",
+   "company": "Sanitas Krankenversicherung",
+   "location": "Winterthur, Zurich, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/zeichner-tiefbau-m-w-d-at-rocken%C2%AE-4504450557",
-   "posted": "2026-12-26",
+   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-rechnungskorrekturen-w-m-d-80%25-winterthur-hybrid-at-sanitas-krankenversicherung-4505043674",
+   "posted": "2026-12-29",
    "salary": null,
    "via": null,
-   "description": "Lohn - CHF80'000 - 95'000 Rolle In dieser Position bearbeitest du eigenständig Projekte im Tiefbau , speziell Verkehrs- und Infrastrukturprojekte. Du planst Sanierungsprojekte, erstellst technische Unterlagen und Modelle und unterstützt die Projektleitung bei der fachlichen Abstimmung mit allen Beteiligten – sowohl im Büro als auch vor Ort. Du wirkst aktiv bei der zeichnerischen Darstellung, Modellierung und Visualisierung mit und trägst zur erfolgreichen Umsetzung der Projekte bei. Verantwortung Selbstständige Bearbeitung von Projekten im Bereich Strassenbau, Werkleitungsbau, Kanalisation und Infrastruktur Planung von Sanierungsprojekten und Begleitung von Inbetriebnahmen Zeichnerische Umsetzung von Planungsentwürfen und Ausführungsunterlagen in Abstimmung mit der Projektleitung Mitarbeit in BIM- und 3D-Projekten, Modellierung und Visualisierung von Infrastrukturprojekten Unterstützung bei der fachlichen Abstimmung mit Projektbeteiligten und Behörden Mitwirkung an der Optimierung von Planungsprozessen und Sicherstellung von Qualitätsstandards Optional: Teilprojekt- oder Bauleitungsaufgaben bei Eigenprojekten Qualifikationen Abgeschlossene Ausbildung als Zeichner:in EFZ / Bauzeichner:in Ingenieurbau oder vergleichbare Qualifikation Fundierte Erfahrung in Tiefbauprojekten, vorzugsweise Verkehrs- und Infrastrukturprojekte Sehr gute Kenntnisse in CAD-Software (Allplan, AutoCAD, Civil 3D, ggf. BricsCAD) Erfahrung oder Interesse an BIM und 3D-Modellierung von Vorteil Eigenständige, strukturierte und lösungsorientierte Arbeitsweise Teamfähigkeit und kommunikative Stärke Sicherer Umgang mit MS Office und gängigen EDV-Programmen Sehr gute Deutschkenntnisse in Wort und Schrift Benefits Eingespieltes und dynamisches Team Flache Hierarchien Interessante und abwechslungsreiche Tätigkeiten/Projekte ROCKEN Jobs https://rocken.jobs Profil Erstellen https://rocken.jobs/application/profil-erstellen/ new Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Construction Referrals increase your chances of interviewing at Rocken® by 2x See who you know",
+   "description": "Sachbearbeiter Rechnungskorrekturen (w/m/d), 80%, Winterthur / hybrid Werde Teil unseres Teams: Bei Sanitas sind wir alle per Du – vom Lernenden bis zur Geschäftsleitung. Diese Du-Kultur möchten wir daher gerne auch in deinem weiteren Bewerbungsprozess pflegen und werden daher per Du mit dir kommunizieren. Wir hoffen, dass du damit einverstanden bist, und freuen uns auf deine Bewerbung. Eintrittsdatum ist nach Vereinbarung. Diese Stelle möchten wir ohne Unterstützung von externen Personaldienstleistern besetzen. Was du bewegst: Mit Leidenschaft und Teamgeist treiben wir bei Sanitas Innovationen voran, die die Zukunft der Krankenversicherung aktiv und nachhaltig gestalten. Damit wir unseren Kundinnen und Kunden heute und morgen in Sachen Gesundheit genau den Rückhalt geben, den sie brauchen. Korrekturen von Leistungsabrechnungen / Zahlstellenabrechnungen Bearbeitung von Zahlungseingängen Bearbeitung von EZAG Rückleitungen Abklärungen mit Leistungserbringern Telefonischer und schriftlicher Mitarbeitersupport der Leistungszentren Weshalb dir das gelingt: Du überzeugst durch eine selbständige, exakte und zuverlässige Arbeitsweise Neben einer abgeschlossenen kaufmännischen Ausbildung verfügst du über Buchhaltungs- sowie Krankenversicherungserfahrung Du kommunizierst mündlich wie schriftlich fliessend auf Deutsch, jede weitere Sprache (Französisch und/oder Italienisch) ist ein Plus Du besitzt ein Zahlenflair und interessierst dich für das Gesundheitswesen und die Krankenversicherung Worauf du zählen kannst: Mit rund 900'000 Kundinnen und Kunden gehört Sanitas zu den grössten Krankenversicherungen der Schweiz. In unserem modernen und flexiblen Arbeitsumfeld entwickelst du deine Fähigkeiten weiter. Zu unseren fortschrittlichen Arbeitsbedingungen zählen unter anderem: Flexibles Jahresarbeitszeitmodell mit mindestens 5 Wochen Ferien Modernen Büros an urbanen Standorten Grosszügige Regelung für das Arbeiten im Home-Office Kostenloses Krankenversicherungspaket im Kollektivvertrag Beiträge an die Pensionskasse deutlich über dem gesetzlichen Minimum Zukunftsweisende Fragestellungen und ein breites Angebot an Aus- und Weiterbildungen Hast du Fragen? Unser HR Team ist für dich da. https://www.sanitas.com/de/index/ueber-sanitas/arbeiten-bei-sanitas/offene-stellen/kontakt.html Show more Show less Seniority level Associate Employment type Part-time Industries Insurance Referrals increase your chances of interviewing at Sanitas Krankenversicherung by 2x See who you know",
+   "extra": {
+    "seniority": "Associate",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "9cfc4a9d654ff6bb",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-rechnungskorrekturen-w-m-d-80%25-winterthur-hybrid-at-sanitas-krankenversicherung-4505043674"
+   },
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Implementation Specialist (m/f/d)",
+   "company": "Crisis24",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/implementation-specialist-m-f-d-at-crisis24-4506694877",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "About Crisis24 Crisis24 is a global, AI-enhanced provider of travel risk management, mass communications, critical event management, crisis-security consulting, personal protection solutions and global medical concierge capabilities, allowing prominent organizations, disruptive brands and influential people to operate with confidence in an uncertain world. Backed by proprietary AI-enabled SaaS technologies, advanced Global Operations Centers, an extensive global footprint, and the largest team of private-sector intelligence analysts in the world, we deliver localized insights and global perspectives alongside medical, security, crisis response, embedded intelligence, and consultancy services as a preferred partner for Fortune 500 corporations. At Crisis24, we don't just offer jobs – we offer missions. We recruit the very best from the military, intelligence agencies, academia, law enforcement, medicine, or any of our areas of specialty. We protect more than places. We protect people, reputations, and lifestyles, with integrity, discipline, discretion, and purpose. Whether you're stepping into civilian life after service, seeking personal or professional growth, or bringing specialized expertise to a higher calling, we match your ambition with real opportunity. Do the most important work of your career, helping safeguard the world's most important organizations and individuals against risk. More information is available at https://www.crisis24.com/careers Who We Are Looking For We are looking for an Implementation Specialist (m/f/d) who supports SaaS implementations and customer upgrades from kickoff through go-live on the new platform, including configuration, data migration, training, and rollout. This customer-focused, process-driven role guides clients through implementation, offers best practices, aligns solutions to customer goals and success criteria, and helps ensure long-term satisfaction and retention. Location : Konstanz, Germany What You Will Work On Support SaaS implementations and customer upgrades, migrations from kickoff through successful deployment, ensuring clear timelines, milestones, deliverables, and customer expectations. Diligently track project activity, customer communication, risks, configuration details, and issue resolution using project management and internal tracking tools. Build strong client relationships by understanding business use cases, success criteria, configuration needs, and desired outcomes. Drive customer success by using client feedback and CSAT survey results to improve the implementation experience and support long-term satisfaction and retention. Coordinate with your leader to resolve issues, manage handoffs, and support long-term client success. Share client feedback with internal teams to improve processes, documentation, product functionality, and the overall implementation experience. Collaborate with team members on customer communications, configuration questions, process needs, and implementation best practices. May be assigned other duties as needed. What You Will Bring 3+ years of experience in implementation, customer success, account management, training, project coordination, or a related client-facing role. Experience managing customers through SaaS implementations, onboarding, migrations, or complex configuration projects. Strong communication skills with the ability to set expectations, explain technical concepts clearly, and advise both technical and non-technical stakeholders. Ability to manage timelines, prioritize competing work, solve problems, and keep projects moving in a fast-paced environment. Working knowledge of Microsoft Office, Teams, Salesforce, Certinia, CRM tools, and/or project tracking systems. Bachelor’s degree in Business, Information Technology, or a related field, or equivalent practical experience. Fluency in German and English required, any further European language advantageous Preferred Qualifications Certifications such as PMP, PMI-ACP, …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "63bacd01543ec558",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/implementation-specialist-m-f-d-at-crisis24-4506694877"
+   },
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Projektleiter (w/m/d) im technischen Facility Management - Immenstaad am Bodensee / Friedrichshafen",
+   "company": "Apleona Italy",
+   "location": "Immenstaad am Bodensee, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/projektleiter-w-m-d-im-technischen-facility-management-immenstaad-am-bodensee-friedrichshafen-at-apleona-italy-4504793151",
+   "posted": "2026-12-28",
+   "salary": null,
+   "via": null,
+   "description": "Zum nächstmöglichen Zeitpunkt suchen wir am Standort Immenstaad am Bodensee eine Projektleitung (w/m/d) im Facility Management - JobID 27769 . Arbeiten Sie dort, wo Technik auf Luftfahrt trifft! Werden Sie Teil unseres Teams und übernehmen Sie Verantwortung für spannende Projekte im Facility Management bei einem namhaften Kunden der Luft- und Raumfahrtindustrie. Das Machen Sie Bei Uns Vertragskonforme Steuerung der zugewiesenen Projekte Erster Ansprechpartner für den Kunden Umsetzung eines erfolgreichen Nachunternehmermanagements Interdisziplinäre Abstimmung: Koordinieren Sie alle gebäudetechnischen Gewerke und sichern Sie eine reibungslose Zusammenarbeit zwischen den Fachbereichen Ausschreibung und Vergabe: Verantworten Sie die Ausschreibung und Vergabe der Leistungen – präzise, termingerecht und kostenbewusst Kosten- und Budgetkontrolle: Behalten Sie den Überblick über Kosten und Budgets und sorgen Sie dafür, dass alle Projektziele erreicht werden Verantwortung für die Einhaltung des Qualitätsmanagementsystems Das Wünschen Wir Uns Von Ihnen Abgeschlossene technische Berufsausbildung und/oder eine Weiterbildung zum Meister, staatlich geprüften Techniker oder ein abgeschlossenes Studium im Bereich HKLS, Elektrotechnik oder Baugewerbe Mehrjährige Berufserfahrung aus einer vergleichbaren Position Selbstständig, analytisch, strukturiert und ergebnisorientierte und eine schnelle Auffassungsgabe sowie eine dienstleistungsorientierte Einsatzbereitschaft Technisches Grundverständnis und Interesse an der Gebäudetechnik Kenntnisse in HOAI, VOB und den einschlägigen Regelwerken Gute Deutschkenntnisse in Wort und Schrift Darauf Können Sie Sich Freuen Zukunftssicherer Arbeitsplatz Individuelles Gehaltspaket Individuelle Zielvereinbarungsprämie Firmenwagen zur privaten Nutzung 30 Tage Urlaub im Jahr plus Weihnachten und Silvester frei Hauseigener Tarifvertrag Flexible Arbeitszeiten von Montag bis Freitag Strukturierte und umfassende Einarbeitung Vielfältige Weiterbildungs- und Entwicklungsmöglichkeiten Betriebliche Altersvorsorge JobRad-Leasing Interessiert? Werden Sie Teil unseres Teams! Wir leben Vielfalt und Chancengleichheit. Wir freuen uns daher über alle qualifizierten Bewerbungen unabhängig von Geschlecht, ethnischer Herkunft, Religion, sexueller Orientierung, Alter oder etwaigen Beeinträchtigungen. Bewerben Sie sich in nur wenigen Klicks über das Bewerbungsformular! Wir freuen uns auf Ihre Bewerbung! Ansprechpartner Thorsten Rössle +49 173 8900 497 Wir bitten Personalberater und -dienstleister von einer Kontaktaufnahme abzusehen. Die angegebenen Kontaktdaten sind ausschließlich für Bewerbende gedacht. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Facilities Services Referrals increase your chances of interviewing at Apleona Italy by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "56f91e9066c83dee",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/projektleiter-w-m-d-im-technischen-facility-management-immenstaad-am-bodensee-friedrichshafen-at-apleona-italy-4504793151"
+   },
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Manager Relocation, 2nd Source and Obsolescence (m/w/d)",
+   "company": "Rolls-Royce",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/manager-relocation-2nd-source-and-obsolescence-m-w-d-at-rolls-royce-4505486374",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "Job Description Als Manager Relocation, 2nd Source & Obsolescence (m/w/d) sind Sie verantwortlich für die strategische und operative Planung, Steuerung und Umsetzung von Verlagerungsprojekten, der Qualifizierung von Zweitquellen sowie dem Management von Obsoleszenzrisiken. Sie stellen sicher, dass Lieferketten stabil, kostenoptimiert und zukunftssicher aufgestellt sind und tragen damit maßgeblich zur Wettbewerbsfähigkeit und Versorgungssicherheit des Unternehmens bei. Aufgaben – Das Erwartet Sie Bei Uns Leitung nationaler und internationaler Produktionsverlagerungen von der Planung bis zur Serienfreigabe Erstellung von Projektplänen, Ressourcen- und Risikoabschätzungen sowie Überwachung von Terminen, Kosten und Qualität Koordination aller beteiligten Fachbereiche (Produktion, Entwicklung, Qualität, Logistik, Einkauf) Aufbau und Qualifizierung von Zweitquellen für kritische Komponenten und Lieferanten Durchführung von Machbarkeits- und Wirtschaftlichkeitsanalysen zur Second-Source-Absicherung Früherkennung von Obsoleszenzen sowie Entwicklung und Umsetzung geeigneter Gegenmaßnahmen Steuerung externer Partner und Lieferanten sowie Vertretung der Projekte gegenüber internen Stakeholdern Qualifikationen – Was Wir Uns Wünschen Abgeschlossenes technisches oder betriebswirtschaftliches Studium (z. B.Wirtschaftsingenieurwesen, Maschinenbau, Elektrotechnik, Supply Chain Management o. ä.). Mehrjährige Berufserfahrung im Projektmanagement, Supply Chain Management, Einkauf oder in der Produktionsverlagerung. Erfahrung im Obsoleszenz- und Risikomanagement sowie in der Lieferantenentwicklung. Technisches Verständnis für Produktionsprozesse und Materialien. Starke Kommunikations- und Moderationsfähigkeiten, auch im internationalen Umfeld. Analytische und strukturierte Arbeitsweise mit hoher Eigenverantwortung. Verhandlungssichere Englischkenntnisse in Wort und Schrift, weitere Sprachen von Vorteil. Bereitschaft zu internationalen Reisen Warum Rolls-Royce Power Systems – Das Bieten Wir Ihnen Gesunde und faire Arbeitsbedingungen durch Tarifbindung (Metall- und Elektroindustrie) Betriebseigene Krankenkasse BKK MTU für unsere Mitarbeitenden und Familienangehörigen Umfangreiches betriebliches Gesundheitsmanagement inklusive Firmenfitnessprogramm (EGYM Wellpass) Attraktive betriebliche Altersvorsorge – Mit uns für das Alter sparen! Berufsunfähigkeitsversicherung – Absicherung für alle Fälle! Mobilitätsunterstützung im Alltag – JobTicket und Jobrad Corporate Benefits Programm – Attraktive Mitarbeiterrabatte auf zahlreiche starke Marken Wir sind ein Arbeitgeber, der sich für Chancengleichheit einsetzt. Wir setzen uns für die Entwicklung einer vielfältigen Belegschaft und eines integrativen Arbeitsumfelds ein. Wir glauben, dass Menschen mit unterschiedlichen Hintergründen und Kulturen uns unterschiedliche Perspektiven geben. Und je mehr Perspektiven wir haben, desto erfolgreicher werden wir sein. Durch den Aufbau einer Kultur des Respekts und der Wertschätzung geben wir jedem, der hier arbeitet, die Möglichkeit, sein volles Potenzial auszuschöpfen. Ihr Ansprechpartner Mirnes Jusic careers@ps.rolls-royce.com Hinweis: Bitte bewerben Sie sich ausschließlich online über unser Karriereportal. Bewerbungen auf anderen Kanälen (insb. auch E-Mail) können nicht berücksichtigt werden. Job Category Procurement Posting Date 16 Dec 2026; 00:12 Show more Show less Seniority level Not Applicable Employment type Full-time Industries Industrial Machinery Manufacturing Referrals increase your chances of interviewing at Rolls-Royce by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "7418bd08e01dd1b4",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/manager-relocation-2nd-source-and-obsolescence-m-w-d-at-rolls-royce-4505486374"
+   },
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Senior Consultant (m/w/d) in Project and Program Management",
+   "company": "Rolls-Royce Power Systems",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/senior-consultant-m-w-d-in-project-and-program-management-at-rolls-royce-power-systems-4507012554",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "Stellenbeschreibung Bei Rolls-Royce sind wir stolz darauf, ein Unternehmen zu sein, das die moderne Welt maßgeblich mitgestaltet hat. Wir haben uns dazu verpflichtet, auch weiterhin eine treibende Kraft für Fortschritt zu sein – indem wir Menschen überall auf der Welt antreiben, schützen und verbinden. Wenn Sie zu Rolls-Royce kommen, haben Sie die Möglichkeit, an erstklassigen Lösungen zu arbeiten – in einer Unternehmenskultur, die davon überzeugt ist, dass Individualität unsere größte Stärke ist und dass unterschiedliche Perspektiven, Erfahrungen und Hintergründe uns dabei helfen, Innovationen voranzutreiben und unsere Hochleistungskultur zu ermöglichen. Aufgaben - Das können Sie von uns erwarten: Erfahrener und souveräner Projektleiter (m/w/d), der die End-to-End-Verantwortung für die erfolgskritische und komplexe Transformationsprojekte übernimmt. Die Rolle vereint starke Führungskompetenz, strategisches Denken und exzellente Umsetzung, um wirkungsstarke Initiativen in einem anspruchsvollen und sich schnell entwickelnden Umfeld erfolgreich voranzutreiben. End-to-End-Projektverantwortung: Leitung ausgewählter unternehmensweiter Transformationsprojekte über alle Phasen hinweg – von der Initiierung bis zum Abschluss. Entwicklung, Strukturierung und kontinuierliche Weiterentwicklung umfassender Projektpläne. Steuerung interdisziplinärer Teams über Funktionen, Hierarchieebenen und Standorte hinweg. Projektsteuerung & Umsetzung: Sicherstellung der Erreichung der Projektziele hinsichtlich Zeit, Budget und Qualität. Etablierung und Anwendung bewährter Projektmanagementstandards und -methoden. Proaktive Identifikation und Steuerung von Risiken sowie Ableitung geeigneter Gegenmaßnahmen. Fähigkeit, die richtige Balance zwischen pragmatischer Umsetzung und Einhaltung formaler Anforderungen zu finden. Leadership & Transformation: Laterale Führung von Projektteams ohne direkte disziplinarische Verantwortung. Agieren als Katalysator und Treiber des Wandels, indem Teams motiviert, Orientierung geschaffen und nachhaltiger Projekterfolg sichergestellt wird. Förderung einer leistungsstarken, lösungsorientierten Projektkultur. Stakeholder-Management: Aktive Steuerung eines komplexen Netzwerks interner und externer Stakeholder. Sicherstellung transparenter, zielgruppenorientierter Kommunikation auf allen Ebenen, einschließlich des Top-Managements. Regelmäßiges Reporting zu Fortschritt, Risiken und Ergebnissen. Qualifikation und Fähigkeiten - Was wir benötigen: Hochschulabschluss in Ingenieurwesen, Betriebswirtschaftslehre oder einem verwandten Fachgebiet. Mindestens mehrjährige Erfahrung in der Leitung komplexer, funktionsübergreifender Projekte, idealerweise im Bereich Transformation. Erfahrung in der Unternehmensberatung. Ausgeprägte Fähigkeit zur lateralen Führung und überzeugenden Kommunikation. Hervorragende analytische Fähigkeiten sowie die Fähigkeit, flexibel zwischen strategischer Perspektive und operativem Detail zu wechseln. Strukturierte und effiziente Arbeitsweise, auch unter Zeitdruck. Exzellente Problemlösungs- und Entscheidungsfähigkeiten. Hohe Qualitätsansprüche kombiniert mit klarer Priorisierungsfähigkeit. Deutschkenntnisse auf Muttersprachenniveau und Englischkenntnisse auf professionellem Business-Niveau. Erfahrung mit etablierten Projektmanagement-Methoden (z. B. PMP, SAFe, PRINCE2 oder vergleichbar). Power Systems ist der Rolls-Royce-Geschäftsbereich, der unter unserer Produkt- und Lösungsmarke mtu erstklassige Energielösungen und umfassenden Support über den gesamten Lebenszyklus bietet. Durch Digitalisierung und Elektrifizierung schaffen wir die Grundlage für die Antriebs- und Energielösungen von morgen. So begegnen wir den Herausforderungen, die aus dem weltweit wachsenden Bedarf an Energie und Mobilität entstehen. Wir liefern und warten umfassende, leistungsstarke und zuverlässige Systeme auf Basis von Gas- und Dieselmotoren sowie elektrifizierten Hybridsystemen. Diese technologisch fortschrittlichen Lösungen kommen …",
    "extra": {
     "seniority": "Mid-Senior level",
     "employment_type": "Full-time",
     "applicants": "Be among the first 25 applicants"
    },
-   "id": "f60f8811d87caa1e",
+   "id": "39738c8d04ca097a",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/zeichner-tiefbau-m-w-d-at-rocken%C2%AE-4504450557"
+    "linkedin": "https://de.linkedin.com/jobs/view/senior-consultant-m-w-d-in-project-and-program-management-at-rolls-royce-power-systems-4507012554"
    },
-   "first_seen": "2026-12-27",
-   "carried_over": true
+   "first_seen": "2026-12-29"
   },
   {
-   "title": "Gerüstbau-Kolonnenführer",
-   "company": "QuadreX Handwerk GmbH & Co. KG",
-   "location": "Singen, Baden-Württemberg, Germany",
+   "title": "Senior Consultant (m/w/d) in Project and Program Management",
+   "company": "Rolls-Royce",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
    "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/ger%C3%BCstbau-kolonnenf%C3%BChrer-at-quadrex-handwerk-gmbh-co-kg-4505504007",
-   "posted": "2026-12-26",
+   "url": "https://de.linkedin.com/jobs/view/senior-consultant-m-w-d-in-project-and-program-management-at-rolls-royce-4505836570",
+   "posted": "2026-12-29",
    "salary": null,
    "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "867696a27ae61623",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/ger%C3%BCstbau-kolonnenf%C3%BChrer-at-quadrex-handwerk-gmbh-co-kg-4505504007"
-   },
-   "first_seen": "2026-12-27",
-   "carried_over": true
-  },
-  {
-   "title": "angesteller Senior Immobilienberater:in 100% – Region Weinfelden – Weinfelden",
-   "company": "properti",
-   "location": "Weinfelden, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienberater-in-100%25-%E2%80%93-region-weinfelden-%E2%80%93-weinfelden-at-properti-4506390723",
-   "posted": "2026-12-26",
-   "salary": null,
-   "via": null,
-   "description": "Job Beschreibung Bewirb dich jetzt für die Position angesteller Senior Immobilienberater:in 100% – Region Weinfelden – Weinfelden und lass uns gemeinsam Grosses erreichen! Werde Teil eines erfolgreichen Teams und erziele Erfolge, die über deine bisherigen Möglichkeiten hinausgehen. Hungrig auf mehr? Properti ist der führende und mehrfach ausgezeichnete PropTech-Makler der Schweiz. Wir vereinen bestens ausgebildete Experten mit den aktuellsten Technologien auf einer intelligenten Plattform, um Kunden, Makler und Service-Partner risikofreie, flexible und vereinfachte Services zu ermöglichen. Solltest du dir eine Tätigkeit im Sales in Weinfelden vorstellen können, bewirb dich jetzt für die Stelle mit vollständigen Bewerbungsunterlagen. Aufgaben Volle Verantwortung für deinen Markt: Du entwickelst dein lokales Maklergeschäft eigenständig – von der Mandatsgewinnung bis zum erfolgreichen Abschluss. Strategische Eigentümerberatung auf Top-Niveau: Du berätst Verkäufer:innen faktenbasiert, datengetrieben und lösungsorientiert – nicht mit Bauchgefühl, sondern mit Marktverständnis. End-to-End Ownership des Verkaufsprozesses: Bewertung, Vermarktung, Verhandlung und Abschluss liegen in deiner Hand. Performance statt Aktionismus: Du arbeitest mit klaren KPIs, priorisierst Chancen und steuerst deine Pipeline datenbasiert – nicht nach Gefühl. Lokale Sichtbarkeit als Local Hero: Du baust nachhaltige Präsenz in deinem Markt auf und führst lokale Kundenevents durch – unterstützt durch eine starke Brand, Marketing Suite und KI-gestützte Akquisetools. Langfristige Kundenbeziehungen: Du denkst nicht in Transaktionen, sondern in Vertrauen und langfristigen Kundenbeziehungen Repräsentation auf Excellence-Niveau: Du trittst professionell auf – gegenüber Kund:innen, Partnern und im Markt. Deine Performance prägt die Wahrnehmung der Marke. Job Anforderungen Nachweisbare Excellence: Mindestens 5+ Jahre hauptberufliche Erfahrung als Immobilienmakler:in. Professionelle Substanz: Fundierte Ausbildung im Immobilienbereich als eidg. dipl. Immobilienvermarkter:in FA, IREM- oder SAQ-zertifizierte:r Berater:in. Bachelor oder Master mit Vertiefung in Immobilien Unternehmer statt Angestellter: Du denkst in Ergebnissen, nicht in Arbeitszeiten. Du übernimmst Ownership für deinen Markt, deine Kund:innen und deine Performance. Integrität ohne Kompromisse: Einwandfreier Strafregister- und Betreibungsauszug sind selbstverständlich. Vertrauen ist die Basis – das ist nicht verhandelbar. Mobil & präsent im Markt: Eigenes Fahrzeug und gültiger Führerschein. Wer lokal sichtbar sein will, muss lokal präsent sein. Kommunikation auf Top-Niveau: Verhandlungssicher in Deutsch, sehr gute Englischkenntnisse. Du bewegst dich souverän zwischen Eigentümer:innen, Investoren und Entscheidungsträger:innen. Digital first: Du arbeitest effizient, datenbasiert und technologieaffin. Job Vorteile Vergütung, die Leistung widerspiegelt: Leistungsorientiertes Provisionsmodell mit Lohngarantie, Splits bis zu 50 %, jährliche Performance-Bonifikationen sowie Beteiligungsoptionen ab Partner Level. Kein Provisionsdeckel – dein Einkommen richtet sich nach Performance, nicht nach Präsenzzeit. Freiheit mit Struktur: Hohe unternehmerische Freiheit in der Gestaltung deines Marktes und Arbeitstags. Du arbeitest selbstständig, gestützt durch klare Prozesse und Strukturen, die Orientierung geben, ohne einzuengen. Leads, Marke und Sichtbarkeit: Zugang zu qualifizierten Leads, starke Markenpräsenz und professionelle Marketingunterstützung. Weniger Administration, mehr Fokus: Durch unsere intelligente Plattform und zentralen Services werden administrative Aufgaben auf ein Minimum reduziert. Weiterentwicklung mit Perspektive: Kontinuierliche fachliche und persönliche Weiterentwicklung in Immobilienwissen, Sales-Exzellenz, Verhandlungsführung und Leadership. Langfristige Perspektiven vom Top-Performer bis zur Leadership- oder Partner-Rolle. Professionelles Arbeitsumfeld: Leistungsorientiertes Umfeld ohne interne …",
+   "description": "Job Description Bei Rolls-Royce sind wir stolz darauf, ein Unternehmen zu sein, das die moderne Welt maßgeblich mitgestaltet hat. Wir haben uns dazu verpflichtet, auch weiterhin eine treibende Kraft für Fortschritt zu sein – indem wir Menschen überall auf der Welt antreiben, schützen und verbinden. Wenn Sie zu Rolls-Royce kommen, haben Sie die Möglichkeit, an erstklassigen Lösungen zu arbeiten – in einer Unternehmenskultur, die davon überzeugt ist, dass Individualität unsere größte Stärke ist und dass unterschiedliche Perspektiven, Erfahrungen und Hintergründe uns dabei helfen, Innovationen voranzutreiben und unsere Hochleistungskultur zu ermöglichen. Aufgaben - Das Können Sie Von Uns Erwarten Erfahrener und souveräner Projektleiter (m/w/d), der die End-to-End-Verantwortung für die erfolgskritische und komplexe Transformationsprojekte übernimmt. Die Rolle vereint starke Führungskompetenz, strategisches Denken und exzellente Umsetzung, um wirkungsstarke Initiativen in einem anspruchsvollen und sich schnell entwickelnden Umfeld erfolgreich voranzutreiben. End-to-End-Projektverantwortung: Leitung ausgewählter unternehmensweiter Transformationsprojekte über alle Phasen hinweg – von der Initiierung bis zum Abschluss. Entwicklung, Strukturierung und kontinuierliche Weiterentwicklung umfassender Projektpläne. Steuerung interdisziplinärer Teams über Funktionen, Hierarchieebenen und Standorte hinweg. Projektsteuerung & Umsetzung: Sicherstellung der Erreichung der Projektziele hinsichtlich Zeit, Budget und Qualität. Etablierung und Anwendung bewährter Projektmanagementstandards und -methoden. Proaktive Identifikation und Steuerung von Risiken sowie Ableitung geeigneter Gegenmaßnahmen. Fähigkeit, die richtige Balance zwischen pragmatischer Umsetzung und Einhaltung formaler Anforderungen zu finden. Leadership & Transformation: Laterale Führung von Projektteams ohne direkte disziplinarische Verantwortung. Agieren als Katalysator und Treiber des Wandels, indem Teams motiviert, Orientierung geschaffen und nachhaltiger Projekterfolg sichergestellt wird. Förderung einer leistungsstarken, lösungsorientierten Projektkultur. Stakeholder-Management: Aktive Steuerung eines komplexen Netzwerks interner und externer Stakeholder. Sicherstellung transparenter, zielgruppenorientierter Kommunikation auf allen Ebenen, einschließlich des Top-Managements. Regelmäßiges Reporting zu Fortschritt, Risiken und Ergebnissen. Qualifikation Und Fähigkeiten - Was Wir Benötigen Hochschulabschluss in Ingenieurwesen, Betriebswirtschaftslehre oder einem verwandten Fachgebiet. Mindestens mehrjährige Erfahrung in der Leitung komplexer, funktionsübergreifender Projekte, idealerweise im Bereich Transformation. Erfahrung in der Unternehmensberatung. Ausgeprägte Fähigkeit zur lateralen Führung und überzeugenden Kommunikation. Hervorragende analytische Fähigkeiten sowie die Fähigkeit, flexibel zwischen strategischer Perspektive und operativem Detail zu wechseln. Strukturierte und effiziente Arbeitsweise, auch unter Zeitdruck. Exzellente Problemlösungs- und Entscheidungsfähigkeiten. Hohe Qualitätsansprüche kombiniert mit klarer Priorisierungsfähigkeit. Deutschkenntnisse auf Muttersprachenniveau und Englischkenntnisse auf professionellem Business-Niveau. Erfahrung mit etablierten Projektmanagement-Methoden (z. B. PMP, SAFe, PRINCE2 oder vergleichbar). Power Systems ist der Rolls-Royce-Geschäftsbereich, der unter unserer Produkt- und Lösungsmarke mtu erstklassige Energielösungen und umfassenden Support über den gesamten Lebenszyklus bietet. Durch Digitalisierung und Elektrifizierung schaffen wir die Grundlage für die Antriebs- und Energielösungen von morgen. So begegnen wir den Herausforderungen, die aus dem weltweit wachsenden Bedarf an Energie und Mobilität entstehen. Wir liefern und warten umfassende, leistungsstarke und zuverlässige Systeme auf Basis von Gas- und Dieselmotoren sowie elektrifizierten Hybridsystemen. Diese technologisch fortschrittlichen Lösungen kommen unseren …",
    "extra": {
     "seniority": "Not Applicable",
     "employment_type": "Full-time",
     "applicants": "Be among the first 25 applicants"
    },
-   "id": "dec0cb191f808eeb",
+   "id": "1306891cac371aa1",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienberater-in-100%25-%E2%80%93-region-weinfelden-%E2%80%93-weinfelden-at-properti-4506390723"
+    "linkedin": "https://de.linkedin.com/jobs/view/senior-consultant-m-w-d-in-project-and-program-management-at-rolls-royce-4505836570"
    },
-   "first_seen": "2026-12-27",
-   "carried_over": true
+   "first_seen": "2026-12-29"
   },
   {
-   "title": "angesteller Senior Immobilienvermittler:in 100% – Region Weinfelden – Weinfelden",
-   "company": "properti",
-   "location": "Weinfelden, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienvermittler-in-100%25-%E2%80%93-region-weinfelden-%E2%80%93-weinfelden-at-properti-4506385842",
-   "posted": "2026-12-26",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "53acb229eb3732c4",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienvermittler-in-100%25-%E2%80%93-region-weinfelden-%E2%80%93-weinfelden-at-properti-4506385842"
-   },
-   "first_seen": "2026-12-27",
-   "carried_over": true
-  },
-  {
-   "title": "angesteller Senior Immobilienmakler:in 100% – Weinfelden – Weinfelden",
-   "company": "properti",
-   "location": "Weinfelden, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienmakler-in-100%25-%E2%80%93-weinfelden-%E2%80%93-weinfelden-at-properti-4506396642",
-   "posted": "2026-12-26",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "ea239fe4cc9a9cf7",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienmakler-in-100%25-%E2%80%93-weinfelden-%E2%80%93-weinfelden-at-properti-4506396642"
-   },
-   "first_seen": "2026-12-27",
-   "carried_over": true
-  },
-  {
-   "title": "angesteller Senior Immobilienberater:in 100% – Region Bischofszell – Bischofszell",
-   "company": "properti",
-   "location": "Bischofszell, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienberater-in-100%25-%E2%80%93-region-bischofszell-%E2%80%93-bischofszell-at-properti-4506383962",
-   "posted": "2026-12-26",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "de33040839e84cd7",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienberater-in-100%25-%E2%80%93-region-bischofszell-%E2%80%93-bischofszell-at-properti-4506383962"
-   },
-   "first_seen": "2026-12-27",
-   "carried_over": true
-  },
-  {
-   "title": "angesteller Senior Immobilienberater:in 100% – Region Amriswil – Amriswil",
-   "company": "properti",
-   "location": "Amriswil, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienberater-in-100%25-%E2%80%93-region-amriswil-%E2%80%93-amriswil-at-properti-4506606012",
-   "posted": "2026-12-26",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "3f8dedc04be3fa7f",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienberater-in-100%25-%E2%80%93-region-amriswil-%E2%80%93-amriswil-at-properti-4506606012"
-   },
-   "first_seen": "2026-12-27",
-   "carried_over": true
-  },
-  {
-   "title": "Junior Immobilienberater:in 100% – Weinfelden – Weinfelden",
-   "company": "properti",
-   "location": "Weinfelden, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/junior-immobilienberater-in-100%25-%E2%80%93-weinfelden-%E2%80%93-weinfelden-at-properti-4506606011",
-   "posted": "2026-12-26",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "24834ce2dc32ebbb",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/junior-immobilienberater-in-100%25-%E2%80%93-weinfelden-%E2%80%93-weinfelden-at-properti-4506606011"
-   },
-   "first_seen": "2026-12-27",
-   "carried_over": true
-  },
-  {
-   "title": "Junior Immobilienvermittler:in 100% – Weinfelden – Weinfelden",
-   "company": "properti",
-   "location": "Weinfelden, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/junior-immobilienvermittler-in-100%25-%E2%80%93-weinfelden-%E2%80%93-weinfelden-at-properti-4506399496",
-   "posted": "2026-12-26",
-   "salary": null,
-   "via": null,
-   "description": "Job Beschreibung Bewirb dich jetzt für die Position Junior Immobilienvermittler:in 100% – Weinfelden – Weinfelden und lass uns gemeinsam Grosses erreichen! Werde Teil eines erfolgreichen Teams und erziele Erfolge, die über deine bisherigen Möglichkeiten hinausgehen. Hungrig auf mehr? Properti ist der führende und mehrfach ausgezeichnete PropTech-Makler der Schweiz. Wir vereinen bestens ausgebildete Experten mit den aktuellsten Technologien auf einer intelligenten Plattform, um Kunden, Makler und Service-Partner risikofreie, flexible und vereinfachte Services zu ermöglichen. Solltest du dir eine Tätigkeit im Sales in Weinfelden vorstellen können, bewirb dich jetzt für die Stelle mit vollständigen Bewerbungsunterlagen. Aufgaben Volle Verantwortung für deinen Markt: Du entwickelst dein lokales Maklergeschäft eigenständig – von der Mandatsgewinnung bis zum erfolgreichen Abschluss. Strategische Eigentümerberatung auf Top-Niveau: Du berätst Verkäufer:innen faktenbasiert, datengetrieben und lösungsorientiert – nicht mit Bauchgefühl, sondern mit Marktverständnis. End-to-End Ownership des Verkaufsprozesses: Bewertung, Vermarktung, Verhandlung und Abschluss liegen in deiner Hand. Performance statt Aktionismus: Du arbeitest mit klaren KPIs, priorisierst Chancen und steuerst deine Pipeline datenbasiert – nicht nach Gefühl. Lokale Sichtbarkeit als Local Hero: Du baust nachhaltige Präsenz in deinem Markt auf und führst lokale Kundenevents durch – unterstützt durch eine starke Brand, Marketing Suite und KI-gestützte Akquisetools. Langfristige Kundenbeziehungen: Du denkst nicht in Transaktionen, sondern in Vertrauen und langfristigen Kundenbeziehungen Repräsentation auf Excellence-Niveau: Du trittst professionell auf – gegenüber Kund:innen, Partnern und im Markt. Deine Performance prägt die Wahrnehmung der Marke. Job Anforderungen Nachweisbare Excellence: Mindestens 2+ Jahre hauptberufliche Erfahrung als Immobilienmakler:in. Professionelle Substanz: Fundierte Ausbildung im Immobilienbereich als eidg. dipl. Immobilienvermarkter:in FA, IREM- oder SAQ-zertifizierte:r Berater:in. Bachelor oder Master mit Vertiefung in Immobilien Unternehmer statt Angestellter: Du denkst in Ergebnissen, nicht in Arbeitszeiten. Du übernimmst Ownership für deinen Markt, deine Kund:innen und deine Performance. Integrität ohne Kompromisse: Einwandfreier Strafregister- und Betreibungsauszug sind selbstverständlich. Vertrauen ist die Basis – das ist nicht verhandelbar. Mobil & präsent im Markt: Eigenes Fahrzeug und gültiger Führerschein. Wer lokal sichtbar sein will, muss lokal präsent sein. Kommunikation auf Top-Niveau: Verhandlungssicher in Deutsch, sehr gute Englischkenntnisse. Du bewegst dich souverän zwischen Eigentümer:innen, Investoren und Entscheidungsträger:innen. Digital first: Du arbeitest effizient, datenbasiert und technologieaffin. Job Vorteile Vergütung, die Leistung widerspiegelt: Leistungsorientiertes Provisionsmodell mit Lohngarantie, Splits bis zu 50 %, jährliche Performance-Bonifikationen sowie Beteiligungsoptionen ab Partner Level. Kein Provisionsdeckel – dein Einkommen richtet sich nach Performance, nicht nach Präsenzzeit. Freiheit mit Struktur: Hohe unternehmerische Freiheit in der Gestaltung deines Marktes und Arbeitstags. Du arbeitest selbstständig, gestützt durch klare Prozesse und Strukturen, die Orientierung geben, ohne einzuengen. Leads, Marke und Sichtbarkeit: Zugang zu qualifizierten Leads, starke Markenpräsenz und professionelle Marketingunterstützung. Weniger Administration, mehr Fokus: Durch unsere intelligente Plattform und zentralen Services werden administrative Aufgaben auf ein Minimum reduziert. Weiterentwicklung mit Perspektive: Kontinuierliche fachliche und persönliche Weiterentwicklung in Immobilienwissen, Sales-Exzellenz, Verhandlungsführung und Leadership. Langfristige Perspektiven vom Top-Performer bis zur Leadership- oder Partner-Rolle. Professionelles Arbeitsumfeld: Leistungsorientiertes Umfeld ohne interne Politik, mit …",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "a4a2cd7d90ad78b8",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/junior-immobilienvermittler-in-100%25-%E2%80%93-weinfelden-%E2%80%93-weinfelden-at-properti-4506399496"
-   },
-   "first_seen": "2026-12-27",
-   "carried_over": true
-  },
-  {
-   "title": "angesteller Senior Immobilienvermittler:in 100% – Region Amriswil – Amriswil",
-   "company": "properti",
-   "location": "Amriswil, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienvermittler-in-100%25-%E2%80%93-region-amriswil-%E2%80%93-amriswil-at-properti-4506399498",
-   "posted": "2026-12-26",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "521db16eec2fa48f",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienvermittler-in-100%25-%E2%80%93-region-amriswil-%E2%80%93-amriswil-at-properti-4506399498"
-   },
-   "first_seen": "2026-12-27",
-   "carried_over": true
-  },
-  {
-   "title": "Junior Immobilienmakler:in 100% – Weinfelden – Weinfelden",
-   "company": "properti",
-   "location": "Weinfelden, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/junior-immobilienmakler-in-100%25-%E2%80%93-weinfelden-%E2%80%93-weinfelden-at-properti-4506389774",
-   "posted": "2026-12-26",
-   "salary": null,
-   "via": null,
-   "description": "Job Beschreibung Bewirb dich jetzt für die Position Junior Immobilienmakler:in 100% – Weinfelden – Weinfelden und lass uns gemeinsam Grosses erreichen! Werde Teil eines erfolgreichen Teams und erziele Erfolge, die über deine bisherigen Möglichkeiten hinausgehen. Hungrig auf mehr? Properti ist der führende und mehrfach ausgezeichnete PropTech-Makler der Schweiz. Wir vereinen bestens ausgebildete Experten mit den aktuellsten Technologien auf einer intelligenten Plattform, um Kunden, Makler und Service-Partner risikofreie, flexible und vereinfachte Services zu ermöglichen. Solltest du dir eine Tätigkeit im Sales in Weinfelden vorstellen können, bewirb dich jetzt für die Stelle mit vollständigen Bewerbungsunterlagen. Aufgaben Volle Verantwortung für deinen Markt: Du entwickelst dein lokales Maklergeschäft eigenständig – von der Mandatsgewinnung bis zum erfolgreichen Abschluss. Strategische Eigentümerberatung auf Top-Niveau: Du berätst Verkäufer:innen faktenbasiert, datengetrieben und lösungsorientiert – nicht mit Bauchgefühl, sondern mit Marktverständnis. End-to-End Ownership des Verkaufsprozesses: Bewertung, Vermarktung, Verhandlung und Abschluss liegen in deiner Hand. Performance statt Aktionismus: Du arbeitest mit klaren KPIs, priorisierst Chancen und steuerst deine Pipeline datenbasiert – nicht nach Gefühl. Lokale Sichtbarkeit als Local Hero: Du baust nachhaltige Präsenz in deinem Markt auf und führst lokale Kundenevents durch – unterstützt durch eine starke Brand, Marketing Suite und KI-gestützte Akquisetools. Langfristige Kundenbeziehungen: Du denkst nicht in Transaktionen, sondern in Vertrauen und langfristigen Kundenbeziehungen Repräsentation auf Excellence-Niveau: Du trittst professionell auf – gegenüber Kund:innen, Partnern und im Markt. Deine Performance prägt die Wahrnehmung der Marke. Job Anforderungen Nachweisbare Excellence: Mindestens 2+ Jahre hauptberufliche Erfahrung als Immobilienmakler:in. Professionelle Substanz: Fundierte Ausbildung im Immobilienbereich als eidg. dipl. Immobilienvermarkter:in FA, IREM- oder SAQ-zertifizierte:r Berater:in. Bachelor oder Master mit Vertiefung in Immobilien Unternehmer statt Angestellter: Du denkst in Ergebnissen, nicht in Arbeitszeiten. Du übernimmst Ownership für deinen Markt, deine Kund:innen und deine Performance. Integrität ohne Kompromisse: Einwandfreier Strafregister- und Betreibungsauszug sind selbstverständlich. Vertrauen ist die Basis – das ist nicht verhandelbar. Mobil & präsent im Markt: Eigenes Fahrzeug und gültiger Führerschein. Wer lokal sichtbar sein will, muss lokal präsent sein. Kommunikation auf Top-Niveau: Verhandlungssicher in Deutsch, sehr gute Englischkenntnisse. Du bewegst dich souverän zwischen Eigentümer:innen, Investoren und Entscheidungsträger:innen. Digital first: Du arbeitest effizient, datenbasiert und technologieaffin. Job Vorteile Vergütung, die Leistung widerspiegelt: Leistungsorientiertes Provisionsmodell mit Lohngarantie, Splits bis zu 50 %, jährliche Performance-Bonifikationen sowie Beteiligungsoptionen ab Partner Level. Kein Provisionsdeckel – dein Einkommen richtet sich nach Performance, nicht nach Präsenzzeit. Freiheit mit Struktur: Hohe unternehmerische Freiheit in der Gestaltung deines Marktes und Arbeitstags. Du arbeitest selbstständig, gestützt durch klare Prozesse und Strukturen, die Orientierung geben, ohne einzuengen. Leads, Marke und Sichtbarkeit: Zugang zu qualifizierten Leads, starke Markenpräsenz und professionelle Marketingunterstützung. Weniger Administration, mehr Fokus: Durch unsere intelligente Plattform und zentralen Services werden administrative Aufgaben auf ein Minimum reduziert. Weiterentwicklung mit Perspektive: Kontinuierliche fachliche und persönliche Weiterentwicklung in Immobilienwissen, Sales-Exzellenz, Verhandlungsführung und Leadership. Langfristige Perspektiven vom Top-Performer bis zur Leadership- oder Partner-Rolle. Professionelles Arbeitsumfeld: Leistungsorientiertes Umfeld ohne interne Politik, mit klaren …",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "3f01995803d7d0b1",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/junior-immobilienmakler-in-100%25-%E2%80%93-weinfelden-%E2%80%93-weinfelden-at-properti-4506389774"
-   },
-   "first_seen": "2026-12-27",
-   "carried_over": true
-  },
-  {
-   "title": "angesteller Senior Immobilienvermittler:in 100% – Region Bischofszell – Bischofszell",
-   "company": "properti",
-   "location": "Bischofszell, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienvermittler-in-100%25-%E2%80%93-region-bischofszell-%E2%80%93-bischofszell-at-properti-4506396634",
-   "posted": "2026-12-26",
-   "salary": null,
-   "via": null,
-   "description": "Job Beschreibung Bewirb dich jetzt für die Position angesteller Senior Immobilienvermittler:in 100% – Region Bischofszell – Bischofszell und lass uns gemeinsam Grosses erreichen! Werde Teil eines erfolgreichen Teams und erziele Erfolge, die über deine bisherigen Möglichkeiten hinausgehen. Hungrig auf mehr? Properti ist der führende und mehrfach ausgezeichnete PropTech-Makler der Schweiz. Wir vereinen bestens ausgebildete Experten mit den aktuellsten Technologien auf einer intelligenten Plattform, um Kunden, Makler und Service-Partner risikofreie, flexible und vereinfachte Services zu ermöglichen. Solltest du dir eine Tätigkeit im Sales in Bischofszell vorstellen können, bewirb dich jetzt für die Stelle mit vollständigen Bewerbungsunterlagen. Aufgaben Volle Verantwortung für deinen Markt: Du entwickelst dein lokales Maklergeschäft eigenständig – von der Mandatsgewinnung bis zum erfolgreichen Abschluss. Strategische Eigentümerberatung auf Top-Niveau: Du berätst Verkäufer:innen faktenbasiert, datengetrieben und lösungsorientiert – nicht mit Bauchgefühl, sondern mit Marktverständnis. End-to-End Ownership des Verkaufsprozesses: Bewertung, Vermarktung, Verhandlung und Abschluss liegen in deiner Hand. Performance statt Aktionismus: Du arbeitest mit klaren KPIs, priorisierst Chancen und steuerst deine Pipeline datenbasiert – nicht nach Gefühl. Lokale Sichtbarkeit als Local Hero: Du baust nachhaltige Präsenz in deinem Markt auf und führst lokale Kundenevents durch – unterstützt durch eine starke Brand, Marketing Suite und KI-gestützte Akquisetools. Langfristige Kundenbeziehungen: Du denkst nicht in Transaktionen, sondern in Vertrauen und langfristigen Kundenbeziehungen Repräsentation auf Excellence-Niveau: Du trittst professionell auf – gegenüber Kund:innen, Partnern und im Markt. Deine Performance prägt die Wahrnehmung der Marke. Job Anforderungen Nachweisbare Excellence: Mindestens 5+ Jahre hauptberufliche Erfahrung als Immobilienmakler:in. Professionelle Substanz: Fundierte Ausbildung im Immobilienbereich als eidg. dipl. Immobilienvermarkter:in FA, IREM- oder SAQ-zertifizierte:r Berater:in. Bachelor oder Master mit Vertiefung in Immobilien Unternehmer statt Angestellter: Du denkst in Ergebnissen, nicht in Arbeitszeiten. Du übernimmst Ownership für deinen Markt, deine Kund:innen und deine Performance. Integrität ohne Kompromisse: Einwandfreier Strafregister- und Betreibungsauszug sind selbstverständlich. Vertrauen ist die Basis – das ist nicht verhandelbar. Mobil & präsent im Markt: Eigenes Fahrzeug und gültiger Führerschein. Wer lokal sichtbar sein will, muss lokal präsent sein. Kommunikation auf Top-Niveau: Verhandlungssicher in Deutsch, sehr gute Englischkenntnisse. Du bewegst dich souverän zwischen Eigentümer:innen, Investoren und Entscheidungsträger:innen. Digital first: Du arbeitest effizient, datenbasiert und technologieaffin. Job Vorteile Vergütung, die Leistung widerspiegelt: Leistungsorientiertes Provisionsmodell mit Lohngarantie, Splits bis zu 50 %, jährliche Performance-Bonifikationen sowie Beteiligungsoptionen ab Partner Level. Kein Provisionsdeckel – dein Einkommen richtet sich nach Performance, nicht nach Präsenzzeit. Freiheit mit Struktur: Hohe unternehmerische Freiheit in der Gestaltung deines Marktes und Arbeitstags. Du arbeitest selbstständig, gestützt durch klare Prozesse und Strukturen, die Orientierung geben, ohne einzuengen. Leads, Marke und Sichtbarkeit: Zugang zu qualifizierten Leads, starke Markenpräsenz und professionelle Marketingunterstützung. Weniger Administration, mehr Fokus: Durch unsere intelligente Plattform und zentralen Services werden administrative Aufgaben auf ein Minimum reduziert. Weiterentwicklung mit Perspektive: Kontinuierliche fachliche und persönliche Weiterentwicklung in Immobilienwissen, Sales-Exzellenz, Verhandlungsführung und Leadership. Langfristige Perspektiven vom Top-Performer bis zur Leadership- oder Partner-Rolle. Professionelles Arbeitsumfeld: Leistungsorientiertes Umfeld …",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "e22ce20c5e62e6ed",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienvermittler-in-100%25-%E2%80%93-region-bischofszell-%E2%80%93-bischofszell-at-properti-4506396634"
-   },
-   "first_seen": "2026-12-27",
-   "carried_over": true
-  },
-  {
-   "title": "angesteller Senior Immobilienmakler:in 100% – Bischofszell – Bischofszell",
-   "company": "properti",
-   "location": "Bischofszell, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienmakler-in-100%25-%E2%80%93-bischofszell-%E2%80%93-bischofszell-at-properti-4506390722",
-   "posted": "2026-12-26",
-   "salary": null,
-   "via": null,
-   "description": "Job Beschreibung Bewirb dich jetzt für die Position angesteller Senior Immobilienmakler:in 100% – Bischofszell – Bischofszell und lass uns gemeinsam Grosses erreichen! Werde Teil eines erfolgreichen Teams und erziele Erfolge, die über deine bisherigen Möglichkeiten hinausgehen. Hungrig auf mehr? Properti ist der führende und mehrfach ausgezeichnete PropTech-Makler der Schweiz. Wir vereinen bestens ausgebildete Experten mit den aktuellsten Technologien auf einer intelligenten Plattform, um Kunden, Makler und Service-Partner risikofreie, flexible und vereinfachte Services zu ermöglichen. Solltest du dir eine Tätigkeit im Sales in Bischofszell vorstellen können, bewirb dich jetzt für die Stelle mit vollständigen Bewerbungsunterlagen. Aufgaben Volle Verantwortung für deinen Markt: Du entwickelst dein lokales Maklergeschäft eigenständig – von der Mandatsgewinnung bis zum erfolgreichen Abschluss. Strategische Eigentümerberatung auf Top-Niveau: Du berätst Verkäufer:innen faktenbasiert, datengetrieben und lösungsorientiert – nicht mit Bauchgefühl, sondern mit Marktverständnis. End-to-End Ownership des Verkaufsprozesses: Bewertung, Vermarktung, Verhandlung und Abschluss liegen in deiner Hand. Performance statt Aktionismus: Du arbeitest mit klaren KPIs, priorisierst Chancen und steuerst deine Pipeline datenbasiert – nicht nach Gefühl. Lokale Sichtbarkeit als Local Hero: Du baust nachhaltige Präsenz in deinem Markt auf und führst lokale Kundenevents durch – unterstützt durch eine starke Brand, Marketing Suite und KI-gestützte Akquisetools. Langfristige Kundenbeziehungen: Du denkst nicht in Transaktionen, sondern in Vertrauen und langfristigen Kundenbeziehungen Repräsentation auf Excellence-Niveau: Du trittst professionell auf – gegenüber Kund:innen, Partnern und im Markt. Deine Performance prägt die Wahrnehmung der Marke. Job Anforderungen Nachweisbare Excellence: Mindestens 5+ Jahre hauptberufliche Erfahrung als Immobilienmakler:in. Professionelle Substanz: Fundierte Ausbildung im Immobilienbereich als eidg. dipl. Immobilienvermarkter:in FA, IREM- oder SAQ-zertifizierte:r Berater:in. Bachelor oder Master mit Vertiefung in Immobilien Unternehmer statt Angestellter: Du denkst in Ergebnissen, nicht in Arbeitszeiten. Du übernimmst Ownership für deinen Markt, deine Kund:innen und deine Performance. Integrität ohne Kompromisse: Einwandfreier Strafregister- und Betreibungsauszug sind selbstverständlich. Vertrauen ist die Basis – das ist nicht verhandelbar. Mobil & präsent im Markt: Eigenes Fahrzeug und gültiger Führerschein. Wer lokal sichtbar sein will, muss lokal präsent sein. Kommunikation auf Top-Niveau: Verhandlungssicher in Deutsch, sehr gute Englischkenntnisse. Du bewegst dich souverän zwischen Eigentümer:innen, Investoren und Entscheidungsträger:innen. Digital first: Du arbeitest effizient, datenbasiert und technologieaffin. Job Vorteile Vergütung, die Leistung widerspiegelt: Leistungsorientiertes Provisionsmodell mit Lohngarantie, Splits bis zu 50 %, jährliche Performance-Bonifikationen sowie Beteiligungsoptionen ab Partner Level. Kein Provisionsdeckel – dein Einkommen richtet sich nach Performance, nicht nach Präsenzzeit. Freiheit mit Struktur: Hohe unternehmerische Freiheit in der Gestaltung deines Marktes und Arbeitstags. Du arbeitest selbstständig, gestützt durch klare Prozesse und Strukturen, die Orientierung geben, ohne einzuengen. Leads, Marke und Sichtbarkeit: Zugang zu qualifizierten Leads, starke Markenpräsenz und professionelle Marketingunterstützung. Weniger Administration, mehr Fokus: Durch unsere intelligente Plattform und zentralen Services werden administrative Aufgaben auf ein Minimum reduziert. Weiterentwicklung mit Perspektive: Kontinuierliche fachliche und persönliche Weiterentwicklung in Immobilienwissen, Sales-Exzellenz, Verhandlungsführung und Leadership. Langfristige Perspektiven vom Top-Performer bis zur Leadership- oder Partner-Rolle. Professionelles Arbeitsumfeld: Leistungsorientiertes Umfeld ohne interne …",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "5a4b6928e5b0c0ed",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienmakler-in-100%25-%E2%80%93-bischofszell-%E2%80%93-bischofszell-at-properti-4506390722"
-   },
-   "first_seen": "2026-12-27",
-   "carried_over": true
-  },
-  {
-   "title": "Junior Immobilienberater:in 100% – Amriswil – Amriswil",
-   "company": "properti",
-   "location": "Amriswil, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/junior-immobilienberater-in-100%25-%E2%80%93-amriswil-%E2%80%93-amriswil-at-properti-4506392671",
-   "posted": "2026-12-26",
-   "salary": null,
-   "via": null,
-   "description": "Job Beschreibung Bewirb dich jetzt für die Position Junior Immobilienberater:in 100% – Amriswil – Amriswil und lass uns gemeinsam Grosses erreichen! Werde Teil eines erfolgreichen Teams und erziele Erfolge, die über deine bisherigen Möglichkeiten hinausgehen. Hungrig auf mehr? Properti ist der führende und mehrfach ausgezeichnete PropTech-Makler der Schweiz. Wir vereinen bestens ausgebildete Experten mit den aktuellsten Technologien auf einer intelligenten Plattform, um Kunden, Makler und Service-Partner risikofreie, flexible und vereinfachte Services zu ermöglichen. Solltest du dir eine Tätigkeit im Sales in Amriswil vorstellen können, bewirb dich jetzt für die Stelle mit vollständigen Bewerbungsunterlagen. Aufgaben Volle Verantwortung für deinen Markt: Du entwickelst dein lokales Maklergeschäft eigenständig – von der Mandatsgewinnung bis zum erfolgreichen Abschluss. Strategische Eigentümerberatung auf Top-Niveau: Du berätst Verkäufer:innen faktenbasiert, datengetrieben und lösungsorientiert – nicht mit Bauchgefühl, sondern mit Marktverständnis. End-to-End Ownership des Verkaufsprozesses: Bewertung, Vermarktung, Verhandlung und Abschluss liegen in deiner Hand. Performance statt Aktionismus: Du arbeitest mit klaren KPIs, priorisierst Chancen und steuerst deine Pipeline datenbasiert – nicht nach Gefühl. Lokale Sichtbarkeit als Local Hero: Du baust nachhaltige Präsenz in deinem Markt auf und führst lokale Kundenevents durch – unterstützt durch eine starke Brand, Marketing Suite und KI-gestützte Akquisetools. Langfristige Kundenbeziehungen: Du denkst nicht in Transaktionen, sondern in Vertrauen und langfristigen Kundenbeziehungen Repräsentation auf Excellence-Niveau: Du trittst professionell auf – gegenüber Kund:innen, Partnern und im Markt. Deine Performance prägt die Wahrnehmung der Marke. Job Anforderungen Nachweisbare Excellence: Mindestens 2+ Jahre hauptberufliche Erfahrung als Immobilienmakler:in. Professionelle Substanz: Fundierte Ausbildung im Immobilienbereich als eidg. dipl. Immobilienvermarkter:in FA, IREM- oder SAQ-zertifizierte:r Berater:in. Bachelor oder Master mit Vertiefung in Immobilien Unternehmer statt Angestellter: Du denkst in Ergebnissen, nicht in Arbeitszeiten. Du übernimmst Ownership für deinen Markt, deine Kund:innen und deine Performance. Integrität ohne Kompromisse: Einwandfreier Strafregister- und Betreibungsauszug sind selbstverständlich. Vertrauen ist die Basis – das ist nicht verhandelbar. Mobil & präsent im Markt: Eigenes Fahrzeug und gültiger Führerschein. Wer lokal sichtbar sein will, muss lokal präsent sein. Kommunikation auf Top-Niveau: Verhandlungssicher in Deutsch, sehr gute Englischkenntnisse. Du bewegst dich souverän zwischen Eigentümer:innen, Investoren und Entscheidungsträger:innen. Digital first: Du arbeitest effizient, datenbasiert und technologieaffin. Job Vorteile Vergütung, die Leistung widerspiegelt: Leistungsorientiertes Provisionsmodell mit Lohngarantie, Splits bis zu 50 %, jährliche Performance-Bonifikationen sowie Beteiligungsoptionen ab Partner Level. Kein Provisionsdeckel – dein Einkommen richtet sich nach Performance, nicht nach Präsenzzeit. Freiheit mit Struktur: Hohe unternehmerische Freiheit in der Gestaltung deines Marktes und Arbeitstags. Du arbeitest selbstständig, gestützt durch klare Prozesse und Strukturen, die Orientierung geben, ohne einzuengen. Leads, Marke und Sichtbarkeit: Zugang zu qualifizierten Leads, starke Markenpräsenz und professionelle Marketingunterstützung. Weniger Administration, mehr Fokus: Durch unsere intelligente Plattform und zentralen Services werden administrative Aufgaben auf ein Minimum reduziert. Weiterentwicklung mit Perspektive: Kontinuierliche fachliche und persönliche Weiterentwicklung in Immobilienwissen, Sales-Exzellenz, Verhandlungsführung und Leadership. Langfristige Perspektiven vom Top-Performer bis zur Leadership- oder Partner-Rolle. Professionelles Arbeitsumfeld: Leistungsorientiertes Umfeld ohne interne Politik, mit klaren …",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "6ff1bf3d21c9b333",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/junior-immobilienberater-in-100%25-%E2%80%93-amriswil-%E2%80%93-amriswil-at-properti-4506392671"
-   },
-   "first_seen": "2026-12-27",
-   "carried_over": true
-  },
-  {
-   "title": "Junior Immobilienvermittler:in 100% – Amriswil – Amriswil",
-   "company": "properti",
-   "location": "Amriswil, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/junior-immobilienvermittler-in-100%25-%E2%80%93-amriswil-%E2%80%93-amriswil-at-properti-4506600380",
-   "posted": "2026-12-26",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "a36aae8fe26fe0fc",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/junior-immobilienvermittler-in-100%25-%E2%80%93-amriswil-%E2%80%93-amriswil-at-properti-4506600380"
-   },
-   "first_seen": "2026-12-27",
-   "carried_over": true
-  },
-  {
-   "title": "angesteller Senior Immobilienmakler:in 100% – Amriswil – Amriswil",
-   "company": "properti",
-   "location": "Amriswil, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienmakler-in-100%25-%E2%80%93-amriswil-%E2%80%93-amriswil-at-properti-4506396637",
-   "posted": "2026-12-26",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "06c7d8ff11f5fdba",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/angesteller-senior-immobilienmakler-in-100%25-%E2%80%93-amriswil-%E2%80%93-amriswil-at-properti-4506396637"
-   },
-   "first_seen": "2026-12-27",
-   "carried_over": true
-  },
-  {
-   "title": "Junior Immobilienmakler:in 100% – Bischofszell – Bischofszell",
-   "company": "properti",
-   "location": "Bischofszell, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/junior-immobilienmakler-in-100%25-%E2%80%93-bischofszell-%E2%80%93-bischofszell-at-properti-4506387785",
-   "posted": "2026-12-26",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "c26ab399c3806c21",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/junior-immobilienmakler-in-100%25-%E2%80%93-bischofszell-%E2%80%93-bischofszell-at-properti-4506387785"
-   },
-   "first_seen": "2026-12-27",
-   "carried_over": true
-  },
-  {
-   "title": "Junior Immobilienvermittler:in 100% – Bischofszell – Bischofszell",
-   "company": "properti",
-   "location": "Bischofszell, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/junior-immobilienvermittler-in-100%25-%E2%80%93-bischofszell-%E2%80%93-bischofszell-at-properti-4506604233",
-   "posted": "2026-12-26",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "5aa135e34951991d",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/junior-immobilienvermittler-in-100%25-%E2%80%93-bischofszell-%E2%80%93-bischofszell-at-properti-4506604233"
-   },
-   "first_seen": "2026-12-27",
-   "carried_over": true
-  },
-  {
-   "title": "Lizenznehmer Immobilien – Region Frauenfeld – Frauenfeld",
-   "company": "properti",
-   "location": "Frauenfeld, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/lizenznehmer-immobilien-%E2%80%93-region-frauenfeld-%E2%80%93-frauenfeld-at-properti-4506384940",
-   "posted": "2026-12-26",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "0fa23a414c80d315",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/lizenznehmer-immobilien-%E2%80%93-region-frauenfeld-%E2%80%93-frauenfeld-at-properti-4506384940"
-   },
-   "first_seen": "2026-12-27",
-   "carried_over": true
-  },
-  {
-   "title": "Selbständiger Franchisenehmer Immobilien – Region Frauenfeld – Frauenfeld",
-   "company": "properti",
-   "location": "Frauenfeld, Thurgau, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/selbst%C3%A4ndiger-franchisenehmer-immobilien-%E2%80%93-region-frauenfeld-%E2%80%93-frauenfeld-at-properti-4506396640",
-   "posted": "2026-12-26",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "610f736cb334ae75",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/selbst%C3%A4ndiger-franchisenehmer-immobilien-%E2%80%93-region-frauenfeld-%E2%80%93-frauenfeld-at-properti-4506396640"
-   },
-   "first_seen": "2026-12-27",
-   "carried_over": true
-  },
-  {
-   "title": "Energiemanager/-in",
-   "company": "Jobup",
-   "location": "9500 Wil",
-   "country": "CH",
-   "url": "https://www.jobup.ch/fr/emplois/detail/1177c57f-6076-4f80-b70c-259b3a21e9bb/",
-   "posted": "2026-12-25",
-   "salary": null,
-   "via": null,
-   "description": ", reporting et prévisions des données énergétiques ainsi que création de tableaux de bord\n *  Identification des mesures d'efficacité énergétique\n *  Gestion de projet de la conception à la mise en service des projets de construction neuve et de rénovation liés à l'énergie&nbsp;\n *  Installation et <em>évaluation</em>",
-   "extra": {
-    "canton": "SG",
-    "query": "Evaluation",
-    "workload": "100-100 %",
-    "permanent": true,
-    "jobroom_id": "124e9c3b-7dbb-421c-8b2b-03dfef28b0c2"
-   },
-   "id": "54a58999634325b5",
-   "sources": [
-    "jobroom"
-   ],
-   "links": {
-    "jobroom": "https://www.jobup.ch/fr/emplois/detail/1177c57f-6076-4f80-b70c-259b3a21e9bb/"
-   },
-   "first_seen": "2026-12-27",
-   "carried_over": true
-  },
-  {
-   "title": "Conseiller(ère) clientèle entreprises Sargans",
-   "company": "Jobup",
-   "location": "7320 Sargans",
-   "country": "CH",
-   "url": "https://www.jobup.ch/fr/emplois/detail/d526ee1b-5a91-4cfb-b92e-40d7df043f4b/",
-   "posted": "2026-12-25",
-   "salary": null,
-   "via": null,
-   "description": "qu-une formation supérieure dans la finance ou la banque (HF, FH, université ou qualification comparable)\n *  Expérience solide et de plusieurs années dans le conseil clientèle entreprises avec une expertise avérée dans le crédit et le financement\n *  Connaissances approfondies dans l-analyse et l-<em>évaluation</em>",
-   "extra": {
-    "canton": "SG",
-    "query": "Evaluation",
-    "workload": "100-100 %",
-    "permanent": true,
-    "jobroom_id": "3d6b9d30-8c8e-4faa-9323-c24a0e6550e2"
-   },
-   "id": "a0a6045f6ef5024a",
-   "sources": [
-    "jobroom"
-   ],
-   "links": {
-    "jobroom": "https://www.jobup.ch/fr/emplois/detail/d526ee1b-5a91-4cfb-b92e-40d7df043f4b/"
-   },
-   "first_seen": "2026-12-27",
-   "carried_over": true
-  },
-  {
-   "title": "Technical Business Development Manager Contact Elements | BAUMANN Group",
-   "company": "BAUMANN Group",
-   "location": "Eschenbach, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/technical-business-development-manager-contact-elements-baumann-group-at-baumann-group-4499795976",
-   "posted": "2026-12-26",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "055092deddee4bfd",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/technical-business-development-manager-contact-elements-baumann-group-at-baumann-group-4499795976"
-   },
-   "first_seen": "2026-12-26",
-   "carried_over": true
-  },
-  {
-   "title": "DH-Studium BWL Personalmanagement (m/w/d)",
-   "company": "Hügli Nahrungsmittel GmbH",
-   "location": "Radolfzell, Baden-Württemberg, Germany",
+   "title": "Subject Matter Expert Product Safety",
+   "company": "Rolls-Royce",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
    "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/dh-studium-bwl-personalmanagement-m-w-d-at-h%C3%BCgli-nahrungsmittel-gmbh-4465065253",
-   "posted": "2026-12-25",
+   "url": "https://de.linkedin.com/jobs/view/subject-matter-expert-product-safety-at-rolls-royce-4504403923",
+   "posted": "2026-12-29",
    "salary": null,
    "via": null,
-   "description": "Werde Teil der Bell Food Group und gestalte mit uns die Zukunft der Ernährung! 🚀 Als führendes Unternehmen der Lebensmittelbranche verbinden wir Tradition mit Innovation und schaffen hochwertige Produkte, die Millionen Menschen begeistern. Bringe deine Leidenschaft, Kreativität und dein Talent ein – spannende Karrierechancen warten auf dich! Du möchtest ein Studium mit dem Bachelor abschließen und dabei BWL- und HR-Theorie aus dem Hörsaal direkt in die Praxis umsetzen können? Dann ist das DH-Studium BWL Personalmanagement genau richtig für dich! Deine Aufgaben: Du wirst während des Studiums in der HR-Abteilung alle relevanten Prozesse kennen lernen und im operativen Tagesgeschäft mitwirken in der Rekrutierung und im Personalmarketing unterstützen unser Ausbildungskonzept kennenlernen und mitgestalten die Personalentwicklung begleiten im Controlling und der Entgeltabrechnung unterstützen Einblicke in unsere Auftragsplanung sowie unsere Produktionsprozesse in der Produktion erhalten das erworbene Praxiswissen in Theoriephasen an der Dualen Hochschule vertiefen Weiterführende Informationen zum Studiengang findest du hier. Studienbeginn ist der 1. Oktober 2027 - vor Studienbeginn leistest du ein bezahltes einmonatiges Vorpraktikum bei Hügli ab und schnupperst so schon einmal Hügli-Luft organisierter Ablauf des Studiums durch einen strukturierten Ausbildungsplan über alle relevanten Abteilungen Theoriephasen an der Hochschule wechseln alle 3 Monate mit Praxisphasen in unserem Unternehmen zuständige Hochschule ist die Duale Hochschule Baden-Württemberg / Lörrach das Studium dauert 3 Jahre Abschluss als „Bachelor of Arts\" (B.A.) Das bringst du mit: Du besitzt zum Studienbeginn die allgemeine oder fachgebundene Hochschulreife mit guten Noten in den Kernfächern Du bist interessiert an betriebswirtschaftlichen Zusammenhängen und Personalarbeit Du hast Freude an Mathematik und fundierte Englischkenntnisse Du zeigst ein hohes Engagement, Eigeninitiative, Ausdauer sowie Selbstständigkeit Du bist belastbar, analytisch und flexibel Du überzeugst durch ein angenehmes Auftreten und Teamfähigkeit Das erwartet dich bei uns: Work-Life-Balance Mehr als 30 Tage frei im Jahr und durch flexibles Arbeiten an 4,5 Tagen die Woche ist ein früher Start ins Wochenende möglich. Mobilität Mit unserem Fahrkostenzuschuss, der guten Anbindung an den ÖPNV sowie ausreichend Parkplätzen für Auto und Fahrrad sind unsere Mitarbeitenden mobil. Berufliche Weiterentwicklungsmöglichkeiten Highlight ist unser Auslandsaufenthalt, außerdem erwarten dich regelmäßige Treffen mit Kurzschulungen, eigenständige Projekte und eine Übernahmegarantie (mind. 6 Monate) . Gesundheit Mit HANSEFIT können alle Mitarbeitenden Angebote für Sport-, Freizeit- & Wellnessangebote in ganz Deutschland nutzen. Zusätzlich bietet unser JobRad die Möglichkeit, umweltfreundlich und fit mobil zu bleiben Firmenevents Vielseitige Firmenevents sorgen für eine tolle Gemeinschaft und eine familiäre Arbeitsatmosphäre. Faire Löhne und Sozialleistungen Auch unsere Auszubildenden profitieren von Urlaubsgeld, Jahressondervergütung und betrieblicher Altersvorsorge. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Food and Beverage Manufacturing Referrals increase your chances of interviewing at Hügli Nahrungsmittel GmbH by 2x See who you know",
+   "description": "Job Description Warum Rolls-Royce? Bei Rolls-Royce sind wir stolz darauf, ein Unternehmen zu sein, das die moderne Welt maßgeblich mitgestaltet hat. Wir haben uns dazu verpflichtet, auch weiterhin eine treibende Kraft für Fortschritt zu sein – indem wir Menschen überall auf der Welt antreiben, schützen und verbinden. Wenn Sie zu Rolls-Royce kommen, haben Sie die Möglichkeit, an erstklassigen Lösungen zu arbeiten – in einer Unternehmenskultur, die davon überzeugt ist, dass Individualität unsere größte Stärke ist und dass unterschiedliche Perspektiven, Erfahrungen und Hintergründe uns dabei helfen, Innovationen voranzutreiben und unsere Hochleistungskultur zu ermöglichen. Ihre Aufgaben Ob zuverlässige Energieversorgung für Krankenhäuser und Flughäfen oder leistungsstarke Lösungen für Rechenzentren und KI-Anwendungen: Unsere mtu Notstromaggregate stehen für höchste Zuverlässigkeit und Sicherheit. Gestalten Sie die Weiterentwicklung unserer Produktsicherheitsprozesse aktiv mit und leisten Sie einen entscheidenden Beitrag zur Sicherheit unserer PowerGen- und Öl&Gas Lösungen. Verantwortung für die Implementierung und kontinuierliche Weiterentwicklung von Prozessen zur Sicherstellung der Produktsicherheit im Projekt-Systemgeschäft der Business Unit Stationary sowie in den internationalen Niederlassungen Entwicklung und Optimierung von Methoden, Tools und Vorlagen zur systematischen Analyse und Bewertung potenzieller Produktschwachstellen Fachliche Begleitung und Unterstützung von Projekten in der Funktion als Project Safety Manager oder Project Safety Assessor Sicherstellung der Einhaltung relevanter Produktsicherheitsanforderungen, Normen und regulatorischer Vorgaben im Projekt- und Systemgeschäft Unterstützung der Business Unit Stationary bei Assurance Audits mit Schwerpunkt Produktsicherheit sowie Förderung einer nachhaltigen Sicherheitskultur Qualifikationsanforderungen Erfolgreich abgeschlossenes Hochschulstudium im Bereich Maschinenbau, Elektrotechnik, Informatik oder einer vergleichbaren MINT- bzw. ingenieurwissenschaftlichen Fachrichtung Mindestes 5 Jahre Berufserfahrung im Bereich Safety Management (Produktsicherheit, CE-Kennzeichnung und Risikobeurteilung) Gute Kenntnisse relevanter Normen, Richtlinien und regulatorischer Anforderungen zur Produktsicherheit, insbesondere der Maschinenverordnung und CE-Konformitätsbewertung Ausgeprägte Erfahrung in der bereichsübergreifenden Zusammenarbeit sowie im professionellen Umgang mit Kunden und unterschiedlichen Stakeholdern Sehr gute Kommunikationsfähigkeiten in Deutsch und Englisch, verbunden mit Teamgeist, einer eigenständigen Arbeitsweise und einem hohen Maß an Verantwortungsbewusstsein Wünschenswerte Anforderungen Kenntnisse der Produkte und Systemlösungen im Bereich Power Generation, insbesondere der mtu Produktpalette Erfahrung mit unternehmensinternen Prozessen, Methoden und Tools von Rolls-Royce Power Systems (RRPS) zur Sicherstellung der Produktsicherheit Praktische Erfahrung in der Durchführung oder Begleitung von Produktsicherheitsbewertungen, CE-Konformitätsverfahren oder entsprechenden Audits Fundierte Erfahrung in der Entwicklung, Implementierung und Optimierung von Prozessen sowie im Projektmanagement Power Systems ist der Rolls-Royce-Geschäftsbereich, der unter unserer Produkt- und Lösungsmarke mtu erstklassige Energielösungen und umfassenden Support über den gesamten Lebenszyklus bietet. Durch Digitalisierung und Elektrifizierung schaffen wir die Grundlage für die Antriebs- und Energielösungen von morgen. So begegnen wir den Herausforderungen, die aus dem weltweit wachsenden Bedarf an Energie und Mobilität entstehen. Wir liefern und warten umfassende, leistungsstarke und zuverlässige Systeme auf Basis von Gas- und Dieselmotoren sowie elektrifizierten Hybridsystemen. Diese technologisch fortschrittlichen Lösungen kommen unseren Kunden weltweit in den Bereichen Schifffahrt und Infrastruktur zugute. Warum Rolls-Royce Power Systems – Das Bieten Wir Ihnen Gesunde und …",
    "extra": {
     "seniority": "Not Applicable",
     "employment_type": "Full-time",
     "applicants": "Be among the first 25 applicants"
    },
-   "id": "6a558edfceb4ee06",
+   "id": "31f5c2fc56350c92",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/dh-studium-bwl-personalmanagement-m-w-d-at-h%C3%BCgli-nahrungsmittel-gmbh-4465065253"
+    "linkedin": "https://de.linkedin.com/jobs/view/subject-matter-expert-product-safety-at-rolls-royce-4504403923"
    },
-   "first_seen": "2026-12-26",
-   "carried_over": true
+   "first_seen": "2026-12-29"
   },
   {
-   "title": "Fachspezialist Instandhaltungsoptimierung - Lean & KVP (a) 100%",
-   "company": "Geberit Schweiz",
-   "location": "Rapperswil-Jona, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/fachspezialist-instandhaltungsoptimierung-lean-kvp-a-100%25-at-geberit-schweiz-4495746645",
-   "posted": "2026-12-25",
-   "salary": null,
-   "via": null,
-   "description": "HAUPTAUFGABEN In deiner Funktion bist du verantwortlich die Prinzipien des Lean Managements (GPS) in den Bereich der Instandhaltung zu integrieren, um die Effizienz, Verfügbarkeit und Zuverlässigkeit von Anlagen und Maschinen zu maximieren. GPS steht bei Geberit für das Geberit Produktionssystem. Es basiert auf den Prinzipien des Lean Managements und umfasst unter anderem kontinuierliche Verbesserung (KVP), standardisierte Prozesse sowie die Vermeidung von Verschwendung. Dies beinhaltet insbesondere folgende Tätigkeiten: Umsetzung von Lean-Prinzipien (5S, KVP, etc.) in der Instandhaltung zur Reduzierung von Verschwendung und Steigerung der Effizienz Entwicklung und Implementierung präventiver Instandhaltungsstrategien unter Berücksichtigung der GPS-Standards Auswertung von Anlagendaten via SCADA zur Identifikation von Schwachstellen sowie Einleitung der notwendigen Verbesserungsmassnahmen und Wartungsschritte Vertretung der Standpunkte der Instandhaltung in Projekten der Produktion Erstellung, Überprüfung und Einführung von Wartungschecklisten und -plänen Durchführung von Ursachenanalysen bei Anlagenstörungen und Entwicklung nachhaltiger Lösungen PROFIL Du bringst einen technischen Berufsabschluss (z.B. Automatiker) mit. Eine weiterführende Ausbildung im technischen Bereich ist von Vorteil. Zudem zeichnen dich folgende Eigenschaften und Fähigkeiten aus: Fundiertes Wissen über Instandhaltungsprozesse, Anlagentechnik und präventive Wartungsmethoden Stärken in Datenanalyse, Problemlösung und strukturiertem Vorgehen Fundierte Fachkenntnisse der Fertigungs- und Produktionsprozesse Versierter Umgang mit MS-Office Programmen sowie gute SAP-Verarbeitungskenntnisse Selbständiges Arbeiten und ein hohes Mass an Eigenverantwortung Teamgeist, Zuverlässigkeit und Leistungswille Hohe Einsatzbereitschaft und Entscheidungsfreudigkeit ERGÄNZENDE HINWEISE Für diese Position berücksichtigen wir ausschliesslich Direktbewerbungen. WIR BIETEN Unternehmenskultur: Basierend auf unserem Kompass Entlohnung: Marktgerechter Lohn, Bonus und Aktienprogramm sowie attraktive Lohnnebenleistungen (REKA-Pay, Mobilitätsbeitrag und vieles mehr) Arbeitszeiten: 40h Arbeitswoche und mind. 5 Ferienwochen pro Kalenderjahr Förderung: Individuelle Unterstützung bei Weiterbildungen Verpflegung: Abwechslungsreiche, vergünstigte Verpflegung im hochwertigen Personalrestaurant in Jona Und vieles mehr: Erfahre hier alles über unsere Benefits BEWERBUNG & KONTAKT Teilst du unsere Werte und fühlst du dich in einem kollegialen sowie bodenständigen Umfeld wohl? Dann freuen wir uns auf deine Bewerbung! KONTAKT Isabelle Rotzler Talent Recruiter Geberit Produktions AG CH-8645 Jona +41 55 221 61 49 Show more Show less Seniority level Not Applicable Employment type Full-time Industries Construction Referrals increase your chances of interviewing at Geberit Schweiz by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "1c0cac89fa2f827a",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/fachspezialist-instandhaltungsoptimierung-lean-kvp-a-100%25-at-geberit-schweiz-4495746645"
-   },
-   "first_seen": "2026-12-26",
-   "carried_over": true
-  },
-  {
-   "title": "Key-User:in und Koordinator:in Customer Service Weiterbildung 80–100 %",
-   "company": "Equal.Jobs",
-   "location": "Winterthur, Zurich, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/key-user-in-und-koordinator-in-customer-service-weiterbildung-80%E2%80%93100-%25-at-equal-jobs-4506348265",
-   "posted": "2026-12-25",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "c2778dfff7349d48",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/key-user-in-und-koordinator-in-customer-service-weiterbildung-80%E2%80%93100-%25-at-equal-jobs-4506348265"
-   },
-   "first_seen": "2026-12-26",
-   "carried_over": true
-  },
-  {
-   "title": "Wissenschaftliche:r Assistent:in Internationales 50 %",
-   "company": "Equal.Jobs",
-   "location": "Winterthur, Zurich, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/wissenschaftliche-r-assistent-in-internationales-50-%25-at-equal-jobs-4506348267",
-   "posted": "2026-12-25",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "02f4e8bf8c90f48c",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/wissenschaftliche-r-assistent-in-internationales-50-%25-at-equal-jobs-4506348267"
-   },
-   "first_seen": "2026-12-26",
-   "carried_over": true
-  },
-  {
-   "title": "EHS- und Manufacturing Excellence Manager (m/w/d)",
-   "company": "Constellium",
-   "location": "Bodenseekreis, Baden-Württemberg, Germany",
+   "title": "Qualitätsmanager (m/w/d) Operations militärische Produkte",
+   "company": "Rolls-Royce Power Systems",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
    "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/ehs-und-manufacturing-excellence-manager-m-w-d-at-constellium-4498192271",
-   "posted": "2026-12-25",
+   "url": "https://de.linkedin.com/jobs/view/qualit%C3%A4tsmanager-m-w-d-operations-milit%C3%A4rische-produkte-at-rolls-royce-power-systems-4506898903",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "Stellenbeschreibung Warum Rolls-Royce? Bei Rolls-Royce sind wir stolz darauf, ein Unternehmen zu sein, das die moderne Welt maßgeblich mitgestaltet hat. Wir haben uns dazu verpflichtet, auch weiterhin eine treibende Kraft für Fortschritt zu sein – indem wir Menschen überall auf der Welt antreiben, schützen und verbinden. Wenn Sie zu Rolls-Royce kommen, haben Sie die Möglichkeit, an erstklassigen Lösungen zu arbeiten – in einer Unternehmenskultur, die davon überzeugt ist, dass Individualität unsere größte Stärke ist und dass unterschiedliche Perspektiven, Erfahrungen und Hintergründe uns dabei helfen, Innovationen voranzutreiben und unsere Hochleistungskultur zu ermöglichen. Ihre Aufgaben: Eigenständige Leitung der Problemlösung bei systematischen Qualitätsabweichungen an militärischen Antriebssystemen Sicherstellung einer schnellen und zielgerichteten Eskalationsbearbeitung zur Minimierung von Qualitäts-, Kosten- und Reputationsrisiken Moderation fachübergreifender Taskforces zur nachhaltigen Fehlerabstellung – von der Ursachenidentifikation bis zur Wirksamkeitskontrolle Erstellung und Präsentation von technischen Berichten, Management-Reports sowie 8D-Reports gegenüber internen und externen Stakeholdern Zentraler Ansprechpartner für qualitätsrelevante Fragestellungen bei kritischen Serienereignissen Analyse und Bewertung qualitätsrelevanter Kennzahlen, Ableitung von Handlungsfeldern und Initiierung gezielter Verbesserungsmaßnahmen Enge Zusammenarbeit mit Produktion, Fertigung, Einkauf und Entwicklung zur Sicherstellung einer robusten Produktqualität Qualifikationsanforderungen: Abgeschlossenes Studium in einem technischen oder technisch-wirtschaftlichen Studiengang Berufserfahrung in der Entwicklung, Produktion oder Qualitätsmanagement von Antriebs- oder Motorsystemen Fundierte Kenntnisse im Qualitätsmanagement Erfahrung im Umgang mit komplexen Datenumgebungen und Qualitätstools wünschenswert (BI- Tools; Trending Tool; Pivot) Sehr gute Deutsch und Englischkenntnisse in Wort und Schrift für die Zusammenarbeit in einem internationalen Umfeld Hohe Eigeninitiative, Belastbarkeit und Verantwortungsbewusstsein sowie die Fähigkeit, auch in anspruchsvollen Projektsituationen zielorientiert zu arbeiten Hands-on-Mentalität mit hoher Präsenz in Operations Wünschenswerte Anforderungen: Reisebereitschaft Strategisches Denken gepaart mit operativer Umsetzungskompetenz Power Systems ist der Rolls-Royce-Geschäftsbereich, der unter unserer Produkt- und Lösungsmarke mtu erstklassige Energielösungen und umfassenden Support über den gesamten Lebenszyklus bietet. Durch Digitalisierung und Elektrifizierung schaffen wir die Grundlage für die Antriebs- und Energielösungen von morgen. So begegnen wir den Herausforderungen, die aus dem weltweit wachsenden Bedarf an Energie und Mobilität entstehen. Wir liefern und warten umfassende, leistungsstarke und zuverlässige Systeme auf Basis von Gas- und Dieselmotoren sowie elektrifizierten Hybridsystemen. Diese technologisch fortschrittlichen Lösungen kommen unseren Kunden weltweit in den Bereichen Schifffahrt und Infrastruktur zugute. Warum Rolls-Royce Power Systems – Das bieten wir Ihnen: Gesunde und faire Arbeitsbedingungen durch Tarifbindung (Metall- und Elektroindustrie) Betriebseigene Krankenkasse BKK MTU für unsere Mitarbeitenden und Familienangehörigen Umfangreiches betriebliches Gesundheitsmanagement inklusive Firmenfitnessprogramm (EGYM Wellpass) Attraktive betriebliche Altersvorsorge - Mit uns für das Alter sparen! Berufsunfähigkeitsversicherung - Absicherung für alle Fälle! Mobilitätsunterstützung im Alltag - JobTicket und Jobrad Corporate Benefits Programm - Attraktive Mitarbeiterrabatte auf zahlreiche starke Marken Unsere Vision ist es, sicherzustellen, dass die Exzellenz und der Erfindergeist, die unsere Geschichte geprägt haben, auch unsere Zukunft bestimmen. Unser mehrjähriges Transformationsprogramm hat das Ziel, Rolls-Royce zu einem leistungsstarken, wettbewerbsfähigen, widerstandsfähigen …",
+   "extra": {
+    "seniority": "Mid-Senior level",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "f4a494eceb5899f7",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/qualit%C3%A4tsmanager-m-w-d-operations-milit%C3%A4rische-produkte-at-rolls-royce-power-systems-4506898903"
+   },
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Abacus Consultant im Bereich Lohn/HR (a)",
+   "company": "Axept Business Software AG",
+   "location": "St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/abacus-consultant-im-bereich-lohn-hr-a-at-axept-business-software-ag-4504795908",
+   "posted": "2026-12-28",
+   "salary": null,
+   "via": null,
+   "description": "Abacus ist fast schon so etwas wie das Microsoft der Schweiz. Ihre ERP-Software ist der Goldstandard, wenn es um effiziente betriebswirtschaftliche Prozesse geht. So auch zum Beispiel um Lohnbuchhaltung, HR-Prozesse und vieles mehr. Schon über 60'000 KMU in der Schweiz setzen auf die Software aus St. Gallen – und viele von ihnen auf Axept als Einführungspartner. Das macht deinen Alltag spannend: Du unterstützt Schweizer KMUs bei der Einführung und Anpassung der Abacus-Software speziell im Bereich HR und Lohn. Nach einer sorgfältigen und persönlichen Einführung übernimmst du die Verantwortung für «dein» Projekt oder Kundenmandat. Dabei kannst du auf die kollegiale Unterstützung deiner Kolleginnen und Kollegen zählen. Zusammen mit den Kunden analysierst du deren HR- und Lohnprozesse, nimmst die Bedürfnisse auf und dokumentierst sie. Anschliessend parametrierst und führst du die massgeschneiderte Software-Lösung beim Kunden ein. Das dauert meist mehrere Wochen und du arbeitest oft direkt vor Ort. Das bereichert deinen Alltag zusätzlich. Ausserdem im Aufgabenportfolio: Workshops und Anwenderschulungen für deine Kunden organisieren und durchführen. Das bringst du mit: Du musst noch kein Software-Profi sein, aber ein grosses Interesse an IT und Digitalisierungsthemen ist ebenso wichtig wie die Faszination für HR- und Lohnprozesse. Zusammenhänge begreifst du schnell, du lernst gerne Neues dazu und dich packt der Ehrgeiz, wenn es darum geht, das Business deiner Kunden zu verstehen und ihnen gute Lösungen aufzuzeigen. Was wir uns in deinem Bildungsrucksack vorstellen? Gar nicht so einfach, viele Wege führen zu uns. Erfolgversprechend sind sicher eine kaufmännische Ausbildung ergänzt mit einer betriebswirtschaftlichen Weiterbildung auf Stufe FH/HF oder mit eidg. Fachausweis im Bereich HR. Um unsere Kunden optimal auf Augenhöhe zu begleiten, bringst du einige Jahre Berufserfahrung im Bereich HR und/oder Lohn mit. Wenn du mit Abacus oder anderen ERP-Systemen schon einmal in Berührung gekommen bist, umso besser. Vielleicht im HR-Bereich oder in der Lohnbuchhaltung. Ist aber nicht Bedingung. Deine Kolleginnen und Kollegen freuen sich auf Verstärkung von einer unkomplizierten Person, die gerne lacht, auch über sich selber. Und ja, es wartet richtig viel Büez auf dich. «Gring ache u seckle» sollte dir nicht fremd sein. Es lohnt sich, versprochen. Und das hast du dann davon: Einen anspruchsvollen, aber superspannenden Job, in den wir dich vor Ort gut einarbeiten. Und wenn du sattelfest bist, sehr gute Entwicklungsmöglichkeiten. Es ist uns ein wenig peinlich, uns für den vermutlich besten Teamspirit weit und breit selber zu rühmen. Darum zitieren wir hier einfach ein fünf Sterne-Feedback von Kununu: «Teamspirit wird gross geschrieben». Stimmt! Von null auf hundert in 15… nein, nicht Sekunden, Jahren. Wir sind schnell, aber gesund gewachsen und gut organisiert. Doch etwas ist noch wie in unseren Anfängen: Die Strukturen sind schlank und du findest die richtigen Ansprechpartner leicht. In unserem Bereich gehören wir zu den grösseren Playern und sind bekannt für unsere hohe Qualität. Kein Wunder, werden wir immer wieder als herausragend guter Umsetzungspartner ausgezeichnet. Einen guten Lohn, den du mit deiner Leistung mitbestimmen kannst. Krankentaggeld- und Unfallversicherung? Übernehmen wir. Zusammen mit anderen Benefits macht das schnell einmal ein paar Tausender im Jahr aus. Wir hätten noch viel mehr zu erzählen. Was deinen Job bei uns sonst noch spannend macht zum Beispiel. Wer wir sind und wie wir so ticken. Deshalb zögere nicht und macht dir dein eigenes Bild. Schon Feuer gefangen? Du willst lieber schon heute als morgen loslegen? Dann her mit deinem CV oder dem Link auf dein LinkedIn-Profil. Das Motivationsschreiben kannst du dir sparen, wir sind auch da völlig unkompliziert. Und das (a) im Stellentitel? Es ist unser Statement für Vielfalt. Wir stehen auf durchmischte Teams. Alter, Herkunft, Hautfarbe oder Geschlecht sind uns egal. Bei …",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "b1aa826ec8f2074b",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/abacus-consultant-im-bereich-lohn-hr-a-at-axept-business-software-ag-4504795908"
+   },
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Business Management System Specialist (m/f/d)",
+   "company": "SFS Group",
+   "location": "Heerbrugg, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/business-management-system-specialist-m-f-d-at-sfs-group-4498417487",
+   "posted": "2026-12-28",
    "salary": null,
    "via": null,
    "description": "",
@@ -1098,223 +366,94 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "5bced1a5bd89e386",
+   "id": "bd12fffb1b8a896e",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/ehs-und-manufacturing-excellence-manager-m-w-d-at-constellium-4498192271"
+    "linkedin": "https://ch.linkedin.com/jobs/view/business-management-system-specialist-m-f-d-at-sfs-group-4498417487"
    },
-   "first_seen": "2026-12-26",
-   "carried_over": true
+   "first_seen": "2026-12-29"
   },
   {
-   "title": "Service Provider Manager Customer Service (all genders)",
-   "company": "HolidayCheck",
-   "location": "Bottighofen, Thurgau, Switzerland",
+   "title": "Senior Application Manager (m/w/d)",
+   "company": "Rocken®",
+   "location": "Herisau, Appenzell Outer-Rhoden, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/service-provider-manager-customer-service-all-genders-at-holidaycheck-4490311610",
-   "posted": "2026-12-25",
+   "url": "https://ch.linkedin.com/jobs/view/senior-application-manager-m-w-d-at-rocken%C2%AE-4505582308",
+   "posted": "2026-12-28",
    "salary": null,
    "via": null,
-   "description": "Real people. Real data. Better holidays. Bei HolidayCheck arbeiten wir gemeinsam daran, Urlaub besser zu machen. Technologie eröffnet uns neue Möglichkeiten, unsere Ideen machen etwas daraus. Bei uns hast Du den Freiraum, etwas zu bewegen und dabei über Dich hinauszuwachsen. Wenn Reisende Fragen haben oder Hilfe brauchen, unterstützen unsere externen Call-Center-Dienstleister im Customer Service. Als Vendor Manager sorgst Du dafür, dass diese Zusammenarbeit reibungslos läuft und die Servicequalität durchgehend hoch bleibt. Du steuerst unsere Dienstleister und entwickelst die Partnerschaften langfristig weiter. Dabei bist Du die zentrale Verbindung zwischen ihnen und unserem Customer Service. Das erwartet Dich Steuere unsere externen Call-Center-Dienstleister und entwickle die Zusammenarbeit langfristig weiter Behalte KPIs und SLAs im Blick, erkenne Abweichungen früh und leite gemeinsam mit den Dienstleistern passende Maßnahmen ein Finde Optimierungspotenziale in Prozessen und Abläufen und setze sie gemeinsam mit den Dienstleistern und unseren internen Teams um Sorge als zentrale Schnittstelle zwischen unserem Customer Service und den Dienstleistern für transparenten Austausch und klare Erwartungen Löse Herausforderungen und Konflikte lösungsorientiert und bringe unterschiedliche Perspektiven und Interessen zusammen Baue Reporting und Monitoring auf und leite daraus konkrete Handlungsempfehlungen für eine bessere Servicequalität ab Das bringst Du mit Erfahrung im klassischen Customer Service oder Call Center Management, idealerweise in der Steuerung externer Dienstleister Sicherer Umgang mit KPIs, SLAs und Reportings, um Performance einzuordnen und Maßnahmen abzuleiten Die Fähigkeit, unterschiedliche Interessen zusammenzubringen, und Freude am Aufbau vertrauensvoller Beziehungen Analytisches Denken und ein gutes Gespür dafür, Zusammenhänge zu erkennen Eine proaktive, pragmatische Arbeitsweise, mit der Du Lösungen konsequent vorantreibst Sehr gute Deutsch- und Englischkenntnisse für den Austausch mit unseren Dienstleistern und internen Teams Unser „All-Inclusive-Package” für Dich Flexibilität & Vertrauen Hybrides Arbeiten mit zwei Büro-Tagen pro Woche für echten Teamspirit und Austausch 20 Tage Workation innerhalb der EU – arbeite, wo andere Urlaub machen Flexible Arbeitszeiten für Deinen individuellen Rhythmus Entwicklung & Kultur Vielfältige Lern- und Trainingsangebote für Deine persönliche Weiterentwicklung Internationale Unternehmenskultur mit über 30 Nationalitäten #TeamHolidayCheck – weil Zusammenhalt bei uns großgeschrieben wird Extras & Wertschätzung Jubiläumsboni, Corporate Benefits & individuelle Hardwareauswahl Zuschüsse für Deine Gesundheit, Fitness & Kinderbetreuung Gesunde & leckere Mahlzeiten im Office – frisch und mit Liebe gemacht Bist Du bereit, Dich dem HolidayCheck-Abenteuer anzuschließen? Dann schnapp Dir Deinen Koffer voller Talente und schicke uns Deine Bewerbung! About Us Let’s make holidays better – together! HolidayCheck is one of Europe’s leading digital companies for holidaymakers. We bring together under one roof the hotel review and travel booking portal HolidayCheck, the tour operator HolidayCheck Reisen, and our rental car platform. Our vision? Make holidays better! Our culture? Colorful, international, and diverse! Here, people with a wide range of skills and personalities come together to create an inspiring environment – full of ideas, learning opportunities, and team spirit. Sounds like you? Then join our team! Show more Show less Seniority level Not Applicable Employment type Full-time Industries Travel Arrangements Referrals increase your chances of interviewing at HolidayCheck by 2x See who you know",
+   "description": "",
    "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "58 applicants"
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
    },
-   "id": "50ae52d56127e46f",
+   "id": "4f62d392839cbf58",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/service-provider-manager-customer-service-all-genders-at-holidaycheck-4490311610"
+    "linkedin": "https://ch.linkedin.com/jobs/view/senior-application-manager-m-w-d-at-rocken%C2%AE-4505582308"
    },
-   "first_seen": "2026-12-26",
-   "carried_over": true
+   "first_seen": "2026-12-29"
   },
   {
-   "title": "Projektleiter:in Bauausführung & örtliche Bauleitung (60–100%) (m/w/d)",
+   "title": "Bauführer:in / Standortleiter:in",
+   "company": "e-selection AG",
+   "location": "St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/bauf%C3%BChrer-in-standortleiter-in-at-e-selection-ag-4506693416",
+   "posted": "2026-12-28",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "9c9b41f72ff3ce20",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/bauf%C3%BChrer-in-standortleiter-in-at-e-selection-ag-4506693416"
+   },
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Raw Material and Bulk Planner",
+   "company": "La Prairie Switzerland",
+   "location": "Berneck, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/raw-material-and-bulk-planner-at-la-prairie-switzerland-4499257221",
+   "posted": "2026-12-28",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "671271bfca28e3aa",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/raw-material-and-bulk-planner-at-la-prairie-switzerland-4499257221"
+   },
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Clinical Systems Specialist (m/w/d)",
    "company": "Rocken®",
    "location": "St Gallen, St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/projektleiter-in-bauausf%C3%BChrung-%C3%B6rtliche-bauleitung-60%E2%80%93100%25-m-w-d-at-rocken%C2%AE-4505234980",
-   "posted": "2026-12-25",
-   "salary": null,
-   "via": null,
-   "description": "Rolle Du übernimmst gerne Verantwortung, denkst voraus und möchtest Bauprojekte aktiv mitgestalten? Als Bauleiter:in begleitest du Projekte über sämtliche Ausführungsphasen und bist die zentrale Ansprechperson für die Koordination und Qualität auf der Baustelle. Dabei verbindest du bautechnisches Fachwissen mit organisatorischem Geschick und einer strukturierten Arbeitsweise. Verantwortung NPK-Leistungsverzeichnisse gemäss BKP und e-BKP-H erstellen und aufbereiten Aussagekräftige Baubeschriebe inklusive möglicher Projektoptionen ausarbeiten Die gesamte örtliche Bauleitung von der ersten Begehung bis zur Übergabe verantworten Bauabläufe koordinieren und die Ausführung vor Ort überwachen Qualitätskontrollen durchführen und die Einhaltung der baulichen Vorgaben sicherstellen Die Zusammenarbeit zwischen Bauherrschaft, Architektur, Fachplanung und Behörden koordinieren Als kompetente Ansprechperson für die verschiedenen Projektbeteiligten auftreten Qualifikationen Abgeschlossene Berufsausbildung oder Weiterbildung im Bauwesen Weiterbildung als Techniker:in oder Bauleiter:in Analytische und strukturierte Denkweise sowie eine sorgfältige Arbeitsweise Erfahrung mit Messerli oder einer vergleichbaren Bauadministrationssoftware Interesse an digitalen Arbeitsprozessen Ausgeprägte Kommunikationsfähigkeit und Freude an der Zusammenarbeit im Team Sehr gute Deutschkenntnisse in Wort und Schrift Benefits Interessante und abwechslungsreiche Tätigkeiten/Projekte Attraktive Weiterbildungs- und Entwicklungsmöglichkeiten Eingespieltes und dynamisches Team Markt- und leistungsgerechte Löhne ROCKEN Jobs https://rocken.jobs Profil Erstellen https://rocken.jobs/application/profil-erstellen/ new Show more Show less Seniority level Mid-Senior level Employment type Full-time Industries Construction Referrals increase your chances of interviewing at Rocken® by 2x See who you know",
-   "extra": {
-    "seniority": "Mid-Senior level",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "5b23a00a84ab7f26",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-in-bauausf%C3%BChrung-%C3%B6rtliche-bauleitung-60%E2%80%93100%25-m-w-d-at-rocken%C2%AE-4505234980"
-   },
-   "first_seen": "2026-12-26",
-   "carried_over": true
-  },
-  {
-   "title": "QMS & EHS Representative (m/f/d)",
-   "company": "Variosystems",
-   "location": "Steinach, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/qms-ehs-representative-m-f-d-at-variosystems-4498209219",
-   "posted": "2026-12-25",
-   "salary": null,
-   "via": null,
-   "description": "Unternehmensbeschreibung Variosystems entwickelt und fertigt elektronische Lösungen für Branchen, in denen Zuverlässigkeit entscheidend ist – darunter Medtech & Life Science, Industrie & Automation, Aerospace & Defence sowie Smart Infrastructure & Environment. Als langfristiger Partner von Innovatoren und Marktführern begleiten wir unsere Kunden entlang der gesamten Wertschöpfungskette: von der Idee und Entwicklung über validierte Baugruppen bis hin zur globalen Produktion. In unserem weltweiten Netzwerk arbeiten mehr als 2.800 Mitarbeitende gemeinsam daran, Ideen in zuverlässige elektronische Systeme zu überführen. Stellenbeschreibung Zentrale Ansprechperson am Standort für Themen rund um Umwelt, Gesundheit und Arbeitssicherheit sowie Unterstützung der lokalen QMS-Aktivitäten Beratung und Unterstützung von Management, Führungskräften und Mitarbeitenden bezüglich EHS-Anforderungen, Risikoprävention und gesetzlicher Compliance Pflege und kontinuierliche Verbesserung von EHS-Prozessen und Initiativen gemäss gesetzlichen, unternehmensinternen sowie ISO 14001- und ISO 45001-Anforderungen Durchführung von Risikobeurteilungen, Gefährdungsanalysen, Arbeitsplatzinspektionen und Umweltbewertungen sowie Umsetzung entsprechender Verbesserungsmassnahmen Untersuchung von Unfällen, Beinaheunfällen, unsicheren Zuständen und Umweltvorfällen inklusive Ursachenanalyse und Nachverfolgung von Massnahmen Planung und Koordination von EHS-Schulungen, Einführungen neuer Mitarbeitender, Sensibilisierungskampagnen, Notfallübungen und Sicherheitskommunikation Pflege und Weiterentwicklung der Sicherheitsorganisation inklusive Sicherstellung der EKAS- und ASA-Konformität Durchführung interner Audits sowie Unterstützung bei Zertifizierungs-, Kunden- und Behördenaudits im Bereich EHS und Managementsysteme Unterstützung von Management Reviews durch KPI-Reporting, Leistungsanalysen und Nachverfolgung von Verbesserungsmassnahmen Mitarbeit bei CAPA-Prozessen, Untersuchungen von Nichtkonformitäten, Risikomanagementaktivitäten sowie kontinuierlichen Verbesserungsinitiativen Schrittweise Übernahme zusätzlicher Verantwortung für das lokale integrierte Managementsystem einschliesslich der Unterstützung von Compliance-Aktivitäten nach ISO 9001, ISO 13485 und EN 9100 Förderung einer Kultur der Sicherheit, Qualität, Eigenverantwortung und kontinuierlichen Verbesserung im gesamten Unternehmen Qualifikationen Abgeschlossene technische Ausbildung, idealerweise ergänzt durch eine Weiterbildung in Arbeitssicherheit, Umweltmanagement oder Qualitätsmanagement Ausbildung als Sicherheitsbeauftragte/r (SiBe) 2-3 Jahre Berufserfahrung im Bereich EHS, Qualitätsmanagement oder integrierte Managementsysteme in einem Produktionsumfeld Sehr gute Kenntnisse der Normen ISO 14001 und ISO 45001; Kenntnisse von ISO 9001, ISO 13485 und EN 9100 sind von Vorteil Ausbildung als interne/r Auditor/in von Vorteil Erfahrung mit Risikoanalysen, Audits, Unfalluntersuchungen, CAPA-Prozessen und kontinuierlicher Verbesserung Ausgeprägte Kommunikations-, Schulungs- und Stakeholder-Management-Fähigkeiten Analytische Denkweise sowie eine strukturierte und lösungsorientierte Arbeitsweise Gute SAP- und Microsoft-Office-Kenntnisse Sehr gute Deutsch- und Englischkenntnisse in Wort und Schrift Bereitschaft zu Reisen innerhalb der Schweiz (ca. 20-30 %) sowie vereinzelt innerhalb Europas zur Unterstützung standortübergreifender Qualitäts- und EHS-Initiativen Zusätzliche Informationen Eine anspruchsvolle Tätigkeit in einem global tätigen, dynamischen Elektronikunternehmen Zusammenarbeit in einem passionierten und kollegialen Team Ein umfangreiches Weiterbildungsangebot und Entwicklungsmöglichkeiten Betriebliches Gesundheitsmanagement mit verschiedenen Benefits Einen Arbeitsort in unmittelbarer Nähe zur Stadt St. Gallen und zum Bodensee Show more Show less Seniority level Associate Employment type Full-time Industries Electrical Equipment Manufacturing Referrals increase your chances of interviewing at …",
-   "extra": {
-    "seniority": "Associate",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "98fca6298862cfd7",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/qms-ehs-representative-m-f-d-at-variosystems-4498209219"
-   },
-   "first_seen": "2026-12-26",
-   "carried_over": true
-  },
-  {
-   "title": "Manager Logistics and Foreign Trade (m/f/d)",
-   "company": "Variosystems",
-   "location": "Steinach, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/manager-logistics-and-foreign-trade-m-f-d-at-variosystems-4498218009",
-   "posted": "2026-12-25",
-   "salary": null,
-   "via": null,
-   "description": "Unternehmensbeschreibung Variosystems entwickelt und fertigt elektronische Lösungen für Branchen, in denen Zuverlässigkeit entscheidend ist – darunter Medtech & Life Science, Industrie & Automation, Aerospace & Defence sowie Smart Infrastructure & Environment. Als langfristiger Partner von Innovatoren und Marktführern begleiten wir unsere Kunden entlang der gesamten Wertschöpfungskette: von der Idee und Entwicklung über validierte Baugruppen bis hin zur globalen Produktion. In unserem weltweiten Netzwerk arbeiten mehr als 2.800 Mitarbeitende gemeinsam daran, Ideen in zuverlässige elektronische Systeme zu überführen. Stellenbeschreibung Sicherstellung einer konformen, effizienten und kostenoptimierten globalen Transport-, Zoll- und Exportkontrollabwicklung inkl. Strategie und Prozessstandardisierung Steuerung von Carriern, Spediteuren und Logistikdienstleistern, Verhandlung von Frachtraten und Gestaltung zuverlässiger, kosteneffizienter Transportkonzepte Festlegung der Zollstrategie und Verantwortung für Zolltarifierung, Ursprungs- und Präferenzursprungsregeln, Zollverfahren und Zollaudits Einhaltung von Exportkontroll-, Sanktions- und Embargovorschriften zur Minimierung regulatorischer Risiken Verantwortung für die SAP-Stammdaten-Governance und weltweit einheitliche Logistik- und Aussenhandelsprozesse Optimierung der Logistik- und Frachtkosten sowie Leitung der Prozessexzellenz in allen internationalen Logistik- und Aussenhandelsaktivitäten Sicherheitsverantwortliche/r für den Status «Bekannter Versender» Erstellung und Abwicklung von Gefahrgut- (DGR) und Batteriesendungen Dokumentation sowie Schulung von Mitarbeitenden Leitung logistikrelevanter Projekte und Optimierungsinitiativen Unterstützung der operativen Logistik und Zollabfertigung Zusammenarbeit mit Customer Success Management, Customer Buyers, Warehouse (Logistics & Transport Specialist), Procurement, Logistikpartnern, Spediteuren, Kunden, Behörden und Region Head Qualifikationen Abgeschlossene Ausbildung oder Studium in Logistik, Supply Chain, Spedition, Import/Export oder Aussenhandel mit entsprechender Weiterbildung Mehrjährige Erfahrung in internationaler Logistik und Aussenhandel, idealerweise im Industrie- oder Elektronikumfeld Fundierte Kenntnisse der Transport-, Zoll-, Exportkontroll- und Trade-Compliance-Vorschriften Fundierte ERP-Kenntnisse, insbesondere SAP (inkl. Stammdaten), und Erfahrung im Vertragsmanagement Strategisches Denken, Kundenorientierung, Kommunikations-, Präsentations- und Verhandlungsstärke sowie Konfliktfähigkeit Sehr gute Deutsch- und gute Englischkenntnisse in Wort und Schrift Zusätzliche Informationen Flache Hierarchien, direkte Kommunikation sowie eine Unternehmenskultur geprägt von Integrität, Mut und Verantwortungsbewusstsein Ein dynamisches Arbeitsumfeld, in dem Entscheidungen effizient getroffen werden und Momentum nicht durch lange Freigabeprozesse verloren geht Zusammenarbeit mit Kolleginnen, Kollegen und Kunden aus unterschiedlichen Ländern, Branchen und Perspektiven Ein Arbeitsumfeld geprägt von Technologie, Neugier und kontinuierlicher Verbesserung. Anspruchsvolle Herausforderungen mit Skalierung, fachlicher Tiefe und genügend Komplexität, um kontinuierliches Lernen zu fördern Flexibles Arbeitszeitmodell Show more Show less Seniority level Executive Employment type Full-time Industries Electrical Equipment Manufacturing Referrals increase your chances of interviewing at Variosystems by 2x See who you know",
-   "extra": {
-    "seniority": "Executive",
-    "employment_type": "Full-time",
-    "applicants": "30 applicants"
-   },
-   "id": "a688dd39b4f4470b",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/manager-logistics-and-foreign-trade-m-f-d-at-variosystems-4498218009"
-   },
-   "first_seen": "2026-12-26",
-   "carried_over": true
-  },
-  {
-   "title": "Chemical Specialist Launch Team",
-   "company": "Ball Corporation",
-   "location": "Widnau, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/chemical-specialist-launch-team-at-ball-corporation-4445326419",
-   "posted": "2026-12-25",
-   "salary": null,
-   "via": null,
-   "description": "Further your career at Ball, a world leader in manufacturing sustainable aluminium packaging. Achieve extraordinary things when you join our team, and make a difference in your professional development, the community, and around the globe! Ball is thrilled to receive Newsweek's 2023 Top 100 Global Most Loved Workplace award! As a sustainable product leader, we have over 16,000 global team members. From endlessly recyclable aluminum cans, and cups, to aerosol bottles, our goal is to contribute to a better community, society, and world. Your Opportunity to Make an Impact Role At Ball, every role contributes to something bigger. Learn how this opportunity will allow you to grow your career while making a lasting impact on our business, our communities, and our planet: As a Process Expert, you will play a key role in supporting start-ups, new line installations, and line conversions across the EMEA region. This position is focused on driving performance, process stability, and operational excellence within chemical processing areas while partnering closely with plant teams and project stakeholders. A critical success factor for this role is deep hands-on experience in can manufacturing environments. How You'll Make a Difference The responsibilities below represent more than daily tasks. They are opportunities to make a difference, collaborate with talented colleagues, and contribute to meaningful outcomes: Lead process performance and optimization activities during start-ups, new builds, and line conversions. Perform specialized process and chemical adjustments to improve efficiency, quality, and environmental performance. Drive troubleshooting and root-cause analysis for complex process and equipment-related issues. Provide technical leadership and support to ensure reliable operation of front-end processing equipment. Train and coach site teams in process understanding, performance standards, and autonomous operation. Support emergency breakdown recovery, size conversions, and capability building across manufacturing sites. Identify waste reduction opportunities and support continuous improvement and preventive maintenance initiatives. What Helps You Thrive In This Role We're looking for curious minds, collaborative spirits, and motivated professionals ready to make an impact. Here are the skills and experiences that will help you succeed in this role: Proven can manufacturing experience is essential, including at least 3 years of experience as a CPO or CPM Degree in Chemical Engineering or a related discipline would be considered an advantage Strong hands-on expertise with washers, wastewater treatment systems, soluble oil systems, filtration systems, and cooling towers. Demonstrated capability in equipment setup, troubleshooting, process optimization, and chemical process control. Ability to train, coach, and transfer technical knowledge to operational teams; Train-the-Trainer certification is advantageous. Experience supporting line launches, rebuilds, or conversion projects is preferred. Strong analytical skills, continuous improvement mindset, flexibility to travel extensively, and fluency in English. Work Environment: This position requires around 70–80% travel across the EMEA region to visit and support our plants, while the remaining time would be home-based. Hiring Range for Netherlands 54,000 – 77,320 EUR gross per year. The final salary will be determined based on the candidate’s education, experience, knowledge, skills, and abilities, as well as internal equity and market benchmarks. Depending on these factors, the actual offer may fall above or below the posted range.Incentive Plan: This position is eligible to participate in Ball’s annual incentive compensation program. Please note that compensation may vary by country. If you are based outside of the Netherlands and move forward in the process, the recruiter will share the relevant salary range for your location via email. Comprehensive Benefits Package: life and …",
-   "extra": {
-    "seniority": "Mid-Senior level",
-    "employment_type": "Full-time",
-    "applicants": "34 applicants"
-   },
-   "id": "b137fe4bfe563d9e",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/chemical-specialist-launch-team-at-ball-corporation-4445326419"
-   },
-   "first_seen": "2026-12-26",
-   "carried_over": true
-  },
-  {
-   "title": "Seminarleiter / Sozialpädagoge (m/w/d)",
-   "company": "Bildungswerk der Bayerischen Wirtschaft (bbw-Gruppe)",
-   "location": "Wasserburg (Bodensee), Bavaria, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/seminarleiter-sozialp%C3%A4dagoge-m-w-d-at-bildungswerk-der-bayerischen-wirtschaft-bbw-gruppe-4506336683",
-   "posted": "2026-12-25",
-   "salary": null,
-   "via": null,
-   "description": "Semi­nar­leiter / Sozi­al­päd­agoge (m/w/d) Wenn Sie.. Menschen in schwierigen Lebenslagen begleiten möchten, Freude daran haben, individuelle Stärken zu fördern und Perspektiven zu eröffnen.. dann sind Sie bei uns genau richtig! Wer wir sind... die bfz stehen in der Arbeitsmarktpolitik der öffentlichen Hand zur Seite: Im Auftrag von Arbeitsagenturen oder Jobcentern bieten sie zusammen mit regionalen Partnern Aus- und Weiterbildungen an. Die bfz-Mitarbeiter*innen qualifizieren alle Altersgruppen entsprechend der Anforderungen der modernen Arbeitswelt - und unterstützen sie damit bei der Vermittlung in Job oder Ausbildung und bei der Integration ins Berufsleben. 1983 gegründet sind die bfz bayernweit und in angrenzenden Regionen in Baden-Württemberg an 18 Hauptstandorten und 150 Schulungsorten vertreten. Die bfz sind eine Gesellschaft der Unternehmensgruppe des Bildungswerks der Bayerischen Wirtschaft e. V. Zur Verstärkung unseres motivierten Teams im bfz Unterallgäu Bodensee Oberschwaben sind zum nächstmöglichen Zeitpunkt zwei Stellen als Seminarleiter / Sozialpädagoge (m/w/d) in Voll- oder Teilzeit (mindestens 19,5 Stunden/Woche) mit Dienstsitz in Lindau zu besetzen. Die Zielgruppe sind Erwachsene. Berufliche Fortbildungszentren der Bayerischen Wirtschaft (bfz) gGmbH Dienstort: Lindau Bewerbungsschluss: 15.01.2027 Aufga­ben­ge­biet Sozialpädagogische Begleitung und Stabilisierung der Teilnehmer*innen Vorbereitung und Durchführung von Gruppen- und Einzelcoaching Unterstützung bei der Berufsorientierung Kompetenzfeststellung und Potenzialanalysen (Empowerment) Unterstützung im Bereich Digital- und Medienkompetenz Kontakte zu Auftraggebern Verwaltungstechnische und organisatorische Aufgaben Referenteneinsatzplanung in Absprache mit dem unmittelbaren Vorgesetzten Profil Abgeschlossenes Studium (Sozialpädagogik, Pädagogik, Soziale Arbeit; Diplom, Bachelor, Master) oder vergleichbare anerkannte pädagogische Qualifikation Empathie, interkulturelle Kompetenz Erfahrung in der Arbeit mit Menschen Teamfähigkeit Sicherer Umgang mit MS-Office Angebot Flexible und familienfreundliche Arbeitszeitgestaltung, Teilzeitmodelle, Sabbatical 30 Tage Urlaub (bei einer 5-Tage-Woche), 24.12. & 31.12. frei, 2 zusätzliche Bonustage möglich, bezahlte Freistellung zu verschiedenen Anlässen Branchenübliche und tätigkeitsorientierte Vergütung, attraktive soziale Leistungen, vermögenswirksame Leistungen, private Krankenzusatzversicherung, Förderung für Weiterbildungen, Krankengeldzuschuss, Prämien Angebote zur Gesundheitsförderung, JobRad, betriebliche Altersvorsorge und Unfallversicherung modern ausgestattete Arbeitsplätze und eine offene, vertrauensvolle Arbeitsatmosphäre Zusammenarbeit in kleinen Teams, wertschätzende Unternehmenskultur und gleichzeitig die Vorteile einer großen, national und international auftretenden Unternehmensgruppe Sinnstiftende, anspruchsvolle und abwechslungsreiche Tätigkeiten mit viel Gestaltungsspielraum für eigene Ideen, Talente und Stärken Vielfältige berufliche Entwicklungschancen und zahlreiche Schulungsangebote in unserem Weiterbildungscampus Weitere Informationen zu unseren attraktiven Rahmenbedingungen und Sozialleistungen finden Sie in unserem aktuellen Personal- und Sozialbericht. Kontakt Sie haben noch Fragen? Wenden Sie sich gerne an: Linda Saalbach, Tel.: +49 8382 9651-17 Wir freuen uns auf Ihre Bewerbung! Die Umsetzung der „Charta der Vielfalt“ in unserer Organisation hat zum Ziel, ein wertschätzendes Arbeitsumfeld für alle Mitarbeitenden zu schaffen – unabhängig von Behinderung, Alter, ethnischer Herkunft und Nationalität, Geschlecht und geschlechtlicher Identität, körperlichen und geistigen Fähigkeiten, Religion und Weltanschauung, sexueller Orientierung und sozialer Herkunft. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Higher Education Referrals increase your chances of interviewing at Bildungswerk der Bayerischen Wirtschaft (bbw-Gruppe) by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "a5b067930c0fac55",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/seminarleiter-sozialp%C3%A4dagoge-m-w-d-at-bildungswerk-der-bayerischen-wirtschaft-bbw-gruppe-4506336683"
-   },
-   "first_seen": "2026-12-26",
-   "carried_over": true
-  },
-  {
-   "title": "Wissenschaftliche Mitarbeiter:in BSc Pflege 60–80 %",
-   "company": "Equal.Jobs",
-   "location": "Winterthur, Zurich, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/wissenschaftliche-mitarbeiter-in-bsc-pflege-60%E2%80%9380-%25-at-equal-jobs-4506350183",
-   "posted": "2026-12-25",
-   "salary": null,
-   "via": null,
-   "description": "Sie sind ein Organisationstalent mit grosser Begeisterung für Pflege und Pädagogik und unterstützen den Bachelorstudiengang Pflege nahe am akademischen Kerngeschäft. Dafür suchen wir Sie Sie verantworten Aufgaben nahe dem akademischen Kerngeschäft der Lehre im BSc Pflege Sie leisten einen Beitrag zur Sicherstellung und kontinuierlichen Weiterentwicklung der Qualität des Studiengangs und arbeiten in unterrichtsbezogenen Arbeits- und Projektgruppen mit Sie übernehmen mit Support und Coaching delegierte Unterrichtseinheiten, gemäss den Zielen und Inhalten der Modulbeschreibungen und sichern deren Einbettung im Curriculum gemäss Abschlusskompetenzen Sie tragen zur konstruktiven Zusammenarbeit im BScN-Team sowie mit den Mitarbeitenden des Instituts Pflege und des Departements Gesundheit bei und vernetzen sich Was Sie auszeichnet Für diese anspruchsvolle und vielseitige Tätigkeit bringen Sie eine pflegerische Grundausbildung (mindestens Bachelor of Science in Pflege) und vertiefte Kenntnisse im organisatorisch-kaufmännischen Bereich mit. Sie arbeiten exakt und sind äusserst versiert im Umgang mit MS Office; zudem haben Sie Interesse, sich in andere IT-Applikationen einzuarbeiten. Ihre hohen konzeptionellen und organisatorischen Kompetenzen, die Fähigkeit zum eigenverantwortlichen Arbeiten sowie eine ausgeprägte kommunikative Fähigkeit mit stilsicherem Deutsch und guten Englischkenntnissen zeichnen Sie aus. Zudem bringen Sie Dienstleistungsbereitschaft mit und zeigen sich flexibel und offen gegenüber Neuerungen. Da arbeiten Sie Die ZHAW Zürcher Hochschule für Angewandte Wissenschaften ist mit über 14'000 Studierenden und über 11'000 Weiterbildungsteilnehmenden sowie mit rund 3'700 Mitarbeitenden eine der grössten Mehrsparten-Fachhochschulen der Schweiz. Departement Gesundheit Das Departement Gesundheit ist das grösste und renommierteste Schweizer Bildungs- und Forschungszentrum für Ergotherapie, Hebammenwissenschaft und reproduktive Gesundheit, Pflege, Physiotherapie und Public Health. Wir stehen für eine Unternehmenskultur, in der wir Mitarbeitende zu Verantwortung ermutigen sowie auch neue Wege in der Organisation einschlagen und sind seit 2014 als Friendly Workspace zertifiziert. Wir setzen uns für diverse Teams ein, um Gleichstellung und Vielfalt zu fördern. Wir bieten Ihnen ein flexibles Arbeitsumfeld, das sich mit Ihrer persönlichen Lebenssituation vereinbaren lässt. Warum an der ZHAW arbeiten? Wir bieten Raum zum Gestalten und Bewegen, wir leben Respekt und fördern Vielfalt. Was macht die Arbeit an der ZHAW besonders? Arbeitswelt Benefits Karriere und Entwicklung Bewerbungsprozess Onboarding International Welcome Centre Noch Fragen? Dann melden Sie sich bei uns! Fragen zum Bewerbungsprozess? Sabrina Leu Recruiting Manager sabrina.leu@zhaw.ch Fragen zur ausgeschriebenen Vakanz? Dr. Irène Ris Studiengangleitung und Dozentin BSc Pflege +41 58 934 63 94 irene.ris@zhaw.ch Show more Show less Seniority level Not Applicable Employment type Full-time Industries Technology, Information and Internet Referrals increase your chances of interviewing at Equal.Jobs by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "7d204f9633f617e3",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/wissenschaftliche-mitarbeiter-in-bsc-pflege-60%E2%80%9380-%25-at-equal-jobs-4506350183"
-   },
-   "first_seen": "2026-12-26",
-   "carried_over": true
-  },
-  {
-   "title": "Wissenschaftliche:r Mitarbeiter:in Direktion 40%",
-   "company": "Equal.Jobs",
-   "location": "Winterthur, Zurich, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/wissenschaftliche-r-mitarbeiter-in-direktion-40%25-at-equal-jobs-4506344421",
-   "posted": "2026-12-25",
-   "salary": null,
-   "via": null,
-   "description": "Möchten Sie wissenschaftlich arbeiten und gleichzeitig Einblick bekommen in das vielfältige Aufgabengebiet einer Departementsleitung? Dann freuen wir uns darauf, Sie kennenzulernen. Dafür suchen wir Sie Sie recherchieren, analysieren und bereiten relevante Themen adressatengerecht auf Sie wirken bei der Entwicklung von Grundlagen, Konzepten und Entscheidungsunterlagen mit Sie arbeiten an Fragestellungen mit Schnittstellen zu Wissenschaft und Hochschulentwicklung in den Bereichen Gesundheit und Bildung Was Sie auszeichnet Sie sind neugierig, denken analytisch und haben Freude daran, komplexe Themen strukturiert aufzubereiten und weiterzuentwickeln: Abgeschlossenes Hochschulstudium (Master) Interesse an wissenschaftlicher Arbeit Erste Erfahrung im wissenschaftlichen Arbeiten Analytische und strukturierte Arbeitsweise Sehr gute schriftliche Ausdrucksfähigkeit in Deutsch und Englisch Selbstständigkeit, Eigeninitiative und Freude am Mitgestalten Da arbeiten Sie Die ZHAW Zürcher Hochschule für Angewandte Wissenschaften ist mit über 14'000 Studierenden und über 11'000 Weiterbildungsteilnehmenden sowie mit rund 3'700 Mitarbeitenden eine der grössten Mehrsparten-Fachhochschulen der Schweiz. Departement Gesundheit Das Departement Gesundheit ist das grösste und renommierteste Schweizer Bildungs- und Forschungszentrum für Ergotherapie, Hebammenwissenschaft und reproduktive Gesundheit, Pflege, Physiotherapie und Public Health. Wir stehen für eine Unternehmenskultur, in der wir Mitarbeitende zu Verantwortung ermutigen sowie auch neue Wege in der Organisation einschlagen und sind seit 2014 als Friendly Workspace zertifiziert. Wir setzen uns für diverse Teams ein, um Gleichstellung und Vielfalt zu fördern. Wir bieten Ihnen ein flexibles Arbeitsumfeld, das sich mit Ihrer persönlichen Lebenssituation vereinbaren lässt. Warum an der ZHAW arbeiten? Wir bieten Raum zum Gestalten und Bewegen, wir leben Respekt und fördern Vielfalt. Was macht die Arbeit an der ZHAW besonders? Arbeitswelt Benefits Karriere und Entwicklung Bewerbungsprozess Onboarding International Welcome Centre Noch Fragen? Dann melden Sie sich bei uns! Fragen zum Bewerbungsprozess? Sabrina Leu Recruiting Manager sabrina.leu@zhaw.ch Fragen zur ausgeschriebenen Vakanz? Prof. Dr. Andreas Gerber-Grote Direktor Departement Gesundheit +41 58 934 48 20 andreas.gerber-grote@zhaw.ch Show more Show less Seniority level Not Applicable Employment type Full-time Industries Technology, Information and Internet Referrals increase your chances of interviewing at Equal.Jobs by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "da8d7b7478149ae9",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/wissenschaftliche-r-mitarbeiter-in-direktion-40%25-at-equal-jobs-4506344421"
-   },
-   "first_seen": "2026-12-26",
-   "carried_over": true
-  },
-  {
-   "title": "Fachfrau/-mann Gesundheit (90 %), Alterszentrum Adlergarten",
-   "company": "Equal.Jobs",
-   "location": "Winterthur, Zurich, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/fachfrau-mann-gesundheit-90-%25-alterszentrum-adlergarten-at-equal-jobs-4506351190",
-   "posted": "2026-12-25",
+   "url": "https://ch.linkedin.com/jobs/view/clinical-systems-specialist-m-w-d-at-rocken%C2%AE-4505585182",
+   "posted": "2026-12-28",
    "salary": null,
    "via": null,
    "description": "",
@@ -1323,15 +462,134 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "83e7cf2ecfbe996c",
+   "id": "d0a7d75d6372a1cd",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/fachfrau-mann-gesundheit-90-%25-alterszentrum-adlergarten-at-equal-jobs-4506351190"
+    "linkedin": "https://ch.linkedin.com/jobs/view/clinical-systems-specialist-m-w-d-at-rocken%C2%AE-4505585182"
    },
-   "first_seen": "2026-12-26",
-   "carried_over": true
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Automatisierungsexperte (m/w/d)",
+   "company": "Rocken®",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/automatisierungsexperte-m-w-d-at-rocken%C2%AE-4505565936",
+   "posted": "2026-12-28",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "08506c87af2d4238",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/automatisierungsexperte-m-w-d-at-rocken%C2%AE-4505565936"
+   },
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Projektleiter/in Lüftung",
+   "company": "Claym Kommunikation GmbH",
+   "location": "Schaffhausen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-in-l%C3%BCftung-at-claym-kommunikation-gmbh-4506800155",
+   "posted": "2026-12-28",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "96b0e5dea6359968",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-in-l%C3%BCftung-at-claym-kommunikation-gmbh-4506800155"
+   },
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Abacus Berater Fokus wertschöpfende Prozesse (a)",
+   "company": "Axept Business Software AG",
+   "location": "Schaffhausen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/abacus-berater-fokus-wertsch%C3%B6pfende-prozesse-a-at-axept-business-software-ag-4505001834",
+   "posted": "2026-12-28",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "29ca7cae932be43b",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/abacus-berater-fokus-wertsch%C3%B6pfende-prozesse-a-at-axept-business-software-ag-4505001834"
+   },
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Civil Site Manager (LBO)",
+   "company": "Linxon",
+   "location": "Singen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/civil-site-manager-lbo-at-linxon-4505022810",
+   "posted": "2026-12-28",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "bbeb1399db38770b",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/civil-site-manager-lbo-at-linxon-4505022810"
+   },
+   "first_seen": "2026-12-29"
+  },
+  {
+   "title": "Fachberater für Bodenbeläge (m/w/d)",
+   "company": "Bembé Parkett GmbH & Co. KG",
+   "location": "Singen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/fachberater-f%C3%BCr-bodenbel%C3%A4ge-m-w-d-at-bemb%C3%A9-parkett-gmbh-co-kg-4506811038",
+   "posted": "2026-12-28",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "e485b041a8c71742",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/fachberater-f%C3%BCr-bodenbel%C3%A4ge-m-w-d-at-bemb%C3%A9-parkett-gmbh-co-kg-4506811038"
+   },
+   "first_seen": "2026-12-29"
   }
  ]
 }
