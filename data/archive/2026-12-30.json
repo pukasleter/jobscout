@@ -1,0 +1,524 @@
+{
+ "generated_at": "2026-12-30T08:04:02+00:00",
+ "stats": {
+  "raw_per_source": {
+   "arbeitsagentur": 215,
+   "google_jobs": "deaktiviert",
+   "linkedin": 111,
+   "jobroom": 19
+  },
+  "excluded": 214,
+  "unique": 114,
+  "new": 21,
+  "carried_over": 0
+ },
+ "errors": {},
+ "jobs": [
+  {
+   "title": "Bau-/Projektleiter (m/w/d) Versorgungstechnik (TGA)",
+   "company": "GOLDBECK",
+   "location": "Engen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/bau-projektleiter-m-w-d-versorgungstechnik-tga-at-goldbeck-4505899868",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "97564c12c090fbff",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/bau-projektleiter-m-w-d-versorgungstechnik-tga-at-goldbeck-4505899868"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Senior / Junior Projektleiter verfahrenstechnischer Anlagenbau 80–100 % (m/w)",
+   "company": "yellowshark® AG",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/senior-junior-projektleiter-verfahrenstechnischer-anlagenbau-80%E2%80%93100-%25-m-w-at-yellowshark%C2%AE-ag-4490998602",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "a2b27c6ae7a79f36",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/senior-junior-projektleiter-verfahrenstechnischer-anlagenbau-80%E2%80%93100-%25-m-w-at-yellowshark%C2%AE-ag-4490998602"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Typentestmanager:in",
+   "company": "Stadler",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/typentestmanager-in-at-stadler-4506230598",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "357ba3cd5421520e",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/typentestmanager-in-at-stadler-4506230598"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Mitarbeiter:in Produktionsplanung &- Steuerung",
+   "company": "Stadler",
+   "location": "Bussnang, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-produktionsplanung-steuerung-at-stadler-4506239155",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "45d89d4d50a089c4",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-produktionsplanung-steuerung-at-stadler-4506239155"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Proposal/Bid Project Manager:in",
+   "company": "Stadler",
+   "location": "Bussnang, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/proposal-bid-project-manager-in-at-stadler-4506222816",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "1fdb99700893f098",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/proposal-bid-project-manager-in-at-stadler-4506222816"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Technische:r Projektleiter:in",
+   "company": "Stadler",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/technische-r-projektleiter-in-at-stadler-4506231578",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "Stadler bietet vielseitige Möglichkeiten für eine internationale Karriere. Bei Stadler bekommst du die Chance, über dich hinaus zu wachsen, Verantwortung zu übernehmen und grossartige Leistungen im Team zu erbringen. Wir sind auf der Suche nach motivierten Talenten, die mit uns die Zukunft der Mobilität gestalten möchten. Bist du bereit, um mit uns grossartige Dinge zu erreichen? DEINE AUFGABENBEREICHE Termingerechte Abwicklung, Planung und Führung anspruchsvoller Modernisierungs-Projekte im internationalen Umfeld Erarbeitung innovativer Lösungen von top Modernisierungsangebote für unsere Kunden Führen der Zulassungs- und Abnahmeaktivitäten, um eine einwandfreie Qualität der Fahrzeuge sowie die fristgerechte Zulassung zu erreichen Gemeinsam mit dem Projektteam setzt Du das Kundenpflichtenheft um und erarbeitest zukunftsorientierte Modernisierungs-Lösungen Du führst ein motiviertes Projektteam, welches aus verschiedenen Fachabteilungen projektabhängig zusammengesetzt ist. Du planst und führst die internen Engineering-Aktivitäten Zusammen mit dem Projektteam erstellst Du qualitativ hochstehende Engineering-Unterlagen und leisten damit einen wesentlichen Beitrag zum Erfolg des Projekts DEINE BERUFLICHEN ERFAHRUNGEN Abgeschlossenes Studium als Maschineningenieur:in, Elektroingenieur:in oder gleichwertige Ausbildung Langjährige Erfahrung in der Führung von anspruchsvollen Projekten im internationalen Umfeld und in der Eisenbahn Industrie oder im Anlagebau Verhandlungssicher in Deutsch und Englisch, weitere Sprachen von Vorteil Reisebereitschaft (20-30%) Deine Benefits Finanzielle Zuschüsse für ZVV- oder SBB –Abo Gesundheitsförderung: Zuschuss zum Fitness-Abo und Obstkörbe Unterstützung von Weiterbildungsmöglichkeiten (finanziell oder mit Teilzeitmöglichkeiten) Claudia Pich HR Business Partner +41 79 868 68 87 Abgeschlossenes Studium als Maschineningenieur:in, Elektroingenieur:in oder gleichwertige Ausbildung Langjährige Erfahrung in der Führung von anspruchsvollen Projekten im internationalen Umfeld und in der Eisenbahn Industrie oder im Anlagebau Verhandlungssicher in Deutsch und Englisch, weitere Sprachen von Vorteil Reisebereitschaft (20-30%) Termingerechte Abwicklung, Planung und Führung anspruchsvoller Modernisierungs-Projekte im internationalen Umfeld Erarbeitung innovativer Lösungen von top Modernisierungsangebote für unsere Kunden Führen der Zulassungs- und Abnahmeaktivitäten, um eine einwandfreie Qualität der Fahrzeuge sowie die fristgerechte Zulassung zu erreichen Gemeinsam mit dem Projektteam setzt Du das Kundenpflichtenheft um und erarbeitest zukunftsorientierte Modernisierungs-Lösungen Du führst ein motiviertes Projektteam, welches aus verschiedenen Fachabteilungen projektabhängig zusammengesetzt ist. Du planst und führst die internen Engineering-Aktivitäten Zusammen mit dem Projektteam erstellst Du qualitativ hochstehende Engineering-Unterlagen und leisten damit einen wesentlichen Beitrag zum Erfolg des Projekts Show more Show less Seniority level Not Applicable Employment type Part-time Industries Railroad Equipment Manufacturing Referrals increase your chances of interviewing at Stadler by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "aea1f37616dd74b4",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/technische-r-projektleiter-in-at-stadler-4506231578"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Technische:r Projektleiter:in ETCS",
+   "company": "Stadler",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/technische-r-projektleiter-in-etcs-at-stadler-4506237187",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "Stadler bietet vielseitige Möglichkeiten für eine internationale Karriere. Bei Stadler bekommst du die Chance, über dich hinaus zu wachsen, Verantwortung zu übernehmen und grossartige Leistungen im Team zu erbringen. Wir sind auf der Suche nach motivierten Talenten, die mit uns die Zukunft der Mobilität gestalten möchten. Bist du bereit, um mit uns grossartige Dinge zu erreichen? DEINE AUFGABENBEREICHE Termingerechte Abwicklung, Planung und Führung anspruchsvoller ETCS-Projekte im internationalen Umfeld Gemeinsam mit dem Projektteam setzt Du das Kundenpflichtenheft um und erarbei-test zukunftsorientierte Modernisierungs-Lösungen Du führst ein motiviertes Projektteam Du planst und führst die internen Engineering-Aktivitäten Zusammen mit dem Projektteam erstellen sie qualitativ hochstehende Engineering-Unterlagen und leisten damit einen wesentlichen Beitrag zum Erfolg des Projekts Durch das Führen der Zulassungs- und Abnahmeaktivitäten erreichen Sie eine ein-wandfreie Qualität der Fahrzeuge sowie die fristgerechte Zulassung Erarbeitung innovativer Lösungen von top Modernisierungsangebote für unsere Kun-den DEINE BERUFLICHEN ERFAHRUNGEN Abgeschlossenes Studium als Maschineningenieur, Elektroingenieur oder gleichwerti-ge Ausbildung Langjährige Erfahrung in der Führung von anspruchsvollen Projekten im internatio-nalen Umfeld Langjährige Erfahrung in der Eisenbahn Industrie oder im Anlagebau Teamplayer mit hohem Mass an Sozialkompetenz, Verantwortungsbewusstsein und Durchsetzungsvermögen Abgeschlossene betriebswirtschaftliche Weiterbildung wünschenswert Unternehmerisches Denken und Handeln Strukturierte, zielorientierte, dynamische und loyale Persönlichkeit Verhandlungssicher in Deutsch und Englisch, weitere Sprachen von Vorteil Reisebereitschaft (20-30%) Deine Benefits Finanzielle Zuschüsse für ZVV- oder SBB –Abo Gesundheitsförderung: Zuschuss zum Fitness-Abo und Obstkörbe Unterstützung von Weiterbildungsmöglichkeiten (finanziell oder mit Teilzeitmöglichkeiten) Claudia Pich HR Business Partner +41 79 868 68 87 Abgeschlossenes Studium als Maschineningenieur, Elektroingenieur oder gleichwerti-ge Ausbildung Langjährige Erfahrung in der Führung von anspruchsvollen Projekten im internatio-nalen Umfeld Langjährige Erfahrung in der Eisenbahn Industrie oder im Anlagebau Teamplayer mit hohem Mass an Sozialkompetenz, Verantwortungsbewusstsein und Durchsetzungsvermögen Abgeschlossene betriebswirtschaftliche Weiterbildung wünschenswert Unternehmerisches Denken und Handeln Strukturierte, zielorientierte, dynamische und loyale Persönlichkeit Verhandlungssicher in Deutsch und Englisch, weitere Sprachen von Vorteil Reisebereitschaft (20-30%) Termingerechte Abwicklung, Planung und Führung anspruchsvoller ETCS-Projekte im internationalen Umfeld Gemeinsam mit dem Projektteam setzt Du das Kundenpflichtenheft um und erarbei-test zukunftsorientierte Modernisierungs-Lösungen Du führst ein motiviertes Projektteam Du planst und führst die internen Engineering-Aktivitäten Zusammen mit dem Projektteam erstellen sie qualitativ hochstehende Engineering-Unterlagen und leisten damit einen wesentlichen Beitrag zum Erfolg des Projekts Durch das Führen der Zulassungs- und Abnahmeaktivitäten erreichen Sie eine ein-wandfreie Qualität der Fahrzeuge sowie die fristgerechte Zulassung Erarbeitung innovativer Lösungen von top Modernisierungsangebote für unsere Kun-den Show more Show less Seniority level Not Applicable Employment type Part-time Industries Railroad Equipment Manufacturing Referrals increase your chances of interviewing at Stadler by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "ac953443b42bee04",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/technische-r-projektleiter-in-etcs-at-stadler-4506237187"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Certification Manager",
+   "company": "Stadler",
+   "location": "Bussnang, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/certification-manager-at-stadler-4506240120",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "fa49226350d5603b",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/certification-manager-at-stadler-4506240120"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Operativer Leiter Inbetriebsetzung Reparatur & Refitprojekte",
+   "company": "Stadler",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/operativer-leiter-inbetriebsetzung-reparatur-refitprojekte-at-stadler-4506237190",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "7e1f126d530a830c",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/operativer-leiter-inbetriebsetzung-reparatur-refitprojekte-at-stadler-4506237190"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Safety Manager für Fahrzeugmodernisierung",
+   "company": "Stadler",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/safety-manager-f%C3%BCr-fahrzeugmodernisierung-at-stadler-4506232453",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "e2a0ee15924a3ed8",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/safety-manager-f%C3%BCr-fahrzeugmodernisierung-at-stadler-4506232453"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Technische/r Sachbearbeiter/in AVOR",
+   "company": "Stadler",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/technische-r-sachbearbeiter-in-avor-at-stadler-4506225721",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "46f3f9d64bc88f13",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/technische-r-sachbearbeiter-in-avor-at-stadler-4506225721"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Technische:r Leiter:in Inbetriebsetzung Modernisierung & Reparatur",
+   "company": "Stadler",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/technische-r-leiter-in-inbetriebsetzung-modernisierung-reparatur-at-stadler-4506226746",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "425af3298e4fc960",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/technische-r-leiter-in-inbetriebsetzung-modernisierung-reparatur-at-stadler-4506226746"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Fachspezialistin / Fachspezialist Digitale Transformation und Prozesse",
+   "company": "Psychiatrie St.Gallen",
+   "location": "Wil, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/fachspezialistin-fachspezialist-digitale-transformation-und-prozesse-at-psychiatrie-st-gallen-4507029739",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "3952eda42f39382a",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/fachspezialistin-fachspezialist-digitale-transformation-und-prozesse-at-psychiatrie-st-gallen-4507029739"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Assistenz Dezentrale Energieversorgung (m/w/d)",
+   "company": "Elektrizitätswerk des Kantons Schaffhausen AG (EKS)",
+   "location": "Schaffhausen, Schaffhausen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/assistenz-dezentrale-energieversorgung-m-w-d-at-elektrizit%C3%A4tswerk-des-kantons-schaffhausen-ag-eks-4489756497",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "Die Stelle ist eine vielseitige kaufmännische Drehscheibenfunktion, in der du die administrativen Abläufe rund um Kunden, Verträge, Abrechnung sowie Betriebs- und Projektprozesse koordinierst. Du arbeitest eng mit verschiedenen Fachbereichen und der Geschäftsleitung zusammen, übernimmst Verantwortung für reibungslose Abläufe und bringst dich aktiv in die Weiterentwicklung und Digitalisierung des Unternehmens ein. Deine Aufgaben: Du verantwortest die kaufmännische Administration und Datenpflege im SAP, einschliesslich Kunden-, Vertrags- und Anlagestammdaten sowie der Vorbereitung und Bearbeitung von Abrechnungen. Du betreust Kundenanliegen, unterstützt das Kunden und Vertragsmanagement und koordinierst administrative Abläufe rund um Kundenanschlüsse, Energierversorgung und Wärmelieferverträge. Du unterstützt die Abteilungsleitung und die betreuten Tochtergesellschaften in organisatorischen und administrativen Belangen, bereitest Sitzungen und Entscheidungsgrundlagen vor und koordinierst die Nachbearbeitung. Du übernimmst administrative Aufgaben in der Betriebs- und Projektunterstützung, koordinierst beispielweise Zählerwechsel und hilfst bei der Erfassung und Aufbereitug von Betriebs- und Energiedaten. Du stellst eine strukturierte Dokumentenablage sicher und wirkst bei der Optmierung und Diagitalisierung administrativer Prozesse mit. Dein Profil: Du verfügst über eine kaufmännische Ausbildung, idealerweise im Bereich Energiewirtschaft. Eine vertriebliche Weiterbildung ist von Vorteil. Du bringst mehrjährige Berufserfahrung in der Administration, Sachbearbeitung oder Assistenz mit. Du bist versiert im Umgang mit MS Office, insbesondere Excel und Word. Kenntnisse im SAP (Business ERP) sind von Vorteil. Eine selbstständige, strukturierte und zuverlässige Arbeitsweise zeichnet dich ebenso aus wie deine Eigeninitiative und Flexibilität. Du verfügst über ausgeprägtes Kommunikationstalent, Menschenkenntnis und Durchsetzungsvermögen und schätzt den direkten Kontakt mit Kunden, Behörden und intenen Ansprechpartnern. Du arbeitest gerne im Team, bist offen für neue Aufgabenbereiche und hast Freude daran, dich kontininuierlich weiterzuentwickeln. Du hast Erfahrungen in der kaufmännischen Projektadministration und idealerweise auch Kenntnisse im Vertragsmanagement. Unser Angebot: Eine verantwortungsvolle und vielseitige Aufgabe in einem kleinen und dynamischen Team. Ein modern eingerichteter Arbeitsplatz. Eine gesunde Balance zwischen Job und Privatleben ist uns wichtig und ein fester Bestandteil unserer Kultur Aufgrund unserer Unternehmensgrösse und -organisation ist die Arbeit sehr abwechslungsreich und auch herausfordernd. Du willst weiterkommen? Wir unterstützen Weiterbildungen grosszügig. Viele weitere Benefits findest du im Stellenportal im Abschnitt «Arbeiten bei EKS lohnt sich». Show more Show less Seniority level Not Applicable Employment type Full-time Industries Utilities Referrals increase your chances of interviewing at Elektrizitätswerk des Kantons Schaffhausen AG (EKS) by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "32 applicants"
+   },
+   "id": "a0d4ecef23528cbb",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/assistenz-dezentrale-energieversorgung-m-w-d-at-elektrizit%C3%A4tswerk-des-kantons-schaffhausen-ag-eks-4489756497"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "International HR-Manager / Deputy CHRO Division Service (m/w/d)",
+   "company": "Stadler",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/international-hr-manager-deputy-chro-division-service-m-w-d-at-stadler-4506221837",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "Stadler bietet vielseitige Möglichkeiten für eine internationale Karriere. Bei Stadler bekommst du die Chance, über dich hinaus zu wachsen, Verantwortung zu übernehmen und grossartige Leistungen im Team zu erbringen. Wir sind auf der Suche nach motivierten Talenten, die mit uns die Zukunft der Mobilität gestalten möchten. Bist du bereit, um mit uns grossartige Dinge zu erreichen? DEINE AUFGABENBEREICHE Internationales HR-Management und Koordination Du unterstützt die verantwortliche Führungskraft bei komplexen, länderspezifischen und -übergreifenden HR-Fragestellungen Du koordinierst Themen wie Performance Management, Nachfolgeplanung und die Besetzung von Schlüsselpositionen. Du entwickelst gemeinsam mit den relevanten Stakeholdern HR-Vorgaben, Standards und Prozesse weiter und koordinierst deren Umsetzung in den verschiedenen Ländern. Strategische HR-Themen und Personalentwicklung Du treibst ausgewählte strategische HR-Projekte voran und leistest damit einen wichtigen Beitrag zur Weiterentwicklung der HR-Arbeit innerhalb der Division. Du unterstützt die CHRO bei übergeordneten Fragestellungen und strategischen Initiativen. Du übernimmst im Rahmen der Stellvertretungsfunktion zusätzliche Verantwortung und vertrittst die CHRO bei Bedarf. Du verantwortest das Trainee-Programm und konzipierst und koordinierst Leadership-Programme und weitere Entwicklungsangebote. DEINE BERUFLICHEN ERFAHRUNGEN Du verfügst über eine höhere Ausbildung im Bereich Human Resources, Betriebswirtschaft oder eine vergleichbare Qualifikation. Du bringst Erfahrung in einer anspruchsvollen HR-Funktion innerhalb eines internationalen Konzerns oder einer vergleichbaren Unternehmensstruktur mit. Von Vorteil bist du mit Matrixorganisationen, länderübergreifender Zusammenarbeit und der Koordination dezentral organisierter HR-Teams vertraut. Du verfügst über Erfahrung in der Entwicklung und Umsetzung von HR-Standards, Performance-Management-Prozessen, Talentmanagement oder strategischen Personalentwicklungsmassnahmen. Du verstehst die Anliegen des Business und bewegst dich sicher im Austausch mit Führungskräften auf unterschiedlichen Hierarchiestufen. Du denkst konzeptionell und strategisch, arbeitest gleichzeitig pragmatisch und setzt Themen eigenständig und strukturiert um. Du kommunizierst stilsicher auf Deutsch und Englisch. Du bist bereit für internationalen Reisen von rund 20 %, üblicherweise verbunden mit etwa einer Übernachtung in den von dir betreuten Länder-Organisationen. Deine Benefits Finanzielle Zuschüsse für ZVV- oder SBB –Abo Gesundheitsförderung: Zuschuss zum Fitness-Abo und Obstkörbe Unterstützung von Weiterbildungsmöglichkeiten (finanziell oder mit Teilzeitmöglichkeiten) Marina Frick CHRO Division Service Du verfügst über eine höhere Ausbildung im Bereich Human Resources, Betriebswirtschaft oder eine vergleichbare Qualifikation. Du bringst Erfahrung in einer anspruchsvollen HR-Funktion innerhalb eines internationalen Konzerns oder einer vergleichbaren Unternehmensstruktur mit. Von Vorteil bist du mit Matrixorganisationen, länderübergreifender Zusammenarbeit und der Koordination dezentral organisierter HR-Teams vertraut. Du verfügst über Erfahrung in der Entwicklung und Umsetzung von HR-Standards, Performance-Management-Prozessen, Talentmanagement oder strategischen Personalentwicklungsmassnahmen. Du verstehst die Anliegen des Business und bewegst dich sicher im Austausch mit Führungskräften auf unterschiedlichen Hierarchiestufen. Du denkst konzeptionell und strategisch, arbeitest gleichzeitig pragmatisch und setzt Themen eigenständig und strukturiert um. Du kommunizierst stilsicher auf Deutsch und Englisch. Du bist bereit für internationalen Reisen von rund 20 %, üblicherweise verbunden mit etwa einer Übernachtung in den von dir betreuten Länder-Organisationen. Internationales HR-Management und Koordination Du unterstützt die verantwortliche Führungskraft bei komplexen, länderspezifischen und -übergreifenden HR-Fragestellungen Du koordinierst …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "562f58f9402bb936",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/international-hr-manager-deputy-chro-division-service-m-w-d-at-stadler-4506221837"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Docent lichamelijke opvoeding",
+   "company": "Docentenmarktplaats.nl",
+   "location": "Horn, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/docent-lichamelijke-opvoeding-at-docentenmarktplaats-nl-4506505060",
+   "posted": "2026-12-30",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "1a9f16455887c9dc",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/docent-lichamelijke-opvoeding-at-docentenmarktplaats-nl-4506505060"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Assistent:in to CIO",
+   "company": "Stadler",
+   "location": "Bussnang, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/assistent-in-to-cio-at-stadler-4506231600",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "74acdc44b2025528",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/assistent-in-to-cio-at-stadler-4506231600"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Leiter Produktionsplanung und Arbeitsvorbereitung (m/w/d)",
+   "company": "Rocken®",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/leiter-produktionsplanung-und-arbeitsvorbereitung-m-w-d-at-rocken%C2%AE-4506228000",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "51ff3557f4b17df3",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/leiter-produktionsplanung-und-arbeitsvorbereitung-m-w-d-at-rocken%C2%AE-4506228000"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Teilprojektleiter:in Betriebseinführung",
+   "company": "Stadler",
+   "location": "St Margrethen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/teilprojektleiter-in-betriebseinf%C3%BChrung-at-stadler-4506219957",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "Stadler bietet vielseitige Möglichkeiten für eine internationale Karriere. Bei Stadler bekommst du die Chance, über dich hinaus zu wachsen, Verantwortung zu übernehmen und grossartige Leistungen im Team zu erbringen. Wir sind auf der Suche nach motivierten Talenten, die mit uns die Zukunft der Mobilität gestalten möchten. Bist du bereit, um mit uns grossartige Dinge zu erreichen? DEINE AUFGABENBEREICHE Verantwortung für den Teilbereich Betriebseinführung innerhalb unserer Kundenprojekte Steuerung und Koordination der internen Fachbereiche Dokumentation, Schulung und RAM innerhalb der Matrix-Organisation Zentrale Ansprechperson für Kunden in Bezug auf Anforderungen zur Betriebseinführung Sicherstellung und Verantwortung für die erfolgreiche Validierung vertraglich definierter Fahrzeugwerte (z. B. Zuverlässigkeit, Verfügbarkeit) Definition, Planung und Verwaltung von Ersatzteilkonzepten Mitarbeit beim Aufbau von Aussenstandorten in enger Zusammenarbeit mit der Projektleitung Garantie Aktive Mitwirkung an der Weiterentwicklung des Fachbereichs DEINE BERUFLICHEN ERFAHRUNGEN Abgeschlossenes Hochschulstudium im Bereich Ingenieurwesen (z. B. Maschinenbau, Elektrotechnik), Wirtschaftsingenieurwesen oder vergleichbare Ausbildung Mehrjährige Berufserfahrung im Projektengineering, Erfahrung in der Projektleitung von Vorteil Sehr gutes Systemverständnis in den Bereichen Mechanik, Elektrik und Software Reisebereitschaft (ca. 25 %) Sehr gute Deutsch- und Englischkenntnisse (mind. Niveau C1) in Wort und Schrift; weitere Sprachen von Vorteil Deine Benefits Finanziellen Beitrag für ÖV und verschiedene Freizeitaktivitäten Hausinternes Gym und regelmässige Firmenevents vergünstigte Verpflegungsmöglichkeiten im Personalrestaurant Timo Straub Personalbereichsleiter +41 79 604 04 25 Abgeschlossenes Hochschulstudium im Bereich Ingenieurwesen (z. B. Maschinenbau, Elektrotechnik), Wirtschaftsingenieurwesen oder vergleichbare Ausbildung Mehrjährige Berufserfahrung im Projektengineering, Erfahrung in der Projektleitung von Vorteil Sehr gutes Systemverständnis in den Bereichen Mechanik, Elektrik und Software Reisebereitschaft (ca. 25 %) Sehr gute Deutsch- und Englischkenntnisse (mind. Niveau C1) in Wort und Schrift; weitere Sprachen von Vorteil Verantwortung für den Teilbereich Betriebseinführung innerhalb unserer Kundenprojekte Steuerung und Koordination der internen Fachbereiche Dokumentation, Schulung und RAM innerhalb der Matrix-Organisation Zentrale Ansprechperson für Kunden in Bezug auf Anforderungen zur Betriebseinführung Sicherstellung und Verantwortung für die erfolgreiche Validierung vertraglich definierter Fahrzeugwerte (z. B. Zuverlässigkeit, Verfügbarkeit) Definition, Planung und Verwaltung von Ersatzteilkonzepten Mitarbeit beim Aufbau von Aussenstandorten in enger Zusammenarbeit mit der Projektleitung Garantie Aktive Mitwirkung an der Weiterentwicklung des Fachbereichs Show more Show less Seniority level Not Applicable Employment type Part-time Industries Railroad Equipment Manufacturing Referrals increase your chances of interviewing at Stadler by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "69be4f12c328fb04",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/teilprojektleiter-in-betriebseinf%C3%BChrung-at-stadler-4506219957"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "ECM Manager (Entity in charge of maintenance)",
+   "company": "Stadler",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/ecm-manager-entity-in-charge-of-maintenance-at-stadler-4506220848",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "Stadler bietet vielseitige Möglichkeiten für eine internationale Karriere. Bei Stadler bekommst du die Chance, über dich hinaus zu wachsen, Verantwortung zu übernehmen und grossartige Leistungen im Team zu erbringen. Wir sind auf der Suche nach motivierten Talenten, die mit uns die Zukunft der Mobilität gestalten möchten. Bist du bereit, um mit uns grossartige Dinge zu erreichen? Als ECM Manager betreust du die dir zugeteilten Fahrzeugflotten und unterstützt die sichere, zuverlässige und regelkonforme Instandhaltung. DEINE AUFGABENBEREICHE Betreuung der Fahrzeugflotten und Umsetzung der Instandhaltungspolitik gemäss EU-Verordnung 2019/779 Bewertung von Änderungen und Durchführung von Risikobewertungen Analyse der Instandhaltungsperformance und des Fahrzeugzustands sowie Ableitung von Verbesserungsmassnahmen Durchführung und Begleitung von ECM-Audits an europäischen Standorten Weiterentwicklung der Instandhaltungspolitik und -programme für internationale Fahrzeugflotten Sicherstellung der Anforderungen gemäss Verordnung (EU) 2019/779 sowie Weiterentwicklung des Risiko-, Qualitäts- und Kompetenzmanagements Austausch mit Fachstellen und Bewertung sicherheitsrelevanter Ereignisse Mitwirkung bei ISO- und IRIS-Audits sowie Förderung des internationalen Erfahrungsaustauschs DEINE BERUFLICHEN ERFAHRUNGEN Abgeschlossenes Studium oder Weiterbildung FH im technischen Bereich Berufserfahrung im technischen oder industriellen Umfeld ist von Vorteil Kenntnisse oder praktische Erfahrungen in der Instandhaltung, Instandhaltungsplanung, Instandhaltungsentwicklung oder im Maintenance Engineering sind von Vorteil Kenntnisse im Qualitäts- und Sicherheitsmanagement sowie in der technischen Dokumentation und im Prozessmanagement sind von Vorteil Kenntnisse der Eisenbahnvorschriften Weiterbildung im Qualitäts- und Sicherheitsmanagement oder als Auditor Verhandlungssichere Deutsch- und Englischkenntnisse, weitere Sprachkenntnisse sind von Vorteil Deine Benefits Finanzielle Zuschüsse für ZVV- oder SBB –Abo Gesundheitsförderung: Zuschuss zum Fitness-Abo und Obstkörbe Unterstützung von Weiterbildungsmöglichkeiten (finanziell oder mit Teilzeitmöglichkeiten) Jennifer Ruoss HR Business Partnerin +41 79 609 98 26 Abgeschlossenes Studium oder Weiterbildung FH im technischen Bereich Berufserfahrung im technischen oder industriellen Umfeld ist von Vorteil Kenntnisse oder praktische Erfahrungen in der Instandhaltung, Instandhaltungsplanung, Instandhaltungsentwicklung oder im Maintenance Engineering sind von Vorteil Kenntnisse im Qualitäts- und Sicherheitsmanagement sowie in der technischen Dokumentation und im Prozessmanagement sind von Vorteil Kenntnisse der Eisenbahnvorschriften Weiterbildung im Qualitäts- und Sicherheitsmanagement oder als Auditor Verhandlungssichere Deutsch- und Englischkenntnisse, weitere Sprachkenntnisse sind von Vorteil Betreuung der Fahrzeugflotten und Umsetzung der Instandhaltungspolitik gemäss EU-Verordnung 2019/779 Bewertung von Änderungen und Durchführung von Risikobewertungen Analyse der Instandhaltungsperformance und des Fahrzeugzustands sowie Ableitung von Verbesserungsmassnahmen Durchführung und Begleitung von ECM-Audits an europäischen Standorten Weiterentwicklung der Instandhaltungspolitik und -programme für internationale Fahrzeugflotten Sicherstellung der Anforderungen gemäss Verordnung (EU) 2019/779 sowie Weiterentwicklung des Risiko-, Qualitäts- und Kompetenzmanagements Austausch mit Fachstellen und Bewertung sicherheitsrelevanter Ereignisse Mitwirkung bei ISO- und IRIS-Audits sowie Förderung des internationalen Erfahrungsaustauschs Show more Show less Seniority level Not Applicable Employment type Part-time Industries Railroad Equipment Manufacturing Referrals increase your chances of interviewing at Stadler by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "840f5e57030150ee",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/ecm-manager-entity-in-charge-of-maintenance-at-stadler-4506220848"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Enseignant·e de français langue étrangère (FLE) - Préparation au DFP Affaires B2 à Wil (SG)",
+   "company": "Jobup",
+   "location": "9500 Wil",
+   "country": "CH",
+   "url": "https://www.jobup.ch/en/jobs/detail/1295ea0d-a6a0-429a-9f42-661b84297498/",
+   "posted": "2026-12-28",
+   "salary": null,
+   "via": null,
+   "description": "*\nExcellente connaissance du DFP Affaires B2, de son format et de ses critères d-<em>évaluation</em>.\n *\nExpérience dans la préparation aux examens de français, idéalement auprès d-adolescents.\n *\nApproche pédagogique structurée, motivante et adaptée aux besoins individuels.",
+   "extra": {
+    "canton": "SG",
+    "query": "Evaluation",
+    "workload": "100-100 %",
+    "permanent": true,
+    "jobroom_id": "f7e6a1c1-fd49-43cd-a9ef-12b770d0d6f2"
+   },
+   "id": "c24c18ee39c883f3",
+   "sources": [
+    "jobroom"
+   ],
+   "links": {
+    "jobroom": "https://www.jobup.ch/en/jobs/detail/1295ea0d-a6a0-429a-9f42-661b84297498/"
+   },
+   "first_seen": "2026-12-30"
+  }
+ ]
+}

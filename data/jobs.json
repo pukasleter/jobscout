@@ -1,363 +1,194 @@
 {
- "generated_at": "2026-12-29T08:28:36+00:00",
+ "generated_at": "2026-12-30T08:04:02+00:00",
  "stats": {
   "raw_per_source": {
-   "arbeitsagentur": 217,
+   "arbeitsagentur": 215,
    "google_jobs": "deaktiviert",
-   "linkedin": 160,
-   "jobroom": 11
+   "linkedin": 111,
+   "jobroom": 19
   },
-  "excluded": 252,
-  "unique": 119,
-  "new": 24,
+  "excluded": 214,
+  "unique": 114,
+  "new": 21,
   "carried_over": 0
  },
  "errors": {},
  "jobs": [
   {
-   "title": "Sozialarbeiter:in (w/m/d) R139/26",
-   "company": "Zentrum für Psychiatrie Reichenau",
-   "location": "78479 Reichenau, Baden",
+   "title": "Bau-/Projektleiter (m/w/d) Versorgungstechnik (TGA)",
+   "company": "GOLDBECK",
+   "location": "Engen, Baden-Württemberg, Germany",
    "country": "DE",
-   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19200-dc8j66np2t-S",
-   "posted": null,
-   "salary": null,
-   "via": null,
-   "description": "## Verantwortung im ZfP Reichenau.\nDie Klinik für Forensische Psychiatrie und Psychotherapie versorgt 150 gem. 63 StGB untergebrachte Patient:innen. Das ZfP Reichenau ist Lehrkrankenhaus der Universität Konstanz und bietet vielfältige Möglichkeiten.\n# Sozialarbeiter:in (w/m/d) R139/26\n# Standort:\nMRV Reichenau\n# Kennziffer: R139/26\n### Ihre Aufgaben:\n- Mitarbeit im multiprofessionellen Team einer forensischen Behandlungsstation\n- Fallmanagement, individuelle Planung der sozialen Eingliederung\n- Zusammenarbeit und Kooperation mit Einrichtungen der Justiz und Institutionen des gemeinde- und sozialpsychiatrischen Versorgungsnetzwerks\n### Ihr Profil:\n- Abgeschlossenes Bachelor-Studium oder Diplom-Studium der Sozialen Arbeit\n- Interesse an der Arbeit mit psychisch erkrankten Straffälligen\n- Sozialrechtliche Kenntnisse\n- Führerschein Klasse B\n- Gute Deutschkenntnisse in Wort und Schrift\n### Wir bieten Ihnen:\n- Unbefristeter Arbeitsvertrag\n- Teilzeit oder Vollzeit (80 - 100 %)\n- Flache Hierarchien und ein kollegiales Arbeitsklima\n- Spannendes Arbeitsfeld an der Schnittstelle von Psychiatrie, Justiz und Sozialarbeit\n- Interne Weiterbildungsmöglichkeiten in Sozialrecht, Risikoeinschätzung und Fallanalyse\n- Regelmäßige Intervision und externe Supervision\n- Eintritt zum nächstmöglichen Zeitpunkt\n- Bewerbungsfrist: 31.01.2027\n- Referenznummer R139/26\n- voraussichtliche Eingruppierung unter Berücksichtigung der individuellen Erfahrungen und Qualifikationen in **S12 TV-L**\n### Fragen zur Stellenanzeige?\n**Michaela Ott, Sozialdienstkoordinatorin Maßregelvollzug, michaela.ott@zfp-reichenau.de.**\nChancengleichheit ist fester Bestandteil unserer Personalpolitik. Schwerbehinderte Menschen werden bei entsprechender Eignung bevorzugt berücksichtigt.\nWir freuen uns auf Ihre Online Bewerbung über unser Bewerbungsportal bis spätestens **31.01.2027**.\n[Online bewerben](https://jobs.zfp-reichenau.de/de/jobposting/5a60a346e83b9ccbac666d247baca783f148c7410/apply?stripLinks=false)\n## Stelle teilen:\n[](https://www.linkedin.com/shareArticle?url=https://jobs.zfp-reichenau.de/jobposting/5a60a346e83b9ccbac666d247baca783f148c741) [](https://www.xing-share.com/app/user?op=share;sc_p=xing-share;url=https://jobs.zfp-reichenau.de/jobposting/5a60a346e83b9ccbac666d247baca783f148c741) [](https://www.facebook.com/sharer/sharer.php?u=https://jobs.zfp-reichenau.de/jobposting/5a60a346e83b9ccbac666d247baca783f148c741) [](mailto:?subject=Sozialarbeiter:in%20(w/m/d)%20R139/26&body=https://jobs.zfp-reichenau.de/jobposting/5a60a346e83b9ccbac666d247baca783f148c741) [](whatsapp://send?text=https://jobs.zfp-reichenau.de/jobposting/5a60a346e83b9ccbac666d247baca783f148c741)\nWeitere Informationen unter [www.zfp-reichenau.de/karriere](https://www.zfp-reichenau.de/karriere)\nZfP Reichenau, Personalmanagement\nFeursteinstraße 55\n 78479 Reichenau\nEin Unternehmen der  -Gruppe Baden-Württemberg",
-   "extra": {
-    "refnr": "19200-dc8j66np2t-S",
-    "query": "Chancengleichheit",
-    "befristung": null,
-    "arbeitszeit": null
-   },
-   "id": "647537b4a87b8065",
-   "sources": [
-    "arbeitsagentur"
-   ],
-   "links": {
-    "arbeitsagentur": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19200-dc8j66np2t-S"
-   },
-   "first_seen": "2026-12-29"
-  },
-  {
-   "title": "Sachbearbeiter (w/m/d) im Facility Management - Immenstaad am Bodensee bei Friedrichshafen",
-   "company": "Apleona Italy",
-   "location": "Immenstaad am Bodensee, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/sachbearbeiter-w-m-d-im-facility-management-immenstaad-am-bodensee-bei-friedrichshafen-at-apleona-italy-4504789244",
-   "posted": "2026-12-28",
-   "salary": null,
-   "via": null,
-   "description": "Zum nächstmöglichen Zeitpunkt suchen wir am Standort Immenstaad am Bodensee einen Sachbearbeiter I Kaufmännischer Mitarbeiter (w/m/d) – Schwerpunkt Auftragsmanagement und Faktura - JobID 27768 . Arbeiten Sie dort, wo Technik auf Luftfahrt trifft. In dieser Position sind Sie ein wichtiger Teil unserer kaufmännischen Organisation und übernehmen insbesondere Aufgaben im Auftragsmanagement und der kaufmännischen Abwicklung. Das Machen Sie Bei Uns Unterstützung im Angebotswesen und bei der Einholung von Lieferantenangeboten Analyse und Bearbeitung offener Forderungen und Verbindlichkeiten Auftragsbezogenes Bestellwesen von Dienstleistungen und Materialien nach Vorgabe Verursachungsgerechte Verbuchung von Kosten Erstellung von Angeboten, Nachträgen sowie deren Nachverfolgung und Auftragsanlage Das Wünschen Wir Uns Von Ihnen Abgeschlossene kaufmännische Berufsausbildung als Industriekaufmann, Kauffrau für Büromanagement (w/m/d) oder eine vergleichbare Ausbildung Berufserfahrung aus einer vergleichbaren Tätigkeit Selbstständige, sorgfältige und strukturierte Arbeitsweise Ausgeprägte Eigeninitiative sowie gute kommunikative Fähigkeiten Gute Deutschkenntnisse in Wort und Schrift müssen vorhanden sein Darauf Können Sie Sich Freuen Zukunftssicherer Arbeitsplatz Individuelles Gehaltspaket 60 % Weihnachtsgeld 30 Tage Urlaub im Jahr plus Weihnachten und Silvester frei Hauseigener Tarifvertrag Flexible Arbeitszeiten von Montag bis Freitag Mobiles Arbeiten Strukturierte und umfassende Einarbeitung Vielfältige Weiterbildungs- und Entwicklungsmöglichkeiten Betriebliche Altersvorsorge JobRad-Leasing Interessiert? Werden Sie Teil unseres Teams! Wir leben Vielfalt und Chancengleichheit. Wir freuen uns daher über alle qualifizierten Bewerbungen unabhängig von Geschlecht, ethnischer Herkunft, Religion, sexueller Orientierung, Alter oder etwaigen Beeinträchtigungen. Bewerben Sie sich in nur wenigen Klicks über das Bewerbungsformular! Wir freuen uns auf Ihre Bewerbung! Ansprechpartner Thorsten Rössle +49 173 8900 497 Wir bitten Personalberater und -dienstleister von einer Kontaktaufnahme abzusehen. Die angegebenen Kontaktdaten sind ausschließlich für Bewerbende gedacht. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Facilities Services Referrals increase your chances of interviewing at Apleona Italy by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "cd9f1961985c96fc",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/sachbearbeiter-w-m-d-im-facility-management-immenstaad-am-bodensee-bei-friedrichshafen-at-apleona-italy-4504789244"
-   },
-   "first_seen": "2026-12-29"
-  },
-  {
-   "title": "Assistenz (m/w/d) Projektmanagment",
-   "company": "FERCHAU",
-   "location": "Friedrichshafen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/assistenz-m-w-d-projektmanagment-at-ferchau-4438584282",
-   "posted": "2026-12-28",
-   "salary": null,
-   "via": null,
-   "description": "Die besten Köpfe für die unterschiedlichsten Aufgaben zu finden sowie Menschen und Technologien zu verbinden, und zwar täglich aufs Neue - dafür schätzen unsere Kunden FERCHAU. Unterstütze uns: als ambitionierte:r Kolleg:in, der:die wie wir Technologien auf die nächste Stufe bringen möchte. Wir realisieren spannende Projekte für namhafte Kunden in allen Technologiebereichen und für alle Branchen und überzeugen täglich mit fundierter Expertise und fachlichem Know-how. Als Berufseinsteiger:in oder Berufserfahrene:r unterstützt du deine Kolleg:innen mit neuen Ideen und festigst dein Wissen durch praktische Erfahrungen. Assistenz (m/w/d) Projektmanagment Diese Herausforderungen übernimmst du Durchführung administrativer und kaufmännischer Tätigkeiten Bearbeitung von Bestellanforderungen und Anfragen bis zur Erstellung und Pflege von Projektabrechnungen Terminplanung und Koordination Dokumentation von Projektfortschritten und Ergebnissen Unterstützung des Projektmanagements Kommunikation mit internen und externen Ansprechpartner:innen Das bieten wir dir Unbefristeter Arbeitsvertrag Networking und einfach Spaß haben bei Teamevents, Weihnachtsfeiern oder Sommerfesten Flexible Arbeitszeitgestaltung für beste Work-Life-Balance Satte Rabatte mit Einkaufsvergünstigen z. B. bei Reisen, Elektronik oder Autos Jahresbrutto abhängig von Qualifikation & Praxiserfahrung Überzeuge uns mit deinen Qualifikationen Abgeschlossene kaufmännische Ausbildung oder vergleichbare Qualifikation Erfahrung im Bereich Projektmanagement oder in Assistenzfunktionen Kenntnisse in der Nutzung von MS Office, insbesondere Excel und Word Vertrautheit mit ERP-Systemen wie SAP wünschenswert Fließende Deutsch- sowie sehr gute Englischkenntnisse in Wort und Schrift sind in deinem Aufgabengebiet unumgänglich Unser Team lebt von Vielfalt, von Expert:innen, die ihre unterschiedlichen Stärken für die gemeinsamen Ziele einbringen möchten. Bewirb dich! Online bei Frau Melanie Junginger. Das nächste Level wartet auf dich! Melanie Junginger Personalreferentin FERCHAU GmbH Otto-Lilienthal-Straße 6 88046 Friedrichshafen Deutschland Fon +49 7541 700 76-26 Melanie.Junginger@ferchau.com Show more Show less Seniority level Not Applicable Employment type Full-time Industries Engineering Services Referrals increase your chances of interviewing at FERCHAU by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "84 applicants"
-   },
-   "id": "b0f32a540dc6f6f7",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/assistenz-m-w-d-projektmanagment-at-ferchau-4438584282"
-   },
-   "first_seen": "2026-12-29"
-  },
-  {
-   "title": "Abacus Technical Consultant Finance & Payroll (m/w/d)",
-   "company": "Rocken®",
-   "location": "Gossau, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/abacus-technical-consultant-finance-payroll-m-w-d-at-rocken%C2%AE-4505585175",
-   "posted": "2026-12-28",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "8c3b3ffe281dab0f",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/abacus-technical-consultant-finance-payroll-m-w-d-at-rocken%C2%AE-4505585175"
-   },
-   "first_seen": "2026-12-29"
-  },
-  {
-   "title": "Abacus Consultant im Bereich Finanzen (a)",
-   "company": "Axept Business Software AG",
-   "location": "St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/abacus-consultant-im-bereich-finanzen-a-at-axept-business-software-ag-4504799577",
-   "posted": "2026-12-28",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "2d51d2c1c43fee93",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/abacus-consultant-im-bereich-finanzen-a-at-axept-business-software-ag-4504799577"
-   },
-   "first_seen": "2026-12-29"
-  },
-  {
-   "title": "Sachbearbeiter Rechnungskorrekturen (w/m/d), 80%, Winterthur / hybrid",
-   "company": "Sanitas Krankenversicherung",
-   "location": "Winterthur, Zurich, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-rechnungskorrekturen-w-m-d-80%25-winterthur-hybrid-at-sanitas-krankenversicherung-4505043674",
+   "url": "https://de.linkedin.com/jobs/view/bau-projektleiter-m-w-d-versorgungstechnik-tga-at-goldbeck-4505899868",
    "posted": "2026-12-29",
    "salary": null,
    "via": null,
-   "description": "Sachbearbeiter Rechnungskorrekturen (w/m/d), 80%, Winterthur / hybrid Werde Teil unseres Teams: Bei Sanitas sind wir alle per Du – vom Lernenden bis zur Geschäftsleitung. Diese Du-Kultur möchten wir daher gerne auch in deinem weiteren Bewerbungsprozess pflegen und werden daher per Du mit dir kommunizieren. Wir hoffen, dass du damit einverstanden bist, und freuen uns auf deine Bewerbung. Eintrittsdatum ist nach Vereinbarung. Diese Stelle möchten wir ohne Unterstützung von externen Personaldienstleistern besetzen. Was du bewegst: Mit Leidenschaft und Teamgeist treiben wir bei Sanitas Innovationen voran, die die Zukunft der Krankenversicherung aktiv und nachhaltig gestalten. Damit wir unseren Kundinnen und Kunden heute und morgen in Sachen Gesundheit genau den Rückhalt geben, den sie brauchen. Korrekturen von Leistungsabrechnungen / Zahlstellenabrechnungen Bearbeitung von Zahlungseingängen Bearbeitung von EZAG Rückleitungen Abklärungen mit Leistungserbringern Telefonischer und schriftlicher Mitarbeitersupport der Leistungszentren Weshalb dir das gelingt: Du überzeugst durch eine selbständige, exakte und zuverlässige Arbeitsweise Neben einer abgeschlossenen kaufmännischen Ausbildung verfügst du über Buchhaltungs- sowie Krankenversicherungserfahrung Du kommunizierst mündlich wie schriftlich fliessend auf Deutsch, jede weitere Sprache (Französisch und/oder Italienisch) ist ein Plus Du besitzt ein Zahlenflair und interessierst dich für das Gesundheitswesen und die Krankenversicherung Worauf du zählen kannst: Mit rund 900'000 Kundinnen und Kunden gehört Sanitas zu den grössten Krankenversicherungen der Schweiz. In unserem modernen und flexiblen Arbeitsumfeld entwickelst du deine Fähigkeiten weiter. Zu unseren fortschrittlichen Arbeitsbedingungen zählen unter anderem: Flexibles Jahresarbeitszeitmodell mit mindestens 5 Wochen Ferien Modernen Büros an urbanen Standorten Grosszügige Regelung für das Arbeiten im Home-Office Kostenloses Krankenversicherungspaket im Kollektivvertrag Beiträge an die Pensionskasse deutlich über dem gesetzlichen Minimum Zukunftsweisende Fragestellungen und ein breites Angebot an Aus- und Weiterbildungen Hast du Fragen? Unser HR Team ist für dich da. https://www.sanitas.com/de/index/ueber-sanitas/arbeiten-bei-sanitas/offene-stellen/kontakt.html Show more Show less Seniority level Associate Employment type Part-time Industries Insurance Referrals increase your chances of interviewing at Sanitas Krankenversicherung by 2x See who you know",
+   "description": "",
    "extra": {
-    "seniority": "Associate",
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "97564c12c090fbff",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/bau-projektleiter-m-w-d-versorgungstechnik-tga-at-goldbeck-4505899868"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Senior / Junior Projektleiter verfahrenstechnischer Anlagenbau 80–100 % (m/w)",
+   "company": "yellowshark® AG",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/senior-junior-projektleiter-verfahrenstechnischer-anlagenbau-80%E2%80%93100-%25-m-w-at-yellowshark%C2%AE-ag-4490998602",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "a2b27c6ae7a79f36",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/senior-junior-projektleiter-verfahrenstechnischer-anlagenbau-80%E2%80%93100-%25-m-w-at-yellowshark%C2%AE-ag-4490998602"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Typentestmanager:in",
+   "company": "Stadler",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/typentestmanager-in-at-stadler-4506230598",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "357ba3cd5421520e",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/typentestmanager-in-at-stadler-4506230598"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Mitarbeiter:in Produktionsplanung &- Steuerung",
+   "company": "Stadler",
+   "location": "Bussnang, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-produktionsplanung-steuerung-at-stadler-4506239155",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "45d89d4d50a089c4",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/mitarbeiter-in-produktionsplanung-steuerung-at-stadler-4506239155"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Proposal/Bid Project Manager:in",
+   "company": "Stadler",
+   "location": "Bussnang, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/proposal-bid-project-manager-in-at-stadler-4506222816",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "1fdb99700893f098",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/proposal-bid-project-manager-in-at-stadler-4506222816"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Technische:r Projektleiter:in",
+   "company": "Stadler",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/technische-r-projektleiter-in-at-stadler-4506231578",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "Stadler bietet vielseitige Möglichkeiten für eine internationale Karriere. Bei Stadler bekommst du die Chance, über dich hinaus zu wachsen, Verantwortung zu übernehmen und grossartige Leistungen im Team zu erbringen. Wir sind auf der Suche nach motivierten Talenten, die mit uns die Zukunft der Mobilität gestalten möchten. Bist du bereit, um mit uns grossartige Dinge zu erreichen? DEINE AUFGABENBEREICHE Termingerechte Abwicklung, Planung und Führung anspruchsvoller Modernisierungs-Projekte im internationalen Umfeld Erarbeitung innovativer Lösungen von top Modernisierungsangebote für unsere Kunden Führen der Zulassungs- und Abnahmeaktivitäten, um eine einwandfreie Qualität der Fahrzeuge sowie die fristgerechte Zulassung zu erreichen Gemeinsam mit dem Projektteam setzt Du das Kundenpflichtenheft um und erarbeitest zukunftsorientierte Modernisierungs-Lösungen Du führst ein motiviertes Projektteam, welches aus verschiedenen Fachabteilungen projektabhängig zusammengesetzt ist. Du planst und führst die internen Engineering-Aktivitäten Zusammen mit dem Projektteam erstellst Du qualitativ hochstehende Engineering-Unterlagen und leisten damit einen wesentlichen Beitrag zum Erfolg des Projekts DEINE BERUFLICHEN ERFAHRUNGEN Abgeschlossenes Studium als Maschineningenieur:in, Elektroingenieur:in oder gleichwertige Ausbildung Langjährige Erfahrung in der Führung von anspruchsvollen Projekten im internationalen Umfeld und in der Eisenbahn Industrie oder im Anlagebau Verhandlungssicher in Deutsch und Englisch, weitere Sprachen von Vorteil Reisebereitschaft (20-30%) Deine Benefits Finanzielle Zuschüsse für ZVV- oder SBB –Abo Gesundheitsförderung: Zuschuss zum Fitness-Abo und Obstkörbe Unterstützung von Weiterbildungsmöglichkeiten (finanziell oder mit Teilzeitmöglichkeiten) Claudia Pich HR Business Partner +41 79 868 68 87 Abgeschlossenes Studium als Maschineningenieur:in, Elektroingenieur:in oder gleichwertige Ausbildung Langjährige Erfahrung in der Führung von anspruchsvollen Projekten im internationalen Umfeld und in der Eisenbahn Industrie oder im Anlagebau Verhandlungssicher in Deutsch und Englisch, weitere Sprachen von Vorteil Reisebereitschaft (20-30%) Termingerechte Abwicklung, Planung und Führung anspruchsvoller Modernisierungs-Projekte im internationalen Umfeld Erarbeitung innovativer Lösungen von top Modernisierungsangebote für unsere Kunden Führen der Zulassungs- und Abnahmeaktivitäten, um eine einwandfreie Qualität der Fahrzeuge sowie die fristgerechte Zulassung zu erreichen Gemeinsam mit dem Projektteam setzt Du das Kundenpflichtenheft um und erarbeitest zukunftsorientierte Modernisierungs-Lösungen Du führst ein motiviertes Projektteam, welches aus verschiedenen Fachabteilungen projektabhängig zusammengesetzt ist. Du planst und führst die internen Engineering-Aktivitäten Zusammen mit dem Projektteam erstellst Du qualitativ hochstehende Engineering-Unterlagen und leisten damit einen wesentlichen Beitrag zum Erfolg des Projekts Show more Show less Seniority level Not Applicable Employment type Part-time Industries Railroad Equipment Manufacturing Referrals increase your chances of interviewing at Stadler by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
     "employment_type": "Part-time",
     "applicants": "Be among the first 25 applicants"
    },
-   "id": "9cfc4a9d654ff6bb",
+   "id": "aea1f37616dd74b4",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-rechnungskorrekturen-w-m-d-80%25-winterthur-hybrid-at-sanitas-krankenversicherung-4505043674"
+    "linkedin": "https://ch.linkedin.com/jobs/view/technische-r-projektleiter-in-at-stadler-4506231578"
    },
-   "first_seen": "2026-12-29"
+   "first_seen": "2026-12-30"
   },
   {
-   "title": "Implementation Specialist (m/f/d)",
-   "company": "Crisis24",
-   "location": "Constance, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/implementation-specialist-m-f-d-at-crisis24-4506694877",
-   "posted": "2026-12-29",
-   "salary": null,
-   "via": null,
-   "description": "About Crisis24 Crisis24 is a global, AI-enhanced provider of travel risk management, mass communications, critical event management, crisis-security consulting, personal protection solutions and global medical concierge capabilities, allowing prominent organizations, disruptive brands and influential people to operate with confidence in an uncertain world. Backed by proprietary AI-enabled SaaS technologies, advanced Global Operations Centers, an extensive global footprint, and the largest team of private-sector intelligence analysts in the world, we deliver localized insights and global perspectives alongside medical, security, crisis response, embedded intelligence, and consultancy services as a preferred partner for Fortune 500 corporations. At Crisis24, we don't just offer jobs – we offer missions. We recruit the very best from the military, intelligence agencies, academia, law enforcement, medicine, or any of our areas of specialty. We protect more than places. We protect people, reputations, and lifestyles, with integrity, discipline, discretion, and purpose. Whether you're stepping into civilian life after service, seeking personal or professional growth, or bringing specialized expertise to a higher calling, we match your ambition with real opportunity. Do the most important work of your career, helping safeguard the world's most important organizations and individuals against risk. More information is available at https://www.crisis24.com/careers Who We Are Looking For We are looking for an Implementation Specialist (m/f/d) who supports SaaS implementations and customer upgrades from kickoff through go-live on the new platform, including configuration, data migration, training, and rollout. This customer-focused, process-driven role guides clients through implementation, offers best practices, aligns solutions to customer goals and success criteria, and helps ensure long-term satisfaction and retention. Location : Konstanz, Germany What You Will Work On Support SaaS implementations and customer upgrades, migrations from kickoff through successful deployment, ensuring clear timelines, milestones, deliverables, and customer expectations. Diligently track project activity, customer communication, risks, configuration details, and issue resolution using project management and internal tracking tools. Build strong client relationships by understanding business use cases, success criteria, configuration needs, and desired outcomes. Drive customer success by using client feedback and CSAT survey results to improve the implementation experience and support long-term satisfaction and retention. Coordinate with your leader to resolve issues, manage handoffs, and support long-term client success. Share client feedback with internal teams to improve processes, documentation, product functionality, and the overall implementation experience. Collaborate with team members on customer communications, configuration questions, process needs, and implementation best practices. May be assigned other duties as needed. What You Will Bring 3+ years of experience in implementation, customer success, account management, training, project coordination, or a related client-facing role. Experience managing customers through SaaS implementations, onboarding, migrations, or complex configuration projects. Strong communication skills with the ability to set expectations, explain technical concepts clearly, and advise both technical and non-technical stakeholders. Ability to manage timelines, prioritize competing work, solve problems, and keep projects moving in a fast-paced environment. Working knowledge of Microsoft Office, Teams, Salesforce, Certinia, CRM tools, and/or project tracking systems. Bachelor’s degree in Business, Information Technology, or a related field, or equivalent practical experience. Fluency in German and English required, any further European language advantageous Preferred Qualifications Certifications such as PMP, PMI-ACP, …",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "63bacd01543ec558",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/implementation-specialist-m-f-d-at-crisis24-4506694877"
-   },
-   "first_seen": "2026-12-29"
-  },
-  {
-   "title": "Projektleiter (w/m/d) im technischen Facility Management - Immenstaad am Bodensee / Friedrichshafen",
-   "company": "Apleona Italy",
-   "location": "Immenstaad am Bodensee, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/projektleiter-w-m-d-im-technischen-facility-management-immenstaad-am-bodensee-friedrichshafen-at-apleona-italy-4504793151",
-   "posted": "2026-12-28",
-   "salary": null,
-   "via": null,
-   "description": "Zum nächstmöglichen Zeitpunkt suchen wir am Standort Immenstaad am Bodensee eine Projektleitung (w/m/d) im Facility Management - JobID 27769 . Arbeiten Sie dort, wo Technik auf Luftfahrt trifft! Werden Sie Teil unseres Teams und übernehmen Sie Verantwortung für spannende Projekte im Facility Management bei einem namhaften Kunden der Luft- und Raumfahrtindustrie. Das Machen Sie Bei Uns Vertragskonforme Steuerung der zugewiesenen Projekte Erster Ansprechpartner für den Kunden Umsetzung eines erfolgreichen Nachunternehmermanagements Interdisziplinäre Abstimmung: Koordinieren Sie alle gebäudetechnischen Gewerke und sichern Sie eine reibungslose Zusammenarbeit zwischen den Fachbereichen Ausschreibung und Vergabe: Verantworten Sie die Ausschreibung und Vergabe der Leistungen – präzise, termingerecht und kostenbewusst Kosten- und Budgetkontrolle: Behalten Sie den Überblick über Kosten und Budgets und sorgen Sie dafür, dass alle Projektziele erreicht werden Verantwortung für die Einhaltung des Qualitätsmanagementsystems Das Wünschen Wir Uns Von Ihnen Abgeschlossene technische Berufsausbildung und/oder eine Weiterbildung zum Meister, staatlich geprüften Techniker oder ein abgeschlossenes Studium im Bereich HKLS, Elektrotechnik oder Baugewerbe Mehrjährige Berufserfahrung aus einer vergleichbaren Position Selbstständig, analytisch, strukturiert und ergebnisorientierte und eine schnelle Auffassungsgabe sowie eine dienstleistungsorientierte Einsatzbereitschaft Technisches Grundverständnis und Interesse an der Gebäudetechnik Kenntnisse in HOAI, VOB und den einschlägigen Regelwerken Gute Deutschkenntnisse in Wort und Schrift Darauf Können Sie Sich Freuen Zukunftssicherer Arbeitsplatz Individuelles Gehaltspaket Individuelle Zielvereinbarungsprämie Firmenwagen zur privaten Nutzung 30 Tage Urlaub im Jahr plus Weihnachten und Silvester frei Hauseigener Tarifvertrag Flexible Arbeitszeiten von Montag bis Freitag Strukturierte und umfassende Einarbeitung Vielfältige Weiterbildungs- und Entwicklungsmöglichkeiten Betriebliche Altersvorsorge JobRad-Leasing Interessiert? Werden Sie Teil unseres Teams! Wir leben Vielfalt und Chancengleichheit. Wir freuen uns daher über alle qualifizierten Bewerbungen unabhängig von Geschlecht, ethnischer Herkunft, Religion, sexueller Orientierung, Alter oder etwaigen Beeinträchtigungen. Bewerben Sie sich in nur wenigen Klicks über das Bewerbungsformular! Wir freuen uns auf Ihre Bewerbung! Ansprechpartner Thorsten Rössle +49 173 8900 497 Wir bitten Personalberater und -dienstleister von einer Kontaktaufnahme abzusehen. Die angegebenen Kontaktdaten sind ausschließlich für Bewerbende gedacht. Show more Show less Seniority level Not Applicable Employment type Full-time Industries Facilities Services Referrals increase your chances of interviewing at Apleona Italy by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "56f91e9066c83dee",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/projektleiter-w-m-d-im-technischen-facility-management-immenstaad-am-bodensee-friedrichshafen-at-apleona-italy-4504793151"
-   },
-   "first_seen": "2026-12-29"
-  },
-  {
-   "title": "Manager Relocation, 2nd Source and Obsolescence (m/w/d)",
-   "company": "Rolls-Royce",
-   "location": "Friedrichshafen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/manager-relocation-2nd-source-and-obsolescence-m-w-d-at-rolls-royce-4505486374",
-   "posted": "2026-12-29",
-   "salary": null,
-   "via": null,
-   "description": "Job Description Als Manager Relocation, 2nd Source & Obsolescence (m/w/d) sind Sie verantwortlich für die strategische und operative Planung, Steuerung und Umsetzung von Verlagerungsprojekten, der Qualifizierung von Zweitquellen sowie dem Management von Obsoleszenzrisiken. Sie stellen sicher, dass Lieferketten stabil, kostenoptimiert und zukunftssicher aufgestellt sind und tragen damit maßgeblich zur Wettbewerbsfähigkeit und Versorgungssicherheit des Unternehmens bei. Aufgaben – Das Erwartet Sie Bei Uns Leitung nationaler und internationaler Produktionsverlagerungen von der Planung bis zur Serienfreigabe Erstellung von Projektplänen, Ressourcen- und Risikoabschätzungen sowie Überwachung von Terminen, Kosten und Qualität Koordination aller beteiligten Fachbereiche (Produktion, Entwicklung, Qualität, Logistik, Einkauf) Aufbau und Qualifizierung von Zweitquellen für kritische Komponenten und Lieferanten Durchführung von Machbarkeits- und Wirtschaftlichkeitsanalysen zur Second-Source-Absicherung Früherkennung von Obsoleszenzen sowie Entwicklung und Umsetzung geeigneter Gegenmaßnahmen Steuerung externer Partner und Lieferanten sowie Vertretung der Projekte gegenüber internen Stakeholdern Qualifikationen – Was Wir Uns Wünschen Abgeschlossenes technisches oder betriebswirtschaftliches Studium (z. B.Wirtschaftsingenieurwesen, Maschinenbau, Elektrotechnik, Supply Chain Management o. ä.). Mehrjährige Berufserfahrung im Projektmanagement, Supply Chain Management, Einkauf oder in der Produktionsverlagerung. Erfahrung im Obsoleszenz- und Risikomanagement sowie in der Lieferantenentwicklung. Technisches Verständnis für Produktionsprozesse und Materialien. Starke Kommunikations- und Moderationsfähigkeiten, auch im internationalen Umfeld. Analytische und strukturierte Arbeitsweise mit hoher Eigenverantwortung. Verhandlungssichere Englischkenntnisse in Wort und Schrift, weitere Sprachen von Vorteil. Bereitschaft zu internationalen Reisen Warum Rolls-Royce Power Systems – Das Bieten Wir Ihnen Gesunde und faire Arbeitsbedingungen durch Tarifbindung (Metall- und Elektroindustrie) Betriebseigene Krankenkasse BKK MTU für unsere Mitarbeitenden und Familienangehörigen Umfangreiches betriebliches Gesundheitsmanagement inklusive Firmenfitnessprogramm (EGYM Wellpass) Attraktive betriebliche Altersvorsorge – Mit uns für das Alter sparen! Berufsunfähigkeitsversicherung – Absicherung für alle Fälle! Mobilitätsunterstützung im Alltag – JobTicket und Jobrad Corporate Benefits Programm – Attraktive Mitarbeiterrabatte auf zahlreiche starke Marken Wir sind ein Arbeitgeber, der sich für Chancengleichheit einsetzt. Wir setzen uns für die Entwicklung einer vielfältigen Belegschaft und eines integrativen Arbeitsumfelds ein. Wir glauben, dass Menschen mit unterschiedlichen Hintergründen und Kulturen uns unterschiedliche Perspektiven geben. Und je mehr Perspektiven wir haben, desto erfolgreicher werden wir sein. Durch den Aufbau einer Kultur des Respekts und der Wertschätzung geben wir jedem, der hier arbeitet, die Möglichkeit, sein volles Potenzial auszuschöpfen. Ihr Ansprechpartner Mirnes Jusic careers@ps.rolls-royce.com Hinweis: Bitte bewerben Sie sich ausschließlich online über unser Karriereportal. Bewerbungen auf anderen Kanälen (insb. auch E-Mail) können nicht berücksichtigt werden. Job Category Procurement Posting Date 16 Dec 2026; 00:12 Show more Show less Seniority level Not Applicable Employment type Full-time Industries Industrial Machinery Manufacturing Referrals increase your chances of interviewing at Rolls-Royce by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "7418bd08e01dd1b4",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/manager-relocation-2nd-source-and-obsolescence-m-w-d-at-rolls-royce-4505486374"
-   },
-   "first_seen": "2026-12-29"
-  },
-  {
-   "title": "Senior Consultant (m/w/d) in Project and Program Management",
-   "company": "Rolls-Royce Power Systems",
-   "location": "Friedrichshafen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/senior-consultant-m-w-d-in-project-and-program-management-at-rolls-royce-power-systems-4507012554",
-   "posted": "2026-12-29",
-   "salary": null,
-   "via": null,
-   "description": "Stellenbeschreibung Bei Rolls-Royce sind wir stolz darauf, ein Unternehmen zu sein, das die moderne Welt maßgeblich mitgestaltet hat. Wir haben uns dazu verpflichtet, auch weiterhin eine treibende Kraft für Fortschritt zu sein – indem wir Menschen überall auf der Welt antreiben, schützen und verbinden. Wenn Sie zu Rolls-Royce kommen, haben Sie die Möglichkeit, an erstklassigen Lösungen zu arbeiten – in einer Unternehmenskultur, die davon überzeugt ist, dass Individualität unsere größte Stärke ist und dass unterschiedliche Perspektiven, Erfahrungen und Hintergründe uns dabei helfen, Innovationen voranzutreiben und unsere Hochleistungskultur zu ermöglichen. Aufgaben - Das können Sie von uns erwarten: Erfahrener und souveräner Projektleiter (m/w/d), der die End-to-End-Verantwortung für die erfolgskritische und komplexe Transformationsprojekte übernimmt. Die Rolle vereint starke Führungskompetenz, strategisches Denken und exzellente Umsetzung, um wirkungsstarke Initiativen in einem anspruchsvollen und sich schnell entwickelnden Umfeld erfolgreich voranzutreiben. End-to-End-Projektverantwortung: Leitung ausgewählter unternehmensweiter Transformationsprojekte über alle Phasen hinweg – von der Initiierung bis zum Abschluss. Entwicklung, Strukturierung und kontinuierliche Weiterentwicklung umfassender Projektpläne. Steuerung interdisziplinärer Teams über Funktionen, Hierarchieebenen und Standorte hinweg. Projektsteuerung & Umsetzung: Sicherstellung der Erreichung der Projektziele hinsichtlich Zeit, Budget und Qualität. Etablierung und Anwendung bewährter Projektmanagementstandards und -methoden. Proaktive Identifikation und Steuerung von Risiken sowie Ableitung geeigneter Gegenmaßnahmen. Fähigkeit, die richtige Balance zwischen pragmatischer Umsetzung und Einhaltung formaler Anforderungen zu finden. Leadership & Transformation: Laterale Führung von Projektteams ohne direkte disziplinarische Verantwortung. Agieren als Katalysator und Treiber des Wandels, indem Teams motiviert, Orientierung geschaffen und nachhaltiger Projekterfolg sichergestellt wird. Förderung einer leistungsstarken, lösungsorientierten Projektkultur. Stakeholder-Management: Aktive Steuerung eines komplexen Netzwerks interner und externer Stakeholder. Sicherstellung transparenter, zielgruppenorientierter Kommunikation auf allen Ebenen, einschließlich des Top-Managements. Regelmäßiges Reporting zu Fortschritt, Risiken und Ergebnissen. Qualifikation und Fähigkeiten - Was wir benötigen: Hochschulabschluss in Ingenieurwesen, Betriebswirtschaftslehre oder einem verwandten Fachgebiet. Mindestens mehrjährige Erfahrung in der Leitung komplexer, funktionsübergreifender Projekte, idealerweise im Bereich Transformation. Erfahrung in der Unternehmensberatung. Ausgeprägte Fähigkeit zur lateralen Führung und überzeugenden Kommunikation. Hervorragende analytische Fähigkeiten sowie die Fähigkeit, flexibel zwischen strategischer Perspektive und operativem Detail zu wechseln. Strukturierte und effiziente Arbeitsweise, auch unter Zeitdruck. Exzellente Problemlösungs- und Entscheidungsfähigkeiten. Hohe Qualitätsansprüche kombiniert mit klarer Priorisierungsfähigkeit. Deutschkenntnisse auf Muttersprachenniveau und Englischkenntnisse auf professionellem Business-Niveau. Erfahrung mit etablierten Projektmanagement-Methoden (z. B. PMP, SAFe, PRINCE2 oder vergleichbar). Power Systems ist der Rolls-Royce-Geschäftsbereich, der unter unserer Produkt- und Lösungsmarke mtu erstklassige Energielösungen und umfassenden Support über den gesamten Lebenszyklus bietet. Durch Digitalisierung und Elektrifizierung schaffen wir die Grundlage für die Antriebs- und Energielösungen von morgen. So begegnen wir den Herausforderungen, die aus dem weltweit wachsenden Bedarf an Energie und Mobilität entstehen. Wir liefern und warten umfassende, leistungsstarke und zuverlässige Systeme auf Basis von Gas- und Dieselmotoren sowie elektrifizierten Hybridsystemen. Diese technologisch fortschrittlichen Lösungen kommen …",
-   "extra": {
-    "seniority": "Mid-Senior level",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "39738c8d04ca097a",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/senior-consultant-m-w-d-in-project-and-program-management-at-rolls-royce-power-systems-4507012554"
-   },
-   "first_seen": "2026-12-29"
-  },
-  {
-   "title": "Senior Consultant (m/w/d) in Project and Program Management",
-   "company": "Rolls-Royce",
-   "location": "Friedrichshafen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/senior-consultant-m-w-d-in-project-and-program-management-at-rolls-royce-4505836570",
-   "posted": "2026-12-29",
-   "salary": null,
-   "via": null,
-   "description": "Job Description Bei Rolls-Royce sind wir stolz darauf, ein Unternehmen zu sein, das die moderne Welt maßgeblich mitgestaltet hat. Wir haben uns dazu verpflichtet, auch weiterhin eine treibende Kraft für Fortschritt zu sein – indem wir Menschen überall auf der Welt antreiben, schützen und verbinden. Wenn Sie zu Rolls-Royce kommen, haben Sie die Möglichkeit, an erstklassigen Lösungen zu arbeiten – in einer Unternehmenskultur, die davon überzeugt ist, dass Individualität unsere größte Stärke ist und dass unterschiedliche Perspektiven, Erfahrungen und Hintergründe uns dabei helfen, Innovationen voranzutreiben und unsere Hochleistungskultur zu ermöglichen. Aufgaben - Das Können Sie Von Uns Erwarten Erfahrener und souveräner Projektleiter (m/w/d), der die End-to-End-Verantwortung für die erfolgskritische und komplexe Transformationsprojekte übernimmt. Die Rolle vereint starke Führungskompetenz, strategisches Denken und exzellente Umsetzung, um wirkungsstarke Initiativen in einem anspruchsvollen und sich schnell entwickelnden Umfeld erfolgreich voranzutreiben. End-to-End-Projektverantwortung: Leitung ausgewählter unternehmensweiter Transformationsprojekte über alle Phasen hinweg – von der Initiierung bis zum Abschluss. Entwicklung, Strukturierung und kontinuierliche Weiterentwicklung umfassender Projektpläne. Steuerung interdisziplinärer Teams über Funktionen, Hierarchieebenen und Standorte hinweg. Projektsteuerung & Umsetzung: Sicherstellung der Erreichung der Projektziele hinsichtlich Zeit, Budget und Qualität. Etablierung und Anwendung bewährter Projektmanagementstandards und -methoden. Proaktive Identifikation und Steuerung von Risiken sowie Ableitung geeigneter Gegenmaßnahmen. Fähigkeit, die richtige Balance zwischen pragmatischer Umsetzung und Einhaltung formaler Anforderungen zu finden. Leadership & Transformation: Laterale Führung von Projektteams ohne direkte disziplinarische Verantwortung. Agieren als Katalysator und Treiber des Wandels, indem Teams motiviert, Orientierung geschaffen und nachhaltiger Projekterfolg sichergestellt wird. Förderung einer leistungsstarken, lösungsorientierten Projektkultur. Stakeholder-Management: Aktive Steuerung eines komplexen Netzwerks interner und externer Stakeholder. Sicherstellung transparenter, zielgruppenorientierter Kommunikation auf allen Ebenen, einschließlich des Top-Managements. Regelmäßiges Reporting zu Fortschritt, Risiken und Ergebnissen. Qualifikation Und Fähigkeiten - Was Wir Benötigen Hochschulabschluss in Ingenieurwesen, Betriebswirtschaftslehre oder einem verwandten Fachgebiet. Mindestens mehrjährige Erfahrung in der Leitung komplexer, funktionsübergreifender Projekte, idealerweise im Bereich Transformation. Erfahrung in der Unternehmensberatung. Ausgeprägte Fähigkeit zur lateralen Führung und überzeugenden Kommunikation. Hervorragende analytische Fähigkeiten sowie die Fähigkeit, flexibel zwischen strategischer Perspektive und operativem Detail zu wechseln. Strukturierte und effiziente Arbeitsweise, auch unter Zeitdruck. Exzellente Problemlösungs- und Entscheidungsfähigkeiten. Hohe Qualitätsansprüche kombiniert mit klarer Priorisierungsfähigkeit. Deutschkenntnisse auf Muttersprachenniveau und Englischkenntnisse auf professionellem Business-Niveau. Erfahrung mit etablierten Projektmanagement-Methoden (z. B. PMP, SAFe, PRINCE2 oder vergleichbar). Power Systems ist der Rolls-Royce-Geschäftsbereich, der unter unserer Produkt- und Lösungsmarke mtu erstklassige Energielösungen und umfassenden Support über den gesamten Lebenszyklus bietet. Durch Digitalisierung und Elektrifizierung schaffen wir die Grundlage für die Antriebs- und Energielösungen von morgen. So begegnen wir den Herausforderungen, die aus dem weltweit wachsenden Bedarf an Energie und Mobilität entstehen. Wir liefern und warten umfassende, leistungsstarke und zuverlässige Systeme auf Basis von Gas- und Dieselmotoren sowie elektrifizierten Hybridsystemen. Diese technologisch fortschrittlichen Lösungen kommen unseren …",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "1306891cac371aa1",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/senior-consultant-m-w-d-in-project-and-program-management-at-rolls-royce-4505836570"
-   },
-   "first_seen": "2026-12-29"
-  },
-  {
-   "title": "Subject Matter Expert Product Safety",
-   "company": "Rolls-Royce",
-   "location": "Friedrichshafen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/subject-matter-expert-product-safety-at-rolls-royce-4504403923",
-   "posted": "2026-12-29",
-   "salary": null,
-   "via": null,
-   "description": "Job Description Warum Rolls-Royce? Bei Rolls-Royce sind wir stolz darauf, ein Unternehmen zu sein, das die moderne Welt maßgeblich mitgestaltet hat. Wir haben uns dazu verpflichtet, auch weiterhin eine treibende Kraft für Fortschritt zu sein – indem wir Menschen überall auf der Welt antreiben, schützen und verbinden. Wenn Sie zu Rolls-Royce kommen, haben Sie die Möglichkeit, an erstklassigen Lösungen zu arbeiten – in einer Unternehmenskultur, die davon überzeugt ist, dass Individualität unsere größte Stärke ist und dass unterschiedliche Perspektiven, Erfahrungen und Hintergründe uns dabei helfen, Innovationen voranzutreiben und unsere Hochleistungskultur zu ermöglichen. Ihre Aufgaben Ob zuverlässige Energieversorgung für Krankenhäuser und Flughäfen oder leistungsstarke Lösungen für Rechenzentren und KI-Anwendungen: Unsere mtu Notstromaggregate stehen für höchste Zuverlässigkeit und Sicherheit. Gestalten Sie die Weiterentwicklung unserer Produktsicherheitsprozesse aktiv mit und leisten Sie einen entscheidenden Beitrag zur Sicherheit unserer PowerGen- und Öl&Gas Lösungen. Verantwortung für die Implementierung und kontinuierliche Weiterentwicklung von Prozessen zur Sicherstellung der Produktsicherheit im Projekt-Systemgeschäft der Business Unit Stationary sowie in den internationalen Niederlassungen Entwicklung und Optimierung von Methoden, Tools und Vorlagen zur systematischen Analyse und Bewertung potenzieller Produktschwachstellen Fachliche Begleitung und Unterstützung von Projekten in der Funktion als Project Safety Manager oder Project Safety Assessor Sicherstellung der Einhaltung relevanter Produktsicherheitsanforderungen, Normen und regulatorischer Vorgaben im Projekt- und Systemgeschäft Unterstützung der Business Unit Stationary bei Assurance Audits mit Schwerpunkt Produktsicherheit sowie Förderung einer nachhaltigen Sicherheitskultur Qualifikationsanforderungen Erfolgreich abgeschlossenes Hochschulstudium im Bereich Maschinenbau, Elektrotechnik, Informatik oder einer vergleichbaren MINT- bzw. ingenieurwissenschaftlichen Fachrichtung Mindestes 5 Jahre Berufserfahrung im Bereich Safety Management (Produktsicherheit, CE-Kennzeichnung und Risikobeurteilung) Gute Kenntnisse relevanter Normen, Richtlinien und regulatorischer Anforderungen zur Produktsicherheit, insbesondere der Maschinenverordnung und CE-Konformitätsbewertung Ausgeprägte Erfahrung in der bereichsübergreifenden Zusammenarbeit sowie im professionellen Umgang mit Kunden und unterschiedlichen Stakeholdern Sehr gute Kommunikationsfähigkeiten in Deutsch und Englisch, verbunden mit Teamgeist, einer eigenständigen Arbeitsweise und einem hohen Maß an Verantwortungsbewusstsein Wünschenswerte Anforderungen Kenntnisse der Produkte und Systemlösungen im Bereich Power Generation, insbesondere der mtu Produktpalette Erfahrung mit unternehmensinternen Prozessen, Methoden und Tools von Rolls-Royce Power Systems (RRPS) zur Sicherstellung der Produktsicherheit Praktische Erfahrung in der Durchführung oder Begleitung von Produktsicherheitsbewertungen, CE-Konformitätsverfahren oder entsprechenden Audits Fundierte Erfahrung in der Entwicklung, Implementierung und Optimierung von Prozessen sowie im Projektmanagement Power Systems ist der Rolls-Royce-Geschäftsbereich, der unter unserer Produkt- und Lösungsmarke mtu erstklassige Energielösungen und umfassenden Support über den gesamten Lebenszyklus bietet. Durch Digitalisierung und Elektrifizierung schaffen wir die Grundlage für die Antriebs- und Energielösungen von morgen. So begegnen wir den Herausforderungen, die aus dem weltweit wachsenden Bedarf an Energie und Mobilität entstehen. Wir liefern und warten umfassende, leistungsstarke und zuverlässige Systeme auf Basis von Gas- und Dieselmotoren sowie elektrifizierten Hybridsystemen. Diese technologisch fortschrittlichen Lösungen kommen unseren Kunden weltweit in den Bereichen Schifffahrt und Infrastruktur zugute. Warum Rolls-Royce Power Systems – Das Bieten Wir Ihnen Gesunde und …",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "31f5c2fc56350c92",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/subject-matter-expert-product-safety-at-rolls-royce-4504403923"
-   },
-   "first_seen": "2026-12-29"
-  },
-  {
-   "title": "Qualitätsmanager (m/w/d) Operations militärische Produkte",
-   "company": "Rolls-Royce Power Systems",
-   "location": "Friedrichshafen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/qualit%C3%A4tsmanager-m-w-d-operations-milit%C3%A4rische-produkte-at-rolls-royce-power-systems-4506898903",
-   "posted": "2026-12-29",
-   "salary": null,
-   "via": null,
-   "description": "Stellenbeschreibung Warum Rolls-Royce? Bei Rolls-Royce sind wir stolz darauf, ein Unternehmen zu sein, das die moderne Welt maßgeblich mitgestaltet hat. Wir haben uns dazu verpflichtet, auch weiterhin eine treibende Kraft für Fortschritt zu sein – indem wir Menschen überall auf der Welt antreiben, schützen und verbinden. Wenn Sie zu Rolls-Royce kommen, haben Sie die Möglichkeit, an erstklassigen Lösungen zu arbeiten – in einer Unternehmenskultur, die davon überzeugt ist, dass Individualität unsere größte Stärke ist und dass unterschiedliche Perspektiven, Erfahrungen und Hintergründe uns dabei helfen, Innovationen voranzutreiben und unsere Hochleistungskultur zu ermöglichen. Ihre Aufgaben: Eigenständige Leitung der Problemlösung bei systematischen Qualitätsabweichungen an militärischen Antriebssystemen Sicherstellung einer schnellen und zielgerichteten Eskalationsbearbeitung zur Minimierung von Qualitäts-, Kosten- und Reputationsrisiken Moderation fachübergreifender Taskforces zur nachhaltigen Fehlerabstellung – von der Ursachenidentifikation bis zur Wirksamkeitskontrolle Erstellung und Präsentation von technischen Berichten, Management-Reports sowie 8D-Reports gegenüber internen und externen Stakeholdern Zentraler Ansprechpartner für qualitätsrelevante Fragestellungen bei kritischen Serienereignissen Analyse und Bewertung qualitätsrelevanter Kennzahlen, Ableitung von Handlungsfeldern und Initiierung gezielter Verbesserungsmaßnahmen Enge Zusammenarbeit mit Produktion, Fertigung, Einkauf und Entwicklung zur Sicherstellung einer robusten Produktqualität Qualifikationsanforderungen: Abgeschlossenes Studium in einem technischen oder technisch-wirtschaftlichen Studiengang Berufserfahrung in der Entwicklung, Produktion oder Qualitätsmanagement von Antriebs- oder Motorsystemen Fundierte Kenntnisse im Qualitätsmanagement Erfahrung im Umgang mit komplexen Datenumgebungen und Qualitätstools wünschenswert (BI- Tools; Trending Tool; Pivot) Sehr gute Deutsch und Englischkenntnisse in Wort und Schrift für die Zusammenarbeit in einem internationalen Umfeld Hohe Eigeninitiative, Belastbarkeit und Verantwortungsbewusstsein sowie die Fähigkeit, auch in anspruchsvollen Projektsituationen zielorientiert zu arbeiten Hands-on-Mentalität mit hoher Präsenz in Operations Wünschenswerte Anforderungen: Reisebereitschaft Strategisches Denken gepaart mit operativer Umsetzungskompetenz Power Systems ist der Rolls-Royce-Geschäftsbereich, der unter unserer Produkt- und Lösungsmarke mtu erstklassige Energielösungen und umfassenden Support über den gesamten Lebenszyklus bietet. Durch Digitalisierung und Elektrifizierung schaffen wir die Grundlage für die Antriebs- und Energielösungen von morgen. So begegnen wir den Herausforderungen, die aus dem weltweit wachsenden Bedarf an Energie und Mobilität entstehen. Wir liefern und warten umfassende, leistungsstarke und zuverlässige Systeme auf Basis von Gas- und Dieselmotoren sowie elektrifizierten Hybridsystemen. Diese technologisch fortschrittlichen Lösungen kommen unseren Kunden weltweit in den Bereichen Schifffahrt und Infrastruktur zugute. Warum Rolls-Royce Power Systems – Das bieten wir Ihnen: Gesunde und faire Arbeitsbedingungen durch Tarifbindung (Metall- und Elektroindustrie) Betriebseigene Krankenkasse BKK MTU für unsere Mitarbeitenden und Familienangehörigen Umfangreiches betriebliches Gesundheitsmanagement inklusive Firmenfitnessprogramm (EGYM Wellpass) Attraktive betriebliche Altersvorsorge - Mit uns für das Alter sparen! Berufsunfähigkeitsversicherung - Absicherung für alle Fälle! Mobilitätsunterstützung im Alltag - JobTicket und Jobrad Corporate Benefits Programm - Attraktive Mitarbeiterrabatte auf zahlreiche starke Marken Unsere Vision ist es, sicherzustellen, dass die Exzellenz und der Erfindergeist, die unsere Geschichte geprägt haben, auch unsere Zukunft bestimmen. Unser mehrjähriges Transformationsprogramm hat das Ziel, Rolls-Royce zu einem leistungsstarken, wettbewerbsfähigen, widerstandsfähigen …",
-   "extra": {
-    "seniority": "Mid-Senior level",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "f4a494eceb5899f7",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/qualit%C3%A4tsmanager-m-w-d-operations-milit%C3%A4rische-produkte-at-rolls-royce-power-systems-4506898903"
-   },
-   "first_seen": "2026-12-29"
-  },
-  {
-   "title": "Abacus Consultant im Bereich Lohn/HR (a)",
-   "company": "Axept Business Software AG",
-   "location": "St Gallen, Switzerland",
+   "title": "Technische:r Projektleiter:in ETCS",
+   "company": "Stadler",
+   "location": "Frauenfeld, Thurgau, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/abacus-consultant-im-bereich-lohn-hr-a-at-axept-business-software-ag-4504795908",
-   "posted": "2026-12-28",
+   "url": "https://ch.linkedin.com/jobs/view/technische-r-projektleiter-in-etcs-at-stadler-4506237187",
+   "posted": "2026-12-29",
    "salary": null,
    "via": null,
-   "description": "Abacus ist fast schon so etwas wie das Microsoft der Schweiz. Ihre ERP-Software ist der Goldstandard, wenn es um effiziente betriebswirtschaftliche Prozesse geht. So auch zum Beispiel um Lohnbuchhaltung, HR-Prozesse und vieles mehr. Schon über 60'000 KMU in der Schweiz setzen auf die Software aus St. Gallen – und viele von ihnen auf Axept als Einführungspartner. Das macht deinen Alltag spannend: Du unterstützt Schweizer KMUs bei der Einführung und Anpassung der Abacus-Software speziell im Bereich HR und Lohn. Nach einer sorgfältigen und persönlichen Einführung übernimmst du die Verantwortung für «dein» Projekt oder Kundenmandat. Dabei kannst du auf die kollegiale Unterstützung deiner Kolleginnen und Kollegen zählen. Zusammen mit den Kunden analysierst du deren HR- und Lohnprozesse, nimmst die Bedürfnisse auf und dokumentierst sie. Anschliessend parametrierst und führst du die massgeschneiderte Software-Lösung beim Kunden ein. Das dauert meist mehrere Wochen und du arbeitest oft direkt vor Ort. Das bereichert deinen Alltag zusätzlich. Ausserdem im Aufgabenportfolio: Workshops und Anwenderschulungen für deine Kunden organisieren und durchführen. Das bringst du mit: Du musst noch kein Software-Profi sein, aber ein grosses Interesse an IT und Digitalisierungsthemen ist ebenso wichtig wie die Faszination für HR- und Lohnprozesse. Zusammenhänge begreifst du schnell, du lernst gerne Neues dazu und dich packt der Ehrgeiz, wenn es darum geht, das Business deiner Kunden zu verstehen und ihnen gute Lösungen aufzuzeigen. Was wir uns in deinem Bildungsrucksack vorstellen? Gar nicht so einfach, viele Wege führen zu uns. Erfolgversprechend sind sicher eine kaufmännische Ausbildung ergänzt mit einer betriebswirtschaftlichen Weiterbildung auf Stufe FH/HF oder mit eidg. Fachausweis im Bereich HR. Um unsere Kunden optimal auf Augenhöhe zu begleiten, bringst du einige Jahre Berufserfahrung im Bereich HR und/oder Lohn mit. Wenn du mit Abacus oder anderen ERP-Systemen schon einmal in Berührung gekommen bist, umso besser. Vielleicht im HR-Bereich oder in der Lohnbuchhaltung. Ist aber nicht Bedingung. Deine Kolleginnen und Kollegen freuen sich auf Verstärkung von einer unkomplizierten Person, die gerne lacht, auch über sich selber. Und ja, es wartet richtig viel Büez auf dich. «Gring ache u seckle» sollte dir nicht fremd sein. Es lohnt sich, versprochen. Und das hast du dann davon: Einen anspruchsvollen, aber superspannenden Job, in den wir dich vor Ort gut einarbeiten. Und wenn du sattelfest bist, sehr gute Entwicklungsmöglichkeiten. Es ist uns ein wenig peinlich, uns für den vermutlich besten Teamspirit weit und breit selber zu rühmen. Darum zitieren wir hier einfach ein fünf Sterne-Feedback von Kununu: «Teamspirit wird gross geschrieben». Stimmt! Von null auf hundert in 15… nein, nicht Sekunden, Jahren. Wir sind schnell, aber gesund gewachsen und gut organisiert. Doch etwas ist noch wie in unseren Anfängen: Die Strukturen sind schlank und du findest die richtigen Ansprechpartner leicht. In unserem Bereich gehören wir zu den grösseren Playern und sind bekannt für unsere hohe Qualität. Kein Wunder, werden wir immer wieder als herausragend guter Umsetzungspartner ausgezeichnet. Einen guten Lohn, den du mit deiner Leistung mitbestimmen kannst. Krankentaggeld- und Unfallversicherung? Übernehmen wir. Zusammen mit anderen Benefits macht das schnell einmal ein paar Tausender im Jahr aus. Wir hätten noch viel mehr zu erzählen. Was deinen Job bei uns sonst noch spannend macht zum Beispiel. Wer wir sind und wie wir so ticken. Deshalb zögere nicht und macht dir dein eigenes Bild. Schon Feuer gefangen? Du willst lieber schon heute als morgen loslegen? Dann her mit deinem CV oder dem Link auf dein LinkedIn-Profil. Das Motivationsschreiben kannst du dir sparen, wir sind auch da völlig unkompliziert. Und das (a) im Stellentitel? Es ist unser Statement für Vielfalt. Wir stehen auf durchmischte Teams. Alter, Herkunft, Hautfarbe oder Geschlecht sind uns egal. Bei …",
+   "description": "Stadler bietet vielseitige Möglichkeiten für eine internationale Karriere. Bei Stadler bekommst du die Chance, über dich hinaus zu wachsen, Verantwortung zu übernehmen und grossartige Leistungen im Team zu erbringen. Wir sind auf der Suche nach motivierten Talenten, die mit uns die Zukunft der Mobilität gestalten möchten. Bist du bereit, um mit uns grossartige Dinge zu erreichen? DEINE AUFGABENBEREICHE Termingerechte Abwicklung, Planung und Führung anspruchsvoller ETCS-Projekte im internationalen Umfeld Gemeinsam mit dem Projektteam setzt Du das Kundenpflichtenheft um und erarbei-test zukunftsorientierte Modernisierungs-Lösungen Du führst ein motiviertes Projektteam Du planst und führst die internen Engineering-Aktivitäten Zusammen mit dem Projektteam erstellen sie qualitativ hochstehende Engineering-Unterlagen und leisten damit einen wesentlichen Beitrag zum Erfolg des Projekts Durch das Führen der Zulassungs- und Abnahmeaktivitäten erreichen Sie eine ein-wandfreie Qualität der Fahrzeuge sowie die fristgerechte Zulassung Erarbeitung innovativer Lösungen von top Modernisierungsangebote für unsere Kun-den DEINE BERUFLICHEN ERFAHRUNGEN Abgeschlossenes Studium als Maschineningenieur, Elektroingenieur oder gleichwerti-ge Ausbildung Langjährige Erfahrung in der Führung von anspruchsvollen Projekten im internatio-nalen Umfeld Langjährige Erfahrung in der Eisenbahn Industrie oder im Anlagebau Teamplayer mit hohem Mass an Sozialkompetenz, Verantwortungsbewusstsein und Durchsetzungsvermögen Abgeschlossene betriebswirtschaftliche Weiterbildung wünschenswert Unternehmerisches Denken und Handeln Strukturierte, zielorientierte, dynamische und loyale Persönlichkeit Verhandlungssicher in Deutsch und Englisch, weitere Sprachen von Vorteil Reisebereitschaft (20-30%) Deine Benefits Finanzielle Zuschüsse für ZVV- oder SBB –Abo Gesundheitsförderung: Zuschuss zum Fitness-Abo und Obstkörbe Unterstützung von Weiterbildungsmöglichkeiten (finanziell oder mit Teilzeitmöglichkeiten) Claudia Pich HR Business Partner +41 79 868 68 87 Abgeschlossenes Studium als Maschineningenieur, Elektroingenieur oder gleichwerti-ge Ausbildung Langjährige Erfahrung in der Führung von anspruchsvollen Projekten im internatio-nalen Umfeld Langjährige Erfahrung in der Eisenbahn Industrie oder im Anlagebau Teamplayer mit hohem Mass an Sozialkompetenz, Verantwortungsbewusstsein und Durchsetzungsvermögen Abgeschlossene betriebswirtschaftliche Weiterbildung wünschenswert Unternehmerisches Denken und Handeln Strukturierte, zielorientierte, dynamische und loyale Persönlichkeit Verhandlungssicher in Deutsch und Englisch, weitere Sprachen von Vorteil Reisebereitschaft (20-30%) Termingerechte Abwicklung, Planung und Führung anspruchsvoller ETCS-Projekte im internationalen Umfeld Gemeinsam mit dem Projektteam setzt Du das Kundenpflichtenheft um und erarbei-test zukunftsorientierte Modernisierungs-Lösungen Du führst ein motiviertes Projektteam Du planst und führst die internen Engineering-Aktivitäten Zusammen mit dem Projektteam erstellen sie qualitativ hochstehende Engineering-Unterlagen und leisten damit einen wesentlichen Beitrag zum Erfolg des Projekts Durch das Führen der Zulassungs- und Abnahmeaktivitäten erreichen Sie eine ein-wandfreie Qualität der Fahrzeuge sowie die fristgerechte Zulassung Erarbeitung innovativer Lösungen von top Modernisierungsangebote für unsere Kun-den Show more Show less Seniority level Not Applicable Employment type Part-time Industries Railroad Equipment Manufacturing Referrals increase your chances of interviewing at Stadler by 2x See who you know",
    "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
+    "seniority": "Not Applicable",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
    },
-   "id": "b1aa826ec8f2074b",
+   "id": "ac953443b42bee04",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/abacus-consultant-im-bereich-lohn-hr-a-at-axept-business-software-ag-4504795908"
+    "linkedin": "https://ch.linkedin.com/jobs/view/technische-r-projektleiter-in-etcs-at-stadler-4506237187"
    },
-   "first_seen": "2026-12-29"
+   "first_seen": "2026-12-30"
   },
   {
-   "title": "Business Management System Specialist (m/f/d)",
-   "company": "SFS Group",
-   "location": "Heerbrugg, St Gallen, Switzerland",
+   "title": "Certification Manager",
+   "company": "Stadler",
+   "location": "Bussnang, Thurgau, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/business-management-system-specialist-m-f-d-at-sfs-group-4498417487",
-   "posted": "2026-12-28",
+   "url": "https://ch.linkedin.com/jobs/view/certification-manager-at-stadler-4506240120",
+   "posted": "2026-12-29",
    "salary": null,
    "via": null,
    "description": "",
@@ -366,22 +197,22 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "bd12fffb1b8a896e",
+   "id": "fa49226350d5603b",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/business-management-system-specialist-m-f-d-at-sfs-group-4498417487"
+    "linkedin": "https://ch.linkedin.com/jobs/view/certification-manager-at-stadler-4506240120"
    },
-   "first_seen": "2026-12-29"
+   "first_seen": "2026-12-30"
   },
   {
-   "title": "Senior Application Manager (m/w/d)",
-   "company": "Rocken®",
-   "location": "Herisau, Appenzell Outer-Rhoden, Switzerland",
+   "title": "Operativer Leiter Inbetriebsetzung Reparatur & Refitprojekte",
+   "company": "Stadler",
+   "location": "Frauenfeld, Thurgau, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/senior-application-manager-m-w-d-at-rocken%C2%AE-4505582308",
-   "posted": "2026-12-28",
+   "url": "https://ch.linkedin.com/jobs/view/operativer-leiter-inbetriebsetzung-reparatur-refitprojekte-at-stadler-4506237190",
+   "posted": "2026-12-29",
    "salary": null,
    "via": null,
    "description": "",
@@ -390,22 +221,22 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "4f62d392839cbf58",
+   "id": "7e1f126d530a830c",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/senior-application-manager-m-w-d-at-rocken%C2%AE-4505582308"
+    "linkedin": "https://ch.linkedin.com/jobs/view/operativer-leiter-inbetriebsetzung-reparatur-refitprojekte-at-stadler-4506237190"
    },
-   "first_seen": "2026-12-29"
+   "first_seen": "2026-12-30"
   },
   {
-   "title": "Bauführer:in / Standortleiter:in",
-   "company": "e-selection AG",
-   "location": "St Gallen, Switzerland",
+   "title": "Safety Manager für Fahrzeugmodernisierung",
+   "company": "Stadler",
+   "location": "Frauenfeld, Thurgau, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/bauf%C3%BChrer-in-standortleiter-in-at-e-selection-ag-4506693416",
-   "posted": "2026-12-28",
+   "url": "https://ch.linkedin.com/jobs/view/safety-manager-f%C3%BCr-fahrzeugmodernisierung-at-stadler-4506232453",
+   "posted": "2026-12-29",
    "salary": null,
    "via": null,
    "description": "",
@@ -414,22 +245,22 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "9c9b41f72ff3ce20",
+   "id": "e2a0ee15924a3ed8",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/bauf%C3%BChrer-in-standortleiter-in-at-e-selection-ag-4506693416"
+    "linkedin": "https://ch.linkedin.com/jobs/view/safety-manager-f%C3%BCr-fahrzeugmodernisierung-at-stadler-4506232453"
    },
-   "first_seen": "2026-12-29"
+   "first_seen": "2026-12-30"
   },
   {
-   "title": "Raw Material and Bulk Planner",
-   "company": "La Prairie Switzerland",
-   "location": "Berneck, St Gallen, Switzerland",
+   "title": "Technische/r Sachbearbeiter/in AVOR",
+   "company": "Stadler",
+   "location": "Frauenfeld, Thurgau, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/raw-material-and-bulk-planner-at-la-prairie-switzerland-4499257221",
-   "posted": "2026-12-28",
+   "url": "https://ch.linkedin.com/jobs/view/technische-r-sachbearbeiter-in-avor-at-stadler-4506225721",
+   "posted": "2026-12-29",
    "salary": null,
    "via": null,
    "description": "",
@@ -438,22 +269,166 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "671271bfca28e3aa",
+   "id": "46f3f9d64bc88f13",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/raw-material-and-bulk-planner-at-la-prairie-switzerland-4499257221"
+    "linkedin": "https://ch.linkedin.com/jobs/view/technische-r-sachbearbeiter-in-avor-at-stadler-4506225721"
    },
-   "first_seen": "2026-12-29"
+   "first_seen": "2026-12-30"
   },
   {
-   "title": "Clinical Systems Specialist (m/w/d)",
+   "title": "Technische:r Leiter:in Inbetriebsetzung Modernisierung & Reparatur",
+   "company": "Stadler",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/technische-r-leiter-in-inbetriebsetzung-modernisierung-reparatur-at-stadler-4506226746",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "425af3298e4fc960",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/technische-r-leiter-in-inbetriebsetzung-modernisierung-reparatur-at-stadler-4506226746"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Fachspezialistin / Fachspezialist Digitale Transformation und Prozesse",
+   "company": "Psychiatrie St.Gallen",
+   "location": "Wil, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/fachspezialistin-fachspezialist-digitale-transformation-und-prozesse-at-psychiatrie-st-gallen-4507029739",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "3952eda42f39382a",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/fachspezialistin-fachspezialist-digitale-transformation-und-prozesse-at-psychiatrie-st-gallen-4507029739"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Assistenz Dezentrale Energieversorgung (m/w/d)",
+   "company": "Elektrizitätswerk des Kantons Schaffhausen AG (EKS)",
+   "location": "Schaffhausen, Schaffhausen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/assistenz-dezentrale-energieversorgung-m-w-d-at-elektrizit%C3%A4tswerk-des-kantons-schaffhausen-ag-eks-4489756497",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "Die Stelle ist eine vielseitige kaufmännische Drehscheibenfunktion, in der du die administrativen Abläufe rund um Kunden, Verträge, Abrechnung sowie Betriebs- und Projektprozesse koordinierst. Du arbeitest eng mit verschiedenen Fachbereichen und der Geschäftsleitung zusammen, übernimmst Verantwortung für reibungslose Abläufe und bringst dich aktiv in die Weiterentwicklung und Digitalisierung des Unternehmens ein. Deine Aufgaben: Du verantwortest die kaufmännische Administration und Datenpflege im SAP, einschliesslich Kunden-, Vertrags- und Anlagestammdaten sowie der Vorbereitung und Bearbeitung von Abrechnungen. Du betreust Kundenanliegen, unterstützt das Kunden und Vertragsmanagement und koordinierst administrative Abläufe rund um Kundenanschlüsse, Energierversorgung und Wärmelieferverträge. Du unterstützt die Abteilungsleitung und die betreuten Tochtergesellschaften in organisatorischen und administrativen Belangen, bereitest Sitzungen und Entscheidungsgrundlagen vor und koordinierst die Nachbearbeitung. Du übernimmst administrative Aufgaben in der Betriebs- und Projektunterstützung, koordinierst beispielweise Zählerwechsel und hilfst bei der Erfassung und Aufbereitug von Betriebs- und Energiedaten. Du stellst eine strukturierte Dokumentenablage sicher und wirkst bei der Optmierung und Diagitalisierung administrativer Prozesse mit. Dein Profil: Du verfügst über eine kaufmännische Ausbildung, idealerweise im Bereich Energiewirtschaft. Eine vertriebliche Weiterbildung ist von Vorteil. Du bringst mehrjährige Berufserfahrung in der Administration, Sachbearbeitung oder Assistenz mit. Du bist versiert im Umgang mit MS Office, insbesondere Excel und Word. Kenntnisse im SAP (Business ERP) sind von Vorteil. Eine selbstständige, strukturierte und zuverlässige Arbeitsweise zeichnet dich ebenso aus wie deine Eigeninitiative und Flexibilität. Du verfügst über ausgeprägtes Kommunikationstalent, Menschenkenntnis und Durchsetzungsvermögen und schätzt den direkten Kontakt mit Kunden, Behörden und intenen Ansprechpartnern. Du arbeitest gerne im Team, bist offen für neue Aufgabenbereiche und hast Freude daran, dich kontininuierlich weiterzuentwickeln. Du hast Erfahrungen in der kaufmännischen Projektadministration und idealerweise auch Kenntnisse im Vertragsmanagement. Unser Angebot: Eine verantwortungsvolle und vielseitige Aufgabe in einem kleinen und dynamischen Team. Ein modern eingerichteter Arbeitsplatz. Eine gesunde Balance zwischen Job und Privatleben ist uns wichtig und ein fester Bestandteil unserer Kultur Aufgrund unserer Unternehmensgrösse und -organisation ist die Arbeit sehr abwechslungsreich und auch herausfordernd. Du willst weiterkommen? Wir unterstützen Weiterbildungen grosszügig. Viele weitere Benefits findest du im Stellenportal im Abschnitt «Arbeiten bei EKS lohnt sich». Show more Show less Seniority level Not Applicable Employment type Full-time Industries Utilities Referrals increase your chances of interviewing at Elektrizitätswerk des Kantons Schaffhausen AG (EKS) by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "32 applicants"
+   },
+   "id": "a0d4ecef23528cbb",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/assistenz-dezentrale-energieversorgung-m-w-d-at-elektrizit%C3%A4tswerk-des-kantons-schaffhausen-ag-eks-4489756497"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "International HR-Manager / Deputy CHRO Division Service (m/w/d)",
+   "company": "Stadler",
+   "location": "Frauenfeld, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/international-hr-manager-deputy-chro-division-service-m-w-d-at-stadler-4506221837",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "Stadler bietet vielseitige Möglichkeiten für eine internationale Karriere. Bei Stadler bekommst du die Chance, über dich hinaus zu wachsen, Verantwortung zu übernehmen und grossartige Leistungen im Team zu erbringen. Wir sind auf der Suche nach motivierten Talenten, die mit uns die Zukunft der Mobilität gestalten möchten. Bist du bereit, um mit uns grossartige Dinge zu erreichen? DEINE AUFGABENBEREICHE Internationales HR-Management und Koordination Du unterstützt die verantwortliche Führungskraft bei komplexen, länderspezifischen und -übergreifenden HR-Fragestellungen Du koordinierst Themen wie Performance Management, Nachfolgeplanung und die Besetzung von Schlüsselpositionen. Du entwickelst gemeinsam mit den relevanten Stakeholdern HR-Vorgaben, Standards und Prozesse weiter und koordinierst deren Umsetzung in den verschiedenen Ländern. Strategische HR-Themen und Personalentwicklung Du treibst ausgewählte strategische HR-Projekte voran und leistest damit einen wichtigen Beitrag zur Weiterentwicklung der HR-Arbeit innerhalb der Division. Du unterstützt die CHRO bei übergeordneten Fragestellungen und strategischen Initiativen. Du übernimmst im Rahmen der Stellvertretungsfunktion zusätzliche Verantwortung und vertrittst die CHRO bei Bedarf. Du verantwortest das Trainee-Programm und konzipierst und koordinierst Leadership-Programme und weitere Entwicklungsangebote. DEINE BERUFLICHEN ERFAHRUNGEN Du verfügst über eine höhere Ausbildung im Bereich Human Resources, Betriebswirtschaft oder eine vergleichbare Qualifikation. Du bringst Erfahrung in einer anspruchsvollen HR-Funktion innerhalb eines internationalen Konzerns oder einer vergleichbaren Unternehmensstruktur mit. Von Vorteil bist du mit Matrixorganisationen, länderübergreifender Zusammenarbeit und der Koordination dezentral organisierter HR-Teams vertraut. Du verfügst über Erfahrung in der Entwicklung und Umsetzung von HR-Standards, Performance-Management-Prozessen, Talentmanagement oder strategischen Personalentwicklungsmassnahmen. Du verstehst die Anliegen des Business und bewegst dich sicher im Austausch mit Führungskräften auf unterschiedlichen Hierarchiestufen. Du denkst konzeptionell und strategisch, arbeitest gleichzeitig pragmatisch und setzt Themen eigenständig und strukturiert um. Du kommunizierst stilsicher auf Deutsch und Englisch. Du bist bereit für internationalen Reisen von rund 20 %, üblicherweise verbunden mit etwa einer Übernachtung in den von dir betreuten Länder-Organisationen. Deine Benefits Finanzielle Zuschüsse für ZVV- oder SBB –Abo Gesundheitsförderung: Zuschuss zum Fitness-Abo und Obstkörbe Unterstützung von Weiterbildungsmöglichkeiten (finanziell oder mit Teilzeitmöglichkeiten) Marina Frick CHRO Division Service Du verfügst über eine höhere Ausbildung im Bereich Human Resources, Betriebswirtschaft oder eine vergleichbare Qualifikation. Du bringst Erfahrung in einer anspruchsvollen HR-Funktion innerhalb eines internationalen Konzerns oder einer vergleichbaren Unternehmensstruktur mit. Von Vorteil bist du mit Matrixorganisationen, länderübergreifender Zusammenarbeit und der Koordination dezentral organisierter HR-Teams vertraut. Du verfügst über Erfahrung in der Entwicklung und Umsetzung von HR-Standards, Performance-Management-Prozessen, Talentmanagement oder strategischen Personalentwicklungsmassnahmen. Du verstehst die Anliegen des Business und bewegst dich sicher im Austausch mit Führungskräften auf unterschiedlichen Hierarchiestufen. Du denkst konzeptionell und strategisch, arbeitest gleichzeitig pragmatisch und setzt Themen eigenständig und strukturiert um. Du kommunizierst stilsicher auf Deutsch und Englisch. Du bist bereit für internationalen Reisen von rund 20 %, üblicherweise verbunden mit etwa einer Übernachtung in den von dir betreuten Länder-Organisationen. Internationales HR-Management und Koordination Du unterstützt die verantwortliche Führungskraft bei komplexen, länderspezifischen und -übergreifenden HR-Fragestellungen Du koordinierst …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "562f58f9402bb936",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/international-hr-manager-deputy-chro-division-service-m-w-d-at-stadler-4506221837"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Docent lichamelijke opvoeding",
+   "company": "Docentenmarktplaats.nl",
+   "location": "Horn, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/docent-lichamelijke-opvoeding-at-docentenmarktplaats-nl-4506505060",
+   "posted": "2026-12-30",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "1a9f16455887c9dc",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/docent-lichamelijke-opvoeding-at-docentenmarktplaats-nl-4506505060"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Assistent:in to CIO",
+   "company": "Stadler",
+   "location": "Bussnang, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/assistent-in-to-cio-at-stadler-4506231600",
+   "posted": "2026-12-29",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "74acdc44b2025528",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/assistent-in-to-cio-at-stadler-4506231600"
+   },
+   "first_seen": "2026-12-30"
+  },
+  {
+   "title": "Leiter Produktionsplanung und Arbeitsvorbereitung (m/w/d)",
    "company": "Rocken®",
    "location": "St Gallen, St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/clinical-systems-specialist-m-w-d-at-rocken%C2%AE-4505585182",
-   "posted": "2026-12-28",
+   "url": "https://ch.linkedin.com/jobs/view/leiter-produktionsplanung-und-arbeitsvorbereitung-m-w-d-at-rocken%C2%AE-4506228000",
+   "posted": "2026-12-29",
    "salary": null,
    "via": null,
    "description": "",
@@ -462,134 +437,88 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "d0a7d75d6372a1cd",
+   "id": "51ff3557f4b17df3",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/clinical-systems-specialist-m-w-d-at-rocken%C2%AE-4505585182"
+    "linkedin": "https://ch.linkedin.com/jobs/view/leiter-produktionsplanung-und-arbeitsvorbereitung-m-w-d-at-rocken%C2%AE-4506228000"
    },
-   "first_seen": "2026-12-29"
+   "first_seen": "2026-12-30"
   },
   {
-   "title": "Automatisierungsexperte (m/w/d)",
-   "company": "Rocken®",
-   "location": "St Gallen, St Gallen, Switzerland",
+   "title": "Teilprojektleiter:in Betriebseinführung",
+   "company": "Stadler",
+   "location": "St Margrethen, St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/automatisierungsexperte-m-w-d-at-rocken%C2%AE-4505565936",
-   "posted": "2026-12-28",
+   "url": "https://ch.linkedin.com/jobs/view/teilprojektleiter-in-betriebseinf%C3%BChrung-at-stadler-4506219957",
+   "posted": "2026-12-29",
    "salary": null,
    "via": null,
-   "description": "",
+   "description": "Stadler bietet vielseitige Möglichkeiten für eine internationale Karriere. Bei Stadler bekommst du die Chance, über dich hinaus zu wachsen, Verantwortung zu übernehmen und grossartige Leistungen im Team zu erbringen. Wir sind auf der Suche nach motivierten Talenten, die mit uns die Zukunft der Mobilität gestalten möchten. Bist du bereit, um mit uns grossartige Dinge zu erreichen? DEINE AUFGABENBEREICHE Verantwortung für den Teilbereich Betriebseinführung innerhalb unserer Kundenprojekte Steuerung und Koordination der internen Fachbereiche Dokumentation, Schulung und RAM innerhalb der Matrix-Organisation Zentrale Ansprechperson für Kunden in Bezug auf Anforderungen zur Betriebseinführung Sicherstellung und Verantwortung für die erfolgreiche Validierung vertraglich definierter Fahrzeugwerte (z. B. Zuverlässigkeit, Verfügbarkeit) Definition, Planung und Verwaltung von Ersatzteilkonzepten Mitarbeit beim Aufbau von Aussenstandorten in enger Zusammenarbeit mit der Projektleitung Garantie Aktive Mitwirkung an der Weiterentwicklung des Fachbereichs DEINE BERUFLICHEN ERFAHRUNGEN Abgeschlossenes Hochschulstudium im Bereich Ingenieurwesen (z. B. Maschinenbau, Elektrotechnik), Wirtschaftsingenieurwesen oder vergleichbare Ausbildung Mehrjährige Berufserfahrung im Projektengineering, Erfahrung in der Projektleitung von Vorteil Sehr gutes Systemverständnis in den Bereichen Mechanik, Elektrik und Software Reisebereitschaft (ca. 25 %) Sehr gute Deutsch- und Englischkenntnisse (mind. Niveau C1) in Wort und Schrift; weitere Sprachen von Vorteil Deine Benefits Finanziellen Beitrag für ÖV und verschiedene Freizeitaktivitäten Hausinternes Gym und regelmässige Firmenevents vergünstigte Verpflegungsmöglichkeiten im Personalrestaurant Timo Straub Personalbereichsleiter +41 79 604 04 25 Abgeschlossenes Hochschulstudium im Bereich Ingenieurwesen (z. B. Maschinenbau, Elektrotechnik), Wirtschaftsingenieurwesen oder vergleichbare Ausbildung Mehrjährige Berufserfahrung im Projektengineering, Erfahrung in der Projektleitung von Vorteil Sehr gutes Systemverständnis in den Bereichen Mechanik, Elektrik und Software Reisebereitschaft (ca. 25 %) Sehr gute Deutsch- und Englischkenntnisse (mind. Niveau C1) in Wort und Schrift; weitere Sprachen von Vorteil Verantwortung für den Teilbereich Betriebseinführung innerhalb unserer Kundenprojekte Steuerung und Koordination der internen Fachbereiche Dokumentation, Schulung und RAM innerhalb der Matrix-Organisation Zentrale Ansprechperson für Kunden in Bezug auf Anforderungen zur Betriebseinführung Sicherstellung und Verantwortung für die erfolgreiche Validierung vertraglich definierter Fahrzeugwerte (z. B. Zuverlässigkeit, Verfügbarkeit) Definition, Planung und Verwaltung von Ersatzteilkonzepten Mitarbeit beim Aufbau von Aussenstandorten in enger Zusammenarbeit mit der Projektleitung Garantie Aktive Mitwirkung an der Weiterentwicklung des Fachbereichs Show more Show less Seniority level Not Applicable Employment type Part-time Industries Railroad Equipment Manufacturing Referrals increase your chances of interviewing at Stadler by 2x See who you know",
    "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
+    "seniority": "Not Applicable",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
    },
-   "id": "08506c87af2d4238",
+   "id": "69be4f12c328fb04",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/automatisierungsexperte-m-w-d-at-rocken%C2%AE-4505565936"
+    "linkedin": "https://ch.linkedin.com/jobs/view/teilprojektleiter-in-betriebseinf%C3%BChrung-at-stadler-4506219957"
    },
-   "first_seen": "2026-12-29"
+   "first_seen": "2026-12-30"
   },
   {
-   "title": "Projektleiter/in Lüftung",
-   "company": "Claym Kommunikation GmbH",
-   "location": "Schaffhausen, Switzerland",
+   "title": "ECM Manager (Entity in charge of maintenance)",
+   "company": "Stadler",
+   "location": "Frauenfeld, Thurgau, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/projektleiter-in-l%C3%BCftung-at-claym-kommunikation-gmbh-4506800155",
-   "posted": "2026-12-28",
+   "url": "https://ch.linkedin.com/jobs/view/ecm-manager-entity-in-charge-of-maintenance-at-stadler-4506220848",
+   "posted": "2026-12-29",
    "salary": null,
    "via": null,
-   "description": "",
+   "description": "Stadler bietet vielseitige Möglichkeiten für eine internationale Karriere. Bei Stadler bekommst du die Chance, über dich hinaus zu wachsen, Verantwortung zu übernehmen und grossartige Leistungen im Team zu erbringen. Wir sind auf der Suche nach motivierten Talenten, die mit uns die Zukunft der Mobilität gestalten möchten. Bist du bereit, um mit uns grossartige Dinge zu erreichen? Als ECM Manager betreust du die dir zugeteilten Fahrzeugflotten und unterstützt die sichere, zuverlässige und regelkonforme Instandhaltung. DEINE AUFGABENBEREICHE Betreuung der Fahrzeugflotten und Umsetzung der Instandhaltungspolitik gemäss EU-Verordnung 2019/779 Bewertung von Änderungen und Durchführung von Risikobewertungen Analyse der Instandhaltungsperformance und des Fahrzeugzustands sowie Ableitung von Verbesserungsmassnahmen Durchführung und Begleitung von ECM-Audits an europäischen Standorten Weiterentwicklung der Instandhaltungspolitik und -programme für internationale Fahrzeugflotten Sicherstellung der Anforderungen gemäss Verordnung (EU) 2019/779 sowie Weiterentwicklung des Risiko-, Qualitäts- und Kompetenzmanagements Austausch mit Fachstellen und Bewertung sicherheitsrelevanter Ereignisse Mitwirkung bei ISO- und IRIS-Audits sowie Förderung des internationalen Erfahrungsaustauschs DEINE BERUFLICHEN ERFAHRUNGEN Abgeschlossenes Studium oder Weiterbildung FH im technischen Bereich Berufserfahrung im technischen oder industriellen Umfeld ist von Vorteil Kenntnisse oder praktische Erfahrungen in der Instandhaltung, Instandhaltungsplanung, Instandhaltungsentwicklung oder im Maintenance Engineering sind von Vorteil Kenntnisse im Qualitäts- und Sicherheitsmanagement sowie in der technischen Dokumentation und im Prozessmanagement sind von Vorteil Kenntnisse der Eisenbahnvorschriften Weiterbildung im Qualitäts- und Sicherheitsmanagement oder als Auditor Verhandlungssichere Deutsch- und Englischkenntnisse, weitere Sprachkenntnisse sind von Vorteil Deine Benefits Finanzielle Zuschüsse für ZVV- oder SBB –Abo Gesundheitsförderung: Zuschuss zum Fitness-Abo und Obstkörbe Unterstützung von Weiterbildungsmöglichkeiten (finanziell oder mit Teilzeitmöglichkeiten) Jennifer Ruoss HR Business Partnerin +41 79 609 98 26 Abgeschlossenes Studium oder Weiterbildung FH im technischen Bereich Berufserfahrung im technischen oder industriellen Umfeld ist von Vorteil Kenntnisse oder praktische Erfahrungen in der Instandhaltung, Instandhaltungsplanung, Instandhaltungsentwicklung oder im Maintenance Engineering sind von Vorteil Kenntnisse im Qualitäts- und Sicherheitsmanagement sowie in der technischen Dokumentation und im Prozessmanagement sind von Vorteil Kenntnisse der Eisenbahnvorschriften Weiterbildung im Qualitäts- und Sicherheitsmanagement oder als Auditor Verhandlungssichere Deutsch- und Englischkenntnisse, weitere Sprachkenntnisse sind von Vorteil Betreuung der Fahrzeugflotten und Umsetzung der Instandhaltungspolitik gemäss EU-Verordnung 2019/779 Bewertung von Änderungen und Durchführung von Risikobewertungen Analyse der Instandhaltungsperformance und des Fahrzeugzustands sowie Ableitung von Verbesserungsmassnahmen Durchführung und Begleitung von ECM-Audits an europäischen Standorten Weiterentwicklung der Instandhaltungspolitik und -programme für internationale Fahrzeugflotten Sicherstellung der Anforderungen gemäss Verordnung (EU) 2019/779 sowie Weiterentwicklung des Risiko-, Qualitäts- und Kompetenzmanagements Austausch mit Fachstellen und Bewertung sicherheitsrelevanter Ereignisse Mitwirkung bei ISO- und IRIS-Audits sowie Förderung des internationalen Erfahrungsaustauschs Show more Show less Seniority level Not Applicable Employment type Part-time Industries Railroad Equipment Manufacturing Referrals increase your chances of interviewing at Stadler by 2x See who you know",
    "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
+    "seniority": "Not Applicable",
+    "employment_type": "Part-time",
+    "applicants": "Be among the first 25 applicants"
    },
-   "id": "96b0e5dea6359968",
+   "id": "840f5e57030150ee",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-in-l%C3%BCftung-at-claym-kommunikation-gmbh-4506800155"
+    "linkedin": "https://ch.linkedin.com/jobs/view/ecm-manager-entity-in-charge-of-maintenance-at-stadler-4506220848"
    },
-   "first_seen": "2026-12-29"
+   "first_seen": "2026-12-30"
   },
   {
-   "title": "Abacus Berater Fokus wertschöpfende Prozesse (a)",
-   "company": "Axept Business Software AG",
-   "location": "Schaffhausen, Switzerland",
+   "title": "Enseignant·e de français langue étrangère (FLE) - Préparation au DFP Affaires B2 à Wil (SG)",
+   "company": "Jobup",
+   "location": "9500 Wil",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/abacus-berater-fokus-wertsch%C3%B6pfende-prozesse-a-at-axept-business-software-ag-4505001834",
+   "url": "https://www.jobup.ch/en/jobs/detail/1295ea0d-a6a0-429a-9f42-661b84297498/",
    "posted": "2026-12-28",
    "salary": null,
    "via": null,
-   "description": "",
+   "description": "*\nExcellente connaissance du DFP Affaires B2, de son format et de ses critères d-<em>évaluation</em>.\n *\nExpérience dans la préparation aux examens de français, idéalement auprès d-adolescents.\n *\nApproche pédagogique structurée, motivante et adaptée aux besoins individuels.",
    "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
+    "canton": "SG",
+    "query": "Evaluation",
+    "workload": "100-100 %",
+    "permanent": true,
+    "jobroom_id": "f7e6a1c1-fd49-43cd-a9ef-12b770d0d6f2"
    },
-   "id": "29ca7cae932be43b",
+   "id": "c24c18ee39c883f3",
    "sources": [
-    "linkedin"
+    "jobroom"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/abacus-berater-fokus-wertsch%C3%B6pfende-prozesse-a-at-axept-business-software-ag-4505001834"
+    "jobroom": "https://www.jobup.ch/en/jobs/detail/1295ea0d-a6a0-429a-9f42-661b84297498/"
    },
-   "first_seen": "2026-12-29"
-  },
-  {
-   "title": "Civil Site Manager (LBO)",
-   "company": "Linxon",
-   "location": "Singen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/civil-site-manager-lbo-at-linxon-4505022810",
-   "posted": "2026-12-28",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "bbeb1399db38770b",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/civil-site-manager-lbo-at-linxon-4505022810"
-   },
-   "first_seen": "2026-12-29"
-  },
-  {
-   "title": "Fachberater für Bodenbeläge (m/w/d)",
-   "company": "Bembé Parkett GmbH & Co. KG",
-   "location": "Singen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/fachberater-f%C3%BCr-bodenbel%C3%A4ge-m-w-d-at-bemb%C3%A9-parkett-gmbh-co-kg-4506811038",
-   "posted": "2026-12-28",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "e485b041a8c71742",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/fachberater-f%C3%BCr-bodenbel%C3%A4ge-m-w-d-at-bemb%C3%A9-parkett-gmbh-co-kg-4506811038"
-   },
-   "first_seen": "2026-12-29"
+   "first_seen": "2026-12-30"
   }
  ]
 }
