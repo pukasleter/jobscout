@@ -1,0 +1,330 @@
+{
+ "generated_at": "2026-12-31T08:04:12+00:00",
+ "stats": {
+  "raw_per_source": {
+   "arbeitsagentur": 216,
+   "google_jobs": "deaktiviert",
+   "linkedin": 129,
+   "jobroom": 22
+  },
+  "excluded": 242,
+  "unique": 107,
+  "new": 13,
+  "carried_over": 0
+ },
+ "errors": {},
+ "jobs": [
+  {
+   "title": "Lehrperson für Deutsch (m/w/d)",
+   "company": "Kanton St.Gallen",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/lehrperson-f%C3%BCr-deutsch-m-w-d-at-kanton-st-gallen-4499028193",
+   "posted": "2026-12-30",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "8b7fefd7540afece",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/lehrperson-f%C3%BCr-deutsch-m-w-d-at-kanton-st-gallen-4499028193"
+   },
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Lehrperson für Englisch (m/w/d)",
+   "company": "Kanton St.Gallen",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/lehrperson-f%C3%BCr-englisch-m-w-d-at-kanton-st-gallen-4499022398",
+   "posted": "2026-12-30",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "bbd4b61b14181077",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/lehrperson-f%C3%BCr-englisch-m-w-d-at-kanton-st-gallen-4499022398"
+   },
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Koordinator/-in Spritzgiessen & Prozessoptimierung (m/f/d)",
+   "company": "SFS Group",
+   "location": "Altstätten, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/koordinator-in-spritzgiessen-prozessoptimierung-m-f-d-at-sfs-group-4499343358",
+   "posted": "2026-12-30",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "11ee8829d4d8d2a0",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/koordinator-in-spritzgiessen-prozessoptimierung-m-f-d-at-sfs-group-4499343358"
+   },
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Lehrperson für Physik (Sek II)",
+   "company": "Kanton St.Gallen",
+   "location": "Wattwil, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/lehrperson-f%C3%BCr-physik-sek-ii-at-kanton-st-gallen-4499023361",
+   "posted": "2026-12-30",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "1d95efd1a9eb9369",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/lehrperson-f%C3%BCr-physik-sek-ii-at-kanton-st-gallen-4499023361"
+   },
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Klassenlehrperson",
+   "company": "Primarschule Wilchingen und Trasadingen",
+   "location": "Wilchingen, Schaffhausen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/klassenlehrperson-4507371897",
+   "posted": "2026-12-30",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "2605e947226505fd",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/klassenlehrperson-4507371897"
+   },
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Verwaltungssekretär/-in 80 - 100%",
+   "company": "Bildungsdirektion Kanton Zürich",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/verwaltungssekret%C3%A4r-in-80-100%25-at-bildungsdirektion-kanton-z%C3%BCrich-4506572798",
+   "posted": "2026-12-31",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "344d086c91967817",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/verwaltungssekret%C3%A4r-in-80-100%25-at-bildungsdirektion-kanton-z%C3%BCrich-4506572798"
+   },
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Bauführer Rückbau und Erdbau, 100%",
+   "company": "Toggenburger Unternehmungen",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/bauf%C3%BChrer-r%C3%BCckbau-und-erdbau-100%25-at-toggenburger-unternehmungen-4507571723",
+   "posted": "2026-12-31",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "af3fc86666c4843d",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/bauf%C3%BChrer-r%C3%BCckbau-und-erdbau-100%25-at-toggenburger-unternehmungen-4507571723"
+   },
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Mitarbeiter Materialvorbereitung Langenargen (m/w/d)",
+   "company": "Vetter Pharma",
+   "location": "Langenargen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/mitarbeiter-materialvorbereitung-langenargen-m-w-d-at-vetter-pharma-4483221586",
+   "posted": "2026-12-30",
+   "salary": null,
+   "via": null,
+   "description": "Menschen auf der ganzen Welt verlassen sich auf Vetter. Wir Verlassen Uns Auf Sie Sie sind verantwortlich für die Vorbereitung, Reinigung und Sterilisation des Equipments für die Produktion Sie beladen, bedienen und entladen die Gerätewaschmaschinen, Trockenschränke und Autoklaven Sie führen Reinigungs- und Desinfektionsarbeiten sowie des mikrobiologischen Monitorings durch Sie dokumentieren die durchgeführten Tätigkeiten gemäß der GMP-Vorgaben So Machen Sie Unser Team Komplett Mit Ihrer abgeschlossenen Berufsausbildung Durch Ihre zuverlässige und sorgfältige Arbeitsweise zur Einhaltung der GMP-Vorgaben und Erfüllung der hohen Qualitätsstandards Sie bringen hohe Motivation sowie Teamfähigkeit mit Durch Ihre Bereitschaft zur Schichtarbeit Mit Ihren guten Deutschkenntnissen (mind. B2-Level), damit Sie Ihre Arbeit optimal dokumentieren und sich mit allen im Team bestens verständigen können Schichtzeiten: Frühschicht 6:00-14:00 Uhr, Spätschicht 14:00-22:00 Uhr, Nachtschicht 22:00-06:00 Uhr Das Spricht Für Vetter Job mit Zukunft: Arbeiten Sie in der zukunftssicheren Pharma-Branche. Als stabiler und global erfolgreicher Arbeitgeber bieten wir spannende Perspektiven – und individuelle Weiterbildungsmöglichkeiten. Gut ankommen: Uns ist ein langfristiges, vertrauensvolles Arbeitsverhältnis besonders wichtig. Deshalb begleiten wir Ihren Quereinstieg in die Pharmazeutische Produktion vom ersten Tag an, damit Sie gut an- und weiterkommen. Attraktive Vergütung: Profitieren Sie von einem überdurchschnittlichen Gehalt, das regelmäßig angepasst und um Zuschläge für Schicht- und Mehrarbeit sowie Urlaubsgeld erweitert wird. Freuen Sie sich neben maßgeschneiderten Benefits auch auf einen Unternehmenserfolgsbonus beim Erreichen unserer Unternehmensziele. Schichten, aber mit Planbarkeit: Bei uns gibt es unterschiedliche Schichtmodelle mit Früh- Spät- und/oder Nachtschicht. Zur bestmöglichen Planbarkeit erhalten Sie Ihren Schichtplan immer frühzeitig – in der Regel sogar ein Jahr im Voraus. Familienfreundlichkeit: Wir sorgen für eine gute Vereinbarkeit von Beruf und Familie – inklusive Angeboten für die Ferienbetreuung Ihrer Kinder. Nachhaltiges Pendeln: Wir fördern Ihren Arbeitsweg mit dem ÖPNV und übernehmen das Deutschlandticket sogar komplett. Außerdem bieten wir JobRad, überdachte Fahrradstellplätze sowie Ladesäulen für Ihr E-Auto. Vetter-Vorsorge und Betriebliches Gesundheitsmanagement: Die ideale Kombination aus Alters- und Gesundheitsvorsorge wartet schon auf Sie, z. B. in Form von betrieblicher Krankenzusatzversicherung sowie Fitness- und Sportangeboten (EGYM WELLPASS). Show more Show less Seniority level Not Applicable Employment type Full-time Industries Pharmaceutical Manufacturing Referrals increase your chances of interviewing at Vetter Pharma by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "d895b7870186fa72",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/mitarbeiter-materialvorbereitung-langenargen-m-w-d-at-vetter-pharma-4483221586"
+   },
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "(Associate) Product Manager (f/m/d) Lifecycle & Optimization",
+   "company": "NDI Europe GmbH",
+   "location": "Radolfzell, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/associate-product-manager-f-m-d-lifecycle-optimization-at-ndi-europe-gmbh-4505720036",
+   "posted": "2026-12-31",
+   "salary": null,
+   "via": null,
+   "description": "Innovation in therapy and diagnosis - that is what we are committed to. For more than 20 years, leading medical technology companies worldwide have trusted NDI as the market leader in 3D tracking technology. Leveraging our high-tech expertise, we develop advanced digital solutions for modern medical applications. With offices in Germany, Canada, the United States, and Hong Kong, we operate in a truly international environment defined by short decision-making paths, open communication, and a strong team culture. Diversity, trust, and passion shape the way we work — we know each other by name, support one another, and celebrate our successes together. Aufgaben We are seeking a Product Manager to join the Lifecycle & Optimization Product Management team to contribute to the lifecycle management of our optical and electromagnetic tracking portfolio. As part of the Global Product Management team, you will serve as a product expert, support customer-facing teams, and collaborate across functions to drive product quality, performance, and lifecycle improvements: Serve as the product expert for the full portfolio, supporting Customer Experience, Product Integration and Sales with product knowledge and guidance. Gather and analyze customer feedback to identify product improvements and inform roadmap recommendations. Conduct product health checks across the optical and electromagnetic portfolios, working with Operations, R&D and Quality to address issues and implement corrective and preventive actions. Partner with global R&D teams to prioritize and improve hardware, software, firmware and disposable products throughout their lifecycle. Manage product end-of-life planning, including phase-out strategies, customer communication and migration options. Profil Bachelor's degree in Mathematics, Science, Engineering, or Business; advanced degree preferred. At least two years of experience in product management, with a proven track record of managing complex hardware product portfolios. Experience in product lifecycle management and optimization strategies. Knowledge and understanding of medical technology products/ industry an advantage Wir bieten Important note Please be advised that a valid work permit for Germany is required for non-EU citizens. Unfortunately, applications without a valid work permit and sufficient German language skills may not be considered. LNKD1_DE Show more Show less Seniority level Not Applicable Employment type Full-time Industries Medical Equipment Manufacturing Referrals increase your chances of interviewing at NDI Europe GmbH by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "ec2af5b275624290",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/associate-product-manager-f-m-d-lifecycle-optimization-at-ndi-europe-gmbh-4505720036"
+   },
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Design Verification Specialist (w/m/d)",
+   "company": "NDI Europe GmbH",
+   "location": "Radolfzell, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/design-verification-specialist-w-m-d-at-ndi-europe-gmbh-4507566767",
+   "posted": "2026-12-31",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "f4bfe40fa8577d07",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/design-verification-specialist-w-m-d-at-ndi-europe-gmbh-4507566767"
+   },
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Senior HR Business Partner(in), 80 - 100 %",
+   "company": "Thurgauer Kantonalbank",
+   "location": "Weinfelden, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/senior-hr-business-partner-in-80-100-%25-at-thurgauer-kantonalbank-4506518745",
+   "posted": "2026-12-30",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "4eb24ddd5b6965e2",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/senior-hr-business-partner-in-80-100-%25-at-thurgauer-kantonalbank-4506518745"
+   },
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Serviceleiter (m/w/d)",
+   "company": "Burgerheart Franchise GmbH",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/serviceleiter-m-w-d-at-burgerheart-franchise-gmbh-4507392629",
+   "posted": "2026-12-30",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "67705401de43e670",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/serviceleiter-m-w-d-at-burgerheart-franchise-gmbh-4507392629"
+   },
+   "first_seen": "2026-12-31"
+  },
+  {
+   "title": "Serviceleitung (m/w/d)",
+   "company": "Burgerheart Franchise GmbH",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/serviceleitung-m-w-d-at-burgerheart-franchise-gmbh-4507386971",
+   "posted": "2026-12-30",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "bf3eec4ba8f55156",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/serviceleitung-m-w-d-at-burgerheart-franchise-gmbh-4507386971"
+   },
+   "first_seen": "2026-12-31"
+  }
+ ]
+}
