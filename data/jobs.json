@@ -1,266 +1,74 @@
 {
- "generated_at": "2026-12-31T08:04:12+00:00",
+ "generated_at": "2027-01-01T08:33:16+00:00",
  "stats": {
   "raw_per_source": {
-   "arbeitsagentur": 216,
+   "arbeitsagentur": 215,
    "google_jobs": "deaktiviert",
-   "linkedin": 129,
-   "jobroom": 22
+   "linkedin": 130,
+   "jobroom": 21
   },
-  "excluded": 242,
-  "unique": 107,
-  "new": 13,
+  "excluded": 249,
+  "unique": 99,
+  "new": 12,
   "carried_over": 0
  },
  "errors": {},
  "jobs": [
   {
-   "title": "Lehrperson für Deutsch (m/w/d)",
-   "company": "Kanton St.Gallen",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/lehrperson-f%C3%BCr-deutsch-m-w-d-at-kanton-st-gallen-4499028193",
-   "posted": "2026-12-30",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "8b7fefd7540afece",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/lehrperson-f%C3%BCr-deutsch-m-w-d-at-kanton-st-gallen-4499028193"
-   },
-   "first_seen": "2026-12-31"
-  },
-  {
-   "title": "Lehrperson für Englisch (m/w/d)",
-   "company": "Kanton St.Gallen",
-   "location": "St Gallen, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/lehrperson-f%C3%BCr-englisch-m-w-d-at-kanton-st-gallen-4499022398",
-   "posted": "2026-12-30",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "bbd4b61b14181077",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/lehrperson-f%C3%BCr-englisch-m-w-d-at-kanton-st-gallen-4499022398"
-   },
-   "first_seen": "2026-12-31"
-  },
-  {
-   "title": "Koordinator/-in Spritzgiessen & Prozessoptimierung (m/f/d)",
+   "title": "HR Vocational Training Manager (m/f/d)",
    "company": "SFS Group",
+   "location": "Heerbrugg, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/hr-vocational-training-manager-m-f-d-at-sfs-group-4499373755",
+   "posted": "2026-12-31",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "afe27fff6b8eac8e",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/hr-vocational-training-manager-m-f-d-at-sfs-group-4499373755"
+   },
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Events Specialist",
+   "company": "icotec",
    "location": "Altstätten, St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/koordinator-in-spritzgiessen-prozessoptimierung-m-f-d-at-sfs-group-4499343358",
-   "posted": "2026-12-30",
+   "url": "https://ch.linkedin.com/jobs/view/events-specialist-at-icotec-4495760120",
+   "posted": "2027-01-01",
    "salary": null,
    "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "11ee8829d4d8d2a0",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/koordinator-in-spritzgiessen-prozessoptimierung-m-f-d-at-sfs-group-4499343358"
-   },
-   "first_seen": "2026-12-31"
-  },
-  {
-   "title": "Lehrperson für Physik (Sek II)",
-   "company": "Kanton St.Gallen",
-   "location": "Wattwil, St Gallen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/lehrperson-f%C3%BCr-physik-sek-ii-at-kanton-st-gallen-4499023361",
-   "posted": "2026-12-30",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "1d95efd1a9eb9369",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/lehrperson-f%C3%BCr-physik-sek-ii-at-kanton-st-gallen-4499023361"
-   },
-   "first_seen": "2026-12-31"
-  },
-  {
-   "title": "Klassenlehrperson",
-   "company": "Primarschule Wilchingen und Trasadingen",
-   "location": "Wilchingen, Schaffhausen, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/klassenlehrperson-4507371897",
-   "posted": "2026-12-30",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "2605e947226505fd",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/klassenlehrperson-4507371897"
-   },
-   "first_seen": "2026-12-31"
-  },
-  {
-   "title": "Verwaltungssekretär/-in 80 - 100%",
-   "company": "Bildungsdirektion Kanton Zürich",
-   "location": "Winterthur, Zurich, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/verwaltungssekret%C3%A4r-in-80-100%25-at-bildungsdirektion-kanton-z%C3%BCrich-4506572798",
-   "posted": "2026-12-31",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "344d086c91967817",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/verwaltungssekret%C3%A4r-in-80-100%25-at-bildungsdirektion-kanton-z%C3%BCrich-4506572798"
-   },
-   "first_seen": "2026-12-31"
-  },
-  {
-   "title": "Bauführer Rückbau und Erdbau, 100%",
-   "company": "Toggenburger Unternehmungen",
-   "location": "Winterthur, Zurich, Switzerland",
-   "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/bauf%C3%BChrer-r%C3%BCckbau-und-erdbau-100%25-at-toggenburger-unternehmungen-4507571723",
-   "posted": "2026-12-31",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "af3fc86666c4843d",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/bauf%C3%BChrer-r%C3%BCckbau-und-erdbau-100%25-at-toggenburger-unternehmungen-4507571723"
-   },
-   "first_seen": "2026-12-31"
-  },
-  {
-   "title": "Mitarbeiter Materialvorbereitung Langenargen (m/w/d)",
-   "company": "Vetter Pharma",
-   "location": "Langenargen, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/mitarbeiter-materialvorbereitung-langenargen-m-w-d-at-vetter-pharma-4483221586",
-   "posted": "2026-12-30",
-   "salary": null,
-   "via": null,
-   "description": "Menschen auf der ganzen Welt verlassen sich auf Vetter. Wir Verlassen Uns Auf Sie Sie sind verantwortlich für die Vorbereitung, Reinigung und Sterilisation des Equipments für die Produktion Sie beladen, bedienen und entladen die Gerätewaschmaschinen, Trockenschränke und Autoklaven Sie führen Reinigungs- und Desinfektionsarbeiten sowie des mikrobiologischen Monitorings durch Sie dokumentieren die durchgeführten Tätigkeiten gemäß der GMP-Vorgaben So Machen Sie Unser Team Komplett Mit Ihrer abgeschlossenen Berufsausbildung Durch Ihre zuverlässige und sorgfältige Arbeitsweise zur Einhaltung der GMP-Vorgaben und Erfüllung der hohen Qualitätsstandards Sie bringen hohe Motivation sowie Teamfähigkeit mit Durch Ihre Bereitschaft zur Schichtarbeit Mit Ihren guten Deutschkenntnissen (mind. B2-Level), damit Sie Ihre Arbeit optimal dokumentieren und sich mit allen im Team bestens verständigen können Schichtzeiten: Frühschicht 6:00-14:00 Uhr, Spätschicht 14:00-22:00 Uhr, Nachtschicht 22:00-06:00 Uhr Das Spricht Für Vetter Job mit Zukunft: Arbeiten Sie in der zukunftssicheren Pharma-Branche. Als stabiler und global erfolgreicher Arbeitgeber bieten wir spannende Perspektiven – und individuelle Weiterbildungsmöglichkeiten. Gut ankommen: Uns ist ein langfristiges, vertrauensvolles Arbeitsverhältnis besonders wichtig. Deshalb begleiten wir Ihren Quereinstieg in die Pharmazeutische Produktion vom ersten Tag an, damit Sie gut an- und weiterkommen. Attraktive Vergütung: Profitieren Sie von einem überdurchschnittlichen Gehalt, das regelmäßig angepasst und um Zuschläge für Schicht- und Mehrarbeit sowie Urlaubsgeld erweitert wird. Freuen Sie sich neben maßgeschneiderten Benefits auch auf einen Unternehmenserfolgsbonus beim Erreichen unserer Unternehmensziele. Schichten, aber mit Planbarkeit: Bei uns gibt es unterschiedliche Schichtmodelle mit Früh- Spät- und/oder Nachtschicht. Zur bestmöglichen Planbarkeit erhalten Sie Ihren Schichtplan immer frühzeitig – in der Regel sogar ein Jahr im Voraus. Familienfreundlichkeit: Wir sorgen für eine gute Vereinbarkeit von Beruf und Familie – inklusive Angeboten für die Ferienbetreuung Ihrer Kinder. Nachhaltiges Pendeln: Wir fördern Ihren Arbeitsweg mit dem ÖPNV und übernehmen das Deutschlandticket sogar komplett. Außerdem bieten wir JobRad, überdachte Fahrradstellplätze sowie Ladesäulen für Ihr E-Auto. Vetter-Vorsorge und Betriebliches Gesundheitsmanagement: Die ideale Kombination aus Alters- und Gesundheitsvorsorge wartet schon auf Sie, z. B. in Form von betrieblicher Krankenzusatzversicherung sowie Fitness- und Sportangeboten (EGYM WELLPASS). Show more Show less Seniority level Not Applicable Employment type Full-time Industries Pharmaceutical Manufacturing Referrals increase your chances of interviewing at Vetter Pharma by 2x See who you know",
+   "description": "About icotec icotec is a fast-growing global company headquartered in Altstätten, Switzerland and Boston, Massachusetts that is reshaping today’s spine care and defining what the future of spinal implants will make possible. Using our proprietary BlackArmor® process technology, icotec pioneers radiolucent, nonmetallic spinal implant systems made of Carbon/PEEK. Designed and engineered specifically for patients with spinal tumors and complex spinal conditions, our implants empower visualization throughout the patient care pathway and improve biomechanics. This enables clearer imaging, more precise radiation therapy, and better-informed clinical decision making. At icotec, you will help shape how spinal tumors and complex diseases are treated, supporting the treatment of today’s surgical spine patients. We value multidisciplinary collaboration with leading spine surgeons, radiation oncologists, and entire clinical care teams at renowned global institutions. In this role, you will contribute to a fast-evolving business at the intersection of materials science and process technology. We are a Swiss, family-owned company with global reach, defined by enthusiasm, responsible ownership, accountability, collaboration, and purpose-driven work. As we continue to grow and expand globally, you will have the opportunity to take responsibility, shape your own career path, and be part of a category-leading company. We take great pride in investing in our people with competitive benefits, including 100% company-paid health, dental, and vision coverage for individual U.S. icotec employees. If you are looking to do meaningful work, move fast, and be part of a team redefining the future of spine care, welcome to your possible future home. Join our passionate and innovative team as an Event Specialist. The Opportunity The successful Events Specialist will: Be highly organized, proactive, and support the planning, coordination, and execution of educational programs, scientific events, and commercial meetings across international markets. Collaborate with cross-functional teams, including Legal & Compliance, R&D, Marketing, Sales, and Executive Leadership to deliver exceptional event experiences for healthcare professionals while ensuring seamless collaboration across internal teams and external partners. Thrive in a fast-paced environment, demonstrate strong project management capabilities, and is passionate about operational excellence. Key Responsibilities Event Planning & Execution Coordinate logistics for healthcare professionals participating in all icotec and Spine Therapy Society (STS) events. Support the planning, execution, and follow-up of educational programs, selected marketing events, and larger sales partner meetings. Provide comprehensive operational and administrative support throughout the event lifecycle, including pre-event planning, on-site execution, and post-event activities. Manage participant registration, communications, and on-site event operations to ensure a positive attendee experience. Oversee event closeout activities, reporting requirements, and compliance documentation, including CMS and country-specific disclosure requirements. Provide on-site support at meetings and events across Europe, including occasional weekend travel (up to 20%). Stakeholder & Vendor Management Build and maintain strong relationships with healthcare professionals, event participants, and key stakeholders. Collaborate effectively with cross-functional teams, including Legal & Compliance, R&D, Marketing, Sales, and Executive Leadership. Manage relationships with event agencies, venues, suppliers, and other service providers to ensure high-quality execution and cost efficiency. Systems, Compliance & Administration Serve as the primary administrator for the Cvent event management platform throughout the event lifecycle. Manage event-related contracts, invoices, expense tracking, and budget administration. Coordinate and track internal …",
    "extra": {
     "seniority": "Not Applicable",
     "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
+    "applicants": "107 applicants"
    },
-   "id": "d895b7870186fa72",
+   "id": "1c0f6b52b4059d81",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/mitarbeiter-materialvorbereitung-langenargen-m-w-d-at-vetter-pharma-4483221586"
+    "linkedin": "https://ch.linkedin.com/jobs/view/events-specialist-at-icotec-4495760120"
    },
-   "first_seen": "2026-12-31"
+   "first_seen": "2027-01-01"
   },
   {
-   "title": "(Associate) Product Manager (f/m/d) Lifecycle & Optimization",
-   "company": "NDI Europe GmbH",
-   "location": "Radolfzell, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/associate-product-manager-f-m-d-lifecycle-optimization-at-ndi-europe-gmbh-4505720036",
-   "posted": "2026-12-31",
-   "salary": null,
-   "via": null,
-   "description": "Innovation in therapy and diagnosis - that is what we are committed to. For more than 20 years, leading medical technology companies worldwide have trusted NDI as the market leader in 3D tracking technology. Leveraging our high-tech expertise, we develop advanced digital solutions for modern medical applications. With offices in Germany, Canada, the United States, and Hong Kong, we operate in a truly international environment defined by short decision-making paths, open communication, and a strong team culture. Diversity, trust, and passion shape the way we work — we know each other by name, support one another, and celebrate our successes together. Aufgaben We are seeking a Product Manager to join the Lifecycle & Optimization Product Management team to contribute to the lifecycle management of our optical and electromagnetic tracking portfolio. As part of the Global Product Management team, you will serve as a product expert, support customer-facing teams, and collaborate across functions to drive product quality, performance, and lifecycle improvements: Serve as the product expert for the full portfolio, supporting Customer Experience, Product Integration and Sales with product knowledge and guidance. Gather and analyze customer feedback to identify product improvements and inform roadmap recommendations. Conduct product health checks across the optical and electromagnetic portfolios, working with Operations, R&D and Quality to address issues and implement corrective and preventive actions. Partner with global R&D teams to prioritize and improve hardware, software, firmware and disposable products throughout their lifecycle. Manage product end-of-life planning, including phase-out strategies, customer communication and migration options. Profil Bachelor's degree in Mathematics, Science, Engineering, or Business; advanced degree preferred. At least two years of experience in product management, with a proven track record of managing complex hardware product portfolios. Experience in product lifecycle management and optimization strategies. Knowledge and understanding of medical technology products/ industry an advantage Wir bieten Important note Please be advised that a valid work permit for Germany is required for non-EU citizens. Unfortunately, applications without a valid work permit and sufficient German language skills may not be considered. LNKD1_DE Show more Show less Seniority level Not Applicable Employment type Full-time Industries Medical Equipment Manufacturing Referrals increase your chances of interviewing at NDI Europe GmbH by 2x See who you know",
-   "extra": {
-    "seniority": "Not Applicable",
-    "employment_type": "Full-time",
-    "applicants": "Be among the first 25 applicants"
-   },
-   "id": "ec2af5b275624290",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/associate-product-manager-f-m-d-lifecycle-optimization-at-ndi-europe-gmbh-4505720036"
-   },
-   "first_seen": "2026-12-31"
-  },
-  {
-   "title": "Design Verification Specialist (w/m/d)",
-   "company": "NDI Europe GmbH",
-   "location": "Radolfzell, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/design-verification-specialist-w-m-d-at-ndi-europe-gmbh-4507566767",
-   "posted": "2026-12-31",
-   "salary": null,
-   "via": null,
-   "description": "",
-   "extra": {
-    "seniority": null,
-    "employment_type": null,
-    "applicants": null
-   },
-   "id": "f4bfe40fa8577d07",
-   "sources": [
-    "linkedin"
-   ],
-   "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/design-verification-specialist-w-m-d-at-ndi-europe-gmbh-4507566767"
-   },
-   "first_seen": "2026-12-31"
-  },
-  {
-   "title": "Senior HR Business Partner(in), 80 - 100 %",
-   "company": "Thurgauer Kantonalbank",
-   "location": "Weinfelden, Thurgau, Switzerland",
+   "title": "Rollout Manager",
+   "company": "IGS GmbH",
+   "location": "St Gallen, Switzerland",
    "country": "CH",
-   "url": "https://ch.linkedin.com/jobs/view/senior-hr-business-partner-in-80-100-%25-at-thurgauer-kantonalbank-4506518745",
-   "posted": "2026-12-30",
+   "url": "https://ch.linkedin.com/jobs/view/rollout-manager-at-igs-gmbh-4507589050",
+   "posted": "2026-12-31",
    "salary": null,
    "via": null,
    "description": "",
@@ -269,22 +77,22 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "4eb24ddd5b6965e2",
+   "id": "24149114e5600e03",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://ch.linkedin.com/jobs/view/senior-hr-business-partner-in-80-100-%25-at-thurgauer-kantonalbank-4506518745"
+    "linkedin": "https://ch.linkedin.com/jobs/view/rollout-manager-at-igs-gmbh-4507589050"
    },
-   "first_seen": "2026-12-31"
+   "first_seen": "2027-01-01"
   },
   {
-   "title": "Serviceleiter (m/w/d)",
-   "company": "Burgerheart Franchise GmbH",
-   "location": "Constance, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/serviceleiter-m-w-d-at-burgerheart-franchise-gmbh-4507392629",
-   "posted": "2026-12-30",
+   "title": "Pflegeexpertin / Pflegeexperte mit RAI-LTCF-Verantwortung 40-50%",
+   "company": "Faire une carrière empreinte d'humanité",
+   "location": "Kaltbrunn, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/pflegeexpertin-pflegeexperte-mit-rai-ltcf-verantwortung-40-50%25-at-faire-une-carri%C3%A8re-empreinte-d-humanit%C3%A9-4507593969",
+   "posted": "2026-12-31",
    "salary": null,
    "via": null,
    "description": "",
@@ -293,22 +101,22 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "67705401de43e670",
+   "id": "5ce8ae5c9d679666",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/serviceleiter-m-w-d-at-burgerheart-franchise-gmbh-4507392629"
+    "linkedin": "https://ch.linkedin.com/jobs/view/pflegeexpertin-pflegeexperte-mit-rai-ltcf-verantwortung-40-50%25-at-faire-une-carri%C3%A8re-empreinte-d-humanit%C3%A9-4507593969"
    },
-   "first_seen": "2026-12-31"
+   "first_seen": "2027-01-01"
   },
   {
-   "title": "Serviceleitung (m/w/d)",
-   "company": "Burgerheart Franchise GmbH",
-   "location": "Constance, Baden-Württemberg, Germany",
-   "country": "DE",
-   "url": "https://de.linkedin.com/jobs/view/serviceleitung-m-w-d-at-burgerheart-franchise-gmbh-4507386971",
-   "posted": "2026-12-30",
+   "title": "Leitung Administration & Sozialberatung",
+   "company": "Bethesda Alterszentren",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/leitung-administration-sozialberatung-at-bethesda-alterszentren-4507585794",
+   "posted": "2026-12-31",
    "salary": null,
    "via": null,
    "description": "",
@@ -317,14 +125,182 @@
     "employment_type": null,
     "applicants": null
    },
-   "id": "bf3eec4ba8f55156",
+   "id": "0e99e5768a3d4921",
    "sources": [
     "linkedin"
    ],
    "links": {
-    "linkedin": "https://de.linkedin.com/jobs/view/serviceleitung-m-w-d-at-burgerheart-franchise-gmbh-4507386971"
+    "linkedin": "https://ch.linkedin.com/jobs/view/leitung-administration-sozialberatung-at-bethesda-alterszentren-4507585794"
    },
-   "first_seen": "2026-12-31"
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "HSE & Facility Coordinator",
+   "company": "Gi Group",
+   "location": "Schaffhausen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/hse-facility-coordinator-at-gi-group-4505767007",
+   "posted": "2026-12-31",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "31ceea155ab066a7",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/hse-facility-coordinator-at-gi-group-4505767007"
+   },
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Qualitätsmanager Industrie und Produktion 100% (m/w/d)",
+   "company": "Rocken®",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/qualit%C3%A4tsmanager-industrie-und-produktion-100%25-m-w-d-at-rocken%C2%AE-4506714680",
+   "posted": "2026-12-31",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "c41631be66a3e16e",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/qualit%C3%A4tsmanager-industrie-und-produktion-100%25-m-w-d-at-rocken%C2%AE-4506714680"
+   },
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Višji svetovalec (289), Oddelek za sprejem",
+   "company": "Vlada Republike Slovenije",
+   "location": "Münsterlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/vi%C5%A1ji-svetovalec-289-oddelek-za-sprejem-at-vlada-republike-slovenije-4506729253",
+   "posted": "2026-12-31",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "0b3d844cc0ccf19e",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/vi%C5%A1ji-svetovalec-289-oddelek-za-sprejem-at-vlada-republike-slovenije-4506729253"
+   },
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Projektleiter Sanitärplanung und Lüftungsplanung",
+   "company": "Wechselraum GmbH",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-sanit%C3%A4rplanung-und-l%C3%BCftungsplanung-at-wechselraum-gmbh-4507571993",
+   "posted": "2026-12-31",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "75e7277d36858f5b",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-sanit%C3%A4rplanung-und-l%C3%BCftungsplanung-at-wechselraum-gmbh-4507571993"
+   },
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Product Manager (m/w/d) – Produktmanagement",
+   "company": "Bedifol GmbH",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/product-manager-m-w-d-%E2%80%93-produktmanagement-at-bedifol-gmbh-4505764775",
+   "posted": "2027-01-01",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "e26d4f72564b5136",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/product-manager-m-w-d-%E2%80%93-produktmanagement-at-bedifol-gmbh-4505764775"
+   },
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Mitarbeiter (m/w/d) für den Bereich Tiefkühl",
+   "company": "EDEKA Foodservice Unternehmensgruppe",
+   "location": "Überlingen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/mitarbeiter-m-w-d-f%C3%BCr-den-bereich-tiefk%C3%BChl-at-edeka-foodservice-unternehmensgruppe-4505743143",
+   "posted": "2026-12-31",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "0c128598ab7ffdf9",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/mitarbeiter-m-w-d-f%C3%BCr-den-bereich-tiefk%C3%BChl-at-edeka-foodservice-unternehmensgruppe-4505743143"
+   },
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Produktionsmitarbeiter (m/w/d)",
+   "company": "Liebherr Aerospace and Transportation",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/produktionsmitarbeiter-m-w-d-at-liebherr-aerospace-and-transportation-4499379937",
+   "posted": "2026-12-31",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "c1c175eec628c09b",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/produktionsmitarbeiter-m-w-d-at-liebherr-aerospace-and-transportation-4499379937"
+   },
+   "first_seen": "2027-01-01"
   }
  ]
 }

@@ -1,0 +1,306 @@
+{
+ "generated_at": "2027-01-01T08:33:16+00:00",
+ "stats": {
+  "raw_per_source": {
+   "arbeitsagentur": 215,
+   "google_jobs": "deaktiviert",
+   "linkedin": 130,
+   "jobroom": 21
+  },
+  "excluded": 249,
+  "unique": 99,
+  "new": 12,
+  "carried_over": 0
+ },
+ "errors": {},
+ "jobs": [
+  {
+   "title": "HR Vocational Training Manager (m/f/d)",
+   "company": "SFS Group",
+   "location": "Heerbrugg, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/hr-vocational-training-manager-m-f-d-at-sfs-group-4499373755",
+   "posted": "2026-12-31",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "afe27fff6b8eac8e",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/hr-vocational-training-manager-m-f-d-at-sfs-group-4499373755"
+   },
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Events Specialist",
+   "company": "icotec",
+   "location": "Altstätten, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/events-specialist-at-icotec-4495760120",
+   "posted": "2027-01-01",
+   "salary": null,
+   "via": null,
+   "description": "About icotec icotec is a fast-growing global company headquartered in Altstätten, Switzerland and Boston, Massachusetts that is reshaping today’s spine care and defining what the future of spinal implants will make possible. Using our proprietary BlackArmor® process technology, icotec pioneers radiolucent, nonmetallic spinal implant systems made of Carbon/PEEK. Designed and engineered specifically for patients with spinal tumors and complex spinal conditions, our implants empower visualization throughout the patient care pathway and improve biomechanics. This enables clearer imaging, more precise radiation therapy, and better-informed clinical decision making. At icotec, you will help shape how spinal tumors and complex diseases are treated, supporting the treatment of today’s surgical spine patients. We value multidisciplinary collaboration with leading spine surgeons, radiation oncologists, and entire clinical care teams at renowned global institutions. In this role, you will contribute to a fast-evolving business at the intersection of materials science and process technology. We are a Swiss, family-owned company with global reach, defined by enthusiasm, responsible ownership, accountability, collaboration, and purpose-driven work. As we continue to grow and expand globally, you will have the opportunity to take responsibility, shape your own career path, and be part of a category-leading company. We take great pride in investing in our people with competitive benefits, including 100% company-paid health, dental, and vision coverage for individual U.S. icotec employees. If you are looking to do meaningful work, move fast, and be part of a team redefining the future of spine care, welcome to your possible future home. Join our passionate and innovative team as an Event Specialist. The Opportunity The successful Events Specialist will: Be highly organized, proactive, and support the planning, coordination, and execution of educational programs, scientific events, and commercial meetings across international markets. Collaborate with cross-functional teams, including Legal & Compliance, R&D, Marketing, Sales, and Executive Leadership to deliver exceptional event experiences for healthcare professionals while ensuring seamless collaboration across internal teams and external partners. Thrive in a fast-paced environment, demonstrate strong project management capabilities, and is passionate about operational excellence. Key Responsibilities Event Planning & Execution Coordinate logistics for healthcare professionals participating in all icotec and Spine Therapy Society (STS) events. Support the planning, execution, and follow-up of educational programs, selected marketing events, and larger sales partner meetings. Provide comprehensive operational and administrative support throughout the event lifecycle, including pre-event planning, on-site execution, and post-event activities. Manage participant registration, communications, and on-site event operations to ensure a positive attendee experience. Oversee event closeout activities, reporting requirements, and compliance documentation, including CMS and country-specific disclosure requirements. Provide on-site support at meetings and events across Europe, including occasional weekend travel (up to 20%). Stakeholder & Vendor Management Build and maintain strong relationships with healthcare professionals, event participants, and key stakeholders. Collaborate effectively with cross-functional teams, including Legal & Compliance, R&D, Marketing, Sales, and Executive Leadership. Manage relationships with event agencies, venues, suppliers, and other service providers to ensure high-quality execution and cost efficiency. Systems, Compliance & Administration Serve as the primary administrator for the Cvent event management platform throughout the event lifecycle. Manage event-related contracts, invoices, expense tracking, and budget administration. Coordinate and track internal …",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "107 applicants"
+   },
+   "id": "1c0f6b52b4059d81",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/events-specialist-at-icotec-4495760120"
+   },
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Rollout Manager",
+   "company": "IGS GmbH",
+   "location": "St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/rollout-manager-at-igs-gmbh-4507589050",
+   "posted": "2026-12-31",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "24149114e5600e03",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/rollout-manager-at-igs-gmbh-4507589050"
+   },
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Pflegeexpertin / Pflegeexperte mit RAI-LTCF-Verantwortung 40-50%",
+   "company": "Faire une carrière empreinte d'humanité",
+   "location": "Kaltbrunn, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/pflegeexpertin-pflegeexperte-mit-rai-ltcf-verantwortung-40-50%25-at-faire-une-carri%C3%A8re-empreinte-d-humanit%C3%A9-4507593969",
+   "posted": "2026-12-31",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "5ce8ae5c9d679666",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/pflegeexpertin-pflegeexperte-mit-rai-ltcf-verantwortung-40-50%25-at-faire-une-carri%C3%A8re-empreinte-d-humanit%C3%A9-4507593969"
+   },
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Leitung Administration & Sozialberatung",
+   "company": "Bethesda Alterszentren",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/leitung-administration-sozialberatung-at-bethesda-alterszentren-4507585794",
+   "posted": "2026-12-31",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "0e99e5768a3d4921",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/leitung-administration-sozialberatung-at-bethesda-alterszentren-4507585794"
+   },
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "HSE & Facility Coordinator",
+   "company": "Gi Group",
+   "location": "Schaffhausen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/hse-facility-coordinator-at-gi-group-4505767007",
+   "posted": "2026-12-31",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "31ceea155ab066a7",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/hse-facility-coordinator-at-gi-group-4505767007"
+   },
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Qualitätsmanager Industrie und Produktion 100% (m/w/d)",
+   "company": "Rocken®",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/qualit%C3%A4tsmanager-industrie-und-produktion-100%25-m-w-d-at-rocken%C2%AE-4506714680",
+   "posted": "2026-12-31",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "c41631be66a3e16e",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/qualit%C3%A4tsmanager-industrie-und-produktion-100%25-m-w-d-at-rocken%C2%AE-4506714680"
+   },
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Višji svetovalec (289), Oddelek za sprejem",
+   "company": "Vlada Republike Slovenije",
+   "location": "Münsterlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/vi%C5%A1ji-svetovalec-289-oddelek-za-sprejem-at-vlada-republike-slovenije-4506729253",
+   "posted": "2026-12-31",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "0b3d844cc0ccf19e",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/vi%C5%A1ji-svetovalec-289-oddelek-za-sprejem-at-vlada-republike-slovenije-4506729253"
+   },
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Projektleiter Sanitärplanung und Lüftungsplanung",
+   "company": "Wechselraum GmbH",
+   "location": "Winterthur, Zurich, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/projektleiter-sanit%C3%A4rplanung-und-l%C3%BCftungsplanung-at-wechselraum-gmbh-4507571993",
+   "posted": "2026-12-31",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "75e7277d36858f5b",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/projektleiter-sanit%C3%A4rplanung-und-l%C3%BCftungsplanung-at-wechselraum-gmbh-4507571993"
+   },
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Product Manager (m/w/d) – Produktmanagement",
+   "company": "Bedifol GmbH",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/product-manager-m-w-d-%E2%80%93-produktmanagement-at-bedifol-gmbh-4505764775",
+   "posted": "2027-01-01",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "e26d4f72564b5136",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/product-manager-m-w-d-%E2%80%93-produktmanagement-at-bedifol-gmbh-4505764775"
+   },
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Mitarbeiter (m/w/d) für den Bereich Tiefkühl",
+   "company": "EDEKA Foodservice Unternehmensgruppe",
+   "location": "Überlingen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/mitarbeiter-m-w-d-f%C3%BCr-den-bereich-tiefk%C3%BChl-at-edeka-foodservice-unternehmensgruppe-4505743143",
+   "posted": "2026-12-31",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "0c128598ab7ffdf9",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/mitarbeiter-m-w-d-f%C3%BCr-den-bereich-tiefk%C3%BChl-at-edeka-foodservice-unternehmensgruppe-4505743143"
+   },
+   "first_seen": "2027-01-01"
+  },
+  {
+   "title": "Produktionsmitarbeiter (m/w/d)",
+   "company": "Liebherr Aerospace and Transportation",
+   "location": "Friedrichshafen, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/produktionsmitarbeiter-m-w-d-at-liebherr-aerospace-and-transportation-4499379937",
+   "posted": "2026-12-31",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "c1c175eec628c09b",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/produktionsmitarbeiter-m-w-d-at-liebherr-aerospace-and-transportation-4499379937"
+   },
+   "first_seen": "2027-01-01"
+  }
+ ]
+}
