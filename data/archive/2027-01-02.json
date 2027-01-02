@@ -1,0 +1,258 @@
+{
+ "generated_at": "2027-01-02T07:52:03+00:00",
+ "stats": {
+  "raw_per_source": {
+   "arbeitsagentur": 214,
+   "google_jobs": "deaktiviert",
+   "linkedin": 161,
+   "jobroom": 19
+  },
+  "excluded": 274,
+  "unique": 101,
+  "new": 10,
+  "carried_over": 0
+ },
+ "errors": {},
+ "jobs": [
+  {
+   "title": "HR-Leiter 80-100% (a)",
+   "company": "Freestar-People",
+   "location": "St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/hr-leiter-80-100%25-a-at-freestar-people-4499118775",
+   "posted": "2027-01-01",
+   "salary": null,
+   "via": null,
+   "description": "Gestalten Sie die HR-Zukunft einer vielseitigen Unternehmensgruppe ! Sie möchten nicht nur Personalprozesse steuern, sondern die HR-Strategie aktiv mitgestalten, Führungskräfte beraten und eine moderne Personalorganisation weiterentwickeln? Sie verbinden strategisches Denken mit einer ausgeprägten Hands-on-Mentalität? Dann könnte diese Herausforderung genau das Richtige für Sie sein. Für unseren Kunden, eine inhabergeführte und unabhängige Schweizer Beteiligungsgesellschaft mit Sitz in der Ostschweiz, suchen wir eine erfahrene, führungsstarke und unternehmerisch denkende Persönlichkeit als Ihre Aufgaben Führung und Weiterentwicklung des bestehenden HR-Teams aus den Bereichen HR-Administration, HR-Fachbetreuung und Payroll Strategische Weiterentwicklung und operative Führung des gesamten HR-Bereichs über sämtliche Gruppengesellschaften hinweg Beratung und Unterstützung der Geschäftsleitung sowie der Führungskräfte in sämtlichen personalrelevanten, organisatorischen und arbeitsrechtlichen Fragestellungen Verantwortung für die strategische Personalgewinnung, das Recruiting und das Employer Branding Begleitung von Nachfolgelösungen, Unternehmensintegrationen und organisatorischen Veränderungsprozessen Sicherstellung eines professionellen Employee Lifecycles von der Rekrutierung bis zum Austritt Verantwortung für die Personaladministration sowie die Weiterentwicklung der Payroll- und Sozialversicherungsprozesse Förderung einer starken, werteorientierten Unternehmenskultur sowie Konzeption und Umsetzung von Personalentwicklungsmassnahmen Leitung und Mitarbeit bei gruppenweiten HR-Digitalisierungs- und Prozessoptimierungsprojekten Ihr Profil Abgeschlossene Weiterbildung im Human Resources Management (z. B. eidg. dipl. Leiter/in HRM oder HR-Fachmann/-frau) oder betriebswirtschaftlicher Hochschulabschluss mit Vertiefung HR Mehrjährige Berufserfahrung in einer leitenden HR-Funktion, idealerweise in einer Unternehmensgruppe, einem KMU-Verbund oder einem dezentral organisierten Unternehmensumfeld Fundierte Kenntnisse im Schweizer Arbeitsrecht sowie im Sozialversicherungswesen Erfahrung in der Führung von HR-Teams sowie fundierte Kenntnisse in Payroll-Prozessen Sehr gute Deutschkenntnisse in Wort und Schrift; Englisch- und Französischkenntnisse von Vorteil Affinität zu HR-Systemen und digitalen HR-Prozessen, idealerweise Erfahrung mit Abacus Strategisches Denkvermögen gepaart mit einer ausgeprägten Hands-on-Mentalität und hoher Umsetzungsstärke Kommunikationsstarke und sozialkompetente Persönlichkeit mit Freude an der Zusammenarbeit mit unterschiedlichen Anspruchsgruppen Unser Kunde Bietet Eine verantwortungsvolle Schlüsselposition mit grossem strategischem und operativem Gestaltungsspielraum Sechs Wochen Ferien sowie eine flexible Arbeitsgestaltung mit Homeoffice-Möglichkeit nach Absprache Attraktive Vorsorgelösungen und zusätzliche Mitarbeiterrabatte innerhalb der Unternehmensgruppe Fitness Abo Bei Bedarf und nach Absprache die Möglichkeit eines Firmenwagens Individuelle Weiterbildungs- und Entwicklungsmöglichkeiten sowie kostenlose Parkplätze Können wir Sie begeistern, in einem nationalen und erfolgreichen Unternehmen eine entscheidende Rolle einzunehmen? Sind Sie motiviert, komplexe und anspruchsvolle Aufgaben anzugehen und dabei einen effektiven Mehrwert für Ihr berufliches Umfeld zu erzielen? Dann senden Sie bitte Ihre vollständigen Bewerbungsunterlagen inkl. Foto per E-Mail an die untenstehende Adresse. Für weitere Auskünfte steht Ihnen Peter Wolff gerne zur Verfügung. Freestar-People AG Peter Wolff Riedtlistrasse 19 8006 Zürich 044 360 93 08 pwolff@freestar.ch Show more Show less Seniority level Not Applicable Employment type Full-time Industries Staffing and Recruiting Referrals increase your chances of interviewing at Freestar-People by 2x See who you know",
+   "extra": {
+    "seniority": "Not Applicable",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "7abcccab23811b3d",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/hr-leiter-80-100%25-a-at-freestar-people-4499118775"
+   },
+   "first_seen": "2027-01-02"
+  },
+  {
+   "title": "Promotionsstelle am Institut für Handelsmanagement (IRM-HSG) (m/w/d)",
+   "company": "Universität St.Gallen (HSG)",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/promotionsstelle-am-institut-f%C3%BCr-handelsmanagement-irm-hsg-m-w-d-at-universit%C3%A4t-st-gallen-hsg-4500428784",
+   "posted": "2027-01-02",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "a2c179e762c616b8",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/promotionsstelle-am-institut-f%C3%BCr-handelsmanagement-irm-hsg-m-w-d-at-universit%C3%A4t-st-gallen-hsg-4500428784"
+   },
+   "first_seen": "2027-01-02"
+  },
+  {
+   "title": "Leitung Quartiergruppen Spitex (80 %)",
+   "company": "Stadt Schaffhausen",
+   "location": "Schaffhausen, Schaffhausen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/leitung-quartiergruppen-spitex-80-%25-at-stadt-schaffhausen-4498528009",
+   "posted": "2027-01-01",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "42951e623f38ff3e",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/leitung-quartiergruppen-spitex-80-%25-at-stadt-schaffhausen-4498528009"
+   },
+   "first_seen": "2027-01-02"
+  },
+  {
+   "title": "Assistant Store Mananger (m/w/d) - Konstanz Lago",
+   "company": "Skechers",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/assistant-store-mananger-m-w-d-konstanz-lago-at-skechers-4500860596",
+   "posted": "2027-01-01",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "57138500fe0085b6",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/assistant-store-mananger-m-w-d-konstanz-lago-at-skechers-4500860596"
+   },
+   "first_seen": "2027-01-02"
+  },
+  {
+   "title": "Sachbearbeiter / Sachbearbeiterin Marketing (m/w/d) 80-100%",
+   "company": "Lidl Switzerland",
+   "location": "Weinfelden, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/sachbearbeiter-sachbearbeiterin-marketing-m-w-d-80-100%25-at-lidl-switzerland-4500894087",
+   "posted": "2027-01-01",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "268bec30a406236d",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/sachbearbeiter-sachbearbeiterin-marketing-m-w-d-80-100%25-at-lidl-switzerland-4500894087"
+   },
+   "first_seen": "2027-01-02"
+  },
+  {
+   "title": "Quality Specialist Launch Team",
+   "company": "Ball Corporation",
+   "location": "Widnau, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/quality-specialist-launch-team-at-ball-corporation-4507878820",
+   "posted": "2027-01-01",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "ce1bdd3c2501c573",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/quality-specialist-launch-team-at-ball-corporation-4507878820"
+   },
+   "first_seen": "2027-01-02"
+  },
+  {
+   "title": "Fachmitarbeiter Produktion Beiprodukte/Spinat 100%",
+   "company": "Fresh Food & Beverage Group",
+   "location": "Bischofszell District, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/fachmitarbeiter-produktion-beiprodukte-spinat-100%25-at-fresh-food-beverage-group-4505279094",
+   "posted": "2027-01-01",
+   "salary": null,
+   "via": null,
+   "description": "Wir produzieren Lieblingsprodukte, die begeistern - in der Schweiz und für die Schweiz. Du hast Erfahrung im Lebensmittelbereich und kannst gut Staplerfahren? Wenn dir die Arbeit im tiefgekühlten Bereich nichts ausmacht, dann erwarten wir gerne deine Bewerbung. Was du bewegst Bedienen von verschiedenen Produktionsanlagen Abnahme der Tiefkühlprodukte mittels Stapler Bereitstellung von Paloxen für die Einlagerung Mithilfe in der Abteilung Was du mitbringst Bildung: Abgeschlossene Berufslehre (EFZ) Fachrichtung: im Lebensmittelbereich oder als Anlageführer*in Berufserfahrung: 1-2 Jahre in der Industrie Bereitschaft für Arbeit im (Tief-)kühlbereich ( bis - 25°C) SUVA-Staplerausweis Bereitschaft für wiederkehrende Samstagsarbeit Gutes technisches Verständnis Arbeit im 2-Schichtbetrieb Deutsch (B2) Was wir dir bieten Handy & Internet: Gut verbunden, clever gespart. Entdecke Handy-Abos ab CHF 9.95 und attraktive Vergünstigungen auf Internetangebote. Berufliche Vorsorge: Umfassend abgesichert in der Migros-Pensionskasse – mit erstklassigen und attraktiven Leistungen. Verpflegung: Leckere Tagesmenus zu günstigen Preisen. Cumulus-Punkte: Mehr Punkte für dich. Erhalte 10% deines Migros-Einkaufs als Cumulus-Bons zurück. Einlösbar in deiner Migros, bei Digitec Galaxus (ab April) und vielen weiteren. Beteiligung Fitness-Jahresabos: CHF 300 von deinem Unternehmen plus CHF 150 vom Anbieter deiner Wahl, z.B. ACTIV FITNESS Center, Fitnesspark oder Migros Klubschule. Klubschule Migros: 80% geschenkt! Bei Kursen der Klubschule Migros zahlst du nur 20% selbst. Entdecke Kurse rund um Sprachen, Gesundheit und Kreativität. Du-Kultur: Hoi, hoi zämä, sali - wir sind per Du! Es werden nur Online-Bewerbungen über das Bewerbungsportal berücksichtigt. Kontakt Herr Thomas Szokody Business Partner HR Keine passenden Stellen? Gib ein Suchabo auf, um passende Stellenangebote bequem per E-Mail zu erhalten. Job-Abo erstellen Show more Show less Seniority level Associate Employment type Full-time Industries Retail Referrals increase your chances of interviewing at Fresh Food & Beverage Group by 2x See who you know",
+   "extra": {
+    "seniority": "Associate",
+    "employment_type": "Full-time",
+    "applicants": "Be among the first 25 applicants"
+   },
+   "id": "5a7ed0a90e0070e6",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/fachmitarbeiter-produktion-beiprodukte-spinat-100%25-at-fresh-food-beverage-group-4505279094"
+   },
+   "first_seen": "2027-01-02"
+  },
+  {
+   "title": "Qualitätsfachmann Produktion 80-100% (m/w/d)",
+   "company": "Rocken®",
+   "location": "Kreuzlingen, Thurgau, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/qualit%C3%A4tsfachmann-produktion-80-100%25-m-w-d-at-rocken%C2%AE-4506778988",
+   "posted": "2027-01-01",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "eb5600557124ae6e",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/qualit%C3%A4tsfachmann-produktion-80-100%25-m-w-d-at-rocken%C2%AE-4506778988"
+   },
+   "first_seen": "2027-01-02"
+  },
+  {
+   "title": "Brand Representative m/w/d - LAGO Shopping Center, Hollister",
+   "company": "Abercrombie & Fitch Co.",
+   "location": "Constance, Baden-Württemberg, Germany",
+   "country": "DE",
+   "url": "https://de.linkedin.com/jobs/view/brand-representative-m-w-d-lago-shopping-center-hollister-at-abercrombie-fitch-co-4411701791",
+   "posted": "2027-01-01",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "f0c6ce8c2bc89884",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://de.linkedin.com/jobs/view/brand-representative-m-w-d-lago-shopping-center-hollister-at-abercrombie-fitch-co-4411701791"
+   },
+   "first_seen": "2027-01-02"
+  },
+  {
+   "title": "QA Professional System and Processes 50% (m/w/d)*",
+   "company": "SCHOTT Pharma",
+   "location": "St Gallen, St Gallen, Switzerland",
+   "country": "CH",
+   "url": "https://ch.linkedin.com/jobs/view/qa-professional-system-and-processes-50%25-m-w-d-at-schott-pharma-4507127798",
+   "posted": "2027-01-02",
+   "salary": null,
+   "via": null,
+   "description": "",
+   "extra": {
+    "seniority": null,
+    "employment_type": null,
+    "applicants": null
+   },
+   "id": "5da780e20a9dd89b",
+   "sources": [
+    "linkedin"
+   ],
+   "links": {
+    "linkedin": "https://ch.linkedin.com/jobs/view/qa-professional-system-and-processes-50%25-m-w-d-at-schott-pharma-4507127798"
+   },
+   "first_seen": "2027-01-02"
+  }
+ ]
+}
